@@ -1,0 +1,122 @@
+abel" />
+                        <item key="left" value="30" />
+                        <item key="top" value="185" />
+                        <item key="width" value="450" />
+                        <item key="height" value="39" />
+                        <item key="field" value="addr" />
+                        <item key="field_prefix" value="地址" />
+                        <item key="quota" value="：" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="left" />
+                                <item key="color" value="1d1d1d" />
+                            </node>
+                        </node>
+                    </array> -->
+                </array>
+            </node>
+        </node>
+        <node subfix="usr">
+            <node subfix="mng_usr" replace="1">
+                <item key="title" value="运营人员管理" />
+                <item key="lineheight" value="45" />
+                <item key="width" value="750" />
+                <item key="height" value="1300" />
+				<item key="trans" value="usr_list" />
+                <item key="cell_t1" value="usrListCell" />
+                <node subfix="titlebar">
+                    <item key="bglink" value="widget.root.titlebar.form" />
+                    <node subfix="left">
+                        <item key="visibile" value="1" />
+                    </node>
+                    <node subfix="text">
+                        <item key="color" value="FEFEFE" desc="ffa500" />
+                        <item key="drowicon" value="0" />
+                    </node>
+                    <node subfix="layout">
+                        <item key="height" value="40" />
+                    </node>
+                </node>
+                <item key="txncode" value="200101" />
+                <item key="didAppear" value="actions.usr.200101_staff" />
+                <item key="addcode" value="100024" />
+                <item key="delcode" value="100030" />
+                <node subfix="diddel">
+                    <item key="action" value="actions.usr.user_del" />
+                </node>
+                <item key="cell_widget" value="widget.tableView.usrListCell" />
+				<item key="tbcell" value="widget.tableView.usrListCell" />
+                <item key="cell_id" value="usrListCell" />
+                <array subfix="items">
+                    <item key="type" value="abslistview" />
+					<item key="id" value="listview" />
+                    <item key="cell" value="list" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="750" />
+                    <item key="pbottom" value="100" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items" desc="">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="750" />
+                    <item key="pheight" value="100" />
+                    <item key="clickable" value="1" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="layout">
+                        <item key="mode" value="bottom" />
+                        <item key="sub" value="0" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="absimgbtn" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="375" />
+                        <item key="pheight" value="100" />
+                        <item key="id" value="add" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="status">
+                            <item key="normal" value="cxzy/icon_refresh.png" />
+                            <item key="selected" value="cxzy/icon_refresh.png" />
+                        </node>
+                        <item key="action" value="actions.usr.200101_staff" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimgbtn" />
+                        <item key="left" value="375" />
+                        <item key="top" value="0" />
+                        <item key="width" value="375" />
+                        <item key="pheight" value="100" />
+                        <item key="id" value="add" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="status">
+                            <item key="normal" value="cxzy/icon_add.png" />
+                            <item key="selected" value="cxzy/icon_add.png" />
+                        </node>
+                        <node subfix="action">
+                            <array subfix="steps">
+                            <item key="type" value="controller" />
+                            <item key="controller" value="FormController" />
+                            <item key="widget" value="widget.usr.usr_staff_add" />
+                            </array>
+                        </node>
+                    </array>
+                </array>
+            </node>
+        </node>
+    </node>
+</root>
+

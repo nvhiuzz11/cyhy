@@ -1,0 +1,350 @@
+
+								<item key="loading" value="1" />
+								<array subfix="steps">
+									<item key="type" value="input" />
+									<item key="info" value="lang.device.input.303342" />
+								</array>
+								<array subfix="steps">
+									<item key="loading" value="1" />
+									<node subfix="txnvar">
+										<item key="303342" value="ble.303342" />
+									</node>
+									<node subfix="fields">
+										<item key="operator" value="1" />
+									</node>
+									<item key="type" value="cmdtcp" />
+									<item key="code" value="303342" />
+									<node subfix="trans">
+										<item key="tid" value="tid" />
+									</node>
+								</array>
+								<array subfix="steps">
+									<item key="type" value="alert" />
+									<item key="info" value="lang.common.alert.operator_success" />
+								</array>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="700" />
+						<item key="height" value="50" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink" value="widget.root.style.tablecell_label" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="field" value="apn" />
+							<item key="quota" value=": " />
+							<item key="field_prefix" value="lang.ble.apn.apn" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="616161" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="label" value="lang.common.keys.modify" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="right" />
+									<item key="color" value="ff0000" />
+								</node>
+							</node>
+							<item key="clickable" value="1" />
+							<node subfix="action">
+								<item key="loading" value="1" />
+								<array subfix="steps">
+									<item key="type" value="input" />
+									<item key="info" value="lang.device.input.303343" />
+								</array>
+								<array subfix="steps">
+									<item key="loading" value="1" />
+									<node subfix="txnvar">
+										<item key="303343" value="ble.303343" />
+									</node>
+									<node subfix="fields">
+										<item key="operator" value="1" />
+									</node>
+									<item key="type" value="cmdtcp" />
+									<item key="code" value="303343" />
+									<node subfix="trans">
+										<item key="tid" value="tid" />
+									</node>
+								</array>
+								<array subfix="steps">
+									<item key="type" value="alert" />
+									<item key="info" value="lang.common.alert.operator_success" />
+								</array>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="700" />
+						<item key="height" value="50" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink" value="widget.root.style.tablecell_label" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="field" value="apn_usr" />
+							<item key="quota" value=": " />
+							<item key="field_prefix" value="lang.ble.apn.apn_usr" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="616161" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="label" value="lang.common.keys.modify" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="right" />
+									<item key="color" value="ff0000" />
+								</node>
+							</node>
+							<item key="clickable" value="1" />
+							<node subfix="action">
+								<item key="loading" value="1" />
+								<array subfix="steps">
+									<item key="type" value="input" />
+									<item key="info" value="lang.device.input.303344" />
+								</array>
+								<array subfix="steps">
+									<item key="loading" value="1" />
+									<node subfix="txnvar">
+										<item key="303344" value="ble.303344" />
+									</node>
+									<node subfix="fields">
+										<item key="operator" value="1" />
+									</node>
+									<item key="type" value="cmdtcp" />
+									<item key="code" value="303344" />
+									<node subfix="trans">
+										<item key="tid" value="tid" />
+									</node>
+								</array>
+								<array subfix="steps">
+									<item key="type" value="alert" />
+									<item key="info" value="lang.common.alert.operator_success" />
+								</array>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="700" />
+						<item key="height" value="50" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink" value="widget.root.style.tablecell_label" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="field" value="apn_paswd" />
+							<item key="quota" value=": " />
+							<item key="field_prefix" value="lang.ble.apn.apn_paswd" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="616161" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="7" />
+							<item key="width" value="700" />
+							<item key="height" value="42" />
+							<item key="label" value="lang.common.keys.modify" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="right" />
+									<item key="color" value="ff0000" />
+								</node>
+							</node>
+							<item key="clickable" value="1" />
+							<node subfix="action">
+								<item key="loading" value="1" />
+								<array subfix="steps">
+									<item key="type" value="input" />
+									<item key="info" value="lang.device.input.303345" />
+								</array>
+								<array subfix="steps">
+									<item key="loading" value="1" />
+									<node subfix="txnvar">
+										<item key="303345" value="ble.303345" />
+									</node>
+									<node subfix="fields">
+										<item key="operator" value="1" />
+									</node>
+									<item key="type" value="cmdtcp" />
+									<item key="code" value="303345" />
+									<node subfix="trans">
+										<item key="tid" value="tid" />
+									</node>
+								</array>
+								<array subfix="steps">
+									<item key="type" value="alert" />
+									<item key="info" value="lang.common.alert.operator_success" />
+								</array>
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="ptop" value="10" />
+					<item key="width" value="750" />
+					<item key="pheight" value="300" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+							<item key="stylelink" value="widget.root.style.tablecell_label" />
+						<item key="left" value="50" />
+						<item key="top" value="20" />
+						<item key="width" value="300" />
+						<item key="height" value="42" />
+						<item key="version" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="616161" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="325" />
+						<item key="top" value="0" />
+						<item key="width" value="100" />
+						<item key="height" value="100" />
+						<item key="field" value="btol" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/track/btn_refresh_normal.png" />
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="loading" value="1" />
+								<node subfix="fields">
+									<item key="operator" value="1" />
+								</node>
+								<item key="type" value="cmdtcp" />
+								<item key="code" value="303349" />
+								<node subfix="trans">
+									<item key="tid" value="tid" />
+								</node>
+							</array>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="650" />
+						<item key="top" value="0" />
+						<item key="width" value="100" />
+						<item key="height" value="100" />
+						<item key="field" value="btol" />
+						<item key="clickable" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/car_state_bt_off.png" />
+							<item key="1" value="images/car_state_bt_on.png" />
+							<item key="2" value="images/car_state_bt_valid.png" />
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="BleConnController" />
+								<item key="widget" value="widget.bluebooth.blescan" />
+							</array>
+						</node>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="left" value="75" />
+					<item key="top" value="950" />
+					<item key="width" value="600" />
+					<item key="pheight" value="80" />
+					<item key="label" value="lang.toolbox.menu.exit" />
+					<item key="stylelink" value="widget.root.style.button" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="blemode" />
+								<item key="mode" value="exit" />
+							</array>
+						</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

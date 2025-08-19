@@ -1,0 +1,358 @@
+absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="712" />
+						<item key="height" value="100" />
+							<item key="field" value="auth_chnl" />
+						<node subfix="visibile">
+							<item key="default" value="0" />
+							<item key="9" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+								<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+							<item key="left" value="20" />
+							<item key="top" value="20" />
+							<item key="width" value="300" />
+							<item key="height" value="45" />
+							<item key="field_prefix" value="lang.auth.info.watch" />
+							<item key="quota" value=":" />
+							<item key="field" value="open_id" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="bold" value="1" />
+									<item key="color" value="6a6b6b" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+								<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+							<item key="left" value="340" />
+							<item key="top" value="20" />
+							<item key="width" value="300" />
+							<item key="height" value="45" />
+							<item key="field" value="auth_name" />
+							<item key="field_prefix" value="lang.auth.info.watchname" />
+							<item key="quota" value=":" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+								<item key="empty" value="0" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="bold" value="1" />
+									<item key="color" value="6a6b6b" />
+								</node>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="110" />
+						<item key="width" value="712" />
+						<item key="height" value="100" />
+							<item key="field" value="auth_chnl" />
+						<node subfix="visibile">
+							<item key="default" value="0" />
+							<item key="9" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="30" />
+							<item key="width" value="280" />
+							<item key="height" value="42" />
+							<item key="field" value="auth_begin" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="format">
+								<item key="type" value="date" />
+								<item key="fmt" value="Y-m-d h:i" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="right" />
+									<item key="color" value="99CC66" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="280" />
+							<item key="top" value="30" />
+							<item key="width" value="350" />
+							<item key="height" value="42" />
+							<item key="field" value="auth_end" />
+							<item key="field_prefix" value="-" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+								<item key="empty" value="0" />
+							</node>
+							<node subfix="format">
+								<item key="type" value="date" />
+								<item key="fmt" value="Y-m-d h:i" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FF6666" />
+								</node>
+							</node>
+						</array>
+					</array>
+					<!-- <array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="620" />
+						<item key="top" value="20" />
+						<item key="width" value="120" />
+						<item key="height" value="80" />
+						<item key="mode" value="wxapp" />
+						<item key="wxtype" value="share" />
+						<item key="label" value="lang.common.keys.share" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="getField" value="1" />
+								<item key="mode" value="wxshare" />
+								<item key="code" value="203095" />
+								<item key="type" value="authsheet" />
+							</array>
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="0" />
+								<item key="radius" value="0" />
+								<item key="borderColor" value="clear" />
+								<item key="backgroundColor" value="clear" />
+								<item key="focusBorderColor" value="clear" />
+								<item key="focusBackgroundColor" value="clear" />
+							</node>
+						</node>
+					</array> -->
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="620" />
+						<item key="top" value="20" />
+						<item key="width" value="120" />
+						<item key="height" value="80" />
+						<item key="saveswap" value="1" />
+						<item key="skipwxapp" value="1" />
+						<item key="field" value="auth_chnl" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+							<item key="9" value="0" />
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="getField" value="1" />
+								<item key="mode" value="wxshare" />
+								<item key="type" value="authsheet" />
+							</array>
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label_blue" />
+							<item key="left" value="0" />
+							<item key="top" value="20" />
+							<item key="width" value="120" />
+							<item key="height" value="40" />
+							<item key="label" value="lang.common.keys.share" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="0196e3" />
+								</node>
+							</node>
+						</array>
+					</array>
+
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="620" />
+						<item key="top" value="120" />
+						<item key="width" value="120" />
+						<item key="height" value="80" />
+						<item key="saveswap" value="1" />
+						<item key="id" value="delete" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="action" value="actions.auth.auth_del" />
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label_red" />
+							<item key="left" value="0" />
+							<item key="top" value="20" />
+							<item key="width" value="120" />
+							<item key="height" value="40" />
+							<item key="label" value="lang.common.keys.delete" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="ee0808" />
+								</node>
+							</node>
+						</array>
+					</array>
+				</array>
+			</node>
+
+		</node>
+		<node subfix="auth">
+			<node subfix="author_third" desc="授权列表" replace="1">
+				<item key="title" value="lang.auth.menu.authmng" />
+				<item key="lineheight" value="45" />
+				<item key="width" value="750" />
+				<item key="height" value="1300" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+					<node subfix="text">
+						<item key="color" value="FEFEFE" desc="ffa500" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="layout">
+						<item key="height" value="40" />
+					</node>
+				</node>
+				<item key="txncode" value="201081" />
+				<item key="delcode" value="100034" />
+				<item key="addcode" value="100033" />
+				<item key="edtcode" value="100035" />
+				<item key="didAppear" value="actions.auth.201081" />
+				<item key="diddel" value="actions.auth.auth_del" />
+				<item key="cell_widget" value="widget.tableView.authListCell" />
+				<item key="cell_id" value="authListCell" />
+				<array subfix="items">
+					<item key="type" value="abslistview" />
+					<item key="id" value="listview" />
+					<item key="cell" value="list" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="pbottom" value="0" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absimgbtn" />
+					<item key="left" value="325" />
+					<item key="top" value="0" />
+					<item key="width" value="100" />
+					<item key="pheight" value="100" />
+					<item key="id" value="add" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="50" />
+					</node>
+					<node subfix="status">
+						<item key="normal" value="images/auth_add.png" />
+						<item key="selected" value="images/auth_add_sel.png" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="platform" value="wxapp" />
+					<item key="left" value="41" />
+					<item key="top" value="0" />
+					<item key="width" value="668" />
+					<item key="pheight" value="90" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="30" />
+					</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.usr.auth_add_wxapp" />
+							</array>
+						</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="668" />
+						<item key="pheight" value="90" />
+						<item key="id" value="add" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="2" />
+								<item key="radius" value="10" />
+								<item key="borderColor" value="525298" />
+								<item key="backgroundColor" value="525298" />
+								<item key="focusBorderColor" value="B2B2DE" />
+								<item key="focusBackgroundColor" value="B2B2DE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="274" />
+						<item key="top" value="29" />
+						<item key="width" value="32" />
+						<item key="pheight" value="32" />
+						<item key="id" value="add" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/icon_plus.png" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="310" />
+						<item key="top" value="25" />
+						<item key="width" value="440" />
+						<item key="label" value="增加授权" />
+						<item key="height" value="40" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FFFFFF" />
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

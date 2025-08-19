@@ -1,0 +1,36 @@
+subfix="items">
+					<item key="type" value="abslistview" />
+					<item key="id" value="listview" />
+					<item key="cell" value="list" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="pbottom" value="0" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absimgbtn" />
+					<item key="left" value="325" />
+					<item key="top" value="0" />
+					<item key="width" value="100" />
+					<item key="pheight" value="100" />
+					<item key="id" value="add" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="50" />
+					</node>
+					<node subfix="status">
+						<item key="normal" value="images/auth_add.png" />
+						<item key="selected" value="images/auth_add_sel.png" />
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

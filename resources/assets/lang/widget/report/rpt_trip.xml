@@ -1,0 +1,26 @@
+/node>
+					<node subfix="header">
+						<item key="height" value="0" />
+					</node>
+					<node subfix="footer">
+						<item key="height" value="0" />
+					</node>
+					<array subfix="sections">
+						<item key="rows" value="rows" />
+						<node subfix="section">
+							<item key="height" value="35" />
+							<item key="space" value="2" />
+						</node>
+						<node subfix="header">
+							<item key="height" value="10" />
+						</node>
+						<node subfix="footer">
+							<item key="height" value="2" />
+						</node>
+					</array>
+				</node>
+			</node>
+		</node>
+	</node>
+</root>
+

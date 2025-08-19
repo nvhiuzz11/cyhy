@@ -1,0 +1,355 @@
+						<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="textfield">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+						</node>
+						<node subfix="text">
+							<!-- <item key="background" value="images/input_bg.png" /> -->
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="0" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="pickerdate">
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<item key="picker.arrow" value="images/icon_arrow_right_normal.png" />
+						<node subfix="label">
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="picker">
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="text">
+						<item key="background" value="images/transparent.png" />
+					</node>
+					<node subfix="style">
+						<item key="picker.arrow" value="images/icon_arrow_right_normal.png" />
+						<node subfix="label">
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="listpicker">
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+						</node>
+						<node subfix="text">
+							<item key="background" value="images/transparent.png" />
+							<item key="align" value="center" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="clear" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="listprocess">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+						</node>
+						<node subfix="text">
+							<item key="background" value="images/transparent.png" />
+							<item key="align" value="center" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="clear" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="listcheck">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+							<item key="size" value="0.35" />
+						</node>
+						<node subfix="text">
+							<item key="background" value="images/transparent.png" />
+							<item key="size" value="0.35" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="clear" />
+							<item key="backgroundColor" value="clear" />
+							<item key="focusBorderColor" value="clear" />
+							<item key="focusBackgroundColor" value="clear" />
+						</node>
+					</node>
+				</node>
+				<node subfix="daterange">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="FFFFFF" />
+							<item key="align" value="center" />
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="radius" value="15" />
+								<item key="borderWidth" value="1" />
+								<item key="borderColor" value="389dd8" />
+								<item key="backgroundColor" value="389dd8" />
+								<item key="focusBorderColor" value="de8305" />
+								<item key="focusBackgroundColor" value="de8305" />
+							</node>
+							<node subfix="layer_sel">
+								<item key="mode" value="draw" />
+								<item key="radius" value="15" />
+								<item key="borderWidth" value="1" />
+								<item key="borderColor" value="de8305" />
+								<item key="backgroundColor" value="de8305" />
+							</node>
+						</node>
+					</node>
+				</node>
+				<node subfix="radiogroup">
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="000000" />
+							<item key="size" value="0.6" />
+						</node>
+					</node>
+				</node>
+				<node subfix="button">
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="EFEFEF" />
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="radius" value="10" />
+								<item key="borderWidth" value="1" />
+								<item key="borderColor" value="3476FF" />
+								<item key="backgroundColor" value="3476FF" />
+								<item key="focusBorderColor" value="de8305" />
+								<item key="focusBackgroundColor" value="de8305" />
+							</node>
+						</node>
+					</node>
+				</node>
+				<node subfix="valid">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="4" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="scancode">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="4" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="listswitch">
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="switch">
+							<item key="on" value="389dd8" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="0" />
+							<item key="borderWidth" value="0" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="listswitch_geo">
+					<item key="rate" value="0.6" />
+					<node subfix="separator">
+						<item key="enable" value="1" />
+						<item key="color" value="eeeeee" desc="ffa500" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+							<item key="margin_left" value="0" />
+							<item key="margin_right" value="0" />
+						</node>
+						<node subfix="switch">
+							<item key="on" value="389dd8" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="0" />
+							<item key="borderWidth" value="0" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="d4d4d4" />
+							<item key="focusBackgroundColor" value="d4d4d4" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_fill">
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="2" />
+							<item key="radius" value="10" />
+							<item key="borderColor" value="fefefe" />
+							<item key="backgroundColor" value="fefefe" />
+							<item key="focusBorderColor" value="FFFFFF" />
+							<item key="focusBackgroundColor" value="FFFFFF" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell">
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="2" />
+							<item key="radius" value="10" />
+							<item key="borderColor" value="333942" />
+							<item key="backgroundColor" value="FFFFFF" />
+							<item key="focusBorderColor" value="80333942" />
+							<item key="focusBackgroundColor" value="80333942" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="000000" desc="" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label_right">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="000000" desc="" />
+							<item key="align" value="right" desc="" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label_center">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="align" value="center" />
+							<item key="color" value="000000" desc="" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label_gray">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="959696" desc="" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label_blue">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="959696" desc="" />
+						</node>
+					</node>
+				</node>
+				<node subfix="tablecell_label_red">
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="ee0808" desc="" />
+						</node>
+					</node>
+				</node>
+			</node>
+		</node>
+	</node>
+</root>
+

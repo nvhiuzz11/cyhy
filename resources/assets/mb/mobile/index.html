@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+        <meta name="renderer" content="webkit">
+        <meta name="force-rendering" content="webkit">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="keywords" content="">
+        <meta name="author" content="Topline">
+        <title>topmem</title>
+        <base href="/m2/" type="mobile">
+        <link href="img/favicon.png" rel="icon" type="image/png">
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+        <link id="Amikoko" href="css/themes/theme_default.min.css" rel="stylesheet">
+        <link href="css/amikoko.admin.css" rel="stylesheet">
+        <script>
+            var app = {
+                tabstrip: {},
+                tabitem:{}
+            };
+            var path = "http://d.topm2m.net/mb/",
+                webType = "mobile",
+                webServer = 'http://d.topm2m.net/',
+                primaryColor,
+                secondaryColor,
+                tertiaryColor,
+                chartTheme;
+
+        </script>
+        <script src="dist/js/jquery.min.js"></script>
+        <script src="dist/js/kendo.ui.core.min.js"></script>
+        <script id="IKKI" src="js/global/kendo.zh-CHS.js"></script>
+        <script src="dist/js/kendo.form.min.js"></script>
+
+
+        <script id="js_ikki" src="js/ikki_mobi.js"></script>
+        <script id="js_common" src="js/common.js"></script>
+        <script id="js_router" src="js/ikki.router.js"></script>
+        <script id="js_layout" src="js/ikki.layout.js"></script>
+        <script id="js_lapi" src="js/lapi.js"></script>
+    </head>
+    <body >
+        <main>
+            <!-- 内容 -->
+            <section id="section">
+                <div id="page-container" style="position: absolute;overflow:hidden" class="w-100">
+                </div>
+                <div class="progress" id="inProgress">
+                    <div class="progress-bar progress-bar-striped theme-m-bg"></div>
+                </div>
+                <div class="k-loading-image loading" id="loading"></div>
+            </section>
+            <header class="theme-m" id="header" style="display: none;">
+                <label id="labnavCkb" for="navCkb"><i class="fas fa-bars"></i></label>
+                <label id="labmenuCkb" for="menuCkb">
+                    <i class="fas fa-ellipsis-h"></i>
+                </label>
+                <nav id="path">
+                    <ul>
+                    </ul>
+                </nav>
+                <div id='search_phone_cont' for="menuCkb" style="position: absolute">
+                    <input class="k-textbox w-100" id='search_phone' type='search' placeholder='' placeholder1='common.tips.global_search' style="background-color:#FFFFFF80" />
+                </div>
+                <menu id="lmenuH"></menu>
+                <menu id="lmenuV"></menu>
+            </header>
+        </main>
+        <template id="template"></template>
+        <script src="js/jquery.particleground.js"></script>
+        <script src="js/jquery.verify.js"></script>
+        <script src="js/md5.min.js"></script>
+        <script>
+            var loc = location.search;
+
+	sessionStorage.setItem('name', queryString('uname'));
+	sessionStorage.setItem('uid', queryString('uid'));
+	sessionStorage.setItem('rid', queryString('rid'));
+	sessionStorage.setItem('iid', queryString('iid'));
+	sessionStorage.setItem('ssk', queryString('ssk'));
+	sessionStorage.setItem('tid', queryString('tid'));
+	sessionStorage.setItem('dtype', queryString('dtype'));
+	sessionStorage.setItem('roleid', queryString('roleid'));
+
+            function updateLangCombo(){
+            }
+
+            
+            function loginLoadLang(lang) {
+                if(!lang) {
+                    lang = getLangCode();
+                }
+                $.fn.invoke({
+                    txncode : '800290',
+                    async : false,
+                    loading : 0,
+                    showAlert : 0,
+                    body : { chnl:'web', node:'home',lang:lang },
+                    succeed: function (rsp,body) {
+                        if(body.lang) {
+                            if(body.lang.login){
+                                llang = body.lang;
+                            } else {
+                                llang.login = body.lang;
+                            }
+                            __trloadforce();
+                            updateLangCombo();
+                        }
+                    },
+                    failed: function (res) {
+                        if( res == 'success' ) {
+                            return;
+                        }
+                        $.fn.invoke({
+                            txncode : '800290',
+                            async : false,
+                            loading : 0,
+                            showAlert : 0,
+                            body : { chnl:'web', node:'login',lang:lang },
+                            succeed: function (rsp,body) {
+                                if(body.lang){
+                                    if(body.lang.login){
+                                        llang = body.lang;
+                                    } else {
+                                        llang.login = body.lang;
+                                    }
+                                    __trloadforce();
+                                    updateLangCombo();
+                                }
+                            },
+                            failed: function (res) {
+                                if( res == 'success' ) {
+                                    return;
+                                }
+                            }
+                        });
+                    }
+                });
+            }
+
+            $(function () {
+                loginLoadLang('cn');
+                initTopTabstrip();
+                linkTo('', 'home');
+                $('#loading').hide();
+            });
+            
+            $('#loading').hide();
+        </script>
+        <style>
+            #section {
+                top: 0px;
+                width: 100%!important;
+                height: 100%!important;
+            }
+        </style>
+    </body>
+</html>

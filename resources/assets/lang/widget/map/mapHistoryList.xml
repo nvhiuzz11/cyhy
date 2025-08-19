@@ -1,0 +1,557 @@
+ode subfix="format">
+							<item key="type" value="latlng" />
+							<item key="lat" value="bglat" />
+							<item key="lng" value="bglng" />
+							<item key="addr" value="bgaddr" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="080808" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="3" />
+						<item key="top" value="74" />
+						<item key="width" value="700" />
+						<item key="height" value="26" />
+						<item key="field" value="edsdt" />
+						<item key="field_prefix" value="lang.map.history.edsdt_prefix" />
+						<item key="icon" value="images/vecl/hf_addr_end_icon.png" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="format">
+							<item key="type" value="date" />
+							<item key="fmt" value="Y-m-d h:i:s" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="080808" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absmline" />
+						<item key="left" value="30" />
+						<item key="top" value="100" />
+						<item key="width" value="700" />
+						<item key="height" value="46" />
+						<item key="fontheight" value="0.35" />
+						<item key="numberline" value="2" />
+						<item key="field_prefix" value="lang.map.history.edaddr_prefix" />
+						<item key="field" value="edaddr" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="format">
+							<item key="type" value="latlng" />
+							<item key="lat" value="edlat" />
+							<item key="lng" value="edlng" />
+							<item key="addr" value="edaddr" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="080808" />
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+		<node subfix="map">
+			<node subfix="config" replace="1">
+				<node subfix="his">
+					<item key="image" value="images/map_his.png" />
+					<item key="start" value="images/map_start.png" />
+					<item key="stop" value="images/map_stop.png" />
+					<item key="forward" value="images/map_forward.png" />
+					<item key="backward" value="images/map_backward.png" />
+				</node>
+				<node subfix="trip">
+					<item key="image" value="images/map_his.png" />
+					<item key="begin" value="images/map_trip_start.png" />
+					<item key="end" value="images/map_trip_end.png" />
+					<item key="through" value="images/map_trip_through.png" />
+					<item key="park" value="images/map_trip_park.png" />
+				</node>
+				<node subfix="icon">
+					<node subfix="phone">
+						<item key="normal" value="images/map_mobile_normal.png" />
+						<item key="selected" value="images/map_mobile_select.png" />
+					</node>
+					<node subfix="car">
+						<item key="normal" value="images/map_carpos_normal.png" />
+						<item key="selected" value="images/map_carpos_select.png" />
+					</node>
+					<node subfix="track">
+						<item key="normal" value="images/map_track_normal.png" />
+						<item key="selected" value="images/map_track_select.png" />
+					</node>
+					<node subfix="satellite">
+						<item key="normal" value="images/map_satellite_off.png" />
+						<item key="selected" value="images/map_satellite_on.png" />
+					</node>
+					<node subfix="traffic">
+						<item key="normal" value="images/map_traffic_off.png" />
+						<item key="selected" value="images/map_traffic_on.png" />
+					</node>
+					<node subfix="history">
+						<item key="normal" value="images/map_his_normal.png" />
+						<item key="selected" value="images/map_his_select.png" />
+					</node>
+					<node subfix="navi">
+						<item key="normal" value="images/map_nav_normal.png" />
+						<item key="selected" value="images/map_nav_select.png" />
+					</node>
+				</node>
+			</node>
+			<node subfix="mapHistoryList" replace="1">
+				<item key="width" value="750" />
+				<item key="height" value="1200" />
+				<item key="layout" value="map" />
+				<item key="title" value="lang.map.history.title" />
+				<item key="lineheight" value="45" />
+				<item key="margin" value="0" />
+				<item key="mode" value="list" />
+				<item key="txncode" value="901010" />
+				<item key="list.action" value="actions.report.901010" />
+				<item key="detl.action" value="actions.report.90101101" />
+				<item key="del.action" value="actions.device.103210" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<item key="showdevname" value="0" />
+					<item key="showstate" value="0" />
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+					<node subfix="right">
+						<item key="visibile" value="1" />
+						<item key="text" value="lang.common.keys.switch" />
+						<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+						<!-- <item key="color" value="F2F2F2" /> -->
+					</node>
+				</node>
+				<node subfix="table">
+					<item key="type" value="tbform" />
+					<item key="id" value="historyList" />
+					<item key="remark" value="tbform" />
+					<item key="backGroundColor" value="" />
+					<item key="backGroundImage" value="" />
+					<item key="padding" value="0" />
+					<item key="separator" value="0" />
+					<item key="cell" value="list" />
+					<node subfix="layout">
+						<item key="unit" value="%" />
+						<item key="width" value="100" />
+						<item key="height" value="100" />
+						<node subfix="margins">
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="right" value="0" />
+							<item key="bottom" value="0" />
+						</node>
+					</node>
+					<node subfix="header">
+						<item key="height" value="0" />
+					</node>
+					<node subfix="footer">
+						<item key="height" value="0" />
+					</node>
+					<array subfix="sections">
+						<item key="rows" value="rows" />
+						<item key="widget" value="widget.tableView.mapHistory" />
+						<node subfix="section">
+							<item key="height" value="140" />
+							<item key="space" value="2" />
+						</node>
+						<node subfix="header">
+							<item key="height" value="10" />
+						</node>
+						<node subfix="footer">
+							<item key="height" value="2" />
+						</node>
+						<node subfix="longClick">
+						</node>
+						<item key="action" value="actions.report.901011" />
+						<!--
+						node subfix="action" >
+						<array subfix="steps" >
+						<item key="type" value="maphis" />
+						</array>
+						</node
+						-->
+					</array>
+				</node>
+				<array subfix="items">
+					<item key="type" value="absmapview" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1200" />
+					<item key="id" value="mapview" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="id" value="btnsatellite" />
+					<item key="left" value="620" />
+					<item key="top" value="100" />
+					<item key="width" value="100" />
+					<item key="height" value="100" />
+					<item key="image" value="1" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="id" value="btntraffic" />
+					<item key="left" value="620" />
+					<item key="top" value="200" />
+					<item key="width" value="100" />
+					<item key="height" value="100" />
+					<item key="image" value="1" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="930" />
+					<item key="width" value="750" />
+					<item key="height" value="270" />
+					<item key="lineheight" value="45" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="5" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="1" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="FEFEFE" />
+							<item key="backgroundColor" value="FEFEFE" />
+							<item key="focusBorderColor" value="FEFEFE" />
+							<item key="focusBackgroundColor" value="FEFEFE" />
+						</node>
+					</node>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="id" value="date" />
+						<item key="left" value="10" />
+						<item key="top" value="10" />
+						<item key="width" value="10" />
+						<item key="height" value="10" />
+						<!-- item key="field" value="swap.his.date" / -->
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="center" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="id" value="onplay" />
+						<item key="left" value="0" />
+						<item key="top" value="5" />
+						<item key="width" value="80" />
+						<item key="height" value="80" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="status">
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absslider" />
+						<item key="id" value="slider" />
+						<item key="left" value="105" />
+						<item key="top" value="30" />
+						<item key="width" value="430" />
+						<item key="height" value="80" />
+						<item key="min" value="5" />
+						<item key="max" value="30" />
+						<item key="default" value="30" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="id" value="backward" />
+						<item key="left" value="560" />
+						<item key="top" value="5" />
+						<item key="width" value="80" />
+						<item key="height" value="80" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="id" value="forward" />
+						<item key="left" value="640" />
+						<item key="top" value="5" />
+						<item key="width" value="80" />
+						<item key="height" value="80" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="id" value="info" />
+						<item key="left" value="10" />
+						<item key="top" value="100" />
+						<item key="width" value="700" />
+						<item key="height" value="36" />
+						<item key="lineheight" value="45" />
+						<item key="field" value="swap.his.info" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="center" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="0" />
+						<item key="top" value="160" />
+						<item key="width" value="700" />
+						<item key="height" value="2" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="0" />
+								<item key="radius" value="0" />
+								<item key="borderColor" value="dcdcdc" />
+								<item key="backgroundColor" value="dcdcdc" />
+								<item key="focusBorderColor" value="dcdcdc" />
+								<item key="focusBackgroundColor" value="dcdcdc" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="id" value="submit" />
+						<!-- <item key="wxbind" value="hisqry" /> -->
+						<item key="left" value="80" />
+						<item key="top" value="170" />
+						<item key="width" value="260" />
+						<item key="height" value="90" />
+						<item key="label" value="lang.common.keys.hisqry" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="button">
+								<item key="color" value="146cb1" />
+							</node>
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="1" />
+								<item key="radius" value="8" />
+								<item key="borderColor" value="99CCFF" />
+								<item key="backgroundColor" value="clear" />
+								<item key="focusBorderColor" value="99CCFF" />
+								<item key="focusBackgroundColor" value="0099CC" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="id" value="swlist" />
+						<item key="left" value="380" />
+						<item key="top" value="170" />
+						<item key="width" value="260" />
+						<item key="height" value="90" />
+						<item key="label" value="lang.common.keys.bklist" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="button">
+								<item key="color" value="146cb1" />
+							</node>
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="1" />
+								<item key="radius" value="8" />
+								<item key="borderColor" value="99CCFF" />
+								<item key="backgroundColor" value="clear" />
+								<item key="focusBorderColor" value="99CCFF" />
+								<item key="focusBackgroundColor" value="0099CC" />
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+			<node subfix="historyListView">
+				<item key="width" value="750" />
+				<item key="height" value="1300" />
+				<item key="title" value="lang.report.menu.operator" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<item key="showdevname" value="1" />
+					<node subfix="text">
+						<item key="color" value="FEFEFE" desc="ffa500" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+				</node>
+				<array subfix="items">
+					<item key="type" value="absimg" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1300" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="0" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="ededed" />
+							<item key="backgroundColor" value="ededed" />
+						</node>
+					</node>
+				</array>
+				<item key="daycode" value="90101201" />
+				<item key="txncode" value="901010" />
+				<item key="dayqry" value="actions.report.90101201" />
+				<item key="daycell" value="widget.tableView.hisTripDayCell" />
+				<item key="dayselcolor" value="e44d32" />
+				<item key="tripqry" value="actions.report.901010" />
+				<item key="tripcell" value="widget.tableView.hisTripItemCell" />
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="pheight" value="100" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="0" />
+							<item key="radius" value="0" />
+							<item key="borderColor" value="ffffff" />
+							<item key="backgroundColor" value="ffffff" />
+						</node>
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="id" value="daylist" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="680" />
+						<item key="height" value="100" />
+						<item key="iw" value="140" />
+						<item key="ih" value="100" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="680" />
+						<item key="top" value="0" />
+						<item key="width" value="70" />
+						<item key="height" value="100" />
+						<item key="wxbind" value="hisqry" />
+						<item key="id" value="query" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="0" />
+								<item key="radius" value="0" />
+								<item key="borderColor" value="6d7178" />
+								<item key="backgroundColor" value="6d7178" />
+							</node>
+						</node>
+						<item key="clickable" value="1" />
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="2" />
+							<item key="height" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="6d7178" />
+									<item key="backgroundColor" value="6d7178" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="15" />
+							<item key="top" value="25" />
+							<item key="width" value="50" />
+							<item key="height" value="50" />
+							<item key="label" value="lang.common.keys.query" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="images/icon_query.png" />
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="abslistview" />
+					<item key="id" value="listview" />
+					<item key="cell" value="list" />
+					<item key="left" value="0" />
+					<item key="ptop" value="112" />
+					<item key="width" value="750" />
+					<item key="bottom" value="1300" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="background">
+						<item key="color" value="FFFFFF" />
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

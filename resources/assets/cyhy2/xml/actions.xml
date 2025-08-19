@@ -1,0 +1,769 @@
+ng.device.alert.303120" />
+							</array>
+			</node>
+			<node subfix="303121" desc="启动开锁" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303120_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="getField" value="1" />
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303121" />
+
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="eng_on" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303121" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303122" desc="启动开锁降窗" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303120_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="getField" value="1" />
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303122" />
+
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="eng_on" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303122" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303124" desc="强制熄火" >
+				<array subfix="steps" >
+					<item key="type" value="confirm" />
+					<item key="alert" value="1" />
+					<item key="info" value="lang.device.alert.303125_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303124" />
+
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303124" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303125" desc="熄火" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303125" />
+								
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="toast" />
+								<item key="info" value="lang.device.alert.303125" />
+							</array>
+			</node>
+			<node subfix="303126" desc="熄火锁车" >
+				<array subfix="steps" >
+					<item key="type" value="confirm" />
+					<item key="alert" value="1" />
+					<item key="info" value="lang.device.alert.303125_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303126" />
+								
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303126" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303127" desc="熄火锁车升窗" >
+				<array subfix="steps" >
+					<item key="type" value="confirm" />
+					<item key="alert" value="1" />
+					<item key="info" value="lang.device.alert.303125_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<item key="bindsatus" value="stop" />
+							<array subfix="steps" >
+								<item key="reset" value="1" />
+								<item key="type" value="cmd" />
+								<item key="code" value="303127" />
+
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="finish" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303125" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303130" desc="开尾箱" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303130_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="type" value="cmd" />
+								<item key="code" value="303130" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303130" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303131" desc="关尾箱" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303131_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="type" value="cmd" />
+								<item key="code" value="303131" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303131" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303132" desc="升窗" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303132_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="type" value="fldtouch" />
+								<item key="mode" value="set" />
+								<item key="bind" value="dev" />
+								<item key="value" value="0" />
+								<node subfix="databind" >
+									<item key="type" value="config" />
+									<item key="config" value="showmore" />
+								</node>
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="cmd" />
+								<item key="code" value="303132" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303132" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303133" desc="降窗" >
+				<array subfix="steps" >
+					<item key="alert" value="1" />
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303133_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<item key="loading" value="1" />
+							<array subfix="steps" >
+								<item key="type" value="fldtouch" />
+								<item key="mode" value="set" />
+								<item key="bind" value="dev" />
+								<item key="value" value="0" />
+								<node subfix="databind" >
+									<item key="type" value="config" />
+									<item key="config" value="showmore" />
+								</node>
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="cmd" />
+								<item key="code" value="303133" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="vibrate" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="audio" />
+								<item key="file" value="fob_sound2" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303133" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303134" desc="开天窗" >
+				<array subfix="steps" >
+					<item key="type" value="fldtouch" />
+					<item key="mode" value="set" />
+					<item key="bind" value="dev" />
+					<item key="value" value="0" />
+					<node subfix="databind" >
+						<item key="type" value="config" />
+						<item key="config" value="showmore" />
+					</node>
+				</array>
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<node subfix="runvar" >
+						<item key="tid" value="runtime.tid" />
+					</node>
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303134" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303134" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+			</node>
+			<node subfix="303135" desc="关天窗" >
+				<array subfix="steps" >
+					<item key="type" value="fldtouch" />
+					<item key="mode" value="set" />
+					<item key="bind" value="dev" />
+					<item key="value" value="0" />
+					<node subfix="databind" >
+						<item key="type" value="config" />
+						<item key="config" value="showmore" />
+					</node>
+				</array>
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<node subfix="runvar" >
+						<item key="tid" value="runtime.tid" />
+					</node>
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303135" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303135" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+			</node>
+			<node subfix="303136" desc="左中门" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<node subfix="runvar" >
+						<item key="tid" value="runtime.tid" />
+					</node>
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303136" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303136" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+			</node>
+			<node subfix="303137" desc="右中门" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<node subfix="runvar" >
+						<item key="tid" value="runtime.tid" />
+					</node>
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303137" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303137" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+			</node>
+			<node subfix="303141" desc="断油" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="setpaswd" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303141" />
+					<node subfix="txnvar" >
+						<item key="paswd" value="ctrl.passwd" />
+					</node>
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303141" />
+				</array>
+			</node>
+			<node subfix="303142" desc="通油" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="setpaswd" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303142" />
+					<node subfix="txnvar" >
+						<item key="paswd" value="ctrl.passwd" />
+					</node>
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303142" />
+				</array>
+			</node>
+			<node subfix="303143" desc="进入修理厂模式" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303143_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<array subfix="steps" >
+								<item key="type" value="cmdtcp" />
+								<item key="code" value="303143" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303143" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303144" desc="退出修理厂模式" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="confirm" />
+					<item key="info" value="lang.device.alert.303144_confirm" />
+					<node subfix="button0" >
+						<node subfix="action" >
+							<array subfix="steps" >
+								<item key="type" value="cmdtcp" />
+								<item key="code" value="303144" />
+							</array>
+							<array subfix="steps" >
+								<item key="type" value="tips" />
+								<item key="info" value="lang.device.alert.303144" />
+							</array>
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="303145" desc="电池加热打开" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303145" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303145" />
+				</array>
+			</node>
+			<node subfix="303146" desc="电池加热关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303146" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303146" />
+				</array>
+			</node>
+			<node subfix="303147" desc="应急打开" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303147" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303147" />
+				</array>
+			</node>
+			<node subfix="303148" desc="应急关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="cmdtcp" />
+					<item key="code" value="303148" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303148" />
+				</array>
+			</node>
+			<node subfix="303150" desc="大灯自动感应开启" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303150" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligauto" />
+					<item key="value" value="1" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="tips" />
+					<item key="info" value="lang.device.alert.303150" />
+				</array>
+			</node>
+			<node subfix="303151" desc="大灯自动感应关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303151" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligauto" />
+					<item key="value" value="0" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303151" />
+				</array>
+			</node>
+			<node subfix="303152" desc="增光开启" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303152" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="1" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303152" />
+				</array>
+			</node>
+			<node subfix="303153" desc="增光关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303153" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="0" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303153" />
+				</array>
+			</node>
+			<node subfix="303154" desc="迎宾开启" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303154" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="1" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303154" />
+				</array>
+			</node>
+			<node subfix="303155" desc="迎宾关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303155" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="0" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303155" />
+				</array>
+			</node>
+			<node subfix="303156" desc="迎宾记忆功能开启" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303156" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="1" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303156" />
+				</array>
+			</node>
+			<node subfix="303157" desc="迎宾记忆功能关闭" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="type" value="finish" />
+					<item key="mode" value="widget" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="cmd" />
+					<item key="code" value="303157" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="devsetst" />
+					<item key="field" value="lloc.ligex" />
+					<item key="value" value="0" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="toast" />
+					<item key="info" value="lang.device.alert.303157" />
+				</array>
+			</node>
+			<node subfix="303161" desc="扩展1" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="reset" value="1" />
+					<item key="type" value="cmd" />
+					<item key="code" value="303161" />
+
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+			</node>
+			<node subfix="303162" desc="扩展2" >
+				<item key="loading" value="1" />
+				<array subfix="steps" >
+					<item key="reset" value="1" />
+					<item key="type" value="cmd" />
+					<item key="code" value="303162" />
+
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="vibrate" />
+				</array>
+				<array subfix="steps" >
+					<item key="type" value="audio" />
+					<item key="file" value="fob_sound2" />
+				</array>
+			</node>
+		</node>
+	</node>
+
+</root>

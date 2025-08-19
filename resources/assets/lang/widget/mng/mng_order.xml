@@ -1,0 +1,2556 @@
+              <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="left" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="400" />
+                        <item key="top" value="180" />
+                        <item key="width" value="288" />
+                        <item key="height" value="36" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="W" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="400" />
+                        <item key="top" value="220" />
+                        <item key="width" value="288" />
+                        <item key="height" value="36" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="260" />
+                        <item key="top" value="180" />
+                        <item key="width" value="200" />
+                        <item key="height" value="36" />
+                        <item key="field_subfix" value="天" />
+                        <item key="field" value="days" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="center" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="320" />
+                        <item key="top" value="216" />
+                        <item key="width" value="80" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="000000" />
+                                <item key="backgroundColor" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="0" />
+                        <item key="top" value="270" />
+                        <item key="width" value="490" />
+                        <item key="height" value="36" />
+                        <item key="field_prefix" value="租用设备数" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="500" />
+                        <item key="top" value="270" />
+                        <item key="width" value="200" />
+                        <item key="height" value="36" />
+                        <item key="field_prefix" value="实付款:  ¥ " />
+                        <item key="field" value="total_amt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="left" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_0" deac="待支付">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="剩余电量：" />
+                        <item key="field" value="sys_trans.order_scan.goods.days" />
+                        <item key="field_subfix" value="%" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="381" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="480" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="取消订单" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<item key="action" value="actions.order.cancel" />
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_1" deac="待打包">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="400" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtnscan" />
+                        <item key="left" value="278" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="扫码添加" />
+                        <item key="field" value="tid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="FFFFFF" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="53c8fe" />
+                            </node>
+                        </node>
+                        <item key="action" value="actions.order.order_exp_beg" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="发送快递" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<node subfix="action">
+                            <array subfix="steps" >
+                                <item key="type" value="controller" />
+                                <item key="controller" value="FormController" />
+                                <item key="widget" value="widget.order.order_ex_send" />
+                            </array>
+						</node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="380" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_2" deac="待发货">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtnscan" />
+                        <item key="left" value="278" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="扫码添加" />
+                        <item key="field" value="tid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="FFFFFF" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="53c8fe" />
+                            </node>
+                        </node>
+                        <item key="action" value="actions.order.order_exp_beg" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="发送快递" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<node subfix="action">
+                            <array subfix="steps" >
+                                <item key="type" value="controller" />
+                                <item key="controller" value="FormController" />
+                                <item key="widget" value="widget.order.order_ex_send" />
+                            </array>
+						</node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="380" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_3" deac="待收取">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <!-- <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="客户提货" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+                        <item key="action" value="actions.order.take" />
+                    </array> -->
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="381" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_4" deac="待归还">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="确认入库" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<item key="action" value="actions.order.order_finish" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="381" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_5" deac="待收货">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="确认入库" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<item key="action" value="actions.order.order_finish" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="381" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_6" deac="待验货">
+                <item key="width" value="750" />
+                <item key="height" value="450" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="440" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="到期时间：" />
+                        <item key="field" value="eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="488" />
+                        <item key="top" value="310" />
+                        <item key="width" value="200" />
+                        <item key="pheight" value="60" />
+                        <item key="label" value="确认入库" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="button">
+                                <item key="color" value="53c8fe" desc="" />
+                                <item key="size" value="0.42" desc="" />
+                            </node>
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="20" />
+                                <item key="borderWidth" value="3" />
+                                <item key="borderColor" value="53c8fe" />
+                                <item key="backgroundColor" value="clear" />
+                            </node>
+                        </node>
+						<item key="action" value="actions.order.order_finish" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="381" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+            <node subfix="rpt_order_item_7" deac="已完成">
+                <item key="width" value="750" />
+                <item key="height" value="320" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="5" />
+                    <item key="width" value="730" />
+                    <item key="height" value="312" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="style">
+                        <node subfix="layer">
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="5" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="FFFFFF" />
+                            <item key="backgroundColor" value="FFFFFF" />
+                        </node>
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="10" />
+                    <item key="top" value="0" />
+                    <item key="width" value="730" />
+                    <item key="height" value="312" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="10" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="设备编号：" />
+                        <item key="field" value="prodid" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="60" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁：" />
+                        <item key="field" value="count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="400" />
+                        <item key="top" value="110" />
+                        <item key="width" value="300" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="绑定：" />
+                        <item key="field" value="bind_count" />
+                        <item key="field_subfix" value="台" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="000000" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="60" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁时间：" />
+                        <item key="field" value="days" />
+                        <item key="field_subfix" value="天" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="110" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="归还时间：" />
+                        <item key="field" value="order_real_eddt" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="date" />
+                            <item key="fmt" value="Y-M-d h:i" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="160" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="优惠券抵扣：" />
+                        <item key="field" value="reduce_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="210" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="押金：" />
+                        <item key="field" value="deposit_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="40" />
+                        <item key="top" value="260" />
+                        <item key="width" value="600" />
+                        <item key="height" value="40" />
+                        <item key="field_prefix" value="租赁费用：" />
+                        <item key="field" value="fee_amt" />
+                        <item key="field_subfix" value="元" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="10" />
+                        <item key="top" value="310" />
+                        <item key="width" value="730" />
+                        <item key="height" value="2" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radius" value="0" />
+                                <item key="borderWidth" value="0" />
+                                <item key="borderColor" value="80000000" />
+                                <item key="backgroundColor" value="80000000" />
+                            </node>
+                        </node>
+                    </array>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="id" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+                <array subfix="items">
+                    <item key="type" value="abslabel" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="0" />
+                    <item key="height" value="0" />
+                    <item key="field" value="ordersn" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                </array>
+            </node>
+        </node>
+        <node subfix="order">
+            <node subfix="mng_order" replace="1">
+                <item key="width" value="750" />
+                <item key="height" value="1300" />
+                <item key="title" value="订单处理" />
+                <node subfix="titlebar">
+                    <item key="bglink" value="widget.root.titlebar.form" />
+                    <item key="showdevname" value="1" />
+                    <node subfix="text">
+                        <item key="color" value="FEFEFE" desc="ffa500" />
+                        <item key="drowicon" value="0" />
+                    </node>
+                    <node subfix="left">
+                        <item key="visibile" value="1" />
+                    </node>
+                </node>
+                <array subfix="items">
+                    <item key="type" value="absscroll" />
+                    <item key="left" value="0" />
+                    <item key="top" value="0" />
+                    <item key="width" value="750" />
+                    <item key="bottom" value="1300" />
+                    <item key="tabs" value="1" />
+                    <item key="tabs_equal" value="1" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="750" />
+                        <item key="height" value="1300" />
+                        <item key="title" value="待处理" />
+                        <item key="new_vid" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="txncode" value="900705" />
+                        <item key="didAppear" value="actions.report.900705" />
+                        <array subfix="items">
+                            <item key="type" value="absdatalist" />
+                            <item key="id" value="listview" />
+                            <item key="cell" value="list" />
+                            <item key="left" value="0" />
+                            <item key="ptop" value="0" />
+                            <item key="width" value="750" />
+                            <item key="pbottom" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="header">
+                                <item key="height" value="0" />
+                            </node>
+                            <node subfix="footer">
+                                <item key="height" value="0" />
+                            </node>
+                            <item key="tbcell" value="widget.tableView.rpt_order_item_" />
+                            <item key="tbcell_field" value="status" />
+                            <array subfix="sections">
+                                <item key="rows" value="rows" />
+                                <node subfix="section">
+                                    <item key="height" value="35" />
+                                    <item key="space" value="2" />
+                                </node>
+                                <node subfix="header">
+                                    <item key="height" value="10" />
+                                </node>
+                                <node subfix="footer">
+                                    <item key="height" value="2" />
+                                </node>
+                            </array>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="absgrp" />
+                            <item key="left" value="0" />
+                            <item key="top" value="0" />
+                            <item key="width" value="750" />
+                            <item key="height" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="layout">
+                                <item key="mode" value="bottom" />
+                            </node>
+							<array subfix="items">
+								<item key="type" value="absbtn" />
+								<item key="left" value="75" />
+								<item key="top" value="5" />
+								<item key="width" value="600" />
+								<item key="pheight" value="80" />
+								<item key="label" value="刷新" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="action" value="actions.report.900705" />
+							</array>
+						</array>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="750" />
+                        <item key="height" value="1300" />
+                        <item key="title" value="待支付" />
+                        <item key="lineheight" value="45" />
+                        <item key="new_vid" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="txncode" value="90070102" />
+                        <item key="didAppear" value="actions.report.90070102" />
+                        <array subfix="items">
+                            <item key="type" value="absdatalist" />
+                            <item key="id" value="listview" />
+                            <item key="cell" value="list" />
+                            <item key="left" value="0" />
+                            <item key="ptop" value="0" />
+                            <item key="width" value="750" />
+                            <item key="pbottom" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="header">
+                                <item key="height" value="0" />
+                            </node>
+                            <node subfix="footer">
+                                <item key="height" value="0" />
+                            </node>
+                            <item key="tbcell" value="widget.tableView.rpt_order_item_" />
+                            <item key="tbcell_field" value="status" />
+                            <array subfix="sections">
+                                <item key="rows" value="rows" />
+                                <node subfix="section">
+                                    <item key="height" value="35" />
+                                    <item key="space" value="2" />
+                                </node>
+                                <node subfix="header">
+                                    <item key="height" value="10" />
+                                </node>
+                                <node subfix="footer">
+                                    <item key="height" value="2" />
+                                </node>
+                            </array>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="absgrp" />
+                            <item key="left" value="0" />
+                            <item key="top" value="0" />
+                            <item key="width" value="750" />
+                            <item key="height" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="layout">
+                                <item key="mode" value="bottom" />
+                            </node>
+							<array subfix="items">
+								<item key="type" value="absbtn" />
+								<item key="left" value="75" />
+								<item key="top" value="5" />
+								<item key="width" value="600" />
+								<item key="pheight" value="80" />
+								<item key="label" value="刷新" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="action" value="actions.report.90070102" />
+							</array>
+						</array>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="750" />
+                        <item key="height" value="1300" />
+                        <item key="title" value="已完成" />
+                        <item key="lineheight" value="45" />
+                        <item key="new_vid" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="txncode" value="90070402" />
+                        <item key="didAppear" value="actions.report.90070402" />
+                        <array subfix="items">
+                            <item key="type" value="absgrp" />
+                            <item key="left" value="0" />
+                            <item key="top" value="0" />
+                            <item key="width" value="750" />
+                            <item key="pheight" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="layer">
+                                    <item key="mode" value="draw" />
+                                    <item key="borderWidth" value="0" />
+                                    <item key="radius" value="0" />
+                                    <item key="borderColor" value="802e343e" />
+                                    <item key="backgroundColor" value="802e343e" />
+                                </node>
+                            </node>
+                            <array subfix="items">
+                                <item key="type" value="absdate" />
+                                <item key="left" value="0" />
+                                <item key="top" value="25" />
+                                <item key="width" value="257" />
+                                <item key="height" value="50" />
+                                <item key="fmt" value="Y-m-d" />
+                                <item key="offset" value="d-30" />
+                                <item key="field" value="bgdt" />
+                                <item key="offsec" value="0" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                        <item key="size" value="0.65" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="abslabel" />
+                                <item key="left" value="257" />
+                                <item key="top" value="25" />
+                                <item key="width" value="36" />
+                                <item key="height" value="50" />
+                                <item key="label" value="~" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="absdate" />
+                                <item key="left" value="293" />
+                                <item key="top" value="25" />
+                                <item key="width" value="257" />
+                                <item key="height" value="50" />
+                                <item key="field" value="eddt" />
+                                <item key="offsec" value="86399" />
+                                <item key="fmt" value="Y-m-d" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                        <item key="size" value="0.65" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="absgrp" />
+                                <item key="left" value="550" />
+                                <item key="top" value="0" />
+                                <item key="width" value="200" />
+                                <item key="height" value="100" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <item key="clickable" value="1" />
+                                <item key="rptqry" value="1" />
+                                <item key="action" value="actions.report.90070402" />
+                                <array subfix="items">
+                                    <item key="type" value="absimg" />
+                                    <item key="left" value="0" />
+                                    <item key="top" value="0" />
+                                    <item key="width" value="2" />
+                                    <item key="height" value="100" />
+                                    <node subfix="visibile">
+                                        <item key="default" value="1" />
+                                    </node>
+                                    <node subfix="style">
+                                        <node subfix="layer">
+                                            <item key="mode" value="draw" />
+                                            <item key="borderWidth" value="0" />
+                                            <item key="radius" value="0" />
+                                            <item key="borderColor" value="6d7178" />
+                                            <item key="backgroundColor" value="6d7178" />
+                                        </node>
+                                    </node>
+                                </array>
+                                <array subfix="items">
+                                    <item key="type" value="abslabel" />
+                                    <item key="left" value="0" />
+                                    <item key="top" value="25" />
+                                    <item key="width" value="250" />
+                                    <item key="height" value="50" />
+                                    <item key="label" value="lang.common.keys.query" />
+                                    <node subfix="visibile">
+                                        <item key="default" value="1" />
+                                    </node>
+                                    <node subfix="style">
+                                        <node subfix="label">
+                                            <item key="color" value="FFFFFF" />
+                                            <item key="align" value="center" />
+                                        </node>
+                                    </node>
+                                </array>
+                            </array>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="absdatalist" />
+                            <item key="id" value="listview" />
+                            <item key="cell" value="list" />
+                            <item key="left" value="0" />
+                            <item key="ptop" value="100" />
+                            <item key="width" value="750" />
+                            <item key="pbottom" value="0" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="header">
+                                <item key="height" value="0" />
+                            </node>
+                            <node subfix="footer">
+                                <item key="height" value="0" />
+                            </node>
+                            <item key="tbcell" value="widget.tableView.rpt_order_item_" />
+                            <item key="tbcell_field" value="status" />
+                            <array subfix="sections">
+                                <item key="rows" value="rows" />
+                                <node subfix="section">
+                                    <item key="height" value="35" />
+                                    <item key="space" value="2" />
+                                </node>
+                                <node subfix="header">
+                                    <item key="height" value="10" />
+                                </node>
+                                <node subfix="footer">
+                                    <item key="height" value="2" />
+                                </node>
+                            </array>
+                        </array>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="750" />
+                        <item key="height" value="1300" />
+                        <item key="title" value="全部" />
+                        <item key="lineheight" value="45" />
+                        <item key="new_vid" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="didAppear" value="actions.report.90070002" />
+                        <array subfix="items">
+                            <item key="type" value="absgrp" />
+                            <item key="left" value="0" />
+                            <item key="top" value="0" />
+                            <item key="width" value="750" />
+                            <item key="pheight" value="100" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="layer">
+                                    <item key="mode" value="draw" />
+                                    <item key="borderWidth" value="0" />
+                                    <item key="radius" value="0" />
+                                    <item key="borderColor" value="802e343e" />
+                                    <item key="backgroundColor" value="802e343e" />
+                                </node>
+                            </node>
+                            <array subfix="items">
+                                <item key="type" value="absdate" />
+                                <item key="left" value="0" />
+                                <item key="top" value="25" />
+                                <item key="width" value="257" />
+                                <item key="height" value="50" />
+                                <item key="fmt" value="Y-m-d" />
+                                <item key="offset" value="d-3" />
+                                <item key="field" value="bgdt" />
+                                <item key="offsec" value="0" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                        <item key="size" value="0.65" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="abslabel" />
+                                <item key="left" value="257" />
+                                <item key="top" value="25" />
+                                <item key="width" value="36" />
+                                <item key="height" value="50" />
+                                <item key="label" value="~" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="absdate" />
+                                <item key="left" value="293" />
+                                <item key="top" value="25" />
+                                <item key="width" value="257" />
+                                <item key="height" value="50" />
+                                <item key="field" value="eddt" />
+                                <item key="offsec" value="86399" />
+                                <item key="fmt" value="Y-m-d" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <node subfix="style">
+                                    <node subfix="label">
+                                        <item key="color" value="FFFFFF" />
+                                        <item key="align" value="center" />
+                                        <item key="size" value="0.65" />
+                                    </node>
+                                </node>
+                            </array>
+                            <array subfix="items">
+                                <item key="type" value="absgrp" />
+                                <item key="left" value="550" />
+                                <item key="top" value="0" />
+                                <item key="width" value="200" />
+                                <item key="height" value="100" />
+                                <node subfix="visibile">
+                                    <item key="default" value="1" />
+                                </node>
+                                <item key="clickable" value="1" />
+                                <item key="rptqry" value="1" />
+                                <item key="txncode" value="90070002" />
+                                <item key="action" value="actions.report.90070002" />
+                                <array subfix="items">
+                                    <item key="type" value="absimg" />
+                                    <item key="left" value="0" />
+                                    <item key="top" value="0" />
+                                    <item key="width" value="2" />
+                                    <item key="height" value="100" />
+                                    <node subfix="visibile">
+                                        <item key="default" value="1" />
+                                    </node>
+                                    <node subfix="style">
+                                        <node subfix="layer">
+                                            <item key="mode" value="draw" />
+                                            <item key="borderWidth" value="0" />
+                                            <item key="radius" value="0" />
+                                            <item key="borderColor" value="6d7178" />
+                                            <item key="backgroundColor" value="6d7178" />
+                                        </node>
+                                    </node>
+                                </array>
+                                <array subfix="items">
+                                    <item key="type" value="abslabel" />
+                                    <item key="left" value="0" />
+                                    <item key="top" value="25" />
+                                    <item key="width" value="250" />
+                                    <item key="height" value="50" />
+                                    <item key="label" value="lang.common.keys.query" />
+                                    <node subfix="visibile">
+                                        <item key="default" value="1" />
+                                    </node>
+                                    <node subfix="style">
+                                        <node subfix="label">
+                                            <item key="color" value="FFFFFF" />
+                                            <item key="align" value="center" />
+                                        </node>
+                                    </node>
+                                </array>
+                            </array>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="absdatalist" />
+                            <item key="id" value="listview" />
+                            <item key="cell" value="list" />
+                            <item key="left" value="0" />
+                            <item key="ptop" value="100" />
+                            <item key="width" value="750" />
+                            <item key="pbottom" value="0" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="header">
+                                <item key="height" value="0" />
+                            </node>
+                            <node subfix="footer">
+                                <item key="height" value="0" />
+                            </node>
+                            <item key="tbcell" value="widget.tableView.rpt_order_item_" />
+                            <item key="tbcell_field" value="status" />
+                            <array subfix="sections">
+                                <item key="rows" value="rows" />
+                                <node subfix="section">
+                                    <item key="height" value="35" />
+                                    <item key="space" value="2" />
+                                </node>
+                                <node subfix="header">
+                                    <item key="height" value="10" />
+                                </node>
+                                <node subfix="footer">
+                                    <item key="height" value="2" />
+                                </node>
+                            </array>
+                        </array>
+                    </array>
+                </array>
+            </node>
+        </node>
+    </node>
+</root>
+

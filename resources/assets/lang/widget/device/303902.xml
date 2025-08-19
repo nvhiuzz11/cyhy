@@ -1,0 +1,899 @@
+2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303110" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303110" />
+					<item key="label" value="lang.txncode.ctrl.303110" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303110" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303115" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303115" />
+					<item key="label" value="lang.txncode.ctrl.303115" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303115" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303130" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303130" />
+					<item key="label" value="lang.txncode.ctrl.303130" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303130" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303131" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303131" />
+					<item key="label" value="lang.txncode.ctrl.303131" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303131" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303132" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303132" />
+					<item key="label" value="lang.txncode.ctrl.303132" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303132" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303133" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303133" />
+					<item key="label" value="lang.txncode.ctrl.303133" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303133" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303120" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303120" />
+					<item key="label" value="lang.txncode.ctrl.303120" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303120" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<!-- <item key="drole" value="303125" /> -->
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="key_303125" />
+					<item key="label" value="lang.txncode.ctrl.303125" />
+					<item key="input" value="text" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.key_303125" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="未配置" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次100毫秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次200毫秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次300毫秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次400毫秒" />
+						<item key="val" value="4" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次500毫秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次600毫秒" />
+						<item key="val" value="6" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次700毫秒" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次800毫秒" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次900毫秒" />
+						<item key="val" value="9" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次1秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次2秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次3秒" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次4秒" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次5秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次8秒" />
+						<item key="val" value="80" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次10秒" />
+						<item key="val" value="100" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1次12秒" />
+						<item key="val" value="120" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次100毫秒" />
+						<item key="val" value="129" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次200毫秒" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次300毫秒" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次400毫秒" />
+						<item key="val" value="132" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次500毫秒" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2次1秒" />
+						<item key="val" value="138" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="button" />
+					<item key="stylelink" value="widget.root.style.button" />
+					<item key="text" value="lang.common.keys.set" />
+					<item key="action" value="actions.device.303902" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

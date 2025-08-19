@@ -1,0 +1,544 @@
+
+						<node subfix="style">
+							<node subfix="button">
+								<item key="color" value="202020" />
+								<item key="size" value="0.45" />
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="15" />
+									<item key="borderColor" value="202020" />
+									<item key="backgroundColor" value="clear" />
+								</node>
+							</node>
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="sheet" />
+								<item key="label" value="更多操作" />
+								<array subfix="option">
+									<item key="label" value="更多信息" />
+									<node subfix="action">
+										<array subfix="steps">
+											<item key="type" value="devsel" />
+										</array>
+										<array subfix="steps">
+											<item key="type" value="controller" />
+											<item key="controller" value="FormWebController" />
+											<item key="widget" value="widget.mng.web_device" />
+										</array>
+									</node>
+								</array>
+							</array>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+		<node subfix="mng">
+			<node subfix="mng_devs" replace="1">
+				<item key="title" value="lang.device.menu.dev_list" />
+				<item key="lineheight" value="45" />
+				<item key="width" value="750" />
+				<item key="height" value="1300" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<node subfix="left">
+						<item key="visibile" value="0" />
+					</node>
+					<node subfix="text">
+						<item key="color" value="FEFEFE" desc="ffa500" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="layout">
+						<item key="height" value="40" />
+					</node>
+				</node>
+                <item key="txncode" value="20103308" />
+                <item key="didAppear" value="actions.usr.devs_update" />
+				<item key="cell_widget" value="widget.tableView.mng_devs_item" />
+				<item key="cell_id" value="mng_devs_item" />
+                <item key="action" value="actions.usr.devs_update" />
+
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="ptop" value="0" />
+					<item key="width" value="750" />
+					<item key="pbottom" value="0" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="25" />
+						<item key="width" value="650" />
+						<item key="height" value="42" />
+						<item key="field" value="curiname" />
+						<item key="field_prefix" value="当前账号" />
+						<item key="quota" value=":" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="databind">
+							<item key="type" value="config" />
+							<item key="config" value="curiname" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="color" value="202020" />
+								<item key="align" value="center" />
+								<item key="bold" value="1" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absbtn" />
+						<item key="left" value="600" />
+						<item key="top" value="20" />
+						<item key="width" value="150" />
+						<item key="height" value="60" />
+						<item key="label" value="更换账号" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="button">
+								<item key="color" value="202020" />
+								<item key="size" value="0.45" />
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="15" />
+									<item key="borderColor" value="202020" />
+									<item key="backgroundColor" value="clear" />
+								</node>
+							</node>
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="UserListController" />
+								<item key="widget" value="widget.usr.mng_users" />
+							</array>
+						</node>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="ptop" value="100" />
+					<item key="width" value="750" />
+					<item key="pbottom" value="0" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="abstexthint" />
+						<item key="left" value="15" />
+						<item key="top" value="10" />
+						<item key="width" value="720" />
+						<item key="height" value="90" />
+						<item key="id" value="query" />
+						<item key="lock" value="1" />
+						<item key="hint" value="lang.device.info.qryhint" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="text">
+								<item key="align" value="left" />
+								<item key="size" value="0.35" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="ptop" value="100" />
+						<item key="width" value="750" />
+						<item key="pheight" value="90" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="0" />
+								<item key="borderColor" value="555555" />
+								<item key="backgroundColor" value="clear" />
+							</node>
+						</node>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="150" />
+							<item key="height" value="90" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+								<item key="type" value="absimgstbtn" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="150" />
+								<item key="height" value="90" />
+								<item key="field" value="cursel" />
+								<item key="id" value="all" />
+								<node subfix="visibile" >
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status" >
+									<node subfix="default" >
+										<item key="normal" value="images/bg_normal.png" />
+										<item key="selected" value="images/bg_select.png" />
+									</node>
+									<node subfix="0" >
+										<item key="normal" value="images/bg_select.png" />
+										<item key="selected" value="images/bg_normal.png" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="8" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="label" value="lang.device.dict.devst.all" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="bold" value="1" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="50" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="field" value="all" />
+								<item key="field_subfix" value="" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="150" />
+							<item key="top" value="0" />
+							<item key="width" value="150" />
+							<item key="height" value="90" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+								<item key="type" value="absimgstbtn" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="150" />
+								<item key="height" value="90" />
+								<item key="field" value="cursel" />
+								<item key="id" value="eng2" />
+								<node subfix="visibile" >
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status" >
+									<node subfix="default" >
+										<item key="normal" value="images/bg_normal.png" />
+										<item key="selected" value="images/bg_select.png" />
+									</node>
+									<node subfix="1" >
+										<item key="normal" value="images/bg_select.png" />
+										<item key="selected" value="images/bg_normal.png" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="8" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="label" value="lang.device.dict.devst.eng2" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="bold" value="1" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="50" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="field" value="eng2" />
+								<item key="field_subfix" value="" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="300" />
+							<item key="top" value="0" />
+							<item key="width" value="150" />
+							<item key="height" value="90" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+								<item key="type" value="absimgstbtn" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="150" />
+								<item key="height" value="90" />
+								<item key="field" value="cursel" />
+								<item key="id" value="eng1" />
+								<node subfix="visibile" >
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status" >
+									<node subfix="default" >
+										<item key="normal" value="images/bg_normal.png" />
+										<item key="selected" value="images/bg_select.png" />
+									</node>
+									<node subfix="2" >
+										<item key="normal" value="images/bg_select.png" />
+										<item key="selected" value="images/bg_normal.png" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="8" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="label" value="lang.device.dict.devst.eng1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="bold" value="1" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="50" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="field" value="eng1" />
+								<item key="field_subfix" value="" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="450" />
+							<item key="top" value="0" />
+							<item key="width" value="150" />
+							<item key="height" value="90" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+								<item key="type" value="absimgstbtn" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="150" />
+								<item key="height" value="90" />
+								<item key="field" value="cursel" />
+								<item key="id" value="ofl" />
+								<node subfix="visibile" >
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status" >
+									<node subfix="default" >
+										<item key="normal" value="images/bg_normal.png" />
+										<item key="selected" value="images/bg_select.png" />
+									</node>
+									<node subfix="3" >
+										<item key="normal" value="images/bg_select.png" />
+										<item key="selected" value="images/bg_normal.png" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="8" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="label" value="lang.device.dict.devst.ofl" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="bold" value="1" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="50" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="field" value="ofl" />
+								<item key="field_subfix" value="" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="600" />
+							<item key="top" value="0" />
+							<item key="width" value="150" />
+							<item key="height" value="90" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+								<item key="type" value="absimgstbtn" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="150" />
+								<item key="height" value="90" />
+								<item key="field" value="cursel" />
+								<item key="id" value="privacy" />
+								<node subfix="visibile" >
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status" >
+									<node subfix="default" >
+										<item key="normal" value="images/bg_normal.png" />
+										<item key="selected" value="images/bg_select.png" />
+									</node>
+									<node subfix="4" >
+										<item key="normal" value="images/bg_select.png" />
+										<item key="selected" value="images/bg_normal.png" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="8" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="label" value="lang.device.dict.devst.pri" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="bold" value="1" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="0" />
+								<item key="top" value="50" />
+								<item key="width" value="150" />
+								<item key="height" value="38" />
+								<item key="field" value="pri" />
+								<item key="field_subfix" value="" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absrecycview" />
+						<item key="id" value="listview" />
+						<item key="cell" value="list" />
+						<item key="left" value="0" />
+						<item key="ptop" value="200" />
+						<item key="width" value="750" />
+						<item key="pbottom" value="0" />
+						<item key="txncode" value="20103308" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+					<!-- <array subfix="items">
+						<item key="type" value="abslistview" />
+						<item key="id" value="listview" />
+						<item key="cell" value="list" />
+						<item key="left" value="0" />
+						<item key="ptop" value="200" />
+						<item key="width" value="750" />
+						<item key="pbottom" value="100" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array> -->
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

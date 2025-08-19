@@ -1,0 +1,122 @@
+lue="clear" />
+                                    <item key="backgroundColor" value="clear" />
+                                    <item key="focusBorderColor" value="d4d4d4" />
+                                    <item key="focusBackgroundColor" value="d4d4d4" />
+                                </node>
+                            </node>
+						</array>
+                        <array subfix="items">
+                            <item key="type" value="absbtn" />
+							<item key="left" value="880" />
+							<item key="top" value="100" />
+							<item key="width" value="160" />
+							<item key="height" value="120" />
+                            <item key="label" value="lang.common.keys.query" />
+                            <item key="stylelink" value="widget.root.style.button" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <item key="action" value="actions.usr.pay_key_get" />
+                        </array>
+
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="80" />
+							<item key="top" value="250" />
+							<item key="width" value="1000" />
+							<item key="height" value="60" />
+							<item key="field" value="chg_desc" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.usr.pay.chg_desc" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+								<item key="empty" value="0" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="313131" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="80" />
+							<item key="top" value="310" />
+							<item key="width" value="1000" />
+							<item key="height" value="60" />
+							<item key="field" value="act_tid" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.usr.pay.pay_act_tid" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+								<item key="empty" value="0" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="313131" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="80" />
+							<item key="top" value="370" />
+							<item key="width" value="1000" />
+							<item key="height" value="60" />
+							<item key="field" value="activated" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.usr.pay.pay_activated" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+								<item key="empty" value="0" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="313131" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="date" />
+								<item key="fmt" value="Y-m-d h:i:s" />
+							</node>
+						</array>
+
+					</array>
+
+				</array>
+
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="left" value="140" />
+					<item key="top" value="1600" />
+					<item key="width" value="800" />
+					<item key="pheight" value="130" />
+					<item key="label" value="lang.usr.pay.pay_recharge" />
+					<item key="stylelink" value="widget.root.style.button" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="FFFFFF" />
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="1" />
+								<item key="radius" value="50" />
+								<item key="borderColor" value="fc6e51" />
+								<item key="backgroundColor" value="fc6e51" />
+								<item key="focusBorderColor" value="efefef" />
+								<item key="focusBackgroundColor" value="efefef" />
+							</node>
+						</node>
+					</node>
+					<item key="action" value="actions.usr.pay_recharge" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,42 @@
+          </node>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="left" value="50" />
+                        <item key="top" value="10" />
+                        <item key="width" value="650" />
+                        <item key="pheight" value="39" />
+                        <item key="clickable" value="1" />
+                        <item key="agreement" value="1" />
+                        <item key="quota" value="lang.web.privacy.quota" />
+                        <item key="service" value="lang.web.privacy.service" />
+                        <item key="privacy" value="lang.web.privacy.privacy" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+					    <item key="label" value="lang.usr.menu.policy" />
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="center" />
+                                <item key="color" value="30BDE6" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absbtn" />
+                        <item key="left" value="150" />
+                        <item key="top" value="80" />
+                        <item key="width" value="450" />
+                        <item key="pheight" value="80" />
+                        <item key="label" value="确认提交" />
+                        <item key="stylelink" value="widget.root.style.button" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <item key="action" value="actions.usr.102340" />
+                    </array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

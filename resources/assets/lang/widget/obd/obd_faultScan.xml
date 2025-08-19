@@ -1,0 +1,3703 @@
+感器-范围/性能故障" />
+			<item key="P0072"  		value="环境/外部空气温度传感器-电路输入电压低" />
+			<item key="P0073"  		value="环境/外部空气温度传感器-电路输入电压高" />
+			<item key="P0074"  		value="环境/外部空气温度传感器-电路间歇性故障" />
+			<item key="P0075"  		value="进气控制电磁阀电路故障 （组1）" />
+			<item key="P0076"  		value="进气控制电磁阀电路电压低 （组1）" />
+			<item key="P0077"  		value="进气控制电磁阀电路电压高 （组1）" />
+			<item key="P0078"  		value="排气控制电磁阀电路故障 （组1）" />
+			<item key="P0079"  		value="排气控制电磁阀电路电压低 （组1）" />
+			<item key="P0080"  		value="排气控制电磁阀电路电压高 （组1）" />
+			<item key="P0081"  		value="进气控制电磁阀电路故障 （组2）" />
+			<item key="P0082"  		value="进气控制电磁阀电路电压低 （组2）" />
+			<item key="P0083"  		value="进气控制电磁阀电路电压高 （组2）" />
+			<item key="P0084"  		value="排气控制电磁阀电路故障 （组2）" />
+			<item key="P0085"  		value="排气控制电磁阀电路电压低 （组2）" />
+			<item key="P0086"  		value="排气控制电磁阀电路电压高 （组2）" />
+			<item key="P0087"  		value="燃油轨/系统压力 - 过低" />
+			<item key="P0088"  		value="燃油轨/系统压力 - 过高" />
+			<item key="P0089"  		value="燃油压力调节器 1- 性能故障" />
+			<item key="P0090"  		value="燃油压力调节器 1-控制电路" />
+			<item key="P0091"  		value="燃油压力调节器 1- 电路电压低" />
+			<item key="P0092"  		value="燃油压力调节器 1- 电路电压高" />
+			<item key="P0093"  		value="检测到燃油系统泄漏 - 大泄漏" />
+			<item key="P0094"  		value="检测到燃油系统泄漏 - 小泄漏" />
+			<item key="P0095"  		value="（IAT） 进气温度传感器2电路故障" />
+			<item key="P0096"  		value="（IAT） 进气温度传感器2电路范围/性能故障" />
+			<item key="P0097"  		value="（IAT） 进气温度传感器2电路电压低" />
+			<item key="P0098"  		value="（IAT） 进气温度传感器2电路电压高" />
+			<item key="P0099"  		value="（IAT） 进气温度传感器2电路间歇性故障" />
+			<item key="P009A"  		value="进气温度/环境空气温度关系" />
+			<item key="P0100"  		value="（MAF） 质量空气流量或（VAF） 体积空气流量传感器-电路故障" />
+			<item key="P0101"  		value="（MAF） 质量空气流量或（VAF） 体积空气流量传感器-电路范围/性能故障" />
+			<item key="P0102"  		value=" 空气流量传感器A电路低" />
+			<item key="P0103"  		value=" 空气流量传感器A电路高" />
+			<item key="P0104"  		value="（MAF） 质量空气流量或（VAF） 体积空气流量传感器-电路间歇性故障" />
+			<item key="P0105"  		value="（MAP） 歧管绝对压力/（BARO） 大气压力传感器-电路故障" />
+			<item key="P0106"  		value="（MAP） 歧管绝对压力/（BARO） 大气压力传感器-电路范围/性能故障" />
+			<item key="P0107"  		value="（MAP） 歧管绝对压力/（BARO） 大气压力传感器-电路输入电压低" />
+			<item key="P0108"  		value="（MAP） 歧管绝对压力/（BARO） 大气压力传感器 -电路输入电压高" />
+			<item key="P0109"  		value="（MAP） 歧管绝对压力/（BARO） 大气压力传感器 -电路间歇性故障" />
+			<item key="P010A"  		value="质量或体积空气流量B电路故障" />
+			<item key="P010B"  		value="质量或体积空气流量B电路范围/性能不良" />
+			<item key="P010C"  		value="质量或体积空气流量B电路电压低" />
+			<item key="P010D"  		value="质量或体积空气流量B电路电压高" />
+			<item key="P010E"  		value="质量或体积空气流量B电路间歇/不稳定故障" />
+			<item key="P010F"  		value="质量或体积空气流量传感器A/B关系" />
+			<item key="P0110"  		value="（IAT） 进气温度传感器-电路故障" />
+			<item key="P0111"  		value="（IAT） 进气温度传感器-电路范围/性能故障" />
+			<item key="P0112"  		value="（IAT） 进气温度传感器-电路输入电压低" />
+			<item key="P0113"  		value="（IAT） 进气温度传感器-电路输入电压高" />
+			<item key="P0114"  		value="（IAT） 进气温度传感器-电路间歇性故障" />
+			<item key="P0115"  		value="发动机冷却液温度传感器-电路故障" />
+			<item key="P0116"  		value="发动机冷却液温度传感器-电路范围/性能故障" />
+			<item key="P0117"  		value="发动机冷却液温度传感器-电路输入电压低" />
+			<item key="P0118"  		value="发动机冷却液温度传感器-电路输入电压高" />
+			<item key="P0119"  		value="发动机冷却液温度传感器-电路间歇性故障" />
+			<item key="P011A"  		value="发动机冷却液温度传感器1/2关系" />
+			<item key="P0120"  		value="节气门/踏板位置传感器/开关A -电路故障" />
+			<item key="P0121"  		value="节气门/踏板位置传感器/开关A -电路范围/性能故障" />
+			<item key="P0122"  		value="节气门/踏板位置传感器/开关A -电路输入电压低" />
+			<item key="P0123"  		value="节气门/踏板位置传感器/开关A -电路输入电压高" />
+			<item key="P0124"  		value="节气门/踏板位置传感器/开关A -电路间歇性故障" />
+			<item key="P0125"  		value="闭环控制时冷却液温度过低" />
+			<item key="P0126"  		value="稳定运行时冷却液温度过低" />
+			<item key="P0127"  		value="进气温度过高" />
+			<item key="P0128"  		value="冷却液恒温器（冷却液温度低于恒温器调节温度）" />
+			<item key="P0129"  		value="大气压力过低" />
+			<item key="P012A"  		value="涡轮增压器/机械增压器进气压力传感器电路故障" />
+			<item key="P012B"  		value="涡轮增压器/机械增压器进气压力传感器电路范围/性能不良" />
+			<item key="P012C"  		value="涡轮增压器/机械增压器进气压力传感器电路电压低" />
+			<item key="P012D"  		value="涡轮增压器/机械增压器进气压力传感器电路电压高" />
+			<item key="P012E"  		value="涡轮增压器/机械增压器进气压力传感器电路间歇/不稳定故障" />
+			<item key="P012F"  		value="ISO/SAE预留" />
+			<item key="P0130"  		value="O2 传感器电路故障 （组1 传感器1）" />
+			<item key="P0131"  		value="O2 传感器电路电压低 （组1 传感器1）" />
+			<item key="P0132"  		value="O2 传感器电路电压高 （组1 传感器1）" />
+			<item key="P0133"  		value="O2 传感器电路反应慢 （组1 传感器1）" />
+			<item key="P0134"  		value="O2 传感器电路无反应 （组1 传感器1）" />
+			<item key="P0135"  		value="O2 传感器加热器电路 （组1 传感器1）" />
+			<item key="P0136"  		value="O2 传感器电路故障 （组1 传感器2）" />
+			<item key="P0137"  		value="O2 传感器电路电压低 （组1 传感器2）" />
+			<item key="P0138"  		value="O2 传感器电路电压高 （组1 传感器2）" />
+			<item key="P0139"  		value="O2 传感器电路反应慢 （组1 传感器2）" />
+			<item key="P0140"  		value="O2 传感器电路无反应 （组1 传感器2）" />
+			<item key="P0141"  		value="O2 传感器加热器电路电路故障 （组1 传感器2）" />
+			<item key="P0142"  		value="O2 传感器电路故障 （组1 传感器3）" />
+			<item key="P0143"  		value="O2 传感器电路电压低 （组1 传感器3）" />
+			<item key="P0144"  		value="O2 传感器电路电压高 （组1 传感器3）" />
+			<item key="P0145"  		value="O2 传感器电路反应慢 （组1 传感器3）" />
+			<item key="P0146"  		value="O2 传感器电路无反应 （组1 传感器3）" />
+			<item key="P0147"  		value="加热型氧传感器 （组1 传感器3） -电路故障" />
+			<item key="P0148"  		value="燃油供应错误" />
+			<item key="P0149"  		value="燃油正时错误" />
+			<item key="P0150"  		value="O2 传感器电路电路故障 （组2 传感器1）" />
+			<item key="P0151"  		value="O2 传感器电路电压低 （组2 传感器1）" />
+			<item key="P0152"  		value="O2 传感器电路电压高 （组2 传感器1）" />
+			<item key="P0153"  		value="O2 传感器电路反应慢 （组2 传感器1）" />
+			<item key="P0154"  		value="O2 传感器电路无反应 （组2 传感器1）" />
+			<item key="P0155"  		value="O2 传感器加热器电路电路故障 （组2 传感器1）" />
+			<item key="P0156"  		value="O2 传感器电路故障 （组2 传感器2）" />
+			<item key="P0157"  		value="O2 传感器电路电压低 （组2 传感器2）" />
+			<item key="P0158"  		value="O2 传感器电路电压高 （组2 传感器2）" />
+			<item key="P0159"  		value="O2 传感器电路反应慢 （组2 传感器2）" />
+			<item key="P0160"  		value="O2 传感器电路无反应 （组2 传感器2）" />
+			<item key="P0161"  		value="O2 传感器加热器电路 -电路故障 （组2 传感器2）" />
+			<item key="P0162"  		value="O2 传感器电路故障 （组2 传感器3）" />
+			<item key="P0163"  		value="O2 传感器电路电压低 （组2 传感器3）" />
+			<item key="P0164"  		value="O2 传感器电路电压高 （组2 传感器3）" />
+			<item key="P0165"  		value="O2 传感器电路反应慢 （组2 传感器3）" />
+			<item key="P0166"  		value="O2 传感器电路无反应 （组2 传感器3）" />
+			<item key="P0167"  		value="O2 传感器加热器电路 -电路故障 （组2 传感器3）" />
+			<item key="P0168"  		value="燃油温度过高" />
+			<item key="P0169"  		value="燃油成分不对" />
+			<item key="P0170"  		value="燃油修正 （组1） -故障" />
+			<item key="P0171"  		value="系统太稀 （组1）" />
+			<item key="P0172"  		value="系统太浓 （组1）" />
+			<item key="P0173"  		value="燃油修正故障 （组2） -故障" />
+			<item key="P0174"  		value="系统太稀 （组2）" />
+			<item key="P0175"  		value="系统太浓 （组2）" />
+			<item key="P0176"  		value="燃油成分传感器电路 -电路故障" />
+			<item key="P0177"  		value="燃油成分传感器电路范围/性能故障" />
+			<item key="P0178"  		value="燃油成分传感器电路输入电压低" />
+			<item key="P0179"  		value="燃油成分传感器电路输入电压高" />
+			<item key="P0180"  		value="燃油温度传感器A -电路故障" />
+			<item key="P0181"  		value="燃油温度传感器A电路范围/性能故障" />
+			<item key="P0182"  		value="燃油温度传感器A电路输入电压低" />
+			<item key="P0183"  		value="燃油温度传感器A电路输入电压高" />
+			<item key="P0184"  		value="燃油温度传感器A电路间歇性故障" />
+			<item key="P0185"  		value="燃油温度传感器B -电路故障" />
+			<item key="P0186"  		value="燃油温度传感器B电路范围/性能故障" />
+			<item key="P0187"  		value="燃油温度传感器B电路输入电压低" />
+			<item key="P0188"  		value="燃油温度传感器B电路输入电压高" />
+			<item key="P0189"  		value="燃油温度传感器B电路间歇性故障" />
+			<item key="P018A"  		value="燃油压力传感器B电路故障" />
+			<item key="P018B"  		value="燃油压力传感器B电路范围/性能不良" />
+			<item key="P018C"  		value="燃油压力传感器B电路电压低" />
+			<item key="P018D"  		value="燃油压力传感器B电路电压高" />
+			<item key="P018E"  		value="燃油压力传感器B电路间歇/不稳定故障" />
+			<item key="P018F"  		value="ISO/SAE预留" />
+			<item key="P0190"  		value="燃油轨压力传感器A电路故障" />
+			<item key="P0191"  		value="燃油轨压力传感器A电路范围/性能故障" />
+			<item key="P0192"  		value="燃油轨压力传感器A电路输入电压低" />
+			<item key="P0193"  		value="燃油轨压力传感器A电路输入电压高" />
+			<item key="P0194"  		value="燃油轨压力传感器A电路间歇性故障" />
+			<item key="P0195"  		value="机油温度传感器电路故障" />
+			<item key="P0196"  		value="机油温度传感器范围/性能故障" />
+			<item key="P0197"  		value="机油温度传感器电压低" />
+			<item key="P0198"  		value="机油温度传感器电压高" />
+			<item key="P0199"  		value="机油温度传感器间歇性故障" />
+			<item key="P0200"  		value="喷油器电路故障/开路" />
+			<item key="P0201"  		value="喷油器电路故障/开路—汽缸1" />
+			<item key="P0202"  		value="喷油器电路故障/开路—汽缸2" />
+			<item key="P0203"  		value="喷油器电路故障/开路—汽缸3" />
+			<item key="P0204"  		value="喷油器电路故障/开路—汽缸4" />
+			<item key="P0205"  		value="喷油器电路故障/开路—汽缸5" />
+			<item key="P0206"  		value="喷油器电路故障/开路—汽缸6" />
+			<item key="P0207"  		value="喷油器电路故障/开路—汽缸7" />
+			<item key="P0208"  		value="喷油器电路故障/开路—汽缸8" />
+			<item key="P0209"  		value="喷油器电路故障/开路—汽缸9" />
+			<item key="P020A"  		value="气缸1喷油正时" />
+			<item key="P020B"  		value="气缸2喷油正时" />
+			<item key="P020C"  		value="气缸3喷油正时" />
+			<item key="P020D"  		value="气缸4喷油正时" />
+			<item key="P020E"  		value="气缸5喷油正时" />
+			<item key="P020F"  		value="气缸6喷油正时" />
+			<item key="P0210"  		value="喷油器电路故障/开路—汽缸10" />
+			<item key="P0211"  		value="喷油器电路故障/开路—汽缸11" />
+			<item key="P0212"  		value="喷油器电路故障/开路—汽缸12" />
+			<item key="P0213"  		value="冷起动喷油器1 -电路故障" />
+			<item key="P0214"  		value="冷起动喷油器2 -电路故障" />
+			<item key="P0215"  		value="燃油切断电磁阀 -电路故障" />
+			<item key="P0216"  		value="燃油喷射正时控制 -电路故障" />
+			<item key="P0217"  		value="发动机过热状态" />
+			<item key="P0218"  		value="变速器过热状态" />
+			<item key="P0219"  		value="发动机超速状态" />
+			<item key="P021A"  		value="气缸7喷油正时" />
+			<item key="P021B"  		value="气缸8喷油正时" />
+			<item key="P021C"  		value="气缸9喷油正时" />
+			<item key="P021D"  		value="气缸10喷油正时" />
+			<item key="P021E"  		value="气缸11喷油正时" />
+			<item key="P021F"  		value="气缸12喷油正时" />
+			<item key="P0220"  		value="节气门/踏板位置传感器/开关B -电路故障" />
+			<item key="P0221"  		value="节气门/踏板位置传感器/开关B电路范围/性能故障" />
+			<item key="P0222"  		value="节气门/踏板位置传感器/开关B电路输入电压低" />
+			<item key="P0223"  		value="节气门/踏板位置传感器/开关B电路输入电压高" />
+			<item key="P0224"  		value="节气门/踏板位置传感器/开关B电路间歇性故障" />
+			<item key="P0225"  		value="节气门/踏板位置传感器/开关C -电路故障" />
+			<item key="P0226"  		value="节气门/踏板位置传感器/开关C电路范围/性能故障" />
+			<item key="P0227"  		value="节气门/踏板位置传感器/开关C电路输入电压低" />
+			<item key="P0228"  		value="节气门/踏板位置传感器/开关C电路输入电压高" />
+			<item key="P0229"  		value="节气门/踏板位置传感器/开关C电路间歇性故障" />
+			<item key="P022A"  		value="充气冷却器旁通控制A电路开路" />
+			<item key="P022B"  		value="充气冷却器旁通控制A电路电压低" />
+			<item key="P022C"  		value="充气冷却器旁通控制A电路电压高" />
+			<item key="P022D"  		value="充气冷却器旁通控制B电路开路" />
+			<item key="P022E"  		value="充气冷却器旁通控制B电路电压低" />
+			<item key="P022F"  		value="充气冷却器旁通控制B电路电压高" />
+			<item key="P0230"  		value="燃油泵初级电路" />
+			<item key="P0231"  		value="燃油泵次级电路电压低" />
+			<item key="P0232"  		value="燃油泵次级电路电压高" />
+			<item key="P0233"  		value="燃油泵次级电路间歇性故障" />
+			<item key="P0234"  		value="涡轮增压器/机械增压器—超压" />
+			<item key="P0235"  		value="涡轮增压器/机械增压器增压传感器A电路" />
+			<item key="P0236"  		value="涡轮增压器/机械增压器增压传感器A电路范围/性能故障" />
+			<item key="P0237"  		value="涡轮增压器/机械增压器增压传感器A电路电压低" />
+			<item key="P0238"  		value="涡轮增压器/机械增压器增压传感器A电路电压高" />
+			<item key="P0239"  		value="涡轮增压器/机械增压器增压传感器B电路" />
+			<item key="P023A"  		value="充气冷却器冷却液泵控制电路开路" />
+			<item key="P023B"  		value="充气冷却器冷却液泵控制电路电压低" />
+			<item key="P023C"  		value="充气冷却器冷却液泵控制电路电压高" />
+			<item key="P023D"  		value="歧管绝对压力传感器-涡轮增压器/增压器增压传感器A关系" />
+			<item key="P023E"  		value="歧管绝对压力传感器-涡轮增压器/增压器增压传感器B关系" />
+			<item key="P023F"  		value="ISO/SAE预留" />
+			<item key="P0240"  		value="涡轮增压器/机械增压器增压传感器B电路范围/性能故障" />
+			<item key="P0241"  		value="涡轮增压器/机械增压器增压传感器B电路电压低" />
+			<item key="P0242"  		value="涡轮增压器/机械增压器增压传感器B电路电压高" />
+			<item key="P0243"  		value="涡轮增压器/机械增压器排气调节电磁阀 A" />
+			<item key="P0244"  		value="涡轮增压器/机械增压器排气调节电磁阀 A范围/性能故障" />
+			<item key="P0245"  		value="涡轮增压器/机械增压器排气调节电磁阀 A 电压低" />
+			<item key="P0246"  		value="涡轮增压器/机械增压器排气调节电磁阀 A 电压高" />
+			<item key="P0247"  		value="涡轮增压器/机械增压器排气调节电磁阀 B" />
+			<item key="P0248"  		value="涡轮增压器/机械增压器排气调节电磁阀 B范围/性能故障" />
+			<item key="P0249"  		value="涡轮增压器/机械增压器排气调节电磁阀 B 电压低" />
+			<item key="P024A"  		value="充气冷却器旁通控制A范围/性能不良" />
+			<item key="P024B"  		value="充气冷却器旁通控制A卡住" />
+			<item key="P024C"  		value="充气冷却器旁通位置传感器A电路故障" />
+			<item key="P024D"  		value="充气冷却器旁通位置传感器A电路范围/性能不良" />
+			<item key="P024E"  		value="充气冷却器旁通位置传感器A电路电压低" />
+			<item key="P024F"  		value="充气冷却器旁通位置传感器A电路电压高" />
+			<item key="P0250"  		value="涡轮增压器/机械增压器排气调节电磁阀 B 电压高" />
+			<item key="P0251"  		value="喷油泵 A -电路故障 （凸轮/转子/喷油器）" />
+			<item key="P0252"  		value="喷油泵 A -电路范围/性能故障（凸轮/转子/喷油器）" />
+			<item key="P0253"  		value="喷油泵 A -电路电压低 （凸轮/转子/喷油器）" />
+			<item key="P0254"  		value="喷油泵 A -电路电压高 （凸轮/转子/喷油器）" />
+			<item key="P0255"  		value="喷油泵 A -电路间歇性故障 （凸轮/转子/喷油器）" />
+			<item key="P0256"  		value="喷油泵 B -电路故障 （凸轮/转子/喷油器）" />
+			<item key="P0257"  		value="喷油泵 B -电路范围/性能故障（凸轮/转子/喷油器）" />
+			<item key="P0258"  		value="喷油泵 B -电路电压低 （凸轮/转子/喷油器）" />
+			<item key="P0259"  		value="喷油泵 B -电路电压高 （凸轮/转子/喷油器）" />
+			<item key="P025A"  		value="燃油泵模块控制电路开路" />
+			<item key="P025B"  		value="燃油泵模块控制电路范围/性能不良" />
+			<item key="P025C"  		value="燃油泵模块控制电路电压低" />
+			<item key="P025D"  		value="燃油泵模块控制电路电压高" />
+			<item key="P0260"  		value="喷油泵 B -电路间歇性故障 （凸轮/转子/喷油器）" />
+			<item key="P0261"  		value="汽缸1 喷油器-电路电压低" />
+			<item key="P0262"  		value="汽缸1 喷油器-电路电压高" />
+			<item key="P0263"  		value="汽缸1 -动力/平衡" />
+			<item key="P0264"  		value="汽缸2 喷油器-电路电压低" />
+			<item key="P0265"  		value="汽缸2 喷油器-电路电压高" />
+			<item key="P0266"  		value="汽缸2 -动力/平衡" />
+			<item key="P0267"  		value="汽缸3 喷油器-电路电压低" />
+			<item key="P0268"  		value="汽缸3 喷油器-电路电压高" />
+			<item key="P0269"  		value="汽缸4 -动力/平衡" />
+			<item key="P0270"  		value="汽缸4 喷油器-电路电压低" />
+			<item key="P0271"  		value="汽缸4 喷油器-电路电压高" />
+			<item key="P0272"  		value="汽缸4 -动力/平衡" />
+			<item key="P0273"  		value="汽缸5 喷油器-电路电压低" />
+			<item key="P0274"  		value="汽缸5 喷油器-电路电压高" />
+			<item key="P0275"  		value="汽缸5 -动力/平衡" />
+			<item key="P0276"  		value="汽缸6 喷油器-电路电压低" />
+			<item key="P0277"  		value="汽缸6 喷油器-电路电压高" />
+			<item key="P0278"  		value="汽缸6 -动力/平衡" />
+			<item key="P0279"  		value="汽缸7 喷油器-电路电压低" />
+			<item key="P0280"  		value="汽缸7 喷油器-电路电压高" />
+			<item key="P0281"  		value="汽缸7 -动力/平衡" />
+			<item key="P0282"  		value="汽缸8 喷油器-电路电压低" />
+			<item key="P0283"  		value="汽缸8 喷油器-电路电压高" />
+			<item key="P0284"  		value="汽缸8 -动力/平衡" />
+			<item key="P0285"  		value="汽缸9 喷油器-电路电压低" />
+			<item key="P0286"  		value="汽缸9 喷油器-电路电压高" />
+			<item key="P0287"  		value="汽缸9 -动力/平衡" />
+			<item key="P0288"  		value="汽缸10 喷油器-电路电压低" />
+			<item key="P0289"  		value="汽缸10 喷油器-电路电压高" />
+			<item key="P0290"  		value="汽缸10 -动力/平衡" />
+			<item key="P0291"  		value="汽缸11 喷油器-电路电压低" />
+			<item key="P0292"  		value="汽缸11 喷油器-电路电压高" />
+			<item key="P0293"  		value="汽缸11 -动力/平衡" />
+			<item key="P0294"  		value="汽缸12 喷油器-电路电压低" />
+			<item key="P0295"  		value="汽缸12 喷油器-电路电压高" />
+			<item key="P0296"  		value="汽缸12 -动力/平衡" />
+			<item key="P0297"  		value="汽车超速状态" />
+			<item key="P0298"  		value="机油温度-过高" />
+			<item key="P0299"  		value="涡轮增压器/机械增压器-增压不足" />
+			<item key="P0300"  		value="任一缸/多缸失火" />
+			<item key="P0301"  		value="气缸1失火" />
+			<item key="P0302"  		value="气缸2失火" />
+			<item key="P0303"  		value="气缸3失火" />
+			<item key="P0304"  		value="气缸4失火" />
+			<item key="P0305"  		value="气缸5失火" />
+			<item key="P0306"  		value="气缸6失火" />
+			<item key="P0307"  		value="汽缸7 -失火" />
+			<item key="P0308"  		value="汽缸8 -失火" />
+			<item key="P0309"  		value="汽缸9 -失火" />
+			<item key="P0310"  		value="汽缸10 -失火" />
+			<item key="P0311"  		value="汽缸11 -失火" />
+			<item key="P0312"  		value="汽缸12 -失火" />
+			<item key="P0313"  		value="检测到燃油不足失火" />
+			<item key="P0314"  		value="单缸失火（汽缸未指定）" />
+			<item key="P0315"  		value="曲轴位置传感器 -变量未学习" />
+			<item key="P0316"  		value="发动机起动时失火 （前1000转）" />
+			<item key="P0317"  		value="恶劣路况硬件 -没有安装" />
+			<item key="P0318"  		value="恶劣路况传感器A -电路故障" />
+			<item key="P0319"  		value="恶劣路况传感器B -电路故障" />
+			<item key="P0320"  		value="曲轴/发动机转速 （RPM） 传感器-电路故障" />
+			<item key="P0321"  		value="曲轴/发动机转速 （RPM） 传感器-范围/性能故障" />
+			<item key="P0322"  		value="曲轴/发动机转速 （RPM） 传感器-无信号" />
+			<item key="P0323"  		value="曲轴/发动机转速 （RPM） 传感器-间歇性故障" />
+			<item key="P0324"  		value="爆震控制系统故障" />
+			<item key="P0325"  		value="爆震传感器1电路 （组1 或单个传感器） -电路故障" />
+			<item key="P0326"  		value="爆震传感器1电路范围/性能故障 （组1 或单个传感器）" />
+			<item key="P0327"  		value="爆震传感器1电路输入电压低 （组1 或单个传感器）" />
+			<item key="P0328"  		value="爆震传感器1电路输入电压高 （组1 或单个传感器）" />
+			<item key="P0329"  		value="爆震传感器1电路输入间歇性故障 （组1 或单个传感器）" />
+			<item key="P0330"  		value="爆震传感器2电路 （组2） -电路故障" />
+			<item key="P0331"  		value="爆震传感器2电路范围/性能故障 （组2）" />
+			<item key="P0332"  		value="爆震传感器2电路输入电压低 （组2）" />
+			<item key="P0333"  		value="爆震传感器2电路输入电压高 （组2）" />
+			<item key="P0334"  		value="爆震传感器2电路输入间歇性故障 （组2）" />
+			<item key="P0335"  		value="曲轴位置传感器-电路故障" />
+			<item key="P0336"  		value="曲轴位置传感器-范围/性能故障" />
+			<item key="P0337"  		value="曲轴位置传感器 -输入电压低" />
+			<item key="P0338"  		value="曲轴位置传感器 -输入电压高" />
+			<item key="P0339"  		value="曲轴位置传感器 -间歇性故障" />
+			<item key="P0340"  		value="凸轮轴位置传感器A电路 （组1 或单个传感器） -电路故障" />
+			<item key="P0341"  		value="凸轮轴位置传感器A电路范围/性能故障 （组1 或单个传感器）" />
+			<item key="P0342"  		value="凸轮轴位置传感器A电路输入电压低 （组1 或单个传感器）" />
+			<item key="P0343"  		value="凸轮轴位置传感器A电路输入电压高 （组1 或单个传感器）" />
+			<item key="P0344"  		value="凸轮轴位置传感器A电路间歇性故障 （组1 或单个传感器）" />
+			<item key="P0345"  		value="凸轮轴位置传感器A电路 （组2） -电路故障" />
+			<item key="P0346"  		value="凸轮轴位置传感器A电路范围/性能故障 （组2）" />
+			<item key="P0347"  		value="凸轮轴位置传感器A电路输入电压低 （组2）" />
+			<item key="P0348"  		value="凸轮轴位置传感器A电路输入电压高 （组2）" />
+			<item key="P0349"  		value="凸轮轴位置传感器A电路间歇性故障 （组2）" />
+			<item key="P0350"  		value="点火线圈初级/次级电路 -电路故障" />
+			<item key="P0351"  		value="点火线圈A 初级/次级电路" />
+			<item key="P0352"  		value="点火线圈B 初级/次级电路" />
+			<item key="P0353"  		value="点火线圈C 初级/次级电路" />
+			<item key="P0354"  		value="点火线圈D 初级/次级电路" />
+			<item key="P0355"  		value="点火线圈E 初级/次级电路" />
+			<item key="P0356"  		value="点火线圈F 初级/次级电路" />
+			<item key="P0357"  		value="点火线圈G 初级/次级电路" />
+			<item key="P0358"  		value="点火线圈H 初级/次级电路" />
+			<item key="P0359"  		value="点火线圈I 初级/次级电路" />
+			<item key="P0360"  		value="点火线圈J 初级/次级电路" />
+			<item key="P0361"  		value="点火线圈K 初级/次级电路" />
+			<item key="P0362"  		value="点火线圈L 初级/次级电路" />
+			<item key="P0363"  		value="失火 - 供油切断" />
+			<item key="P0364"  		value="ISO/SAE预留" />
+			<item key="P0365"  		value="凸轮轴位置传感器B电路 （组1） -电路故障" />
+			<item key="P0366"  		value="凸轮轴位置传感器B电路范围/性能故障 （组1）" />
+			<item key="P0367"  		value="凸轮轴位置传感器B电路输入电压低 （组1）" />
+			<item key="P0368"  		value="凸轮轴位置传感器B电路输入电压高 （组1）" />
+			<item key="P0369"  		value="凸轮轴位置传感器B电路间歇性故障 （组1）" />
+			<item key="P0370"  		value="正时参考电压高分别率信号A -电路故障" />
+			<item key="P0371"  		value="正时参考电压高分别率信号A 脉冲过多" />
+			<item key="P0372"  		value="正时参考电压高分别率信号A 脉冲过少" />
+			<item key="P0373"  		value="正时参考电压高分别率信号A 间歇性故障脉冲" />
+			<item key="P0374"  		value="正时参考电压高分别率信号A 无脉冲" />
+			<item key="P0375"  		value="正时参考电压高分别率信号B -电路故障" />
+			<item key="P0376"  		value="正时参考电压高分别率信号B 脉冲过多" />
+			<item key="P0377"  		value="正时参考电压高分别率信号B 脉冲过少" />
+			<item key="P0378"  		value="正时参考电压高分别率信号B 间歇性故障脉冲" />
+			<item key="P0379"  		value="正时参考电压高分别率信号B 无脉冲" />
+			<item key="P0380"  		value="加热塞/加热器电路 A -电路故障" />
+			<item key="P0381"  		value="加热塞/加热器指示灯/报警灯电路" />
+			<item key="P0382"  		value="加热塞/加热器电路B" />
+			<item key="P0383"  		value="加热塞/加热器控制模块 -电路电压低" />
+			<item key="P0384"  		value="加热塞/加热器控制模块 -电路电压高" />
+			<item key="P0385"  		value="曲轴位置传感器B -电路故障" />
+			<item key="P0386"  		value="曲轴位置传感器B -电路范围/性能故障" />
+			<item key="P0387"  		value="曲轴位置传感器B -电路输入电压低" />
+			<item key="P0388"  		value="曲轴位置传感器B -电路输入电压高" />
+			<item key="P0389"  		value="曲轴位置传感器B -电路间歇性故障" />
+			<item key="P0390"  		value="曲轴位置传感器B -电路故障 （组2）" />
+			<item key="P0391"  		value="曲轴位置传感器B电路范围/性能故障 （组2）" />
+			<item key="P0392"  		value="曲轴位置传感器B电路输入电压低 （组2）" />
+			<item key="P0393"  		value="曲轴位置传感器B电路输入电压高 （组2）" />
+			<item key="P0394"  		value="曲轴位置传感器B电路间歇性故障 （组2）" />
+			<item key="P0400"  		value="废气再循环 -流量故障" />
+			<item key="P0401"  		value="废气再循环 -流量不足" />
+			<item key="P0402"  		value="废气再循环 -流量过大" />
+			<item key="P0403"  		value="废气再循环 控制-电路故障" />
+			<item key="P0404"  		value="废气再循环 控制-电路范围/性能故障" />
+			<item key="P0405"  		value="废气再循环传感器A -电路电压低" />
+			<item key="P0406"  		value="废气再循环传感器A -电路电压高" />
+			<item key="P0407"  		value="废气再循环传感器B -电路电压低" />
+			<item key="P0408"  		value="废气再循环传感器B -电路电压高" />
+			<item key="P0409"  		value="废气再循环传感器A -电路" />
+			<item key="P040A"  		value="EGR（废气再循环系统）温度传感器A电路故障" />
+			<item key="P040B"  		value="EGR（废气再循环系统）温度传感器A电路范围/性能不良" />
+			<item key="P040C"  		value="EGR（废气再循环系统）温度传感器A电路电压低" />
+			<item key="P040D"  		value="EGR（废气再循环系统）温度传感器A电路电压高" />
+			<item key="P040E"  		value="EGR（废气再循环系统）温度传感器A电路间歇/不稳定故障" />
+			<item key="P040F"  		value="EGR（废气再循环系统）温度传感器A/B关系" />
+			<item key="P0410"  		value="二次空气喷射系统" />
+			<item key="P0411"  		value="检测到二次空气喷射系统流量错误" />
+			<item key="P0412"  		value="二次空气喷射系统电磁阀A -电路故障" />
+			<item key="P0413"  		value="二次空气喷射系统电磁阀A电路开路" />
+			<item key="P0414"  		value="二次空气喷射系统电磁阀A电路短路" />
+			<item key="P0415"  		value="二次空气喷射系统电磁阀B -电路故障" />
+			<item key="P0416"  		value="二次空气喷射系统电磁阀B电路开路" />
+			<item key="P0417"  		value="二次空气喷射系统电磁阀B电路短路" />
+			<item key="P0418"  		value="二次空气喷射系统 泵继电器A -电路故障" />
+			<item key="P0419"  		value="二次空气喷射系统 泵继电器B -电路故障" />
+			<item key="P041A"  		value="EGR（废气再循环系统）温度传感器B电路故障" />
+			<item key="P041B"  		value="EGR（废气再循环系统）温度传感器B电路范围/性能不良" />
+			<item key="P041C"  		value="EGR（废气再循环系统）温度传感器B电路电压低" />
+			<item key="P041D"  		value="EGR（废气再循环系统）温度传感器B电路电压高" />
+			<item key="P041E"  		value="EGR（废气再循环系统）温度传感器B电路间歇/不稳定故障" />
+			<item key="P041F"  		value="ISO/SAE预留" />
+			<item key="P0420"  		value="催化转换器 -效率低于临界值 （组1）" />
+			<item key="P0421"  		value="预热催化转换器 -效率低于极限值 （组1）" />
+			<item key="P0422"  		value="主催化转换器 -效率低于临界值 （组1）" />
+			<item key="P0423"  		value="加热催化转换器 -效率低于临界值 （组1）" />
+			<item key="P0424"  		value="加热催化转换器 -温度低于极限值 （组1）" />
+			<item key="P0425"  		value="催化转换器温度传感器（组1）" />
+			<item key="P0426"  		value="催化转换器温度传感器范围/性能故障 （组1）" />
+			<item key="P0427"  		value="催化转换器温度传感器输入电压低 （组1）" />
+			<item key="P0428"  		value="催化转换器温度传感器输入电压高 （组1）" />
+			<item key="P0429"  		value="催化转换器加热器控制电路 （组1）" />
+			<item key="P042A"  		value="催化剂温度传感器电路故障（缸组1，传感器2）" />
+			<item key="P042B"  		value="催化剂温度传感器电路范围/性能不良（缸组1，传感器2）" />
+			<item key="P042C"  		value="催化剂温度传感器电路电压低（缸组1，传感器2）" />
+			<item key="P042D"  		value="催化剂温度传感器电路电压高（缸组1，传感器2）" />
+			<item key="P042E"  		value="ISO/SAE预留" />
+			<item key="P042F"  		value="ISO/SAE预留" />
+			<item key="P0430"  		value="催化转换器 -系统效率低于临界值 （组2）" />
+			<item key="P0431"  		value="预热催化转换器 -效率低于临界值 （组2）" />
+			<item key="P0432"  		value="主催化转换器 -效率低于临界值 （组2）" />
+			<item key="P0433"  		value="加热催化转换器 -效率低于临界值 （组2）" />
+			<item key="P0434"  		value="加热催化转换器 -温度低于极限值 （组2）" />
+			<item key="P0435"  		value="催化转换器温度传感器（组2）" />
+			<item key="P0436"  		value="催化转换器温度传感器-范围/性能故障 （组2）" />
+			<item key="P0437"  		value="催化转换器温度传感器-输入电压低 （组2）" />
+			<item key="P0438"  		value="催化转换器温度传感器-输入电压高 （组2）" />
+			<item key="P0439"  		value="催化转换器加热器控制-电路 （组2）" />
+			<item key="P043A"  		value="催化剂温度传感器电路故障（缸组2，传感器2）" />
+			<item key="P043B"  		value="催化剂温度传感器电路范围/性能不良（缸组2，传感器2）" />
+			<item key="P043C"  		value="催化剂温度传感器电路电压低（缸组2，传感器2）" />
+			<item key="P043D"  		value="催化剂温度传感器电路电压高（缸组2，传感器2）" />
+			<item key="P043E"  		value="燃油蒸气排放系统泄漏检测参考通气口流量小" />
+			<item key="P043F"  		value="燃油蒸气排放系统泄漏检测参考通气口流量大" />
+			<item key="P0440"  		value="燃油蒸气排放控制系统" />
+			<item key="P0441"  		value="燃油蒸气排放控制系统-流量不正确" />
+			<item key="P0442"  		value="燃油蒸气排放控制系统-泄漏 （小泄漏）" />
+			<item key="P0443"  		value="燃油蒸气排放控制系统-净化控制阀电路" />
+			<item key="P0444"  		value="燃油蒸气排放控制系统-净化控制阀电路开路" />
+			<item key="P0445"  		value="燃油蒸气排放控制系统-净化控制阀电路短路" />
+			<item key="P0446"  		value="燃油蒸气排放控制系统-通风控制电路" />
+			<item key="P0447"  		value="燃油蒸气排放控制系统-通风控制电路开路" />
+			<item key="P0448"  		value="燃油蒸气排放控制系统-通风控制电路短路" />
+			<item key="P0449"  		value="燃油蒸气排放控制系统-通风阀/电磁阀电路" />
+			<item key="P0450"  		value="燃油蒸气排放控制系统压力传感器/开关" />
+			<item key="P0451"  		value="燃油蒸气排放控制系统压力传感器/开关范围/性能故障" />
+			<item key="P0452"  		value="燃油蒸气排放控制系统-压力传感器/开关输入电压低" />
+			<item key="P0453"  		value="燃油蒸气排放控制系统-压力传感器/开关输入电压高" />
+			<item key="P0454"  		value="燃油蒸气排放控制系统-压力传感器/开关间歇性故障" />
+			<item key="P0455"  		value="燃油蒸气排放控制系统-泄漏 （大泄漏）" />
+			<item key="P0456"  		value="燃油蒸气排放控制系统-泄漏 （很小的泄漏）" />
+			<item key="P0457"  		value="燃油蒸气排放控制系统-泄漏 （燃油盖松脱/脱落）" />
+			<item key="P0458"  		value="燃油蒸气排放控制系统净化控制阀电路电压低" />
+			<item key="P0459"  		value="燃油蒸气排放控制系统净化控制阀电路电压高" />
+			<item key="P0460"  		value="燃油箱油位传感器A电路" />
+			<item key="P0461"  		value="燃油箱油位传感器A电路范围/性能故障" />
+			<item key="P0462"  		value="燃油箱油位传感器Ａ电路输入电压低" />
+			<item key="P0463"  		value="燃油箱油位传感器Ａ电路输入电压高" />
+			<item key="P0464"  		value="燃油箱油位传感器Ａ电路间歇性故障" />
+			<item key="P0465"  		value="EVAP 燃油蒸气排放碳罐净化流量 传感器电路" />
+			<item key="P0466"  		value="EVAP 燃油蒸气排放碳罐净化流量 传感器电路范围/性能故障" />
+			<item key="P0467"  		value="EVAP 燃油蒸气排放碳罐净化流量 传感器电路输入电压低" />
+			<item key="P0468"  		value="EVAP 燃油蒸气排放碳罐净化流量 传感器电路输入电压高" />
+			<item key="P0469"  		value="EVAP 燃油蒸气排放碳罐净化流量 传感器电路间歇性故障" />
+			<item key="P0470"  		value="废气压力传感器Ａ电路" />
+			<item key="P0471"  		value="废气压力传感器Ａ电路范围/性能故障" />
+			<item key="P0472"  		value="废气压力传感器Ａ电路电压低" />
+			<item key="P0473"  		value="废气压力传感器Ａ电路电压高" />
+			<item key="P0474"  		value="废气压力传感器Ａ电路间歇性故障" />
+			<item key="P0475"  		value="废气压力控制阀" />
+			<item key="P0476"  		value="废气压力控制阀范围/性能故障" />
+			<item key="P0477"  		value="废气压力控制阀电压低" />
+			<item key="P0478"  		value="废气压力控制阀电压高" />
+			<item key="P0479"  		value="废气压力控制阀间歇性故障" />
+			<item key="P047A"  		value="废气压力传感器B电路故障" />
+			<item key="P047B"  		value="废气压力传感器B电路范围/性能不良" />
+			<item key="P047C"  		value="废气压力传感器B电路电压低" />
+			<item key="P047D"  		value="废气压力传感器B电路电压高" />
+			<item key="P047E"  		value="废气压力传感器B电路间歇/不稳定故障" />
+			<item key="P047F"  		value="ISO/SAE预留" />
+			<item key="P0480"  		value="发动机冷却风扇 1 -控制电路" />
+			<item key="P0481"  		value="发动机冷却风扇 2 -控制电路" />
+			<item key="P0482"  		value="发动机冷却风扇 3 -控制电路" />
+			<item key="P0483"  		value="发动机冷却风扇 -速比检查" />
+			<item key="P0484"  		value="发动机冷却风扇 -电路电流过大" />
+			<item key="P0485"  		value="发动机冷却风扇 -电源/接地电路" />
+			<item key="P0486"  		value="废气再循环传感器B电路" />
+			<item key="P0487"  		value="废气再循环节气门控制电路A/开路" />
+			<item key="P0488"  		value="废气再循环节气门控制电路A范围/性能故障" />
+			<item key="P0489"  		value="废气再循环控制电路A电压低" />
+			<item key="P0490"  		value="废气再循环控制电路A电压高" />
+			<item key="P0491"  		value="二次空气喷射系统流量不足 （组1）" />
+			<item key="P0492"  		value="二次空气喷射系统流量不足 （组2）" />
+			<item key="P0493"  		value="发动机冷却液风扇超速 （离合器锁止）" />
+			<item key="P0494"  		value="发动机风扇转速传感器电压低" />
+			<item key="P0495"  		value="发动机风扇转速传感器电压高" />
+			<item key="P0496"  		value="燃油蒸气排放系统-电压高净化流量" />
+			<item key="P0497"  		value="燃油蒸气排放系统-电压低净化流量" />
+			<item key="P0498"  		value="燃油蒸气排放系统通风阀-控制电路电压低" />
+			<item key="P0499"  		value="燃油蒸气排放系统通风阀-控制电路电压高" />
+			<item key="P0500"  		value="车速传感器A" />
+			<item key="P0501"  		value="车速传感器A-范围/性能故障" />
+			<item key="P0502"  		value="车速传感器A电路 -输入电压低" />
+			<item key="P0503"  		value="车速传感器A-间歇性故障/输入电压高" />
+			<item key="P0504"  		value="制动开关A/B 相关" />
+			<item key="P0505"  		value="怠速控制系统" />
+			<item key="P0506"  		value="怠速控制系统-转速低于期望值" />
+			<item key="P0507"  		value="怠速控制系统-转速高于期望值" />
+			<item key="P0508"  		value="怠速控制系统-电路电压低" />
+			<item key="P0509"  		value="怠速控制系统-电路电压高" />
+			<item key="P050A"  		value="冷起动怠速空气控制系统性能" />
+			<item key="P050B"  		value="冷起动点火正时性能" />
+			<item key="P050C"  		value="冷起动发动机冷却液温度性能" />
+			<item key="P050D"  		value="冷起动怠速粗暴" />
+			<item key="P050E"  		value="ISO/SAE预留" />
+			<item key="P050F"  		value="ISO/SAE预留" />
+			<item key="P0510"  		value="节气门关闭位置开关" />
+			<item key="P0511"  		value="怠速空气控制电路" />
+			<item key="P0512"  		value="启动机请求电路" />
+			<item key="P0513"  		value="防盗钥匙错误" />
+			<item key="P0514"  		value="电瓶温度传感器电路范围/性能故障" />
+			<item key="P0515"  		value="电瓶温度传感器电路" />
+			<item key="P0516"  		value="电瓶温度传感器电路电压低" />
+			<item key="P0517"  		value="电瓶温度传感器电路电压高" />
+			<item key="P0518"  		value="怠速空气控制电路 -间歇性故障" />
+			<item key="P0519"  		value="怠速空气控制系统-性能" />
+			<item key="P0520"  		value="机油压力传感器/开关电路" />
+			<item key="P0521"  		value="机油压力传感器/开关范围/性能故障" />
+			<item key="P0522"  		value="机油压力传感器/开关电压低" />
+			<item key="P0523"  		value="机油压力传感器/开关电压高" />
+			<item key="P0524"  		value="机油压力过低" />
+			<item key="P0525"  		value="巡航控制伺服控制电路范围/性能故障" />
+			<item key="P0526"  		value="发动机风扇转速传感器电路" />
+			<item key="P0527"  		value="发动机风扇转速传感器电路范围/性能故障" />
+			<item key="P0528"  		value="发动机风扇转速传感器电路无信号" />
+			<item key="P0529"  		value="发动机风扇转速传感器电路间歇性故障" />
+			<item key="P0530"  		value="空调制冷剂压力传感器电路" />
+			<item key="P0531"  		value="空调制冷剂压力传感器电路范围/性能故障" />
+			<item key="P0532"  		value="空调制冷剂压力传感器电路输入电压低" />
+			<item key="P0533"  		value="空调制冷剂压力传感器电路输入电压高" />
+			<item key="P0534"  		value="空调制冷剂充填损失" />
+			<item key="P0535"  		value="空调蒸发器温度传感器电路" />
+			<item key="P0536"  		value="空调蒸发器温度传感器电路范围/性能故障" />
+			<item key="P0537"  		value="空调蒸发器温度传感器电路电压低" />
+			<item key="P0538"  		value="空调蒸发器温度传感器电路电压高" />
+			<item key="P0539"  		value="空调蒸发器温度传感器电路间歇性故障" />
+			<item key="P053A"  		value="正向曲轴箱通风加热器控制电路开路" />
+			<item key="P053B"  		value="正向曲轴箱通风加热器控制电路电压低" />
+			<item key="P053C"  		value="正向曲轴箱通风加热器控制电路电压高" />
+			<item key="P0540"  		value="进气加热器A电路" />
+			<item key="P0541"  		value="进气加热器A电路电压低" />
+			<item key="P0542"  		value="进气加热器A电路电压高" />
+			<item key="P0543"  		value="进气加热器A电路开路" />
+			<item key="P0544"  		value="废气再循环温度传感器电路 （组1传感器1）" />
+			<item key="P0545"  		value="废气再循环温度传感器电路电压低 （组1传感器1）" />
+			<item key="P0546"  		value="废气再循环温度传感器电路电压高 （组1传感器1）" />
+			<item key="P0547"  		value="废气再循环温度传感器电路 （组2传感器1）" />
+			<item key="P0548"  		value="废气再循环温度传感器电路电压低 （组2传感器1）" />
+			<item key="P0549"  		value="废气再循环温度传感器电路电压高 （组2传感器1）" />
+			<item key="P0550"  		value="动力转向压力传感器/开关电路" />
+			<item key="P0551"  		value="动力转向压力传感器/开关电路范围/性能故障" />
+			<item key="P0552"  		value="动力转向压力传感器/开关电路输入电压低" />
+			<item key="P0553"  		value="动力转向压力传感器/开关电路输入电压高" />
+			<item key="P0554"  		value="动力转向压力传感器/开关电路间歇性故障" />
+			<item key="P0555"  		value="制动助力器压力传感器-电路故障" />
+			<item key="P0556"  		value="制动助力器压力传感器-电路范围/性能故障" />
+			<item key="P0557"  		value="制动助力器压力传感器-电路输入电压低" />
+			<item key="P0558"  		value="制动助力器压力传感器-电路输入电压高" />
+			<item key="P0559"  		value="制动助力器压力传感器-电路间歇性故障" />
+			<item key="P0560"  		value="系统电压" />
+			<item key="P0561"  		value="系统电压 -不稳定" />
+			<item key="P0562"  		value="系统电压 -低" />
+			<item key="P0563"  		value="系统电压 -高" />
+			<item key="P0564"  		value="巡航控制多功能输入A电路" />
+			<item key="P0565"  		value="巡航控制开关打开信号" />
+			<item key="P0566"  		value="巡航控制开关关闭信号" />
+			<item key="P0567"  		value="巡航控制开关恢复信号" />
+			<item key="P0568"  		value="巡航控制开关设置信号" />
+			<item key="P0569"  		value="巡航控制开关巡航信号" />
+			<item key="P056A"  		value="巡航控制增加距离 信号" />
+			<item key="P056B"  		value="巡航控制 减少距离信号" />
+			<item key="P0570"  		value="巡航控制开关加速信号" />
+			<item key="P0571"  		value="巡航控制/制动开关A电路" />
+			<item key="P0572"  		value="巡航控制/制动开关A电路电压低" />
+			<item key="P0573"  		value="巡航控制/制动开关A电路电压高" />
+			<item key="P0574"  		value="巡航控制系统- 车速过高" />
+			<item key="P0575"  		value="巡航控制输入电路卡滞" />
+			<item key="P0576"  		value="巡航控制输入电路电压低" />
+			<item key="P0577"  		value="巡航控制输入电路电压高" />
+			<item key="P0578"  		value="巡航控制多功能开关输入A电路卡滞" />
+			<item key="P0579"  		value="巡航控制多功能开关输入A电路范围/性能故障" />
+			<item key="P0580"  		value="巡航控制多功能开关输入A电路电压低" />
+			<item key="P0581"  		value="巡航控制多功能开关输入A电路电压高" />
+			<item key="P0582"  		value="巡航控制真空控制电路/开路" />
+			<item key="P0583"  		value="巡航控制真空控制电路电压低" />
+			<item key="P0584"  		value="巡航控制真空控制电路电压高" />
+			<item key="P0585"  		value="巡航控制多功能开关输入A/B 相关" />
+			<item key="P0586"  		value="巡航控制通风控制电路/开路" />
+			<item key="P0587"  		value="巡航控制通风控制电路电压低" />
+			<item key="P0588"  		value="巡航控制通风控制电路电压高" />
+			<item key="P0589"  		value="巡航控制多功能开关输入B电路" />
+			<item key="P0590"  		value="巡航控制多功能开关输入B电路卡滞" />
+			<item key="P0591"  		value="巡航控制多功能开关输入B电路范围/性能故障" />
+			<item key="P0592"  		value="巡航控制多功能开关输入B电路电压低" />
+			<item key="P0593"  		value="巡航控制多功能开关输入B电路电压高" />
+			<item key="P0594"  		value="巡航控制伺服控制电路/开路" />
+			<item key="P0595"  		value="巡航控制伺服控制电路电压低" />
+			<item key="P0596"  		value="巡航控制伺服/执行器控制电路电压高" />
+			<item key="P0597"  		value="恒温加热器控制电路/开路" />
+			<item key="P0598"  		value="恒温加热器控制电路电压低" />
+			<item key="P0599"  		value="恒温加热器控制电路电压高" />
+			<item key="P0600"  		value="串行通信连接" />
+			<item key="P0601"  		value="发动机控制模块存储器检验和错误" />
+			<item key="P0602"  		value="发动机控制模块编程错误" />
+			<item key="P0603"  		value="发动机控制模块保活存储器（KAM） 错误" />
+			<item key="P0604"  		value="发动机控制模块随机存储器（RAM） 错误" />
+			<item key="P0605"  		value="发动机控制模块只读存储器（ROM） 错误" />
+			<item key="P0606"  		value="发动机ECM/PCM 处理器故障" />
+			<item key="P0607"  		value="控制模块性能" />
+			<item key="P0608"  		value="发动机控制模块车速传感器输出 A" />
+			<item key="P0609"  		value="发动机控制模块车速传感器输出 B" />
+			<item key="P060A"  		value="内部控制模块监控处理器性能不良" />
+			<item key="P060B"  		value="内部控制模块A/D（模拟/数字）处理性能不良" />
+			<item key="P060C"  		value="内部控制模块主处理器性能不良" />
+			<item key="P060D"  		value="内部控制模块油门踏板位置性能不良" />
+			<item key="P060E"  		value="内部控制模块节气门位置性能不良" />
+			<item key="P060F"  		value="内部控制模块冷却液温度性能不良" />
+			<item key="P0610"  		value="控制模块 -汽车选项错误" />
+			<item key="P0611"  		value="燃油喷油器控制模块 -性能" />
+			<item key="P0612"  		value="燃油喷油器控制模块 -继电器控制" />
+			<item key="P0613"  		value="变速器控制模块 （TCM） 处理器" />
+			<item key="P0614"  		value="发动机控制模块 （ECM） /变速器控制模块 （TCM） 不兼容/不匹配" />
+			<item key="P0615"  		value="起动机马达继电器电路" />
+			<item key="P0616"  		value="起动机马达继电器电路电压低" />
+			<item key="P0617"  		value="起动机马达继电器电路电压高" />
+			<item key="P0618"  		value="代用燃料控制模块 KAM 错误" />
+			<item key="P0619"  		value="代用燃料控制模块 RAM/ROM 错误" />
+			<item key="P061A"  		value="内部控制模块扭矩性能不良" />
+			<item key="P061B"  		value="内部控制模块扭矩计算性能不良" />
+			<item key="P061C"  		value="内部控制模块发动机转数性能不良" />
+			<item key="P061D"  		value="内部控制模块发动机空气质量性能不良" />
+			<item key="P061E"  		value="内部控制模块制动信号性能不良" />
+			<item key="P061F"  		value="内部控制模块节气门执行器控制器性能不良" />
+			<item key="P0620"  		value="发电机控制电路" />
+			<item key="P0621"  		value="发电机报警灯/L端子电路" />
+			<item key="P0622"  		value="发电机磁场/F端子电路" />
+			<item key="P0623"  		value="发电机控制灯电路" />
+			<item key="P0624"  		value="燃油加注盖控制灯电路" />
+			<item key="P0625"  		value="发电机磁场端子 -电路电压低" />
+			<item key="P0626"  		value="发电机磁场端子 -电路电压高" />
+			<item key="P0627"  		value="燃油泵A控制电路开路" />
+			<item key="P0628"  		value="燃油泵A控制电路电压低" />
+			<item key="P0629"  		value="燃油泵A控制电路电压高" />
+			<item key="P062A"  		value="燃油泵A控制线路范围/性能不良" />
+			<item key="P062B"  		value="内部控制模块喷油嘴控制性能不良" />
+			<item key="P062C"  		value="内部控制模块车速性能不良" />
+			<item key="P062D"  		value="喷油嘴驱动器线路性能不良（缸组1）" />
+			<item key="P062E"  		value="喷油嘴驱动器线路性能不良（缸组2）" />
+			<item key="P062F"  		value="内部控制模块EEPROM（电可擦除可编程只读存储器）故障" />
+			<item key="P0630"  		value="VIN 未编程或不匹配 - ECM/PCM" />
+			<item key="P0631"  		value="VIN 未编程或不匹配 - TCM" />
+			<item key="P0632"  		value="里程表未编程 -ECM/PCM" />
+			<item key="P0633"  		value="防盗钥匙未编程 -ECM/PCM" />
+			<item key="P0634"  		value="ECM/PCM/TCM -内部温度过高" />
+			<item key="P0635"  		value="动力转向控制-电路" />
+			<item key="P0636"  		value="动力转向控制-电路电压低" />
+			<item key="P0637"  		value="动力转向控制-电路电压高" />
+			<item key="P0638"  		value="节气门执行器控制范围/性能故障 （组1）" />
+			<item key="P0639"  		value="节气门执行器控制范围/性能故障 （组2）" />
+			<item key="P063A"  		value="发电机电压感应线路不良" />
+			<item key="P063B"  		value="发电机电压感应线路范围/性能不良" />
+			<item key="P063C"  		value="发电机电压感应线路电压太低" />
+			<item key="P063D"  		value="发电机电压感应线路电压太高" />
+			<item key="P063E"  		value="车辆配置节气门输入丢失" />
+			<item key="P063F"  		value="车辆配置发动机冷却液温度输入丢失" />
+			<item key="P0640"  		value="进气加热器控制-电路" />
+			<item key="P0641"  		value="传感器参考电压 A -电路开路" />
+			<item key="P0642"  		value="传感器参考电压 A -电路电压低" />
+			<item key="P0643"  		value="传感器参考电压 A -电路电压高" />
+			<item key="P0644"  		value="仪表板, 串行通讯-电路故障" />
+			<item key="P0645"  		value="空调离合器继电器控制电路" />
+			<item key="P0646"  		value="空调离合器继电器控制-电路电压低" />
+			<item key="P0647"  		value="空调离合器继电器控制-电路电压高" />
+			<item key="P0648"  		value="防盗器灯控制电路" />
+			<item key="P0649"  		value="车速控制灯-控制电路" />
+			<item key="P0650"  		value="故障指示灯（ML） -控制电路" />
+			<item key="P0651"  		value="传感器参考电压 B -电路开路" />
+			<item key="P0652"  		value="传感器参考电压 B -电路电压低" />
+			<item key="P0653"  		value="传感器参考电压 B -电路电压高" />
+			<item key="P0654"  		value="发动机RPM输出电路" />
+			<item key="P0655"  		value="发动机加热指示灯输出控制电路" />
+			<item key="P0656"  		value="燃油位输出电路" />
+			<item key="P0657"  		value="执行器供应电压 -电路开路" />
+			<item key="P0658"  		value="执行器供应电压 -电路电压低" />
+			<item key="P0659"  		value="执行器供应电压 -电路电压高" />
+			<item key="P065A"  		value="发电机系统性能" />
+			<item key="P065B"  		value="发电机控制线路范围/性能不良" />
+			<item key="P0660"  		value="进气歧管调节阀控制电路 （组1）" />
+			<item key="P0661"  		value="进气歧管调节阀控制电路电压低 （组1）" />
+			<item key="P0662"  		value="进气歧管调节阀控制电路电压高 （组1）" />
+			<item key="P0663"  		value="进气歧管调节阀控制电路 （组2）" />
+			<item key="P0664"  		value="进气歧管调节阀控制电路电压低 （组2）" />
+			<item key="P0665"  		value="进气歧管调节阀控制电路电压高 （组2）" />
+			<item key="P0666"  		value="ECM/PCM/TCM -内部温度传感器" />
+			<item key="P0667"  		value="ECM/PCM/TCM -内部温度传感器-范围/性能故障" />
+			<item key="P0668"  		value="ECM/PCM/TCM -内部温度传感器-电路电压低" />
+			<item key="P0669"  		value="ECM/PCM/TCM -内部温度传感器-电路电压高" />
+			<item key="P066A"  		value="预热塞1控制电路电压低" />
+			<item key="P066B"  		value="预热塞1控制线路电压太高" />
+			<item key="P066C"  		value="预热塞2控制电路电压低" />
+			<item key="P066D"  		value="预热塞2控制线路电压太高" />
+			<item key="P066E"  		value="预热塞3控制电路电压低" />
+			<item key="P066F"  		value="预热塞3控制线路电压太高" />
+			<item key="P0670"  		value="预热塞 控制模块控制电路开路" />
+			<item key="P0671"  		value="汽缸1预热塞电路故障/开路" />
+			<item key="P0672"  		value="汽缸2预热塞电路故障/开路" />
+			<item key="P0673"  		value="汽缸3预热塞电路故障/开路" />
+			<item key="P0674"  		value="汽缸4预热塞电路故障/开路" />
+			<item key="P0675"  		value="汽缸5预热塞电路故障/开路" />
+			<item key="P0676"  		value="汽缸6预热塞电路故障/开路" />
+			<item key="P0677"  		value="汽缸7预热塞电路故障/开路" />
+			<item key="P0678"  		value="汽缸8预热塞电路故障/开路" />
+			<item key="P0679"  		value="汽缸9预热塞电路故障/开路" />
+			<item key="P067A"  		value="预热塞4控制电路电压低" />
+			<item key="P067B"  		value="预热塞4控制线路电压太高" />
+			<item key="P067C"  		value="预热塞5控制线路电压太低" />
+			<item key="P067D"  		value="预热塞5控制线路电压太高" />
+			<item key="P067E"  		value="预热塞6控制线路电压太低" />
+			<item key="P067F"  		value="预热塞6控制线路电压太高" />
+			<item key="P0680"  		value="汽缸10预热塞电路故障/开路" />
+			<item key="P0681"  		value="汽缸11预热塞电路故障/开路" />
+			<item key="P0682"  		value="汽缸12预热塞电路故障/开路" />
+			<item key="P0683"  		value="预热塞 控制模块至PCM 通讯电路故障" />
+			<item key="P0684"  		value="预热塞 控制模块至PCM 通讯电路范围/性能故障" />
+			<item key="P0685"  		value="ECM/PCM 电源继电器-电路开路" />
+			<item key="P0686"  		value="ECM/PCM 电源继电器-电路电压低" />
+			<item key="P0687"  		value="发动机控制继电器-对地短路" />
+			<item key="P0688"  		value="发动机控制继电器-对正极短路" />
+			<item key="P0689"  		value="ECM/PCM 电源继电器-感测电路电压低" />
+			<item key="P068A"  		value="ECM/PCM电源继电器断电性能-过早" />
+			<item key="P068B"  		value="ECM/PCM电源继电器断电性能-过迟" />
+			<item key="P068C"  		value="预热塞7控制线路电压太低" />
+			<item key="P068D"  		value="预热塞7控制线路电压太高" />
+			<item key="P068E"  		value="预热塞8控制线路电压太低" />
+			<item key="P068F"  		value="预热塞8控制线路电压太高" />
+			<item key="P0690"  		value="ECM/PCM 电源继电器-感测电路电压高" />
+			<item key="P0691"  		value="发动机冷却液鼓风机马达1 -对地短路" />
+			<item key="P0692"  		value="发动机冷却液鼓风机马达1 -对正极短路" />
+			<item key="P0693"  		value="发动机冷却液鼓风机马达2 -对地短路" />
+			<item key="P0694"  		value="发动机冷却液鼓风机马达2 -对正极短路" />
+			<item key="P0695"  		value="发动机冷却液鼓风机马达3 -电路电压低" />
+			<item key="P0696"  		value="发动机冷却液鼓风机马达3 -电路电压高" />
+			<item key="P0697"  		value="传感器参考电压 C -电路开路" />
+			<item key="P0698"  		value="传感器参考电压 C -电路电压低" />
+			<item key="P0699"  		value="传感器参考电压 C -电路电压高" />
+			<item key="P069A"  		value="预热塞9控制线路电压太低" />
+			<item key="P069B"  		value="预热塞9控制线路电压太高" />
+			<item key="P069C"  		value="预热塞10控制线路电压太低" />
+			<item key="P069D"  		value="预热塞10控制线路电压太高" />
+			<item key="P069E"  		value="ISO/SAE预留" />
+			<item key="P069F"  		value="ISO/SAE预留" />
+			<item key="P0700"  		value="变速器控制系统（MIL故障指示灯请求）" />
+			<item key="P0701"  		value="变速器控制系统范围/性能故障" />
+			<item key="P0702"  		value="变速器控制系统-电气故障" />
+			<item key="P0703"  		value="液力变矩器/制动开关B电路" />
+			<item key="P0704"  		value="离合器踏板位置开关-电路故障" />
+			<item key="P0705"  		value="变速器范围传感器/开关电路故障 （PRNDL 输入）" />
+			<item key="P0706"  		value="变速器范围传感器/开关电路范围/性能故障" />
+			<item key="P0707"  		value="变速器范围传感器/开关电路输入电压低" />
+			<item key="P0708"  		value="变速器范围传感器/开关电路输入电压高" />
+			<item key="P0709"  		value="变速器范围传感器/开关电路间歇性故障" />
+			<item key="P070A"  		value="变速器油液位传感器线路不良" />
+			<item key="P070B"  		value="变速器油液位传感器线路范围/性能不良" />
+			<item key="P070C"  		value="变速器油液位传感器线路电压太低" />
+			<item key="P070D"  		value="变速器油液位传感器线路电压太高" />
+			<item key="P070E"  		value="变速器油液位传感器线路间歇/不稳定故障" />
+			<item key="P070F"  		value="变速器油液位过低" />
+			<item key="P0710"  		value="变速器油温度传感器A电路" />
+			<item key="P0711"  		value="变速器油温度传感器A电路范围/性能故障" />
+			<item key="P0712"  		value="变速器油温度传感器A电路输入电压低" />
+			<item key="P0713"  		value="变速器油温度传感器A电路输入电压高" />
+			<item key="P0714"  		value="变速器油温度传感器A电路间歇性故障" />
+			<item key="P0715"  		value="输入/涡轮转速传感器A电路" />
+			<item key="P0716"  		value="输入/涡轮转速传感器A电路范围/性能故障" />
+			<item key="P0717"  		value="输入/涡轮转速传感器A电路无信号" />
+			<item key="P0718"  		value="输入/涡轮转速传感器A电路间歇性故障" />
+			<item key="P0719"  		value="液力变矩器/制动开关B电路电压低" />
+			<item key="P071A"  		value="变速器模式开关A线路不良" />
+			<item key="P071B"  		value="变速器模式开关A线路电压太低" />
+			<item key="P071C"  		value="变速器模式开关A线路电压太高" />
+			<item key="P071D"  		value="变速器模式开关B线路不良" />
+			<item key="P071E"  		value="变速器模式开关B线路电压太低" />
+			<item key="P071F"  		value="变速器模式开关B线路电压太高" />
+			<item key="P0720"  		value="输出输出轴转速传感器电路" />
+			<item key="P0721"  		value="输出输出轴转速传感器电路范围/性能故障" />
+			<item key="P0722"  		value="输出输出轴转速传感器电路无信号" />
+			<item key="P0723"  		value="输出输出轴转速传感器电路间歇性故障" />
+			<item key="P0724"  		value="液力变矩器/制动开关B电路电压高" />
+			<item key="P0725"  		value="发动机RPM 输入电路" />
+			<item key="P0726"  		value="发动机RPM 输入电路范围/性能故障" />
+			<item key="P0727"  		value="发动机RPM 输入电路无信号" />
+			<item key="P0728"  		value="发动机RPM 输入电路间歇性故障" />
+			<item key="P0729"  		value="6档齿轮速比错误" />
+			<item key="P0730"  		value="齿轮速比错误" />
+			<item key="P0731"  		value="1档齿轮速比错误" />
+			<item key="P0732"  		value="2档齿轮速比错误" />
+			<item key="P0733"  		value="3档齿轮速比错误" />
+			<item key="P0734"  		value="4档齿轮速比错误" />
+			<item key="P0735"  		value="5档齿轮速比错误" />
+			<item key="P0736"  		value="倒档齿轮速比错误" />
+			<item key="P0737"  		value="TCM 发动机转速输出电路" />
+			<item key="P0738"  		value="TCM 发动机转速输出电路电压低" />
+			<item key="P0739"  		value="TCM 发动机转速输出电路电压高" />
+			<item key="P0740"  		value="液力变矩器离合器电磁阀电路" />
+			<item key="P0741"  		value="液力变矩器离合器电磁阀电路性能不良或卡在关闭位置" />
+			<item key="P0742"  		value="液力变矩器离合器电磁阀电路卡在打开位置" />
+			<item key="P0743"  		value="液力变矩器离合器电磁阀电路电气故障" />
+			<item key="P0744"  		value="变矩离合器电路间歇性故障" />
+			<item key="P0745"  		value="变速器油压力控制电磁阀" />
+			<item key="P0746"  		value="变速器油压力控制电磁阀 -性能不良或卡在关闭位置" />
+			<item key="P0747"  		value="变速器油压力控制电磁阀 -卡在打开位置" />
+			<item key="P0748"  		value="压力控制电磁阀 A 电气故障" />
+			<item key="P0749"  		value="变速器油压力控制电磁阀 -间歇性故障" />
+			<item key="P0750"  		value="换档电磁阀A" />
+			<item key="P0751"  		value="换档电磁阀A -性能不良或卡在关闭位置" />
+			<item key="P0752"  		value="换档电磁阀A -卡在打开位置" />
+			<item key="P0753"  		value="换档电磁阀A -电气故障" />
+			<item key="P0754"  		value="换档电磁阀A -间歇性故障" />
+			<item key="P0755"  		value="换档电磁阀B" />
+			<item key="P0756"  		value="换档电磁阀B 性能不良或卡在关闭位置" />
+			<item key="P0757"  		value="换档电磁阀B卡在打开位置" />
+			<item key="P0758"  		value="换档电磁阀B 电气故障" />
+			<item key="P0759"  		value="换档电磁阀B 间歇性故障" />
+			<item key="P075A"  		value="换档电磁阀G" />
+			<item key="P075B"  		value="换档电磁阀G性能不良/在OFF位置卡住" />
+			<item key="P075C"  		value="换档电磁阀G在On位置卡住" />
+			<item key="P075D"  		value="换档电磁阀G电气故障" />
+			<item key="P075E"  		value="换档电磁阀G间歇故障" />
+			<item key="P075F"  		value="ISO/SAE预留" />
+			<item key="P0760"  		value="换档电磁阀C" />
+			<item key="P0761"  		value="换档电磁阀C 性能不良或卡在关闭位置" />
+			<item key="P0762"  		value="换档电磁阀C卡在打开位置" />
+			<item key="P0763"  		value="换档电磁阀C 电气故障" />
+			<item key="P0764"  		value="换档电磁阀C 间歇性故障" />
+			<item key="P0765"  		value="换档电磁阀D" />
+			<item key="P0766"  		value="换档电磁阀D 性能不良或卡在关闭位置" />
+			<item key="P0767"  		value="换档电磁阀D卡在打开位置" />
+			<item key="P0768"  		value="换档电磁阀D 电气故障" />
+			<item key="P0769"  		value="换档电磁阀D 间歇性故障" />
+			<item key="P076A"  		value="换档电磁阀H" />
+			<item key="P076B"  		value="换档电磁阀H性能不良/在OFF位置卡住" />
+			<item key="P076C"  		value="换档电磁阀H在On位置卡住" />
+			<item key="P076D"  		value="换档电磁阀H电气故障" />
+			<item key="P076E"  		value="换档电磁阀H间歇故障" />
+			<item key="P076F"  		value="7档传动比错误" />
+			<item key="P0770"  		value="换档电磁阀E" />
+			<item key="P0771"  		value="换档电磁阀E 性能不良或卡在关闭位置" />
+			<item key="P0772"  		value="换档电磁阀E卡在打开位置" />
+			<item key="P0773"  		value="换档电磁阀E 电气故障" />
+			<item key="P0774"  		value="换档电磁阀E 间歇性故障" />
+			<item key="P0775"  		value="压力控制电磁阀B" />
+			<item key="P0776"  		value="压力控制电磁阀B 性能不良或卡在关闭位置" />
+			<item key="P0777"  		value="压力控制电磁阀B卡在打开位置" />
+			<item key="P0778"  		value="压力控制电磁阀 B电气故障" />
+			<item key="P0779"  		value="压力控制电磁阀B 间歇性故障" />
+			<item key="P0780"  		value="换档 -换档故障" />
+			<item key="P0781"  		value="1-2 换档故障" />
+			<item key="P0782"  		value="2-3 换档故障" />
+			<item key="P0783"  		value="3-4 换档故障" />
+			<item key="P0784"  		value="4-5 换档故障" />
+			<item key="P0785"  		value="换档/正时电磁阀" />
+			<item key="P0786"  		value="换档/正时电磁阀范围/性能故障" />
+			<item key="P0787"  		value="换档/正时电磁阀电压低" />
+			<item key="P0788"  		value="换档/正时电磁阀电压高" />
+			<item key="P0789"  		value="换档/正时电磁阀间歇性故障" />
+			<item key="P0790"  		value="变速器模式选择开关" />
+			<item key="P0791"  		value="中间输出轴转速传感器A电路" />
+			<item key="P0792"  		value="中间输出轴转速传感器A电路范围/性能故障" />
+			<item key="P0793"  		value="中间输出轴转速传感器A电路 无信号" />
+			<item key="P0794"  		value="中间输出轴转速传感器A电路间歇性故障" />
+			<item key="P0795"  		value="变速器油压力控制电磁阀C" />
+			<item key="P0796"  		value="变速器油压力控制电磁阀C 性能不良或卡在关闭位置" />
+			<item key="P0797"  		value="变速器油压力控制电磁阀C卡在打开位置" />
+			<item key="P0798"  		value="压力控制电磁阀 C电气故障" />
+			<item key="P0799"  		value="变速器油压力控制电磁阀C 间歇性故障" />
+			<item key="P0800"  		value="变速箱控制系统（故障指示灯请求）" />
+			<item key="P0801"  		value="倒车禁止电路" />
+			<item key="P0802"  		value="变速器控制系统故障指示灯请求电路/开路" />
+			<item key="P0803"  		value="1-4 升档 （跳跃换档） 电磁阀电路" />
+			<item key="P0804"  		value="1-4 升档 （跳跃换档） 报警灯电路" />
+			<item key="P0805"  		value="离合器位置传感器电路" />
+			<item key="P0806"  		value="离合器位置传感器电路范围/性能故障" />
+			<item key="P0807"  		value="离合器位置传感器电路电压低" />
+			<item key="P0808"  		value="离合器位置传感器电路电压高" />
+			<item key="P0809"  		value="离合器位置传感器电路间歇性故障" />
+			<item key="P080A"  		value="离合器位置未学习" />
+			<item key="P080B"  		value="升档/跳跃换档电磁阀控制线路范围/性能不良" />
+			<item key="P080C"  		value="升档/跳跃换档电磁阀控制线路电压太低" />
+			<item key="P080D"  		value="升档/跳跃换档电磁阀控制线路电压太高" />
+			<item key="P080E"  		value="ISO/SAE预留" />
+			<item key="P080F"  		value="ISO/SAE预留" />
+			<item key="P0810"  		value="离合器位置控制错误" />
+			<item key="P0811"  		value="离合器A打滑过多" />
+			<item key="P0812"  		value="倒档输入电路" />
+			<item key="P0813"  		value="倒档输出电路" />
+			<item key="P0814"  		value="变速器范围显示-电路" />
+			<item key="P0815"  		value="升档开关-电路" />
+			<item key="P0816"  		value="降档开关-电路" />
+			<item key="P0817"  		value="起动机禁用电路/开路" />
+			<item key="P0818"  		value="动力传动系切断开关-电路" />
+			<item key="P0819"  		value="升/降档切换变速器范围相关" />
+			<item key="P081A"  		value="起动器禁用线路电压太低" />
+			<item key="P081B"  		value="起动器禁用线路电压太高" />
+			<item key="P081C"  		value="泊车档输入线路不良" />
+			<item key="P081D"  		value="空档输入线路不良" />
+			<item key="P081E"  		value="离合器B打滑过多" />
+			<item key="P0820"  		value="换档杆 X-Y 位置传感器电路" />
+			<item key="P0821"  		value="换档杆 X 位置电路" />
+			<item key="P0822"  		value="换档杆 Y 位置电路" />
+			<item key="P0823"  		value="换档杆 X 位置电路间歇性故障" />
+			<item key="P0824"  		value="换档杆 Y 位置电路间歇性故障" />
+			<item key="P0825"  		value="换档杆 推-拉开关（换档预测）" />
+			<item key="P0826"  		value="升/降档开关电路" />
+			<item key="P0827"  		value="升/降档开关电路电压低" />
+			<item key="P0828"  		value="升/降档开关电路电压高" />
+			<item key="P0829"  		value="5-6 升档" />
+			<item key="P0830"  		value="离合器踏板位置开关A电路" />
+			<item key="P0831"  		value="离合器踏板位置开关A电路电压低" />
+			<item key="P0832"  		value="离合器踏板位置开关A电路电压高" />
+			<item key="P0833"  		value="离合器踏板位置开关B电路" />
+			<item key="P0834"  		value="离合器踏板位置开关B电路电压低" />
+			<item key="P0835"  		value="离合器踏板位置开关B电路电压高" />
+			<item key="P0836"  		value="四轮驱动 （4WD） 开关电路" />
+			<item key="P0837"  		value="四轮驱动 （4WD） 开关电路范围/性能故障" />
+			<item key="P0838"  		value="四轮驱动 （4WD） 开关电路电压低" />
+			<item key="P0839"  		value="四轮驱动 （4WD） 开关电路电压高" />
+			<item key="P083A"  		value="变速器油压力传感器/开关G线路不良" />
+			<item key="P083B"  		value="变速器油压力传感器/开关G线路范围/性能不良" />
+			<item key="P083C"  		value="变速器油压力传感器/开关G线路电压太低" />
+			<item key="P083D"  		value="变速器油压力传感器/开关G线路电压太高" />
+			<item key="P083E"  		value="变速器油压力传感器/开关G线路间歇故障" />
+			<item key="P083F"  		value="离合器踏板开关A/B相关" />
+			<item key="P0840"  		value="变速器油压力传感器/开关A电路" />
+			<item key="P0841"  		value="变速器油压力传感器/开关A电路 范围/性能故障" />
+			<item key="P0842"  		value="变速器油压力传感器/开关A电路电压低" />
+			<item key="P0843"  		value="变速器油压力传感器/开关A电路电压高" />
+			<item key="P0844"  		value="变速器油压力传感器/开关A电路 间歇性故障" />
+			<item key="P0845"  		value="变速器油压力传感器/开关B电路" />
+			<item key="P0846"  		value="变速器油压力传感器/开关B电路 范围/性能故障" />
+			<item key="P0847"  		value="变速器油压力传感器/开关B电路电压低" />
+			<item key="P0848"  		value="变速器油压力传感器/开关B电路电压高" />
+			<item key="P0849"  		value="变速器油压力传感器/开关B电路 间歇性故障" />
+			<item key="P084A"  		value="变速器油压力传感器/开关H线路不良" />
+			<item key="P084B"  		value="变速器油压力传感器/开关H线路范围/性能不良" />
+			<item key="P084C"  		value="变速器油压力传感器/开关H线路电压太低" />
+			<item key="P084D"  		value="变速器油压力传感器/开关H线路电压太高" />
+			<item key="P084E"  		value="变速器油压力传感器/开关H线路间歇故障" />
+			<item key="P084F"  		value="ISO/SAE预留" />
+			<item key="P0850"  		value="停车/空档位置开关输入电路" />
+			<item key="P0851"  		value="停车/空档位置开关输入电路电压低" />
+			<item key="P0852"  		value="停车/空档位置开关输入电路电压高" />
+			<item key="P0853"  		value="前进档开关输入电路" />
+			<item key="P0854"  		value="前进档开关输入电路电压低" />
+			<item key="P0855"  		value="前进档开关输入电路电压高" />
+			<item key="P0856"  		value="牵引控制输入信号" />
+			<item key="P0857"  		value="牵引控制输入信号 范围/性能故障" />
+			<item key="P0858"  		value="牵引控制输入信号 电压低" />
+			<item key="P0859"  		value="牵引控制输入信号 电压高" />
+			<item key="P085A"  		value="换档模块B通讯线路不良" />
+			<item key="P085B"  		value="换档模块B通讯线路电压太低" />
+			<item key="P085C"  		value="换档模块B通讯线路电压太高" />
+			<item key="P0860"  		value="换档模块A通讯电路" />
+			<item key="P0861"  		value="换档模块A通讯电路电压低" />
+			<item key="P0862"  		value="换档模块A通讯电路电压高" />
+			<item key="P0863"  		value="（TCM） 变速器控制模块通讯电路" />
+			<item key="P0864"  		value="（TCM） 变速器控制模块通讯电路 范围/性能故障" />
+			<item key="P0865"  		value="（TCM） 变速器控制模块通讯电路电压低" />
+			<item key="P0866"  		value="（TCM） 变速器控制模块通讯电路电压高" />
+			<item key="P0867"  		value="变速器油压力" />
+			<item key="P0868"  		value="变速器油压力电压低" />
+			<item key="P0869"  		value="变速器油压力电压高" />
+			<item key="P0870"  		value="变速器油压力传感器/开关C电路" />
+			<item key="P0871"  		value="变速器油压力传感器/开关C电路范围/性能故障" />
+			<item key="P0872"  		value="变速器油压力传感器/开关C电路电压低" />
+			<item key="P0873"  		value="变速器油压力传感器/开关C电路电压高" />
+			<item key="P0874"  		value="变速器油压力传感器/开关C电路间歇性故障" />
+			<item key="P0875"  		value="变速器油压力传感器/关闭电路" />
+			<item key="P0876"  		value="变速器油压力传感器/关闭电路范围/性能故障" />
+			<item key="P0877"  		value="变速器油压力传感器/关闭电路电压低" />
+			<item key="P0878"  		value="变速器油压力传感器/关闭电路电压高" />
+			<item key="P0879"  		value="变速器油压力传感器/关闭电路 间歇性故障" />
+			<item key="P0880"  		value="TCM 变速器控制模块电源输入信号" />
+			<item key="P0881"  		value="TCM 变速器控制模块电源输入信号范围/性能故障" />
+			<item key="P0882"  		value="TCM 变速器控制模块电源输入信号电压低" />
+			<item key="P0883"  		value="TCM 变速器控制模块电源输入信号电压高" />
+			<item key="P0884"  		value="TCM 变速器控制模块电源输入信号间歇性故障" />
+			<item key="P0885"  		value="TCM 变速器控制模块电源继电器控制电路/开路" />
+			<item key="P0886"  		value="TCM 变速器控制模块电源继电器控制电路电压低" />
+			<item key="P0887"  		value="TCM 变速器控制模块电源继电器控制电路 电压高" />
+			<item key="P0888"  		value="TCM 变速器控制模块电源继电器感测电路" />
+			<item key="P0889"  		value="TCM 变速器控制模块电源继电器感测电路 范围/性能故障" />
+			<item key="P0890"  		value="TCM 变速器控制模块电源继电器感测电路电压低" />
+			<item key="P0891"  		value="TCM 变速器控制模块电源继电器感测电路电压高" />
+			<item key="P0892"  		value="TCM 变速器控制模块电源继电器感测电路间歇性故障" />
+			<item key="P0893"  		value="串档" />
+			<item key="P0894"  		value="变速器组件打滑" />
+			<item key="P0895"  		value="换档时间太短" />
+			<item key="P0896"  		value="换档时间太长" />
+			<item key="P0897"  		value="变速器油污染" />
+			<item key="P0898"  		value="变速器控制系统故障指示灯请求电路电压低" />
+			<item key="P0899"  		value="变速器控制系统故障指示灯请求电路电压高" />
+			<item key="P0900"  		value="离合器执行器电路/开路" />
+			<item key="P0901"  		value="离合器执行器电路范围/性能故障" />
+			<item key="P0902"  		value="离合器执行器电路电压低" />
+			<item key="P0903"  		value="离合器执行器电路电压高" />
+			<item key="P0904"  		value="变速器模式选择位置电路" />
+			<item key="P0905"  		value="变速器模式选择位置电路范围/性能故障" />
+			<item key="P0906"  		value="变速器模式选择位置电路电压低" />
+			<item key="P0907"  		value="变速器模式选择位置电路电压高" />
+			<item key="P0908"  		value="变速器模式选择位置电路间歇性故障" />
+			<item key="P0909"  		value="变速器模式选择控制错误" />
+			<item key="P0910"  		value="变速器模式选择执行器电路/开路" />
+			<item key="P0911"  		value="变速器模式选择执行器电路范围/性能故障" />
+			<item key="P0912"  		value="变速器模式选择执行器电路电压低" />
+			<item key="P0913"  		value="变速器模式选择执行器电路电压高" />
+			<item key="P0914"  		value="换档位置电路" />
+			<item key="P0915"  		value="换档位置电路范围/性能故障" />
+			<item key="P0916"  		value="换档位置电路电压低" />
+			<item key="P0917"  		value="换档位置电路电压高" />
+			<item key="P0918"  		value="换档位置电路间歇性故障" />
+			<item key="P0919"  		value="换档位置控制错误" />
+			<item key="P0920"  		value="前进换档执行器电路/开路" />
+			<item key="P0921"  		value="前进换档执行器电路范围/性能故障" />
+			<item key="P0922"  		value="前进换档执行器电路电压低" />
+			<item key="P0923"  		value="前进换档执行器电路电压高" />
+			<item key="P0924"  		value="后退换档执行器电路/开路" />
+			<item key="P0925"  		value="后退换档执行器电路范围/性能故障" />
+			<item key="P0926"  		value="后退换档执行器电路电压低" />
+			<item key="P0927"  		value="后退换档执行器电路电压高" />
+			<item key="P0928"  		value="换档锁止电磁阀控制电路/开路" />
+			<item key="P0929"  		value="换档锁止电磁阀控制电路范围/性能故障" />
+			<item key="P0930"  		value="换档锁止电磁阀控制电路电压低" />
+			<item key="P0931"  		value="换档锁止电磁阀控制电路电压高" />
+			<item key="P0932"  		value="液压传感器电路" />
+			<item key="P0933"  		value="液压传感器电路范围/性能故障" />
+			<item key="P0934"  		value="液压传感器电路电压低" />
+			<item key="P0935"  		value="液压传感器电路电压高" />
+			<item key="P0936"  		value="液压传感器电路间歇性故障" />
+			<item key="P0937"  		value="液压油温度传感器电路" />
+			<item key="P0938"  		value="液压油温度传感器电路范围/性能故障" />
+			<item key="P0939"  		value="液压油温度传感器电路电压低" />
+			<item key="P0940"  		value="液压油温度传感器电路电压高" />
+			<item key="P0941"  		value="液压油温度传感器电路间歇性故障" />
+			<item key="P0942"  		value="液压单元" />
+			<item key="P0943"  		value="液压单元循环周期太短" />
+			<item key="P0944"  		value="液压单元压力损失" />
+			<item key="P0945"  		value="液压泵继电器电路/开路" />
+			<item key="P0946"  		value="液压泵继电器电路范围/性能故障" />
+			<item key="P0947"  		value="液压泵继电器电路电压低" />
+			<item key="P0948"  		value="液压泵继电器电路电压高" />
+			<item key="P0949"  		value="ASM自动换档手动自适应学习未完成" />
+			<item key="P0950"  		value="ASM自动换档手动控制电路" />
+			<item key="P0951"  		value="ASM自动换档手动控制电路范围/性能故障" />
+			<item key="P0952"  		value="ASM自动换档手动控制电路电压低" />
+			<item key="P0953"  		value="ASM自动换档手动控制电路电压高" />
+			<item key="P0954"  		value="ASM自动换档手动控制电路间歇性故障" />
+			<item key="P0955"  		value="ASM自动换档手动模式电路" />
+			<item key="P0956"  		value="ASM自动换档手动模式电路范围/性能故障" />
+			<item key="P0957"  		value="ASM自动换档手动模式电路电压低" />
+			<item key="P0958"  		value="ASM自动换档手动模式电路电压高" />
+			<item key="P0959"  		value="ASM自动换档手动模式电路间歇性故障" />
+			<item key="P0960"  		value="压力控制电磁阀A 控制电路/开路" />
+			<item key="P0961"  		value="压力控制电磁阀A 控制电路范围/性能故障" />
+			<item key="P0962"  		value="压力控制电磁阀A 控制电路电压低" />
+			<item key="P0963"  		value="压力控制电磁阀A 控制电路电压高" />
+			<item key="P0964"  		value="压力控制电磁阀B 控制电路/开路" />
+			<item key="P0965"  		value="压力控制电磁阀B 控制电路范围/性能故障" />
+			<item key="P0966"  		value="压力控制电磁阀B 控制电路电压低" />
+			<item key="P0967"  		value="压力控制电磁阀B 控制电路电压高" />
+			<item key="P0968"  		value="压力控制电磁阀C 控制电路/开路" />
+			<item key="P0969"  		value="压力控制电磁阀C 控制电路范围/性能故障" />
+			<item key="P0970"  		value="压力控制电磁阀C 控制电路电压低" />
+			<item key="P0971"  		value="压力控制电磁阀C 控制电路电压高" />
+			<item key="P0972"  		value="换档电磁阀A 控制电路范围/性能故障" />
+			<item key="P0973"  		value="换档电磁阀A 控制电路电压低" />
+			<item key="P0974"  		value="换档电磁阀A 控制电路电压高" />
+			<item key="P0975"  		value="换档电磁阀B 控制电路范围/性能故障" />
+			<item key="P0976"  		value="换档电磁阀B 控制电路电压低" />
+			<item key="P0977"  		value="换档电磁阀B 控制电路电压高" />
+			<item key="P0978"  		value="换档电磁阀C 控制电路范围/性能故障" />
+			<item key="P0979"  		value="换档电磁阀C 控制电路电压低" />
+			<item key="P0980"  		value="换档电磁阀C 控制电路电压高" />
+			<item key="P0981"  		value="换档电磁阀D 控制电路范围/性能故障" />
+			<item key="P0982"  		value="换档电磁阀D 控制电路电压低" />
+			<item key="P0983"  		value="换档电磁阀D 控制电路电压高" />
+			<item key="P0984"  		value="换档电磁阀E 控制电路范围/性能故障" />
+			<item key="P0985"  		value="换档电磁阀E 控制电路电压低" />
+			<item key="P0986"  		value="换档电磁阀E 控制电路电压高" />
+			<item key="P0987"  		value="变速器油压力传感器/开关E电路" />
+			<item key="P0988"  		value="变速器油压力传感器/开关E电路范围/性能故障" />
+			<item key="P0989"  		value="变速器油压力传感器/开关E电路电压低" />
+			<item key="P0990"  		value="变速器油压力传感器/开关E电路电压高" />
+			<item key="P0991"  		value="变速器油压力传感器/开关E电路 间歇性故障" />
+			<item key="P0992"  		value="变速器油压力传感器/开关F电路" />
+			<item key="P0993"  		value="变速器油压力传感器/开关F电路 范围/性能故障" />
+			<item key="P0994"  		value="变速器油压力传感器/开关F电路电压低" />
+			<item key="P0995"  		value="变速器油压力传感器/开关F电路电压高" />
+			<item key="P0996"  		value="变速器油压力传感器/开关F电路 间歇性故障" />
+			<item key="P0997"  		value="换档电磁阀F 控制电路范围/性能故障" />
+			<item key="P0998"  		value="换档电磁阀F 控制电路电压低" />
+			<item key="P0999"  		value="换档电磁阀F 控制电路电压高" />
+			<item key="P099A"  		value="换档电磁阀G控制电路范围/性能不良" />
+			<item key="P099B"  		value="换档电磁阀G控制电路电压低" />
+			<item key="P099C"  		value="换档电磁阀G控制电路电压高" />
+			<item key="P099D"  		value="换档电磁阀H控制电路范围/性能不良" />
+			<item key="P099E"  		value="换档电磁阀H控制电路电压低" />
+			<item key="P099F"  		value="换档电磁阀H控制电路电压高" />
+			<item key="P0A00"  		value="马达电子冷却液温度传感器电路故障" />
+			<item key="P0A01"  		value="马达电子冷却液温度传感器电路范围/性能不良" />
+			<item key="P0A02"  		value="马达电子冷却液温度传感器电路电压低" />
+			<item key="P0A03"  		value="马达电子冷却液温度传感器电路电压高" />
+			<item key="P0A04"  		value="马达电子冷却液温度传感器电路间歇性故障" />
+			<item key="P0A05"  		value="马达电子冷却液泵控制电路开路" />
+			<item key="P0A06"  		value="马达电子冷却液泵控制电路电压低" />
+			<item key="P0A07"  		value="马达电子冷却液泵控制电路电压高" />
+			<item key="P0A08"  		value="DC/DC转换器状态电路故障" />
+			<item key="P0A09"  		value="DC/DC转换器状态电路电压低" />
+			<item key="P0A0A"  		value="高电压系统互锁电路故障" />
+			<item key="P0A0B"  		value="高电压系统互锁电路性能不良" />
+			<item key="P0A0C"  		value="高电压系统互锁电路电压低" />
+			<item key="P0A0D"  		value="高电压系统互锁电路电压高" />
+			<item key="P0A0E"  		value="高电压系统互锁电路间歇性故障" />
+			<item key="P0A0F"  		value="发动机起动失败" />
+			<item key="P0A10"  		value="DC/DC转换器状态电路电压高" />
+			<item key="P0A11"  		value="DC/DC转换器使能电路开路" />
+			<item key="P0A12"  		value="DC/DC转换器使能电路电压低" />
+			<item key="P0A13"  		value="DC/DC转换器使能电路电压高" />
+			<item key="P0A14"  		value="发动机支撑架A控制电路开路" />
+			<item key="P0A15"  		value="发动机支撑架A控制电路电压低" />
+			<item key="P0A16"  		value="发动机支撑架A控制电路电压高" />
+			<item key="P0A17"  		value="马达扭矩传感器电路故障" />
+			<item key="P0A18"  		value="马达扭矩传感器电路范围/性能不良" />
+			<item key="P0A19"  		value="马达扭矩传感器电路电压低" />
+			<item key="P0A1A"  		value="发电机控制模块" />
+			<item key="P0A1B"  		value="驱动马达A控制模块" />
+			<item key="P0A1C"  		value="驱动马达B控制模块" />
+			<item key="P0A1D"  		value="混合动力传动控制模块" />
+			<item key="P0A1E"  		value="起动器/发电机控制模块" />
+			<item key="P0A1F"  		value="电瓶电压控制模块" />
+			<item key="P0A20"  		value="马达扭矩传感器电路电压高" />
+			<item key="P0A21"  		value="马达扭矩传感器电路间歇性故障" />
+			<item key="P0A22"  		value="发电机扭矩传感器电路故障" />
+			<item key="P0A23"  		value="发电机扭矩传感器电路范围/性能不良" />
+			<item key="P0A24"  		value="发电机扭矩传感器电路电压低" />
+			<item key="P0A25"  		value="发电机扭矩传感器电路电压高" />
+			<item key="P0A26"  		value="发电机扭矩传感器电路间歇性故障" />
+			<item key="P0A27"  		value="混合动力电瓶电源OFF电路故障" />
+			<item key="P0A28"  		value="混合动力电瓶电源OFF电路电压低" />
+			<item key="P0A29"  		value="混合动力电瓶电源OFF电路电压高" />
+			<item key="P0A2A"  		value="驱动马达A温度传感器电路故障" />
+			<item key="P0A2B"  		value="驱动马达A温度传感器电路范围/性能不良" />
+			<item key="P0A2C"  		value="驱动马达A温度传感器电路电压低" />
+			<item key="P0A2D"  		value="驱动马达A温度传感器电路电压高" />
+			<item key="P0A2E"  		value="驱动马达A温度传感器电路间歇性故障" />
+			<item key="P0A2F"  		value="驱动马达A过温" />
+			<item key="P0A30"  		value="驱动马达B温度传感器电路故障" />
+			<item key="P0A31"  		value="驱动马达B温度传感器电路范围/性能不良" />
+			<item key="P0A32"  		value="驱动马达B温度传感器电路电压低" />
+			<item key="P0A33"  		value="驱动马达B温度传感器电路电压高" />
+			<item key="P0A34"  		value="驱动马达B温度传感器电路间歇性故障" />
+			<item key="P0A35"  		value="驱动马达B过温" />
+			<item key="P0A36"  		value="发电机温度传感器电路故障" />
+			<item key="P0A37"  		value="发电机温度传感器电路范围/性能不良" />
+			<item key="P0A38"  		value="发电机温度传感器电路电压低" />
+			<item key="P0A39"  		value="发电机温度传感器电路电压高" />
+			<item key="P0A3A"  		value="发电机温度传感器电路间歇性故障" />
+			<item key="P0A3B"  		value="发电机过温" />
+			<item key="P0A3C"  		value="驱动马达A逆变器过温" />
+			<item key="P0A3D"  		value="驱动马达B逆变器过温" />
+			<item key="P0A3E"  		value="发电机逆变器过温" />
+			<item key="P0A3F"  		value="驱动马达A位置传感器电路故障" />
+			<item key="P0A40"  		value="驱动马达A位置传感器电路范围/性能不良" />
+			<item key="P0A41"  		value="驱动马达A位置传感器电路电压低" />
+			<item key="P0A42"  		value="驱动马达A位置传感器电路电压高" />
+			<item key="P0A43"  		value="驱动马达A位置传感器电路间歇性故障" />
+			<item key="P0A44"  		value="驱动马达A位置传感器电路超速" />
+			<item key="P0A45"  		value="驱动马达B位置传感器故障" />
+			<item key="P0A46"  		value="驱动马达B位置传感器电路范围/性能不良" />
+			<item key="P0A47"  		value="驱动马达B位置传感器电路电压低" />
+			<item key="P0A48"  		value="驱动马达B位置传感器电路电压高" />
+			<item key="P0A49"  		value="驱动马达B位置传感器电路间歇性故障" />
+			<item key="P0A4A"  		value="驱动马达B位置传感器电路超速" />
+			<item key="P0A4B"  		value="发电机位置传感器电路故障" />
+			<item key="P0A4C"  		value="发电机位置传感器电路范围/性能不良" />
+			<item key="P0A4D"  		value="发电机位置传感器电路电压低" />
+			<item key="P0A4E"  		value="发电机位置传感器电路电压高" />
+			<item key="P0A4F"  		value="发电机位置传感器电路间歇性故障" />
+			<item key="P0A50"  		value="发电机位置传感器电路超速" />
+			<item key="P0A51"  		value="驱动马达A电流传感器电路故障" />
+			<item key="P0A52"  		value="驱动马达A电流传感器电路范围/性能不良" />
+			<item key="P0A53"  		value="驱动马达A电流传感器电路电压低" />
+			<item key="P0A54"  		value="驱动马达A电流传感器电路电压高" />
+			<item key="P0A55"  		value="驱动马达B电流传感器电路故障" />
+			<item key="P0A56"  		value="驱动马达B电流传感器电路范围/性能不良" />
+			<item key="P0A57"  		value="驱动马达B电流传感器电路电压低" />
+			<item key="P0A58"  		value="驱动马达B电流传感器电路电压高" />
+			<item key="P0A59"  		value="发电机电流传感器电路故障" />
+			<item key="P0A5A"  		value="发电机电流传感器电路范围/性能不良" />
+			<item key="P0A5B"  		value="发电机电流传感器电路电压低" />
+			<item key="P0A5C"  		value="发电机电流传感器电路电压高" />
+			<item key="P0A5D"  		value="驱动马达A相位U电流" />
+			<item key="P0A5E"  		value="驱动马达A相位U电流小" />
+			<item key="P0A5F"  		value="驱动马达A相位U电流大" />
+			<item key="P0A60"  		value="驱动马达A相位V电流" />
+			<item key="P0A61"  		value="驱动马达A相位V电流小" />
+			<item key="P0A62"  		value="驱动马达A相位V电流大" />
+			<item key="P0A63"  		value="驱动马达A相位W电流" />
+			<item key="P0A64"  		value="驱动马达A相位W电流小" />
+			<item key="P0A65"  		value="驱动马达A相位W电流大" />
+			<item key="P0A66"  		value="驱动马达B相位U电流" />
+			<item key="P0A67"  		value="驱动马达B相位U电流小" />
+			<item key="P0A68"  		value="驱动马达B相位U电流大" />
+			<item key="P0A69"  		value="驱动马达B相位V电流" />
+			<item key="P0A6A"  		value="驱动马达B相位V电流小" />
+			<item key="P0A6B"  		value="驱动马达B相位V电流大" />
+			<item key="P0A6C"  		value="驱动马达B相位W电流" />
+			<item key="P0A6D"  		value="驱动马达B相位W电流小" />
+			<item key="P0A6E"  		value="驱动马达B相位W电流大" />
+			<item key="P0A6F"  		value="发电机相位U电流" />
+			<item key="P0A70"  		value="发电机相位U电流小" />
+			<item key="P0A71"  		value="发电机相位U电流大" />
+			<item key="P0A72"  		value="发电机相位V电流" />
+			<item key="P0A73"  		value="发电机相位V电流小" />
+			<item key="P0A74"  		value="发电机相位V电流大" />
+			<item key="P0A75"  		value="发电机相位W电流" />
+			<item key="P0A76"  		value="发电机相位W电流小" />
+			<item key="P0A77"  		value="发电机相位W电流大" />
+			<item key="P0A78"  		value="驱动马达A逆变器性能不良" />
+			<item key="P0A79"  		value="驱动马达B逆变器性能不良" />
+			<item key="P0A7A"  		value="发电机逆变器性能不良" />
+			<item key="P0A7B"  		value="电瓶电压控制模块请求MIL（故障指示灯）点亮" />
+			<item key="P0A7C"  		value="马达电子过温" />
+			<item key="P0A7D"  		value="混合动力电池组充电状态-电压低" />
+			<item key="P0A7E"  		value="混合动力电池组过温" />
+			<item key="P0A7F"  		value="混合动力电池组损坏" />
+			<item key="P0A80"  		value="更换混合动力电池组" />
+			<item key="P0A81"  		value="混合动力电池组冷却风扇1控制电路开路" />
+			<item key="P0A82"  		value="混合动力电池组冷却风扇1性能不良/在OFF位置卡住" />
+			<item key="P0A83"  		value="混合动力电池组冷却风扇1在ON位置卡住" />
+			<item key="P0A84"  		value="混合动力电池组冷却风扇1控制电路电压低" />
+			<item key="P0A85"  		value="混合动力电池组冷却风扇1控制电路电压高" />
+			<item key="P0A86"  		value="14V电源模块电流传感器电路故障" />
+			<item key="P0A87"  		value="14V电源模块电流传感器电路范围/性能不良" />
+			<item key="P0A88"  		value="14V电源模块电流传感器电路电压低" />
+			<item key="P0A89"  		value="14V电源模块电流传感器电路电压高" />
+			<item key="P0A8A"  		value="14V电源模块电流传感器电路间歇性故障" />
+			<item key="P0A8B"  		value="14V电源模块系统电压" />
+			<item key="P0A8C"  		value="14V电源模块系统电压不稳定" />
+			<item key="P0A8D"  		value="14V电源模块系统电压低" />
+			<item key="P0A8E"  		value="14V电源模块系统电压高" />
+			<item key="P0A8F"  		value="14V电源模块系统电压性能不良" />
+			<item key="P0A90"  		value="驱动马达A性能不良" />
+			<item key="P0A91"  		value="驱动马达B性能不良" />
+			<item key="P0A92"  		value="混合动力发电机性能不良" />
+			<item key="P0A93"  		value="逆变器冷却系统性能不良" />
+			<item key="P0A94"  		value="DC/DC转换器性能不良" />
+			<item key="P0A95"  		value="高压保险丝" />
+			<item key="P0A96"  		value="混合动力电池组冷却风扇2控制电路故障" />
+			<item key="P0A97"  		value="混合动力电池组冷却风扇2性能不良/在OFF位置卡住" />
+			<item key="P0A98"  		value="混合动力电池组冷却风扇2在ON位置卡住" />
+			<item key="P0A99"  		value="混合动力电池组冷却风扇2控制电路电压低" />
+			<item key="P0A9A"  		value="混合动力电池组冷却风扇2控制电路电压高" />
+			<item key="P0A9B"  		value="混合动力电池温度传感器A电路故障" />
+			<item key="P0A9C"  		value="混合动力电池温度传感器A范围/性能不良" />
+			<item key="P0A9D"  		value="混合动力电池温度传感器A电路电压低" />
+			<item key="P0A9E"  		value="混合动力电池温度传感器A电路电压高" />
+			<item key="P0A9F"  		value="混合动力电池温度传感器A电路间歇/不稳定故障" />
+			<item key="P0AA0"  		value="混合动力电池正极接头电路故障" />
+			<item key="P0AA1"  		value="混合动力电池正极接头电路在关闭位置卡住" />
+			<item key="P0AA2"  		value="混合动力电池正极接头电路在打开位置卡住" />
+			<item key="P0AA3"  		value="混合动力电池负极接头电路故障" />
+			<item key="P0AA4"  		value="混合动力电池负极接头电路在关闭位置卡住" />
+			<item key="P0AA5"  		value="混合动力电池负极接头电路在打开位置卡住" />
+			<item key="P0AA6"  		value="混合动力电池电压系统绝缘故障" />
+			<item key="P0AA7"  		value="混合动力电池电压绝缘传感器电路故障" />
+			<item key="P0AA8"  		value="混合动力电池电压绝缘传感器电路范围/性能不良" />
+			<item key="P0AA9"  		value="混合动力电池电压绝缘传感器电路电压低" />
+			<item key="P0AAA"  		value="混合动力电池电压绝缘传感器电路电压高" />
+			<item key="P0AAB"  		value="混合动力电池电压绝缘传感器电路间歇/不稳定故障" />
+			<item key="P0AAC"  		value="混合动力电池组空气温度传感器A电路故障" />
+			<item key="P0AAD"  		value="混合动力电池组空气温度传感器A电路范围/性能不良" />
+			<item key="P0AAE"  		value="混合动力电池组空气温度传感器A电路电压低" />
+			<item key="P0AAF"  		value="混合动力电池组空气温度传感器A电路电压高" />
+			<item key="P0AB0"  		value="混合动力电池组空气温度传感器A电路间歇/不稳定故障" />
+			<item key="P0AB1"  		value="混合动力电池组空气温度传感器B电路故障" />
+			<item key="P0AB2"  		value="混合动力电池组空气温度传感器B电路范围/性能不良" />
+			<item key="P0AB3"  		value="混合动力电池组空气温度传感器B电路电压低" />
+			<item key="P0AB4"  		value="混合动力电池组空气温度传感器B电路电压高" />
+			<item key="P0AB5"  		value="混合动力电池组空气温度传感器B电路间歇/不稳定故障" />
+			<item key="P0AB6"  		value="发动机位置B控制电路开路" />
+			<item key="P0AB7"  		value="发动机位置B控制电路电压低" />
+			<item key="P0AB8"  		value="发动机位置B控制电路电压高" />
+			<item key="P0AB9"  		value="混合动力系统性能不良" />
+			<item key="P0ABA"  		value="混合动力电池组电压感应电路故障" />
+			<item key="P0ABB"  		value="混合动力电池组电压感应电路范围/性能不良" />
+			<item key="P0ABC"  		value="混合动力电池组电压感应电路电压低" />
+			<item key="P0ABD"  		value="混合动力电池组电压感应电路电压高" />
+			<item key="P0ABE"  		value="混合动力电池组电压感应电路间歇/不稳定故障" />
+			<item key="P0ABF"  		value="混合动力电池组电流传感器电路故障" />
+			<item key="P0AC0"  		value="混合动力电池组电流传感器电路范围/性能不良" />
+			<item key="P0AC1"  		value="混合动力电池组电流传感器电路电压低" />
+			<item key="P0AC2"  		value="混合动力电池组电流传感器电路电压高" />
+			<item key="P0AC3"  		value="混合动力电池组电流传感器电路间歇/不稳定故障" />
+			<item key="P0AC4"  		value="混合动力传动控制模块请求MIL（故障指示灯）点亮" />
+			<item key="P0AC5"  		value="混合动力电池温度传感器B电路故障" />
+			<item key="P0AC6"  		value="混合动力电池温度传感器B范围/性能不良" />
+			<item key="P0AC7"  		value="混合动力电池温度传感器B电路电压低" />
+			<item key="P0AC8"  		value="混合动力电池温度传感器B电路电压高" />
+			<item key="P0AC9"  		value="混合动力电池温度传感器B电路间歇/不稳定故障" />
+			<item key="P0ACA"  		value="混合动力电池温度传感器C电路故障" />
+			<item key="P0ACB"  		value="混合动力电池温度传感器C范围/性能不良" />
+			<item key="P0ACC"  		value="混合动力电池温度传感器C电路电压低" />
+			<item key="P0ACD"  		value="混合动力电池温度传感器C电路电压高" />
+			<item key="P0ACE"  		value="混合动力电池温度传感器C电路间歇/不稳定故障" />
+			<item key="P0ACF"  		value="混合动力电池组冷却风扇3控制电路故障" />
+			<item key="P0AD0"  		value="混合动力电池组冷却风扇3性能不良/在OFF位置卡住" />
+			<item key="P0AD1"  		value="混合动力电池组冷却风扇3在ON位置卡住" />
+			<item key="P0AD2"  		value="混合动力电池组冷却风扇3控制电路电压低" />
+			<item key="P0AD3"  		value="混合动力电池组冷却风扇3控制电路电压高" />
+			<item key="P0AD4"  		value="混合动力电池组空气流量系统空气流量不足" />
+			<item key="P0AD5"  		value="混合动力电池组空气流量阀A控制电路开路" />
+			<item key="P0AD6"  		value="混合动力电池组空气流量阀A控制电路范围/性能不良" />
+			<item key="P0AD7"  		value="混合动力电池组空气流量阀A控制电路电压低" />
+			<item key="P0AD8"  		value="混合动力电池组空气流量阀A控制电路电压高" />
+			<item key="P0AD9"  		value="混合动力电池正极接头控制电路开路" />
+			<item key="P0ADA"  		value="混合动力电池正极接头控制电路开路范/性能不良" />
+			<item key="P0ADB"  		value="混合动力电池正极接头控制电路电压低" />
+			<item key="P0ADC"  		value="混合动力电池正极接头控制电路电压高" />
+			<item key="P0ADD"  		value="混合动力电池负极接头控制电路开路" />
+			<item key="P0ADE"  		value="混合动力电池负极接头控制电路范围/性能不良" />
+			<item key="P0ADF"  		value="混合动力电池负极接头控制电路电压低" />
+			<item key="P0AE0"  		value="混合动力电池负极接头控制电路电压高" />
+			<item key="P0AE1"  		value="混合动力电池预充电接头电路故障" />
+			<item key="P0AE2"  		value="混合动力电池预充电接头电路在关闭位置卡住" />
+			<item key="P0AE3"  		value="混合动力电池预充电接头电路在打开位置卡住" />
+			<item key="P0AE4"  		value="混合动力电池预充电接头控制电路故障" />
+			<item key="P0AE5"  		value="混合动力电池预充电接头控制电路范围/性能不良" />
+			<item key="P0AE6"  		value="混合动力电池预充电接头控制电路电压低" />
+			<item key="P0AE7"  		value="混合动力电池预充电接头控制电路电压高" />
+			<item key="P0AE8"  		value="混合动力电池温度传感器D电路故障" />
+			<item key="P0AE9"  		value="混合动力电池温度传感器D范围/性能不良" />
+			<item key="P0AEA"  		value="混合动力电池温度传感器D电路电压低" />
+			<item key="P0AEB"  		value="混合动力电池温度传感器D电路电压高" />
+			<item key="P0AEC"  		value="混合动力电池温度传感器D电路间歇/不稳定故障" />
+			<item key="P0AED"  		value="驱动马达逆变器温度传感器A电路故障" />
+			<item key="P0AEE"  		value="驱动马达逆变器温度传感器A电路范围/性能不良" />
+			<item key="P0AEF"  		value="驱动马达逆变器温度传感器A电路电压低" />
+			<item key="P0AF0"  		value="驱动马达逆变器温度传感器A电路电压高" />
+			<item key="P0AF1"  		value="驱动马达逆变器温度传感器A电路间歇/不稳定故障" />
+			<item key="P0AF2"  		value="驱动马达逆变器温度传感器B电路故障" />
+			<item key="P0AF3"  		value="驱动马达逆变器温度传感器B电路范围/性能不良" />
+			<item key="P0AF4"  		value="驱动马达逆变器温度传感器B电路电压低" />
+			<item key="P0AF5"  		value="驱动马达逆变器温度传感器B电路电压高" />
+			<item key="P0AF6"  		value="驱动马达逆变器温度传感器B电路间歇/不稳定故障" />
+			<item key="P0AF7"  		value="14V电源模块内部温度过高" />
+			<item key="P0AF8"  		value="混合动力电池系统电压" />
+			<item key="P0AF9"  		value="混合动力电池系统电压不稳定" />
+			<item key="P0AFA"  		value="混合动力电池系统电压低" />
+			<item key="P0AFB"  		value="混合动力电池系统电压高" />
+			<item key="P0B00"  		value="辅助变速器油泵马达相位U电流" />
+			<item key="P0B01"  		value="辅助变速器油泵马达相位U电流小" />
+			<item key="P0B02"  		value="辅助变速器油泵马达相位U电流大" />
+			<item key="P0B03"  		value="辅助变速器油泵马达相位V电流" />
+			<item key="P0B04"  		value="辅助变速器油泵马达相位V电流小" />
+			<item key="P0B05"  		value="辅助变速器油泵马达相位V电流大" />
+			<item key="P0B06"  		value="辅助变速器油泵马达相位W电流" />
+			<item key="P0B07"  		value="辅助变速器油泵马达相位W电流小" />
+			<item key="P0B08"  		value="辅助变速器油泵马达相位W电流大" />
+			<item key="P0B09"  		value="辅助变速器油泵马达供电电压电路开路" />
+			<item key="P0B0A"  		value="辅助变速器油泵马达供电电压电路电压低" />
+			<item key="P0B0B"  		value="辅助变速器油泵马达供电电压电路电压高" />
+			<item key="P0B0C"  		value="辅助变速器油泵液压泄漏" />
+			<item key="P0B0D"  		value="辅助变速器油泵马达控制模块" />
+			<item key="P0B0E"  		value="ISO/SAE预留" />
+			<item key="P0B0F"  		value="ISO/SAE预留" />
+			<item key="P2000"  		value="氮氧化物催化转换器效率小于门限值（缸组1）" />
+			<item key="P2001"  		value="氮氧化物催化转换器效率小于门限值（缸组2）" />
+			<item key="P2002"  		value="柴油微粒滤清器效率小于门限值（缸组1）" />
+			<item key="P2003"  		value="柴油微粒滤清器效率小于门限值（缸组2）" />
+			<item key="P2004"  		value="进气歧管通路控制在打开位置卡住（缸组1a）" />
+			<item key="P2005"  		value="进气歧管通路控制在打开位置卡住（缸组2a）" />
+			<item key="P2006"  		value="进气歧管通路控制在关闭位置卡住（缸组1a）" />
+			<item key="P2007"  		value="进气歧管通路控制在关闭位置卡住（缸组2a）" />
+			<item key="P2008"  		value="进气歧管通路控制电路开路（缸组1a）" />
+			<item key="P2009"  		value="进气歧管通路控制电路电压低（缸组1a）" />
+			<item key="P2010"  		value="进气歧管通路控制电路电压高（缸组1a）" />
+			<item key="P2011"  		value="进气歧管通路控制电路开路（缸组2a）" />
+			<item key="P2012"  		value="进气歧管通路控制电路电压低（缸组2a）" />
+			<item key="P2013"  		value="进气歧管通路控制电路电压高（缸组2a）" />
+			<item key="P2014"  		value="进气歧管通路位置传感器/开关电路故障（缸组1a）" />
+			<item key="P2015"  		value="进气歧管通路位置传感器/开关电路范围/性能不良（缸组1a）" />
+			<item key="P2016"  		value="进气歧管通路位置传感器/开关电路电压低（缸组1a）" />
+			<item key="P2017"  		value="进气歧管通路位置传感器/开关电路电压高（缸组1a）" />
+			<item key="P2018"  		value="进气歧管通路位置传感器/开关电路间歇性故障（缸组1a）" />
+			<item key="P2019"  		value="进气歧管通路位置传感器/开关电路故障（缸组2a）" />
+			<item key="P2020"  		value="进气歧管通路位置传感器/开关电路范围/性能不良（缸组2a）" />
+			<item key="P2021"  		value="进气歧管通路位置传感器/开关电路电压低（缸组2a）" />
+			<item key="P2022"  		value="进气歧管通路位置传感器/开关电路电压高（缸组2a）" />
+			<item key="P2023"  		value="进气歧管通路位置传感器/开关电路间歇性故障（缸组2a）" />
+			<item key="P2024"  		value="EVAP（燃油蒸气排放）燃油蒸气温度传感器电路故障" />
+			<item key="P2025"  		value="EVAP（燃油蒸气排放）燃油蒸气温度传感器性能不良" />
+			<item key="P2026"  		value="EVAP（燃油蒸气排放）燃油蒸气温度传感器电路电压低" />
+			<item key="P2027"  		value="EVAP（燃油蒸气排放）燃油蒸气温度传感器电路电压高" />
+			<item key="P2028"  		value="EVAP（燃油蒸气排放）燃油蒸气温度传感器电路间歇性故障" />
+			<item key="P2029"  		value="燃油加热器失效" />
+			<item key="P2030"  		value="燃油加热器性能不良" />
+			<item key="P2031"  		value="废气温度传感器电路故障（缸组1，传感器2）" />
+			<item key="P2032"  		value="废气温度传感器电路电压低（缸组1，传感器2）" />
+			<item key="P2033"  		value="废气温度传感器电路电压高（缸组1，传感器2）" />
+			<item key="P2034"  		value="废气温度传感器电路故障（缸组2，传感器2）" />
+			<item key="P2035"  		value="废气温度传感器电路电压低（缸组2，传感器2）" />
+			<item key="P2036"  		value="废气温度传感器电路电压高（缸组2，传感器2）" />
+			<item key="P2037"  		value="还原剂喷射空气压力传感器电路故障" />
+			<item key="P2038"  		value="还原剂喷射空气压力传感器电路范围/性能不良" />
+			<item key="P2039"  		value="还原剂喷射空气压力传感器电路电压低" />
+			<item key="P203A"  		value="还原剂液位传感器电路故障" />
+			<item key="P203B"  		value="还原剂液位传感器电路范围/性能不良" />
+			<item key="P203C"  		value="还原剂液位传感器电路电压低" />
+			<item key="P203D"  		value="还原剂液位传感器电路电压高" />
+			<item key="P203E"  		value="还原剂液位传感器电路间歇/不稳定故障" />
+			<item key="P203F"  		value="还原剂液位低" />
+			<item key="P2040"  		value="还原剂喷射空气压力传感器电路电压高" />
+			<item key="P2041"  		value="还原剂喷射空气压力传感器电路间歇性故障" />
+			<item key="P2042"  		value="还原剂温度传感器电路故障" />
+			<item key="P2043"  		value="还原剂温度传感器电路范围/性能不良" />
+			<item key="P2044"  		value="还原剂温度传感器电路电压低" />
+			<item key="P2045"  		value="还原剂温度传感器电路电压高" />
+			<item key="P2046"  		value="还原剂温度传感器电路间歇性故障" />
+			<item key="P2047"  		value="还原剂喷射器电路开路（缸组1，单元1）" />
+			<item key="P2048"  		value="还原剂喷射器电路电压低（缸组1，单元1）" />
+			<item key="P2049"  		value="还原剂喷射器电路电压高（缸组1，单元1）" />
+			<item key="P204A"  		value="还原剂压力传感器电路故障" />
+			<item key="P204B"  		value="还原剂压力传感器电路范围/性能不良" />
+			<item key="P204C"  		value="还原剂压力传感器电路电压低" />
+			<item key="P204D"  		value="还原剂压力传感器电路电压高" />
+			<item key="P204E"  		value="还原剂压力传感器电路间歇/不稳定故障" />
+			<item key="P204F"  		value="ISO/SAE预留" />
+			<item key="P2050"  		value="还原剂喷射器电路开路（缸组2，单元1）" />
+			<item key="P2051"  		value="还原剂喷射器电路电压低（缸组2，单元1）" />
+			<item key="P2052"  		value="还原剂喷射器电路电压高（缸组2，单元1）" />
+			<item key="P2053"  		value="还原剂喷射器电路开路（缸组1，单元2）" />
+			<item key="P2054"  		value="还原剂喷射器电路电压低（缸组1，单元2）" />
+			<item key="P2055"  		value="还原剂喷射器电路电压高（缸组1，单元2）" />
+			<item key="P2056"  		value="还原剂喷射器电路开路（缸组2，单元2）" />
+			<item key="P2057"  		value="还原剂喷射器电路电压低（缸组2，单元2）" />
+			<item key="P2058"  		value="还原剂喷射器电路电压高（缸组2，单元2）" />
+			<item key="P2059"  		value="还原剂喷射空气泵控制电路开路" />
+			<item key="P205A"  		value="还原剂储罐温度传感器电路故障" />
+			<item key="P205B"  		value="还原剂储罐温度传感器电路范围/性能不良" />
+			<item key="P205C"  		value="还原剂储罐温度传感器电路电压低" />
+			<item key="P205D"  		value="还原剂储罐温度传感器电路电压高" />
+			<item key="P205E"  		value="还原剂储罐温度传感器电路间歇/不稳定故障" />
+			<item key="P205F"  		value="ISO/SAE预留" />
+			<item key="P2060"  		value="还原剂喷射空气泵控制电路电压低" />
+			<item key="P2061"  		value="还原剂喷射空气泵控制电路电压高" />
+			<item key="P2062"  		value="还原剂/再生供应控制电路开路" />
+			<item key="P2063"  		value="还原剂供应控制电路电压低" />
+			<item key="P2064"  		value="还原剂供应控制电路电压高" />
+			<item key="P2065"  		value="燃油液位传感器B电路故障" />
+			<item key="P2066"  		value="燃油液位传感器B性能不良" />
+			<item key="P2067"  		value="燃油液位传感器B电路电压低" />
+			<item key="P2068"  		value="燃油液位传感器B电路电压高" />
+			<item key="P2069"  		value="燃油液位传感器B电路间歇性故障" />
+			<item key="P206A"  		value="ISO/SAE预留" />
+			<item key="P206B"  		value="ISO/SAE预留" />
+			<item key="P206C"  		value="ISO/SAE预留" />
+			<item key="P206D"  		value="ISO/SAE预留" />
+			<item key="P206E"  		value="IMT（进气歧管调整）阀在打开位置卡住（缸组2a）" />
+			<item key="P206F"  		value="IMT（进气歧管调整）阀在关闭位置卡住（缸组2a）" />
+			<item key="P2070"  		value="IMT（进气歧管调整）阀在打开位置卡住（缸组1a）" />
+			<item key="P2071"  		value="IMT（进气歧管调整）阀在关闭位置卡住（缸组1a）" />
+			<item key="P2072"  		value="节气门执行器控制系统-冰块堵塞" />
+			<item key="P2073"  		value="歧管绝对压力/空气流量 - 怠速时节气门位置关系" />
+			<item key="P2074"  		value="歧管绝对压力/空气流量 - 高负荷时节气门位置关系" />
+			<item key="P2075"  		value="IMT（进气歧管调整）阀位置传感器/开关电路故障（缸组1a）" />
+			<item key="P2076"  		value="IMT（进气歧管调整）阀位置传感器/开关电路范围/性能不良（缸组1a）" />
+			<item key="P2077"  		value="IMT（进气歧管调整）阀位置传感器/开关电路电压低（缸组1a）" />
+			<item key="P2078"  		value="IMT（进气歧管调整）阀位置传感器/开关电路电压高（缸组1a）" />
+			<item key="P2079"  		value="IMT（进气歧管调整）阀位置传感器/开关电路间歇性故障（缸组1a）" />
+			<item key="P207A"  		value="IMT（进气歧管调整）阀位置传感器/开关电路故障（缸组2a）" />
+			<item key="P207B"  		value="IMT（进气歧管调整）阀位置传感器/开关电路范围/性能不良（缸组2a）" />
+			<item key="P207C"  		value="IMT（进气歧管调整）阀位置传感器/开关电路电压低（缸组2a）" />
+			<item key="P207D"  		value="IMT（进气歧管调整）阀位置传感器/开关电路电压高（缸组2a）" />
+			<item key="P207E"  		value="IMT（进气歧管调整）阀位置传感器/开关电路间歇性故障（缸组2a）" />
+			<item key="P207F"  		value="ISO/SAE预留" />
+			<item key="P2080"  		value="废气温度传感器电路范围/性能不良（缸组1，传感器1）" />
+			<item key="P2081"  		value="废气温度传感器电路间歇性故障（缸组1，传感器1）" />
+			<item key="P2082"  		value="废气温度传感器电路范围/性能不良（缸组2，传感器1）" />
+			<item key="P2083"  		value="废气温度传感器电路间歇性故障（缸组2，传感器1）" />
+			<item key="P2084"  		value="废气温度传感器电路范围/性能不良（缸组1，传感器2）" />
+			<item key="P2085"  		value="废气温度传感器电路间歇性故障（缸组1，传感器2）" />
+			<item key="P2086"  		value="废气温度传感器电路范围/性能不良（缸组2，传感器2）" />
+			<item key="P2087"  		value="废气温度传感器电路间歇性故障（缸组2，传感器2）" />
+			<item key="P2088"  		value="A凸轮轴位置执行器控制电路电压低（缸组1b）" />
+			<item key="P2089"  		value="A凸轮轴位置执行器控制电路电压高（缸组1b）" />
+			<item key="P2090"  		value="B凸轮轴位置执行器控制电路电压低（缸组1c）" />
+			<item key="P2091"  		value="B凸轮轴位置执行器控制电路电压高（缸组1c）" />
+			<item key="P2092"  		value="A凸轮轴位置执行器控制电路电压低（缸组2b）" />
+			<item key="P2093"  		value="A凸轮轴位置执行器控制电路电压高（缸组2b）" />
+			<item key="P2094"  		value="B凸轮轴位置执行器控制电路电压低（缸组2c）" />
+			<item key="P2095"  		value="B凸轮轴位置执行器控制电路电压高（缸组2c）" />
+			<item key="P2096"  		value="基于催化转化器后的氧传感器的燃油系统修正,过稀-缸组1" />
+			<item key="P2097"  		value="基于催化转化器后的氧传感器的燃油系统修正,过浓-缸组1" />
+			<item key="P2098"  		value="基于催化转化器后的氧传感器的燃油系统修正,过稀-缸组2" />
+			<item key="P2099"  		value="基于催化转化器后的氧传感器的燃油系统修正,过浓-缸组2" />
+			<item key="P2100"  		value="节气门执行器控制马达电路开路" />
+			<item key="P2101"  		value="节气门执行器控制马达电路范围/性能不良" />
+			<item key="P2102"  		value="节气门执行器控制马达电路电压低" />
+			<item key="P2103"  		value="节气门执行器控制马达电路电压高" />
+			<item key="P2104"  		value="节气门执行器控制系统-强制怠速运行" />
+			<item key="P2105"  		value="节气门执行器控制系统-发动机强制关闭" />
+			<item key="P2106"  		value="节气门执行器控制系统－强制功率限制" />
+			<item key="P2107"  		value="节气门执行器控制模块处理器" />
+			<item key="P2108"  		value="TAC（节气门执行器控制）模块性能不良" />
+			<item key="P2109"  		value="节气门/踏板位置传感器A最小止点性能不良" />
+			<item key="P2110"  		value="节气门执行器控制系统－强制RPM限制" />
+			<item key="P2111"  		value="节气门执行器控制系统-在打开位置卡住" />
+			<item key="P2112"  		value="节气门执行器控制系统-在关闭位置卡住" />
+			<item key="P2113"  		value="节气门/踏板位置传感器B最小止点性能不良" />
+			<item key="P2114"  		value="节气门/踏板位置传感器C最小止点性能不良" />
+			<item key="P2115"  		value="节气门/踏板位置传感器D最小止点性能不良" />
+			<item key="P2116"  		value="节气门/踏板位置传感器E最小止点性能不良" />
+			<item key="P2117"  		value="节气门/踏板位置传感器F最小止点性能不良" />
+			<item key="P2118"  		value="节气门执行器控制马达电流范围/性能不良" />
+			<item key="P2119"  		value="节气门执行器控制节气门体范围/性能不良" />
+			<item key="P2120"  		value="节气门/踏板位置传感器/开关D电路故障" />
+			<item key="P2121"  		value="节气门/踏板位置传感器/开关D电路范围/性能不良" />
+			<item key="P2122"  		value="节气门/踏板位置传感器/开关D电路电压低" />
+			<item key="P2123"  		value="节气门/踏板位置传感器/开关D电路电压高" />
+			<item key="P2124"  		value="节气门/踏板位置传感器/开关D电路间歇性故障" />
+			<item key="P2125"  		value="节气门/踏板位置传感器/开关E电路故障" />
+			<item key="P2126"  		value="节气门/踏板位置传感器/开关E电路范围/性能不良" />
+			<item key="P2127"  		value="节气门/踏板位置传感器/开关E电路电压低" />
+			<item key="P2128"  		value="节气门/踏板位置传感器/开关E电路电压高" />
+			<item key="P2129"  		value="节气门/踏板位置传感器/开关E电路间歇性故障" />
+			<item key="P2130"  		value="节气门/踏板位置传感器/开关F电路故障" />
+			<item key="P2131"  		value="节气门/踏板位置传感器/开关F电路范围/性能不良" />
+			<item key="P2132"  		value="节气门/踏板位置传感器/开关F电路电压低" />
+			<item key="P2133"  		value="节气门/踏板位置传感器/开关F电路电压太大" />
+			<item key="P2134"  		value="节气门/踏板位置传感器/开关F电路间歇性故障" />
+			<item key="P2135"  		value="节气门/踏板位置传感器/开关A/B电压关系" />
+			<item key="P2136"  		value="节气门/踏板位置传感器/开关A/C电压关系" />
+			<item key="P2137"  		value="节气门/踏板位置传感器/开关B/C电压关系" />
+			<item key="P2138"  		value="节气门/踏板位置传感器/开关D/E电压关系" />
+			<item key="P2139"  		value="节气门/踏板位置传感器/开关D/F电压关系" />
+			<item key="P213A"  		value="EGR（废气再循环系统）节气门控制电路B开路" />
+			<item key="P213B"  		value="EGR（废气再循环系统）节气门控制电路B范围/性能不良" />
+			<item key="P213C"  		value="EGR（废气再循环系统）节气门控制电路B电压低" />
+			<item key="P213D"  		value="EGR（废气再循环系统）节气门控制电路B电压高" />
+			<item key="P2140"  		value="节气门/踏板位置传感器/开关E/F电压关系" />
+			<item key="P2141"  		value="EGR（废气再循环系统）节气门控制电路A电压低" />
+			<item key="P2142"  		value="EGR（废气再循环系统）节气门控制电路A电压高" />
+			<item key="P2143"  		value="EGR（废气再循环系统）通风控制电路开路" />
+			<item key="P2144"  		value="EGR（废气再循环系统）通风控制电路电压低" />
+			<item key="P2145"  		value="EGR（废气再循环系统）通风控制电路电压高" />
+			<item key="P2146"  		value="喷油嘴组A电压电路开路" />
+			<item key="P2147"  		value="喷油嘴组A电压电路电压低" />
+			<item key="P2148"  		value="喷油嘴组A电压电路电压高" />
+			<item key="P2149"  		value="喷油嘴组B电压电路开路" />
+			<item key="P2150"  		value="喷油嘴组B电压电路电压低" />
+			<item key="P2151"  		value="喷油嘴组B电压电路电压高" />
+			<item key="P2152"  		value="喷油嘴组C电压电路开路" />
+			<item key="P2153"  		value="喷油嘴组C电压电路电压低" />
+			<item key="P2154"  		value="喷油嘴组C电压电路电压高" />
+			<item key="P2155"  		value="喷油嘴组D电压电路开路" />
+			<item key="P2156"  		value="喷油嘴组D电压电路电压低" />
+			<item key="P2157"  		value="喷油嘴组D电压电路电压高" />
+			<item key="P2158"  		value="车速传感器B" />
+			<item key="P2159"  		value="车速传感器B范围/性能不良" />
+			<item key="P215A"  		value="车速-轮速关系" />
+			<item key="P215B"  		value="车速-输出轴速关系" />
+			<item key="P2160"  		value="车速传感器B电路电压低" />
+			<item key="P2161"  		value="车速传感器B间歇/不稳定故障" />
+			<item key="P2162"  		value="车速传感器A/B关系" />
+			<item key="P2163"  		value="节气门/踏板位置传感器A最大止点性能不良" />
+			<item key="P2164"  		value="节气门/踏板位置传感器B最大止点性能不良" />
+			<item key="P2165"  		value="节气门/踏板位置传感器C最大止点性能不良" />
+			<item key="P2166"  		value="节气门/踏板位置传感器D最大止点性能不良" />
+			<item key="P2167"  		value="节气门/踏板位置传感器E最大止点性能不良" />
+			<item key="P2168"  		value="节气门/踏板位置传感器F最大止点性能不良" />
+			<item key="P2169"  		value="废气压力调节器通风电磁阀控制电路开路" />
+			<item key="P2170"  		value="废气压力调节器通风电磁阀控制电路电压低" />
+			<item key="P2171"  		value="废气压力调节器通风电磁阀控制电路电压高" />
+			<item key="P2172"  		value="节气门执行器控制系统-检测到气流量突然变大" />
+			<item key="P2173"  		value="节气门执行器控制系统-检测到气流量大" />
+			<item key="P2174"  		value="节气门执行器控制系统-检测到气流量突然变小" />
+			<item key="P2175"  		value="节气门执行器控制系统-检测到气流量小" />
+			<item key="P2176"  		value="节气门执行器控制系统-怠速位置未学习" />
+			<item key="P2177"  		value="系统太稀怠速关闭（缸组1）" />
+			<item key="P2178"  		value="系统太浓怠速关闭（缸组1）" />
+			<item key="P2179"  		value="系统太稀怠速关闭（缸组2）" />
+			<item key="P2180"  		value="系统太浓怠速关闭（缸组2）" />
+			<item key="P2181"  		value="冷却系统性能不良" />
+			<item key="P2182"  		value="发动机冷却液温度传感器2电路故障" />
+			<item key="P2183"  		value="发动机冷却液温度传感器2电路范围/性能不良" />
+			<item key="P2184"  		value="发动机冷却液温度传感器2电路电压低" />
+			<item key="P2185"  		value="发动机冷却液温度传感器2电路电压高" />
+			<item key="P2186"  		value="发动机冷却液温度传感器2电路间歇/不稳定故障" />
+			<item key="P2187"  		value="怠速时系统太稀（缸组1）" />
+			<item key="P2188"  		value="怠速时系统太浓（缸组1）" />
+			<item key="P2189"  		value="怠速时系统太稀（缸组2）" />
+			<item key="P2190"  		value="怠速时系统太浓（缸组2）" />
+			<item key="P2191"  		value="高负荷时系统太稀（缸组1）" />
+			<item key="P2192"  		value="高负荷时系统太浓（缸组1）" />
+			<item key="P2193"  		value="高负荷时系统太稀（缸组2）" />
+			<item key="P2194"  		value="高负荷时系统太浓（缸组2）" />
+			<item key="P2195"  		value="氧传感器信号偏向/卡在稀处（缸组1，传感器1）" />
+			<item key="P2196"  		value="氧传感器信号偏向/卡在浓处（缸组1，传感器1）" />
+			<item key="P2197"  		value="氧传感器信号偏向/卡在稀处（缸组2，传感器1）" />
+			<item key="P2198"  		value="氧传感器信号偏向/卡在浓处（缸组2，传感器1）" />
+			<item key="P2199"  		value="进气温度传感器1/2关系" />
+			<item key="P2200"  		value="氮氧化物传感器电路故障（缸组1）" />
+			<item key="P2201"  		value="氮氧化物传感器电路范围/性能不良（缸组1）" />
+			<item key="P2202"  		value="氮氧化物传感器电路电压低（缸组1）" />
+			<item key="P2203"  		value="氮氧化物传感器电路电压高（缸组1）" />
+			<item key="P2204"  		value="氮氧化物传感器电路间歇性故障（缸组1）" />
+			<item key="P2205"  		value="氮氧化物传感器加热器控制电路/开路（缸组1）" />
+			<item key="P2206"  		value="氮氧化物传感器加热器控制电路电压低（缸组1）" />
+			<item key="P2207"  		value="氮氧化物传感器加热器控制电路电压高（缸组1）" />
+			<item key="P2208"  		value="氮氧化物传感器加热器感应电路故障（缸组1）" />
+			<item key="P2209"  		value="氮氧化物传感器加热器感应电路范围/性能不良（缸组1）" />
+			<item key="P2210"  		value="氮氧化物传感器加热器感应电路电压低（缸组1）" />
+			<item key="P2211"  		value="氮氧化物传感器加热器感应电路电压高（缸组1）" />
+			<item key="P2212"  		value="氮氧化物传感器加热器感应电路间歇性故障（缸组1）" />
+			<item key="P2213"  		value="氮氧化物传感器电路故障（缸组2）" />
+			<item key="P2214"  		value="氮氧化物传感器电路范围/性能不良（缸组2）" />
+			<item key="P2215"  		value="氮氧化物传感器电路电压低（缸组2）" />
+			<item key="P2216"  		value="氮氧化物传感器电路电压高（缸组2）" />
+			<item key="P2217"  		value="氮氧化物传感器电路间歇性故障（缸组2）" />
+			<item key="P2218"  		value="氮氧化物传感器加热器控制电路/开路（缸组2）" />
+			<item key="P2219"  		value="氮氧化物传感器加热器控制电路电压低（缸组2）" />
+			<item key="P2220"  		value="氮氧化物传感器加热器控制电路电压高（缸组2）" />
+			<item key="P2221"  		value="氮氧化物传感器加热器感应电路故障（缸组2）" />
+			<item key="P2222"  		value="氮氧化物传感器加热器感应电路范围/性能不良（缸组2）" />
+			<item key="P2223"  		value="氮氧化物传感器加热器感应电路电压低（缸组2）" />
+			<item key="P2224"  		value="氮氧化物传感器加热器感应电路电压高（缸组2）" />
+			<item key="P2225"  		value="氮氧化物传感器加热器感应电路间歇性故障（缸组2）" />
+			<item key="P2226"  		value="大气压力电路故障" />
+			<item key="P2227"  		value="大气压力电路范围/性能不良" />
+			<item key="P2228"  		value="大气压力电路电压低" />
+			<item key="P2229"  		value="大气压力电路电压高" />
+			<item key="P2230"  		value="大气压力电路间歇性故障" />
+			<item key="P2231"  		value="氧传感器信号电路对加热器电路短路（缸组1，传感器1）" />
+			<item key="P2232"  		value="氧传感器信号电路对加热器电路短路（缸组1，传感器2）" />
+			<item key="P2233"  		value="氧传感器信号电路对加热器电路短路（缸组1，传感器3）" />
+			<item key="P2234"  		value="氧传感器信号电路对加热器电路短路（缸组2，传感器1）" />
+			<item key="P2235"  		value="氧传感器信号电路对加热器电路短路（缸组2，传感器2）" />
+			<item key="P2236"  		value="氧传感器信号电路对加热器电路短路（缸组2，传感器3）" />
+			<item key="P2237"  		value="氧传感器正向电流控制电路开路（缸组1，传感器1）" />
+			<item key="P2238"  		value="氧传感器正向电流控制电路电压低（缸组1，传感器1）" />
+			<item key="P2239"  		value="氧传感器正向电流控制电路电压高（缸组1，传感器1）" />
+			<item key="P2240"  		value="氧传感器正向电流控制电路开路（缸组2，传感器1）" />
+			<item key="P2241"  		value="氧传感器正向电流控制电路电压低（缸组2，传感器1）" />
+			<item key="P2242"  		value="氧传感器正向电流控制电路电压高（缸组2，传感器1）" />
+			<item key="P2243"  		value="氧传感器参考电压电路开路（缸组1，传感器1）" />
+			<item key="P2244"  		value="氧传感器参考电压性能不良（缸组1，传感器1）" />
+			<item key="P2245"  		value="氧传感器参考电压电路电压低（缸组1，传感器1）" />
+			<item key="P2246"  		value="氧传感器参考电压电路电压高（缸组1，传感器1）" />
+			<item key="P2247"  		value="氧传感器参考电压电路开路（缸组2，传感器1）" />
+			<item key="P2248"  		value="氧传感器参考电压性能不良（缸组2，传感器1）" />
+			<item key="P2249"  		value="氧传感器参考电压电路电压低（缸组2，传感器1）" />
+			<item key="P2250"  		value="氧传感器参考电压电路电压高（缸组2，传感器1）" />
+			<item key="P2251"  		value="氧传感器负向电流控制电路开路（缸组1，传感器1）" />
+			<item key="P2252"  		value="氧传感器负向电流控制电路电压低（缸组1，传感器1）" />
+			<item key="P2253"  		value="氧传感器负向电流控制电路电压高（缸组1，传感器1）" />
+			<item key="P2254"  		value="氧传感器负向电流控制电路开路（缸组2，传感器1）" />
+			<item key="P2255"  		value="氧传感器负向电流控制电路电压低（缸组2，传感器1）" />
+			<item key="P2256"  		value="氧传感器负向电流控制电路电压高（缸组2，传感器1）" />
+			<item key="P2257"  		value="二次空气喷射系统控制A电路电压低" />
+			<item key="P2258"  		value="二次空气喷射系统控制A电路电压高" />
+			<item key="P2259"  		value="二次空气喷射系统控制B电路电压低" />
+			<item key="P2260"  		value="二次空气喷射系统控制B电路电压高" />
+			<item key="P2261"  		value="涡轮增压器/机械增压器旁通阀-机械故障" />
+			<item key="P2262"  		value="未检测到涡轮增压器/机械增压器增压压力-机械故障" />
+			<item key="P2263"  		value="涡轮增压器/机械增压器增压系统系能不良" />
+			<item key="P2264"  		value="燃油水分传感器电路故障" />
+			<item key="P2265"  		value="燃油水分传感器电路范围/性能不良" />
+			<item key="P2266"  		value="燃油水分传感器电路电压低" />
+			<item key="P2267"  		value="燃油水分传感器电路电压高" />
+			<item key="P2268"  		value="燃油水分传感器电路间歇性故障" />
+			<item key="P2269"  		value="燃油水分状态" />
+			<item key="P2270"  		value="氧传感器信号一直指示稀（缸组1，传感器2）" />
+			<item key="P2271"  		value="氧传感器信号一直指示浓（缸组1，传感器2）" />
+			<item key="P2272"  		value="氧传感器信号一直指示稀（缸组2，传感器2）" />
+			<item key="P2273"  		value="氧传感器信号一直指示浓（缸组2，传感器2）" />
+			<item key="P2274"  		value="氧传感器信号一直指示稀（缸组1，传感器3）" />
+			<item key="P2275"  		value="氧传感器信号一直指示浓（缸组1，传感器3）" />
+			<item key="P2276"  		value="氧传感器信号一直指示稀（缸组2，传感器3）" />
+			<item key="P2277"  		value="氧传感器信号一直指示浓（缸组2，传感器3）" />
+			<item key="P2278"  		value="氧传感器信号互换（缸组1，传感器3/缸组2，传感器3）" />
+			<item key="P2279"  		value="进气系统泄漏" />
+			<item key="P2280"  		value="空气流量限制/空气滤清器和MAF之间出现空气泄漏" />
+			<item key="P2281"  		value="MAF和节气门体之间出现空气泄漏" />
+			<item key="P2282"  		value="节气门体和进气阀之间出现空气泄漏" />
+			<item key="P2283"  		value="喷油嘴控制压力传感器电路故障" />
+			<item key="P2284"  		value="喷油嘴控制压力传感器电路范围/性能不良" />
+			<item key="P2285"  		value="喷油嘴控制压力传感器电路电压低" />
+			<item key="P2286"  		value="喷油嘴控制压力传感器电路电压高" />
+			<item key="P2287"  		value="喷油嘴控制压力传感器电路间歇性故障" />
+			<item key="P2288"  		value="喷油嘴控制压力过高" />
+			<item key="P2289"  		value="喷油嘴控制压力过高-发动机关闭" />
+			<item key="P2290"  		value="喷油嘴控制压力过低" />
+			<item key="P2291"  		value="喷油嘴控制压力过低-发动机起动" />
+			<item key="P2292"  		value="喷油嘴控制压力不稳定" />
+			<item key="P2293"  		value="燃油压力调节器2性能不良" />
+			<item key="P2294"  		value="燃油压力调节器2控制电路故障" />
+			<item key="P2295"  		value="燃油压力调节器2控制电路电压低" />
+			<item key="P2296"  		value="燃油压力调节器2控制电路电压高" />
+			<item key="P2297"  		value="减速时氧传感器超出范围（缸组1，传感器1）" />
+			<item key="P2298"  		value="减速时氧传感器超出范围（缸组2，传感器1）" />
+			<item key="P2299"  		value="制动踏板位置/油门踏板位置不兼容" />
+			<item key="P2300"  		value="点火线圈A初级控制电路电压低" />
+			<item key="P2301"  		value="点火线圈A初级控制电路电压高" />
+			<item key="P2302"  		value="点火线圈A次级电路故障" />
+			<item key="P2303"  		value="点火线圈B初级控制电路电压低" />
+			<item key="P2304"  		value="点火线圈B初级控制电路电压高" />
+			<item key="P2305"  		value="点火线圈B次级电路故障" />
+			<item key="P2306"  		value="点火线圈C初级控制电路电压低" />
+			<item key="P2307"  		value="点火线圈C初级控制电路电压高" />
+			<item key="P2308"  		value="点火线圈C次级电路故障" />
+			<item key="P2309"  		value="点火线圈D初级控制电路电压低" />
+			<item key="P2310"  		value="点火线圈D初级控制电路电压高" />
+			<item key="P2311"  		value="点火线圈D次级电路故障" />
+			<item key="P2312"  		value="点火线圈E初级控制电路电压低" />
+			<item key="P2313"  		value="点火线圈E初级控制电路电压高" />
+			<item key="P2314"  		value="点火线圈E次级电路故障" />
+			<item key="P2315"  		value="点火线圈F初级控制电路电压低" />
+			<item key="P2316"  		value="点火线圈F初级控制电路电压高" />
+			<item key="P2317"  		value="点火线圈F次级电路故障" />
+			<item key="P2318"  		value="点火线圈G初级控制电路电压低" />
+			<item key="P2319"  		value="点火线圈G初级控制电路电压高" />
+			<item key="P2320"  		value="点火线圈G次级电路故障" />
+			<item key="P2321"  		value="点火线圈H初级控制电路电压低" />
+			<item key="P2322"  		value="点火线圈H初级控制电路电压高" />
+			<item key="P2323"  		value="点火线圈H次级电路故障" />
+			<item key="P2324"  		value="点火线圈I初级控制电路电压低" />
+			<item key="P2325"  		value="点火线圈I初级控制电路电压高" />
+			<item key="P2326"  		value="点火线圈I次级电路故障" />
+			<item key="P2327"  		value="点火线圈J初级控制电路电压低" />
+			<item key="P2328"  		value="点火线圈J初级控制电路电压高" />
+			<item key="P2329"  		value="点火线圈J次级电路故障" />
+			<item key="P2330"  		value="点火线圈K初级控制电路电压低" />
+			<item key="P2331"  		value="点火线圈K初级控制电路电压高" />
+			<item key="P2332"  		value="点火线圈K次级电路故障" />
+			<item key="P2333"  		value="点火线圈L初级控制电路电压低" />
+			<item key="P2334"  		value="点火线圈L初级控制电路电压高" />
+			<item key="P2335"  		value="点火线圈L次级电路故障" />
+			<item key="P2336"  		value="气缸1超过爆震门限" />
+			<item key="P2337"  		value="气缸2超过爆震门限" />
+			<item key="P2338"  		value="气缸3超过爆震门限" />
+			<item key="P2339"  		value="气缸4超过爆震门限" />
+			<item key="P2340"  		value="气缸5超过爆震门限" />
+			<item key="P2341"  		value="气缸6超过爆震门限" />
+			<item key="P2342"  		value="气缸7超过爆震门限" />
+			<item key="P2343"  		value="气缸8超过爆震门限" />
+			<item key="P2344"  		value="气缸9超过爆震门限" />
+			<item key="P2345"  		value="气缸10超过爆震门限" />
+			<item key="P2346"  		value="气缸11超过爆震门限" />
+			<item key="P2347"  		value="气缸12超过爆震门限" />
+			<item key="P2400"  		value="燃油蒸气排放系统泄漏检测泵控制电路开路" />
+			<item key="P2401"  		value="燃油蒸气排放系统泄漏检测泵控制电路电压低" />
+			<item key="P2402"  		value="燃油蒸气排放系统泄漏检测泵控制电路电压高" />
+			<item key="P2403"  		value="燃油蒸气排放系统泄漏检测泵感应电路开路" />
+			<item key="P2404"  		value="燃油蒸气排放系统泄漏检测泵感测电路范围/性能不良" />
+			<item key="P2405"  		value="燃油蒸气排放系统泄漏检测泵感应电路电压低" />
+			<item key="P2406"  		value="燃油蒸气排放系统泄漏检测泵感应电路电压高" />
+			<item key="P2407"  		value="燃油蒸气排放系统泄漏检测泵感应电路间歇/不稳定故障" />
+			<item key="P2408"  		value="油箱盖传感器/开关电路" />
+			<item key="P2409"  		value="油箱盖传感器/开关电路范围/性能不良" />
+			<item key="P240A"  		value="燃油蒸气排放系统泄漏检测泵加热器控制电路开路" />
+			<item key="P240B"  		value="燃油蒸气排放系统泄漏检测泵加热器控制电路电压低" />
+			<item key="P240C"  		value="燃油蒸气排放系统泄漏检测泵加热器控制电路电压高" />
+			<item key="P240D"  		value="ISO/SAE预留" />
+			<item key="P240E"  		value="ISO/SAE预留" />
+			<item key="P240F"  		value="ISO/SAE预留" />
+			<item key="P2410"  		value="油箱盖传感器/开关电路电压低" />
+			<item key="P2411"  		value="油箱盖传感器/开关电路电压高" />
+			<item key="P2412"  		value="油箱盖传感器/开关电路间歇/不稳定故障" />
+			<item key="P2413"  		value="废气再循环系统性能不良" />
+			<item key="P2414"  		value="氧传感器排气采样故障（缸组1，传感器1）" />
+			<item key="P2415"  		value="氧传感器排气采样故障（缸组2，传感器1）" />
+			<item key="P2416"  		value="氧传感器信号互换（缸组1，传感器2/缸组1，传感器3）" />
+			<item key="P2417"  		value="氧传感器信号互换（缸组2，传感器2/缸组2，传感器3）" />
+			<item key="P2418"  		value="燃油蒸气排放系统转换阀控制电路开路" />
+			<item key="P2419"  		value="燃油蒸气排放系统转换阀控制电路电压低" />
+			<item key="P2420"  		value="燃油蒸气排放系统转换阀控制电路电压高" />
+			<item key="P2421"  		value="燃油蒸气排放系统通风阀在打开位置卡住" />
+			<item key="P2422"  		value="燃油蒸气排放系统通风阀在关闭位置卡住" />
+			<item key="P2423"  		value="碳氢吸附催化剂效率小于门限值（缸组1）" />
+			<item key="P2424"  		value="碳氢吸附催化剂效率小于门限值（缸组2）" />
+			<item key="P2425"  		value="废气再循环冷却阀控制电路开路" />
+			<item key="P2426"  		value="废气再循环冷却阀控制电路电压低" />
+			<item key="P2427"  		value="废气再循环冷却阀控制电路电压高" />
+			<item key="P2428"  		value="废气温度太高（缸组1）" />
+			<item key="P2429"  		value="废气温度太高（缸组2）" />
+			<item key="P242A"  		value="废气温度传感器电路故障（缸组1，传感器3）" />
+			<item key="P242B"  		value="废气温度传感器电路范围/性能不良（缸组1，传感器3）" />
+			<item key="P242C"  		value="废气温度传感器电路电压低（缸组1，传感器3）" />
+			<item key="P242D"  		value="废气温度传感器电路电压高（缸组1，传感器3）" />
+			<item key="P242E"  		value="废气温度传感器电路间歇/不稳定故障（缸组1，传感器3）" />
+			<item key="P242F"  		value="柴油微粒滤清器限制-烟尘含量" />
+			<item key="P2430"  		value="二次空气喷射系统空气流量/压力传感器电路故障（缸组1）" />
+			<item key="P2431"  		value="二次空气喷射系统空气流量/压力传感器电路范围/性能不良（缸组1）" />
+			<item key="P2432"  		value="二次空气喷射系统空气流量/压力传感器电路电压低（缸组1）" />
+			<item key="P2433"  		value="二次空气喷射系统空气流量/压力传感器电路电压高（缸组1）" />
+			<item key="P2434"  		value="二次空气喷射系统空气流量/压力传感器电路间歇/不稳定故障（缸组1）" />
+			<item key="P2435"  		value="二次空气喷射系统空气流量/压力传感器电路故障（缸组2）" />
+			<item key="P2436"  		value="二次空气喷射系统空气流量/压力传感器电路范围/性能不良（缸组2）" />
+			<item key="P2437"  		value="二次空气喷射系统空气流量/压力传感器电路电压低（缸组2）" />
+			<item key="P2438"  		value="二次空气喷射系统空气流量/压力传感器电路电压高（缸组2）" />
+			<item key="P2439"  		value="二次空气喷射系统空气流量/压力传感器电路间歇/不稳定故障（缸组2）" />
+			<item key="P2440"  		value="二次空气喷射系统转换阀在打开位置卡住（缸组1）" />
+			<item key="P2441"  		value="二次空气喷射系统转换阀在关闭位置卡住（缸组1）" />
+			<item key="P2442"  		value="二次空气喷射系统转换阀在打开位置卡住（缸组2）" />
+			<item key="P2443"  		value="二次空气喷射系统转换阀在关闭位置卡住（缸组2）" />
+			<item key="P2444"  		value="二次空气喷射系统泵在打开位置卡住（缸组1）" />
+			<item key="P2445"  		value="二次空气喷射系统泵在关闭位置卡住（缸组1）" />
+			<item key="P2446"  		value="二次空气喷射系统泵在打开位置卡住（缸组2）" />
+			<item key="P2447"  		value="二次空气喷射系统泵在关闭位置卡住（缸组2）" />
+			<item key="P2448"  		value="二次空气喷射系统空气流量大（缸组1）" />
+			<item key="P2449"  		value="二次空气喷射系统空气流量大（缸组2）" />
+			<item key="P2450"  		value="燃油蒸气排放系统转换阀性能不良/在打开位置卡住" />
+			<item key="P2451"  		value="燃油蒸气排放系统转换阀在关闭位置卡住" />
+			<item key="P2452"  		value="柴油微粒滤清器差压传感器电路故障" />
+			<item key="P2453"  		value="柴油微粒滤清器差压传感器电路范围/性能不良" />
+			<item key="P2454"  		value="柴油微粒滤清器差压传感器电路电压低" />
+			<item key="P2455"  		value="柴油微粒滤清器差压传感器电路电压高" />
+			<item key="P2456"  		value="柴油微粒滤清器差压传感器电路间歇/不稳定故障" />
+			<item key="P2457"  		value="废气再循环冷却系统性能不良" />
+			<item key="P2458"  		value="柴油微粒滤清器再生周期" />
+			<item key="P2459"  		value="柴油微粒滤清器再生频率" />
+			<item key="P245A"  		value="废气再循环冷却器旁通控制电路开路" />
+			<item key="P245B"  		value="废气再循环系统冷却器旁通控制电路范围/性能不良" />
+			<item key="P245C"  		value="废气再循环冷却器旁通控制电路电压低" />
+			<item key="P245D"  		value="废气再循环冷却器旁通控制电路电压高" />
+			<item key="P245E"  		value="ISO/SAE预留" />
+			<item key="P245F"  		value="ISO/SAE预留" />
+			<item key="P2500"  		value="发电机灯/L-端子电路电压低" />
+			<item key="P2501"  		value="发电机灯/L-端子电路电压高" />
+			<item key="P2502"  		value="充电系统电压不良" />
+			<item key="P2503"  		value="充电系统电压低" />
+			<item key="P2504"  		value="充电系统电压高" />
+			<item key="P2505"  		value="ECM/PCM电源输入信号故障" />
+			<item key="P2506"  		value="ECM/PCM电源输入信号范围/性能不良" />
+			<item key="P2507"  		value="ECM/PCM电源输入信号低" />
+			<item key="P2508"  		value="ECM/PCM电源输入信号高" />
+			<item key="P2509"  		value="ECM/PCM电源输入信号间歇性故障" />
+			<item key="P250A"  		value="发动机机油液位传感器电路故障" />
+			<item key="P250B"  		value="发动机机油液位传感器电路范/性能不良" />
+			<item key="P250C"  		value="发动机机油液位传感器电路电压低" />
+			<item key="P250D"  		value="发动机机油液位传感器电路电压高" />
+			<item key="P250E"  		value="发动机机油液位传感器电路间歇/不稳定故障" />
+			<item key="P250F"  		value="发动机机油液位太低" />
+			<item key="P2510"  		value="ECM/PCM电源继电器感应电路范围/性能不良" />
+			<item key="P2511"  		value="ECM/PCM电源继电器感应电路间歇性故障" />
+			<item key="P2512"  		value="情况数据记录器请求电路开路" />
+			<item key="P2513"  		value="情况数据记录器请求电路电压低" />
+			<item key="P2514"  		value="情况数据记录器请求电路电压高" />
+			<item key="P2515"  		value="空调制冷剂压力传感器B电路故障" />
+			<item key="P2516"  		value="空调制冷剂压力传感器B范围/性能不良" />
+			<item key="P2517"  		value="空调制冷剂压力传感器B电路电压低" />
+			<item key="P2518"  		value="空调制冷剂压力传感器B电路电压高" />
+			<item key="P2519"  		value="空调请求A电路故障" />
+			<item key="P251A"  		value="PTO（动力输出）使能开关电路开路" />
+			<item key="P251B"  		value="PTO（动力输出）使能开关电路电压低" />
+			<item key="P251C"  		value="PTO（动力输出）使能开关电路电压高" />
+			<item key="P251D"  		value="PTO（动力输出）发动机关闭电路开路" />
+			<item key="P251E"  		value="PTO（动力输出）发动机关闭电路电压低" />
+			<item key="P251F"  		value="PTO（动力输出）发动机关闭电路电压高" />
+			<item key="P2520"  		value="空调请求A电路电压低" />
+			<item key="P2521"  		value="空调请求A电路电压高" />
+			<item key="P2522"  		value="空调请求B电路故障" />
+			<item key="P2523"  		value="空调请求B电路电压低" />
+			<item key="P2524"  		value="空调请求B电路电压高" />
+			<item key="P2525"  		value="真空罐压力传感器电路故障" />
+			<item key="P2526"  		value="真空罐压力传感器电路范围/性能不良" />
+			<item key="P2527"  		value="真空罐压力传感器电路电压低" />
+			<item key="P2528"  		value="真空罐压力传感器电路电压高" />
+			<item key="P2529"  		value="真空罐压力传感器电路间歇性故障" />
+			<item key="P252A"  		value="发动机机油质量传感器电路故障" />
+			<item key="P252B"  		value="发动机机油质量传感器电路范/性能不良" />
+			<item key="P252C"  		value="发动机机油质量传感器电路电压低" />
+			<item key="P252D"  		value="发动机机油质量传感器电路电压高" />
+			<item key="P252E"  		value="发动机机油质量传感器电路间歇/不稳定故障" />
+			<item key="P252F"  		value="发动机机油液位太高" />
+			<item key="P2530"  		value="点火开关运行位置电路故障" />
+			<item key="P2531"  		value="点火开关运行位置电路电压低" />
+			<item key="P2532"  		value="点火开关运行位置电路电压高" />
+			<item key="P2533"  		value="点火开关运行/起动位置电路故障" />
+			<item key="P2534"  		value="点火开关运行/起动位置电路电压低" />
+			<item key="P2535"  		value="点火开关运行/起动位置电路电压高" />
+			<item key="P2536"  		value="点火开关附件位置电路故障" />
+			<item key="P2537"  		value="点火开关附件位置电路电压低" />
+			<item key="P2538"  		value="点火开关附件位置电路电压高" />
+			<item key="P2539"  		value="低压燃油系统传感器电路故障" />
+			<item key="P253A"  		value="PTO（动力输出）感测电路开路" />
+			<item key="P253B"  		value="PTO（动力输出）感测电路范围/性能不良" />
+			<item key="P253C"  		value="PTO（动力输出）感测电路电压低" />
+			<item key="P253D"  		value="PTO（动力输出）感测电路电压高" />
+			<item key="P253E"  		value="PTO（动力输出）感测电路间歇/不稳定故障" />
+			<item key="P253F"  		value="发动机机油恶化" />
+			<item key="P2540"  		value="低压燃油系统传感器电路范围/性能不良" />
+			<item key="P2541"  		value="低压燃油系统传感器电路电压低" />
+			<item key="P2542"  		value="低压燃油系统传感器电路电压高" />
+			<item key="P2543"  		value="低压燃油系统传感器电路间歇性故障" />
+			<item key="P2544"  		value="扭矩控制请求输入信号A不良" />
+			<item key="P2545"  		value="扭矩控制请求输入信号A范围/性能不良" />
+			<item key="P2546"  		value="扭矩控制请求输入信号A低" />
+			<item key="P2547"  		value="扭矩控制请求输入信号A高" />
+			<item key="P2548"  		value="扭矩控制请求输入信号B不良" />
+			<item key="P2549"  		value="扭矩控制请求输入信号B范围/性能不良" />
+			<item key="P254A"  		value="PTO（动力输出）速度选择传感器/开关1电路开路" />
+			<item key="P254B"  		value="PTO（动力输出）速度选择传感器/开关1电路范围/性能不良" />
+			<item key="P254C"  		value="PTO（动力输出）速度选择传感器/开关1电路电压低" />
+			<item key="P254D"  		value="PTO（动力输出）速度选择传感器/开关1电路电压高" />
+			<item key="P254E"  		value="PTO（动力输出）速度选择传感器/开关1电路间歇/不稳定故障" />
+			<item key="P254F"  		value="发动机罩开关电路故障" />
+			<item key="P2550"  		value="扭矩控制请求输入信号B低" />
+			<item key="P2551"  		value="扭矩控制请求输入信号B高" />
+			<item key="P2552"  		value="节气门/燃油禁止电路故障" />
+			<item key="P2553"  		value="节气门/燃油禁止电路范围/性能不良" />
+			<item key="P2554"  		value="节气门/燃油禁止电路电压低" />
+			<item key="P2555"  		value="节气门/燃油禁止电路电压高" />
+			<item key="P2556"  		value="发动机冷却液液位传感器/开关电路故障" />
+			<item key="P2557"  		value="发动机冷却液液位传感器/开关电路范围/性能不良" />
+			<item key="P2558"  		value="发动机冷却液液位传感器/开关电路电压低" />
+			<item key="P2559"  		value="发动机冷却液液位传感器/开关电路电压高" />
+			<item key="P255A"  		value="PTO（动力输出）速度选择传感器/开关2电路开路" />
+			<item key="P255B"  		value="PTO（动力输出）速度选择传感器/开关2电路范围/性能不良" />
+			<item key="P255C"  		value="PTO（动力输出）速度选择传感器/开关2电路电压低" />
+			<item key="P255D"  		value="PTO（动力输出）速度选择传感器/开关2电路电压高" />
+			<item key="P255E"  		value="PTO（动力输出）速度选择传感器/开关2电路间歇/不稳定故障" />
+			<item key="P255F"  		value="ISO/SAE预留" />
+			<item key="P2560"  		value="发动机冷却液液位低" />
+			<item key="P2561"  		value="空调控制模块请求的MIL（故障指示灯）点亮" />
+			<item key="P2562"  		value="涡轮增压器增压控制位置传感器A电路故障" />
+			<item key="P2563"  		value="涡轮增压器增压控制位置传感器A电路范围/性能不良" />
+			<item key="P2564"  		value="涡轮增压器增压控制位置传感器A电路电压低" />
+			<item key="P2565"  		value="涡轮增压器增压控制位置传感器A电路电压高" />
+			<item key="P2566"  		value="涡轮增压器增压控制位置传感器A电路间歇性故障" />
+			<item key="P2567"  		value="直接降低臭氧含量催化剂温度传感器电路故障" />
+			<item key="P2568"  		value="直接降低臭氧含量催化剂温度传感器电路范围/性能不良" />
+			<item key="P2569"  		value="直接降低臭氧含量催化剂温度传感器电路电压低" />
+			<item key="P256A"  		value="发动机怠速选择传感器/开关电路开路" />
+			<item key="P256B"  		value="发动机怠速选择传感器/开关电路范围/性能不良" />
+			<item key="P256C"  		value="发动机怠速选择传感器/开关电路电压低" />
+			<item key="P256D"  		value="发动机怠速选择传感器/开关电路电压高" />
+			<item key="P256E"  		value="发动机怠速选择传感器/开关电路间歇/不稳定故障" />
+			<item key="P256F"  		value="ISO/SAE预留" />
+			<item key="P2570"  		value="直接降低臭氧含量催化剂温度传感器电路电压高" />
+			<item key="P2571"  		value="直接降低臭氧含量催化剂温度传感器电路间歇/不稳定故障" />
+			<item key="P2572"  		value="直接降低臭氧含量催化剂中毒传感器电路故障" />
+			<item key="P2573"  		value="直接降低臭氧含量催化剂中毒传感器电路范围/性能不良" />
+			<item key="P2574"  		value="直接降低臭氧含量催化剂中毒传感器电路电压低" />
+			<item key="P2575"  		value="直接降低臭氧含量催化剂中毒传感器电路电压低" />
+			<item key="P2576"  		value="直接降低臭氧含量催化剂中毒传感器电路间歇/不稳定故障" />
+			<item key="P2577"  		value="直接降低臭氧含量催化剂效率小于门限值" />
+			<item key="P2578"  		value="涡轮增压器转速传感器电路故障" />
+			<item key="P2579"  		value="涡轮增压器转速传感器电路范围/性能不良" />
+			<item key="P257A"  		value="真空罐控制电路开路" />
+			<item key="P257B"  		value="真空罐控制电路电压低" />
+			<item key="P257C"  		value="真空罐控制电路电压高" />
+			<item key="P257D"  		value="发动机罩开关电路范围/性能不良" />
+			<item key="P257E"  		value="发动机罩开关电路电压低" />
+			<item key="P257F"  		value="发动机罩开关电路电压低" />
+			<item key="P2580"  		value="涡轮增压器转速传感器电路电压低" />
+			<item key="P2581"  		value="涡轮增压器转速传感器电路电压高" />
+			<item key="P2582"  		value="涡轮增压器转速传感器电路间歇性故障" />
+			<item key="P2583"  		value="巡航控制前距离范围传感器故障" />
+			<item key="P2584"  		value="燃油添加剂控制模块请求的MIL（故障指示灯）点亮" />
+			<item key="P2585"  		value="燃油添加剂控制模块告警灯请求" />
+			<item key="P2586"  		value="涡轮增压器增压控制位置传感器B电路故障" />
+			<item key="P2587"  		value="涡轮增压器增压控制位置传感器B电路范围/性能不良" />
+			<item key="P2588"  		value="涡轮增压器增压控制位置传感器B电路电压低" />
+			<item key="P2589"  		value="涡轮增压器增压控制位置传感器B电路电压高" />
+			<item key="P2590"  		value="涡轮增压器增压控制位置传感器B电路间歇/不稳定故障" />
+			<item key="P2600"  		value="冷却液泵控制电路开路" />
+			<item key="P2601"  		value="冷却液泵控制电路范围/性能不良" />
+			<item key="P2602"  		value="冷却液泵控制电路电压低" />
+			<item key="P2603"  		value="冷却液泵控制电路电压高" />
+			<item key="P2604"  		value="进气加热器A电路范围/性能不良" />
+			<item key="P2605"  		value="进气加热器A电路开路" />
+			<item key="P2606"  		value="进气加热器B电路范围/性能不良" />
+			<item key="P2607"  		value="进气加热器B电路电压低" />
+			<item key="P2608"  		value="进气加热器B电路电压高" />
+			<item key="P2609"  		value="进气加热器系统性能不良" />
+			<item key="P260A"  		value="PTO（动力输出）控制电路开路" />
+			<item key="P260B"  		value="PTO（动力输出）控制电路电压低" />
+			<item key="P260C"  		value="PTO（动力输出）控制电路电压高" />
+			<item key="P260D"  		value="PTO（动力输出）工作灯控制电路故障" />
+			<item key="P260E"  		value="ISO/SAE预留" />
+			<item key="P260F"  		value="燃油蒸气系统监控处理器性能不良" />
+			<item key="P2610"  		value="ECM/PCM内部发动机关闭计时器性能不良" />
+			<item key="P2611"  		value="空调制冷剂分配阀控制电路开路" />
+			<item key="P2612"  		value="空调制冷剂分配阀控制电路电压低" />
+			<item key="P2613"  		value="空调制冷剂分配阀控制电路电压高" />
+			<item key="P2614"  		value="凸轮轴位置信号输出电路开路" />
+			<item key="P2615"  		value="凸轮轴位置信号输出电路电压低" />
+			<item key="P2616"  		value="凸轮轴位置信号输出电路电压高" />
+			<item key="P2617"  		value="曲轴位置信号输出电路开路" />
+			<item key="P2618"  		value="曲轴位置信号输出电路电压低" />
+			<item key="P2619"  		value="曲轴位置信号输出电路电压高" />
+			<item key="P2620"  		value="节气门位置输出电路开路" />
+			<item key="P2621"  		value="节气门位置输出电路电压低" />
+			<item key="P2622"  		value="节气门位置输出电路电压高" />
+			<item key="P2623"  		value="喷油嘴控制压力调节器电路开路" />
+			<item key="P2624"  		value="喷油嘴控制压力调节器电路电压低" />
+			<item key="P2625"  		value="喷油嘴控制压力调节器电路电压高" />
+			<item key="P2626"  		value="氧传感器泵浦电流修正电路开路（缸组1，传感器1）" />
+			<item key="P2627"  		value="氧传感器泵浦电流修正电路电压低（缸组1，传感器1）" />
+			<item key="P2628"  		value="氧传感器泵浦电流修正电路电压高（缸组1，传感器1）" />
+			<item key="P2629"  		value="氧传感器泵浦电流修正电路开路（缸组2，传感器1）" />
+			<item key="P2630"  		value="氧传感器泵浦电流修正电路电压低（缸组2，传感器1）" />
+			<item key="P2631"  		value="氧传感器泵浦电流修正电路电压高（缸组2，传感器1）" />
+			<item key="P2632"  		value="燃油泵B控制电路开路" />
+			<item key="P2633"  		value="燃油泵B控制电路电压低" />
+			<item key="P2634"  		value="燃油泵B控制电路电压高" />
+			<item key="P2635"  		value="燃油泵A小流量/性能不良" />
+			<item key="P2636"  		value="燃油泵B小流量/性能不良" />
+			<item key="P2637"  		value="扭矩控制反馈信号A不良" />
+			<item key="P2638"  		value="扭矩控制反馈信号A范围/性能不良" />
+			<item key="P2639"  		value="扭矩控制反馈信号A低" />
+			<item key="P2640"  		value="扭矩控制反馈信号A高" />
+			<item key="P2641"  		value="扭矩控制反馈信号B不良" />
+			<item key="P2642"  		value="扭矩控制反馈信号B范围/性能不良" />
+			<item key="P2643"  		value="扭矩控制反馈信号B低" />
+			<item key="P2644"  		value="扭矩控制反馈信号B高" />
+			<item key="P2645"  		value="A摇臂执行器控制电路开路（组1）" />
+			<item key="P2646"  		value="A摇臂执行器系统系能不良或在关闭位置卡住（组1）" />
+			<item key="P2647"  		value="A摇臂执行器系统在打开位置卡住（组1）" />
+			<item key="P2648"  		value="A摇臂执行器控制电路电压低（组1）" />
+			<item key="P2649"  		value="A摇臂执行器控制电路电压高（组1）" />
+			<item key="P264A"  		value="A摇臂执行器位置传感器电路故障（组1）" />
+			<item key="P264B"  		value="A摇臂执行器位置传感器电路范围/性能不良（组1）" />
+			<item key="P264C"  		value="A摇臂执行器位置传感器电路电压低（组1）" />
+			<item key="P264D"  		value="A摇臂执行器位置传感器电路电压高（组1）" />
+			<item key="P264E"  		value="A摇臂执行器位置传感器电路间歇/不稳定故障（组1）" />
+			<item key="P264F"  		value="ISO/SAE预留" />
+			<item key="P2650"  		value="B摇臂执行器控制电路开路（组1）" />
+			<item key="P2651"  		value="B摇臂执行器系统系能不良/在关闭位置卡住（组1）" />
+			<item key="P2652"  		value="B摇臂执行器系统在打开位置卡住（组1）" />
+			<item key="P2653"  		value="B摇臂执行器控制电路电压低（组1）" />
+			<item key="P2654"  		value="B摇臂执行器控制电路电压高（组1）" />
+			<item key="P2655"  		value="A摇臂执行器控制电路开路（组2）" />
+			<item key="P2656"  		value="A摇臂执行器系统系能不良或在关闭位置卡住（组2）" />
+			<item key="P2657"  		value="A摇臂执行器系统在打开位置卡住（组2）" />
+			<item key="P2658"  		value="A摇臂执行器控制电路电压低（组2）" />
+			<item key="P2659"  		value="A摇臂执行器控制电路电压高（组2）" />
+			<item key="P265A"  		value="B摇臂执行器位置传感器电路故障（组1）" />
+			<item key="P265B"  		value="B摇臂执行器位置传感器电路范围/性能不良（组1）" />
+			<item key="P265C"  		value="B摇臂执行器位置传感器电路电压低（组1）" />
+			<item key="P265D"  		value="B摇臂执行器位置传感器电路电压低（组1）" />
+			<item key="P265E"  		value="B摇臂执行器位置传感器电路间歇/不稳定故障（组1）" />
+			<item key="P265F"  		value="ISO/SAE预留" />
+			<item key="P2660"  		value="B摇臂执行器控制电路开路（组2）" />
+			<item key="P2661"  		value="B摇臂执行器系统系能不良/在关闭位置卡住（组2）" />
+			<item key="P2662"  		value="B摇臂执行器系统在打开位置卡住（组2）" />
+			<item key="P2663"  		value="B摇臂执行器控制电路电压低（组2）" />
+			<item key="P2664"  		value="B摇臂执行器控制电路电压高（组2）" />
+			<item key="P2665"  		value="断油阀B控制电路开路" />
+			<item key="P2666"  		value="断油阀B控制电路电压低" />
+			<item key="P2667"  		value="断油阀B控制电路电压高" />
+			<item key="P2668"  		value="燃油模式指示灯控制电路故障" />
+			<item key="P2669"  		value="执行器电压B电路开路" />
+			<item key="P266A"  		value="A摇臂执行器位置传感器电路故障（组2）" />
+			<item key="P266B"  		value="A摇臂执行器位置传感器电路范围/性能不良（组2）" />
+			<item key="P266C"  		value="A摇臂执行器位置传感器电路电压低（组2）" />
+			<item key="P266D"  		value="A摇臂执行器位置传感器电路电压高（组2）" />
+			<item key="P266E"  		value="A摇臂执行器位置传感器电路间歇/不稳定故障（组2）" />
+			<item key="P266F"  		value="ISO/SAE预留" />
+			<item key="P2670"  		value="执行器供电电压B电路电压低" />
+			<item key="P2671"  		value="执行器供电电压B电路电压高" />
+			<item key="P2672"  		value="喷油泵正时偏移量" />
+			<item key="P2673"  		value="喷油泵正时标定未学习" />
+			<item key="P2674"  		value="喷油泵燃油标定未学习" />
+			<item key="P2675"  		value="空气过滤器进气控制电路开路" />
+			<item key="P2676"  		value="空气过滤器进气控制电路电压低" />
+			<item key="P2677"  		value="空气过滤器进气控制电路电压高" />
+			<item key="P2678"  		value="冷却液排气阀控制电路开路" />
+			<item key="P2679"  		value="冷却液排气阀控制电路电压低" />
+			<item key="P267A"  		value="B摇臂执行器位置传感器电路故障（组2）" />
+			<item key="P267B"  		value="B摇臂执行器位置传感器电路范围/性能不良（组2）" />
+			<item key="P267C"  		value="B摇臂执行器位置传感器电路电压低（组2）" />
+			<item key="P267D"  		value="B摇臂执行器位置传感器电路电压低（组2）" />
+			<item key="P267E"  		value="B摇臂执行器位置传感器电路间歇/不稳定故障（组2）" />
+			<item key="P267F"  		value="ISO/SAE预留" />
+			<item key="P2680"  		value="冷却液排气阀控制电路电压高" />
+			<item key="P2681"  		value="发动机冷却液旁通阀控制电路开路" />
+			<item key="P2682"  		value="发动机冷却液旁通阀控制电路电压低" />
+			<item key="P2683"  		value="发动机冷却液旁通阀控制电路电压高" />
+			<item key="P2684"  		value="执行器供电电压C电路开路" />
+			<item key="P2685"  		value="执行器供电电压C电路电压低" />
+			<item key="P2686"  		value="执行器供电电压C电路电压高" />
+			<item key="P2687"  		value="供油加热器控制电路开路" />
+			<item key="P2688"  		value="供油加热器控制电路电压低" />
+			<item key="P2689"  		value="供油加热器控制电路电压高" />
+			<item key="P268A"  		value="ISO/SAE预留" />
+			<item key="P268B"  		value="ISO/SAE预留" />
+			<item key="P268C"  		value="ISO/SAE预留" />
+			<item key="P268D"  		value="ISO/SAE预留" />
+			<item key="P268E"  		value="ISO/SAE预留" />
+			<item key="P268F"  		value="ISO/SAE预留" />
+			<item key="P2700"  		value="变速器摩擦组件A作用时间范围/性能不良" />
+			<item key="P2701"  		value="变速器摩擦组件B作用时间范围/性能不良" />
+			<item key="P2702"  		value="变速器摩擦组件C作用时间范围/性能不良" />
+			<item key="P2703"  		value="变速器摩擦组件D作用时间范围/性能不良" />
+			<item key="P2704"  		value="变速器摩擦组件E作用时间范围/性能不良" />
+			<item key="P2705"  		value="变速器摩擦组件F作用时间范围/性能不良" />
+			<item key="P2706"  		value="换档电磁阀F不良" />
+			<item key="P2707"  		value="换档电磁阀F性能不良/在关闭位置卡住" />
+			<item key="P2708"  		value="换档电磁阀F在打开位置卡住" />
+			<item key="P2709"  		value="换档电磁阀F-电气故障" />
+			<item key="P2710"  		value="换档电磁阀F间歇性故障" />
+			<item key="P2711"  		value="意外机械档位脱开" />
+			<item key="P2712"  		value="液压动力装置泄漏" />
+			<item key="P2713"  		value="压力控制电磁阀D不良" />
+			<item key="P2714"  		value="压力控制电磁阀D性能不良/在关闭位置卡住" />
+			<item key="P2715"  		value="压力控制电磁阀D在打开位置卡住" />
+			<item key="P2716"  		value="压力控制电磁阀D电气故障" />
+			<item key="P2717"  		value="压力控制电磁阀D间歇性故障" />
+			<item key="P2718"  		value="压力控制电磁阀D控制电路开路" />
+			<item key="P2719"  		value="压力控制电磁阀D控制电路范围/性能不良" />
+			<item key="P2720"  		value="压力控制电磁阀D控制电路电压低" />
+			<item key="P2721"  		value="压力控制电磁阀D控制电路电压高" />
+			<item key="P2722"  		value="压力控制电磁阀E不良" />
+			<item key="P2723"  		value="压力控制电磁阀E性能不良/在关闭位置卡住" />
+			<item key="P2724"  		value="压力控制电磁阀E在打开位置卡住" />
+			<item key="P2725"  		value="压力控制电磁阀E电气故障" />
+			<item key="P2726"  		value="压力控制电磁阀E间歇性故障" />
+			<item key="P2727"  		value="压力控制电磁阀E控制电路开路" />
+			<item key="P2728"  		value="压力控制电磁阀E控制电路范围/性能不良" />
+			<item key="P2729"  		value="压力控制电磁阀E控制电路电压低" />
+			<item key="P2730"  		value="压力控制电磁阀E控制电路电压高" />
+			<item key="P2731"  		value="压力控制电磁阀F不良" />
+			<item key="P2732"  		value="压力控制电磁阀F性能不良/在关闭卡住" />
+			<item key="P2733"  		value="压力控制电磁阀F在打开位置卡住" />
+			<item key="P2734"  		value="压力控制电磁阀F电气故障" />
+			<item key="P2735"  		value="压力控制电磁阀F间歇性故障" />
+			<item key="P2736"  		value="压力控制电磁阀F控制电路开路" />
+			<item key="P2737"  		value="压力控制电磁阀F控制电路范围/性能不良" />
+			<item key="P2738"  		value="压力控制电磁阀F控制电路电压低" />
+			<item key="P2739"  		value="压力控制电磁阀F控制电路电压高" />
+			<item key="P273A"  		value="变速器摩擦组件G作用时间范围/性能不良" />
+			<item key="P273B"  		value="变速器摩擦组件H作用时间范围/性能不良" />
+			<item key="P273C"  		value="ISO/SAE预留" />
+			<item key="P273D"  		value="ISO/SAE预留" />
+			<item key="P273E"  		value="ISO/SAE预留" />
+			<item key="P273F"  		value="ISO/SAE预留" />
+			<item key="P2740"  		value="变速器油温度传感器B电路故障" />
+			<item key="P2741"  		value="变速器油温度传感器B电路范围/性能不良" />
+			<item key="P2742"  		value="变速器油温度传感器B电路电压低" />
+			<item key="P2743"  		value="变速器油温度传感器B电路电压高" />
+			<item key="P2744"  		value="变速器油温度传感器B电路间歇性故障" />
+			<item key="P2745"  		value="中间轴转速传感器B电路故障" />
+			<item key="P2746"  		value="中间轴转速传感器B电路范围/性能不良" />
+			<item key="P2747"  		value="中间轴转速传感器B电路无信号" />
+			<item key="P2748"  		value="中间轴转速传感器B电路间歇性故障" />
+			<item key="P2749"  		value="中间轴转速传感器C电路故障" />
+			<item key="P2750"  		value="中间轴转速传感器C电路范围/性能不良" />
+			<item key="P2751"  		value="中间轴转速传感器C电路无信号" />
+			<item key="P2752"  		value="中间轴转速传感器C电路间歇性故障" />
+			<item key="P2753"  		value="变速器油冷却器控制电路开路" />
+			<item key="P2754"  		value="变速器油冷却器控制电路电压低" />
+			<item key="P2755"  		value="变速器油冷却器控制电路电压高" />
+			<item key="P2756"  		value="变矩离合器压力控制电磁阀不良" />
+			<item key="P2757"  		value="变矩离合器压力控制电磁阀控制电路性能不良/在关闭位置卡住" />
+			<item key="P2758"  		value="变矩离合器压力控制电磁阀控制电路在打开位置卡住" />
+			<item key="P2759"  		value="变矩离合器压力控制电磁阀控制电路电气故障" />
+			<item key="P2760"  		value="变矩离合器压力控制电磁阀控制电路间歇性故障" />
+			<item key="P2761"  		value="变矩离合器压力控制电磁阀控制电路开路" />
+			<item key="P2762"  		value="变矩离合器压力控制电磁阀控制电路范围/性能不良" />
+			<item key="P2763"  		value="变矩离合器压力控制电磁阀控制电路电压高" />
+			<item key="P2764"  		value="变矩离合器压力控制电磁阀控制电路电压低" />
+			<item key="P2765"  		value="输入/涡轮转速传感器B电路故障" />
+			<item key="P2766"  		value="输入/涡轮转速传感器B电路范围/性能不良" />
+			<item key="P2767"  		value="输入/涡轮转速传感器B电路无信号" />
+			<item key="P2768"  		value="输入/涡轮转速传感器B电路间歇性故障" />
+			<item key="P2769"  		value="变矩离合器电路电压低" />
+			<item key="P2770"  		value="变矩离合器电路电压高" />
+			<item key="P2771"  		value="4WD（四轮驱动）低速开关电路故障" />
+			<item key="P2772"  		value="4WD（四轮驱动）低速开关电路范围/性能不良" />
+			<item key="P2773"  		value="4WD（四轮驱动）低速开关电路电压低" />
+			<item key="P2774"  		value="4WD（四轮驱动）低速开关电路电压高" />
+			<item key="P2775"  		value="升档开关电路范围/性能不良" />
+			<item key="P2776"  		value="升档开关电路电压低" />
+			<item key="P2777"  		value="升档关开关电路电压高" />
+			<item key="P2778"  		value="升档开关电路间歇/不稳定故障" />
+			<item key="P2779"  		value="降档开关电路范围/性能不良" />
+			<item key="P2780"  		value="降档开关电路电压低" />
+			<item key="P2781"  		value="降档开关电路电压高" />
+			<item key="P2782"  		value="降档开关电路间歇/不稳定故障" />
+			<item key="P2783"  		value="扭矩转换器温度太高" />
+			<item key="P2784"  		value="输入/涡轮转速传感器A/B关系" />
+			<item key="P2785"  		value="离合器执行器温度太高" />
+			<item key="P2786"  		value="换档执行器温度太高" />
+			<item key="P2787"  		value="离合器温度太高" />
+			<item key="P2788"  		value="自动换档手动自适应学习达到极限" />
+			<item key="P2789"  		value="离合器自适应学习达到极限" />
+			<item key="P278A"  		value="强制降档开关电路故障" />
+			<item key="P278B"  		value="强制降档开关电路范围/性能不良" />
+			<item key="P278C"  		value="强制降档开关电路电压低" />
+			<item key="P278D"  		value="强制降档开关电路电压高" />
+			<item key="P278E"  		value="强制降档开关电路间歇/不稳定故障" />
+			<item key="P278F"  		value="SAE/ISO预留" />
+			<item key="P2790"  		value="气门方向选择电路故障" />
+			<item key="P2791"  		value="气门方向选择电路电压低" />
+			<item key="P2792"  		value="气门方向选择电路电压高" />
+			<item key="P2793"  		value="换档方向电路故障" />
+			<item key="P2794"  		value="换档方向电路电压低" />
+			<item key="P2795"  		value="换档方向电路电压高" />
+			<item key="P2796"  		value="辅助变速器油泵控制电路开路" />
+			<item key="P2797"  		value="辅助变速器油泵性能不良" />
+			<item key="P2798"  		value="辅助变速器油泵控制电路电压低" />
+			<item key="P2799"  		value="辅助变速器油泵控制电路电压高" />
+			<item key="P279A"  		value="ISO/SAE预留" />
+			<item key="P279B"  		value="ISO/SAE预留" />
+			<item key="P279C"  		value="ISO/SAE预留" />
+			<item key="P279D"  		value="ISO/SAE预留" />
+			<item key="P279E"  		value="ISO/SAE预留" />
+			<item key="P279F"  		value="ISO/SAE预留" />
+			<item key="P2800"  		value="变速器档位传感器B电路（PRNDL档输入）" />
+			<item key="P2801"  		value="变速器档位传感器B电路范围/性能不良" />
+			<item key="P2802"  		value="变速器档位传感器B电路电压低" />
+			<item key="P2803"  		value="变速器档位传感器B电路电压高" />
+			<item key="P2804"  		value="变速器档位传感器B间歇性故障" />
+			<item key="P2805"  		value="变速器档位传感器A/B关系" />
+			<item key="P2806"  		value="变速器档位传感器校正" />
+			<item key="P2807"  		value="压力控制电磁阀G不良" />
+			<item key="P2808"  		value="压力控制电磁阀G性能不良/在关闭位置卡住" />
+			<item key="P2809"  		value="压力控制电磁阀G在打开位置卡住" />
+			<item key="P2810"  		value="压力控制电磁阀G电气故障" />
+			<item key="P2811"  		value="压力控制电磁阀G间歇性故障" />
+			<item key="P2812"  		value="压力控制电磁阀G控制电路开路" />
+			<item key="P2813"  		value="压力控制电磁阀G控制电路范围/性能不良" />
+			<item key="P2814"  		value="压力控制电磁阀G控制电路电压低" />
+			<item key="P2815"  		value="压力控制电磁阀G控制电路电压高" />
+			<item key="P2816"  		value="压力控制电磁阀H不良" />
+			<item key="P2817"  		value="压力控制电磁阀H性能不良/在关闭位置卡住" />
+			<item key="P2818"  		value="压力控制电磁阀H在打开位置卡住" />
+			<item key="P2819"  		value="压力控制电磁阀H电气故障" />
+			<item key="P281A"  		value="压力控制电磁阀H间歇性故障" />
+			<item key="P281B"  		value="压力控制电磁阀H控制电路开路" />
+			<item key="P281C"  		value="压力控制电磁阀H控制电路范围/性能不良" />
+			<item key="P281D"  		value="压力控制电磁阀H控制电路电压低" />
+			<item key="P281E"  		value="压力控制电磁阀H控制电路电压高" />
+			<item key="P281F"  		value="压力控制电磁阀J不良" />
+			<item key="P2820"  		value="压力控制电磁阀J性能不良/在关闭位置卡住" />
+			<item key="P2821"  		value="压力控制电磁阀J在打开位置卡住" />
+			<item key="P2822"  		value="压力控制电磁阀J电气故障" />
+			<item key="P2823"  		value="压力控制电磁阀J间歇性故障" />
+			<item key="P2824"  		value="压力控制电磁阀J控制电路开路" />
+			<item key="P2825"  		value="压力控制电磁阀J控制电路范围/性能不良" />
+			<item key="P2826"  		value="压力控制电磁阀J控制电路电压低" />
+			<item key="P2827"  		value="压力控制电磁阀J控制电路电压高" />
+			<item key="P2828"  		value="压力控制电磁阀K不良" />
+			<item key="P2829"  		value="压力控制电磁阀K性能不良/在关闭位置卡住" />
+			<item key="P282A"  		value="压力控制电磁阀K在打开位置卡住" />
+			<item key="P282B"  		value="压力控制电磁阀K电气故障" />
+			<item key="P282C"  		value="压力控制电磁阀K间歇性故障" />
+			<item key="P282D"  		value="压力控制电磁阀K控制电路开路" />
+			<item key="P282E"  		value="压力控制电磁阀K控制电路范围/性能不良" />
+			<item key="P282F"  		value="压力控制电磁阀K控制电路电压低" />
+			<item key="P2830"  		value="压力控制电磁阀K控制电路电压高" />
+			<item key="P2A00"  		value="氧传感器电路范围/性能不良（缸组1，传感器1）" />
+			<item key="P2A01"  		value="氧传感器电路范围/性能不良（缸组1，传感器2）" />
+			<item key="P2A02"  		value="氧传感器电路范围/性能不良（缸组1，传感器3）" />
+			<item key="P2A03"  		value="氧传感器电路范围/性能不良（缸组2，传感器1）" />
+			<item key="P2A04"  		value="氧传感器电路范围/性能不良（缸组2，传感器2）" />
+			<item key="P2A05"  		value="氧传感器电路范围/性能不良（缸组2，传感器3）" />
+			<item key="P2A06"  		value="氧传感器负极电压不良（缸组1，传感器1）" />
+			<item key="P2A07"  		value="氧传感器负极电压不良（缸组1，传感器2）" />
+			<item key="P2A08"  		value="氧传感器负极电压不良（缸组1，传感器3）" />
+			<item key="P2A09"  		value="氧传感器负极电压不良（缸组2，传感器1）" />
+			<item key="P2A10"  		value="氧传感器负极电压不良（缸组2，传感器2）" />
+			<item key="P2A11"  		value="氧传感器负极电压不良（缸组2，传感器3）" />
+			<item key="P3400"  		value="气缸停缸系统（缸组1）" />
+			<item key="P3401"  		value="气缸1停缸/进气阀控制电路开路" />
+			<item key="P3402"  		value="气缸1停缸/进气阀控制电路性能不良" />
+			<item key="P3403"  		value="气缸1停缸/进气阀控制电路电压低" />
+			<item key="P3404"  		value="气缸1停缸/进气阀控制电路电压高" />
+			<item key="P3405"  		value="气缸1排气阀控制电路开路" />
+			<item key="P3406"  		value="气缸1排气阀控制电路性能不良" />
+			<item key="P3407"  		value="气缸1排气阀控制电路电压低" />
+			<item key="P3408"  		value="气缸1排气阀控制电路电压高" />
+			<item key="P3409"  		value="气缸2停缸/进气阀控制电路开路" />
+			<item key="P3410"  		value="气缸2停缸/进气阀控制电路性能不良" />
+			<item key="P3411"  		value="气缸2停缸/进气阀控制电路电压低" />
+			<item key="P3412"  		value="气缸2停缸/进气阀控制电路电压高" />
+			<item key="P3413"  		value="气缸2排气阀控制电路开路" />
+			<item key="P3414"  		value="气缸2排气阀控制电路性能不良" />
+			<item key="P3415"  		value="气缸2排气阀控制电路电压低" />
+			<item key="P3416"  		value="气缸2排气阀控制电路电压高" />
+			<item key="P3417"  		value="气缸3停缸/进气阀控制电路开路" />
+			<item key="P3418"  		value="气缸3停缸/进气阀控制电路性能不良" />
+			<item key="P3419"  		value="气缸3停缸/进气阀控制电路电压低" />
+			<item key="P3420"  		value="气缸3停缸/进气阀控制电路电压高" />
+			<item key="P3421"  		value="气缸3排气阀控制电路开路" />
+			<item key="P3422"  		value="气缸3排气阀控制电路性能不良" />
+			<item key="P3423"  		value="气缸3排气阀控制电路电压低" />
+			<item key="P3424"  		value="气缸3排气阀控制电路电压高" />
+			<item key="P3425"  		value="气缸4停缸/进气阀控制电路开路" />
+			<item key="P3426"  		value="气缸4停缸/进气阀控制电路性能不良" />
+			<item key="P3427"  		value="气缸4停缸/进气阀控制电路电压低" />
+			<item key="P3428"  		value="气缸4停缸/进气阀控制电路电压高" />
+			<item key="P3429"  		value="气缸4排气阀控制电路开路" />
+			<item key="P3430"  		value="气缸4排气阀控制电路性能不良" />
+			<item key="P3431"  		value="气缸4排气阀控制电路电压低" />
+			<item key="P3432"  		value="气缸4排气阀控制电路电压高" />
+			<item key="P3433"  		value="气缸5停缸/进气阀控制电路开路" />
+			<item key="P3434"  		value="气缸5停缸/进气阀控制电路性能不良" />
+			<item key="P3435"  		value="气缸5停缸/进气阀控制电路电压低" />
+			<item key="P3436"  		value="气缸5停缸/进气阀控制电路电压高" />
+			<item key="P3437"  		value="气缸5排气阀控制电路开路" />
+			<item key="P3438"  		value="气缸5排气阀控制电路性能不良" />
+			<item key="P3439"  		value="气缸5排气阀控制电路电压低" />
+			<item key="P3440"  		value="气缸5排气阀控制电路电压高" />
+			<item key="P3441"  		value="气缸6停缸/进气阀控制电路开路" />
+			<item key="P3442"  		value="气缸6停缸/进气阀控制电路性能不良" />
+			<item key="P3443"  		value="气缸6停缸/进气阀控制电路电压低" />
+			<item key="P3444"  		value="气缸6停缸/进气阀控制电路电压高" />
+			<item key="P3445"  		value="气缸6排气阀控制电路开路" />
+			<item key="P3446"  		value="气缸6排气阀控制电路性能不良" />
+			<item key="P3447"  		value="气缸6排气阀控制电路电压低" />
+			<item key="P3448"  		value="气缸6排气阀控制电路电压高" />
+			<item key="P3449"  		value="气缸7停缸/进气阀控制电路开路" />
+			<item key="P3450"  		value="气缸7停缸/进气阀控制电路性能不良" />
+			<item key="P3451"  		value="气缸7停缸/进气阀控制电路电压低" />
+			<item key="P3452"  		value="气缸7停缸/进气阀控制电路电压高" />
+			<item key="P3453"  		value="气缸7排气阀控制电路开路" />
+			<item key="P3454"  		value="气缸7排气阀控制电路性能不良" />
+			<item key="P3455"  		value="气缸7排气阀控制电路电压低" />
+			<item key="P3456"  		value="气缸7排气阀控制电路电压高" />
+			<item key="P3457"  		value="气缸8停缸/进气阀控制电路开路" />
+			<item key="P3458"  		value="气缸8停缸/进气阀控制电路性能不良" />
+			<item key="P3459"  		value="气缸8停缸/进气阀控制电路电压低" />
+			<item key="P3460"  		value="气缸8停缸/进气阀控制电路电压高" />
+			<item key="P3461"  		value="气缸8排气阀控制电路开路" />
+			<item key="P3462"  		value="气缸8排气阀控制电路性能不良" />
+			<item key="P3463"  		value="气缸8排气阀控制电路电压低" />
+			<item key="P3464"  		value="气缸8排气阀控制电路电压高" />
+			<item key="P3465"  		value="气缸9停缸/进气阀控制电路开路" />
+			<item key="P3466"  		value="气缸9停缸/进气阀控制电路性能不良" />
+			<item key="P3467"  		value="气缸9停缸/进气阀控制电路电压低" />
+			<item key="P3468"  		value="气缸9停缸/进气阀控制电路电压高" />
+			<item key="P3469"  		value="气缸9排气阀控制电路开路" />
+			<item key="P3470"  		value="气缸9排气阀控制电路性能不良" />
+			<item key="P3471"  		value="气缸9排气阀控制电路电压低" />
+			<item key="P3472"  		value="气缸9排气阀控制电路电压高" />
+			<item key="P3473"  		value="气缸10停缸/进气阀控制电路开路" />
+			<item key="P3474"  		value="气缸10停缸/进气阀控制电路性能不良" />
+			<item key="P3475"  		value="气缸10停缸/进气阀控制电路电压低" />
+			<item key="P3476"  		value="气缸10停缸/进气阀控制电路电压高" />
+			<item key="P3477"  		value="气缸10排气阀控制电路开路" />
+			<item key="P3478"  		value="气缸10排气阀控制电路性能不良" />
+			<item key="P3479"  		value="气缸10排气阀控制电路电压低" />
+			<item key="P3480"  		value="气缸10排气阀控制电路电压高" />
+			<item key="P3481"  		value="气缸11停缸/进气阀控制电路开路" />
+			<item key="P3482"  		value="气缸11停缸/进气阀控制电路性能不良" />
+			<item key="P3483"  		value="气缸11停缸/进气阀控制电路电压低" />
+			<item key="P3484"  		value="气缸11停缸/进气阀控制电路电压高" />
+			<item key="P3485"  		value="气缸11排气阀控制电路开路" />
+			<item key="P3486"  		value="气缸11排气阀控制电路性能不良" />
+			<item key="P3487"  		value="气缸11排气阀控制电路电压低" />
+			<item key="P3488"  		value="气缸11排气阀控制电路电压高" />
+			<item key="P3489"  		value="气缸12停缸/进气阀控制电路开路" />
+			<item key="P3490"  		value="气缸12停缸/进气阀控制电路性能不良" />
+			<item key="P3491"  		value="气缸12停缸/进气阀控制电路电压低" />
+			<item key="P3492"  		value="气缸12停缸/进气阀控制电路电压高" />
+			<item key="P3493"  		value="气缸12排气阀控制电路开路" />
+			<item key="P3494"  		value="气缸12排气阀控制电路性能不良" />
+			<item key="P3495"  		value="气缸12排气阀控制电路电压低" />
+			<item key="P3496"  		value="气缸12排气阀控制电路电压高" />
+			<item key="P3497"  		value="气缸停缸系统（缸组2）" />
+			<item key="C0000"  		value="ISO/SAE预留" />
+			<item key="C0001"  		value="TCS（牵引力控制系统）控制通道A阀1（次级故障）" />
+			<item key="C0002"  		value="TCS（牵引力控制系统）控制通道A阀2（次级故障）" />
+			<item key="C0003"  		value="TCS（牵引力控制系统）控制通道B阀1（次级故障）" />
+			<item key="C0004"  		value="TCS（牵引力控制系统）控制通道B阀2（次级故障）" />
+			<item key="C0005"  		value="ISO/SAE预留" />
+			<item key="C0006"  		value="ISO/SAE预留" />
+			<item key="C0007"  		value="ISO/SAE预留" />
+			<item key="C0008"  		value="ISO/SAE预留" />
+			<item key="C0009"  		value="ISO/SAE预留" />
+			<item key="C000A"  		value="ISO/SAE预留" />
+			<item key="C000B"  		value="ISO/SAE预留" />
+			<item key="C000C"  		value="ISO/SAE预留" />
+			<item key="C000D"  		value="ISO/SAE预留" />
+			<item key="C000E"  		value="ISO/SAE预留" />
+			<item key="C000F"  		value="ISO/SAE预留" />
+			<item key="C0010"  		value="左前进油阀控制（次级故障）" />
+			<item key="C0011"  		value="左前出油阀控制（次级故障）" />
+			<item key="C0012"  		value="左前液压释放时间过长（次级故障）" />
+			<item key="C0013"  		value="ISO/SAE预留" />
+			<item key="C0014"  		value="右前进油阀控制（次级故障）" />
+			<item key="C0015"  		value="右前出油阀控制（次级故障）" />
+			<item key="C0016"  		value="右前液压释放时间过长（次级故障）" />
+			<item key="C0017"  		value="ISO/SAE预留" />
+			<item key="C0018"  		value="左后进油阀控制（次级故障）" />
+			<item key="C0019"  		value="左后出油阀控制（次级故障）" />
+			<item key="C001A"  		value="左后液压释放时间过长（次级故障）" />
+			<item key="C001B"  		value="ISO/SAE预留" />
+			<item key="C001C"  		value="右后进油阀控制（次级故障）" />
+			<item key="C001D"  		value="右后出油阀控制（次级故障）" />
+			<item key="C001E"  		value="右后液压释放时间过长（次级故障）" />
+			<item key="C001F"  		value="ISO/SAE预留" />
+			<item key="C0020"  		value="ABS泵马达控制不良（次级故障）" />
+			<item key="C0021"  		value="制动增压器性能不良（次级故障）" />
+			<item key="C0022"  		value="制动增压器电磁阀不良（次级故障）" />
+			<item key="C0023"  		value="刹车灯控制不良（次级故障）" />
+			<item key="C0024"  		value="ISO/SAE预留" />
+			<item key="C0025"  		value="ISO/SAE预留" />
+			<item key="C0026"  		value="ISO/SAE预留" />
+			<item key="C0027"  		value="ISO/SAE预留" />
+			<item key="C0028"  		value="ISO/SAE预留" />
+			<item key="C0029"  		value="ISO/SAE预留" />
+			<item key="C002A"  		value="ISO/SAE预留" />
+			<item key="C002B"  		value="ISO/SAE预留" />
+			<item key="C002C"  		value="ISO/SAE预留" />
+			<item key="C002D"  		value="ISO/SAE预留" />
+			<item key="C002E"  		value="ISO/SAE预留" />
+			<item key="C002F"  		value="ISO/SAE预留" />
+			<item key="C0030"  		value="左前信号齿轮不良（次级故障）" />
+			<item key="C0031"  		value="左前轮速传感器故障（次级故障）" />
+			<item key="C0032"  		value="左前轮速传感器电压不良（次级故障）" />
+			<item key="C0033"  		value="右前信号齿轮不良（次级故障）" />
+			<item key="C0034"  		value="右前轮速传感器故障（次级故障）" />
+			<item key="C0035"  		value="右前轮速传感器电压不良（次级故障）" />
+			<item key="C0036"  		value="左后信号齿轮不良（次级故障）" />
+			<item key="C0037"  		value="左后轮速传感器故障（次级故障）" />
+			<item key="C0038"  		value="左后轮速传感器电压不良（次级故障）" />
+			<item key="C0039"  		value="右后信号齿轮不良（次级故障）" />
+			<item key="C003A"  		value="右后轮速传感器故障（次级故障）" />
+			<item key="C003B"  		value="右后轮速传感器电压不良（次级故障）" />
+			<item key="C003C"  		value="备胎信号齿轮不良（次级故障）" />
+			<item key="C003D"  		value="备胎轮速传感器故障（次级故障）" />
+			<item key="C003E"  		value="备胎轮速传感器电压不良（次级故障）" />
+			<item key="C003F"  		value="ISO/SAE预留" />
+			<item key="C0040"  		value="制动踏板开关A不良（次级故障）" />
+			<item key="C0041"  		value="制动踏板开关B不良（次级故障）" />
+			<item key="C0042"  		value="制动踏板位置传感器电路A不良（次级故障）" />
+			<item key="C0043"  		value="制动踏板位置传感器电路B不良（次级故障）" />
+			<item key="C0044"  		value="制动压力开关A不良（次级故障）" />
+			<item key="C0045"  		value="制动压力开关B不良（次级故障）" />
+			<item key="C0046"  		value="制动压力传感器A/B不良（次级故障）" />
+			<item key="C0047"  		value="制动增压器压力传感器故障（次级故障）" />
+			<item key="C0048"  		value="制动增压器行程传感器故障（次级故障）" />
+			<item key="C0049"  		value="制动液（次级故障）" />
+			<item key="C004A"  		value="制动片磨损传感器故障（次级故障）" />
+			<item key="C004B"  		value="ISO/SAE预留" />
+			<item key="C004C"  		value="ISO/SAE预留" />
+			<item key="C004D"  		value="ISO/SAE预留" />
+			<item key="C004E"  		value="ISO/SAE预留" />
+			<item key="C004F"  		value="ISO/SAE预留" />
+			<item key="C0050"  		value="ISO/SAE预留" />
+			<item key="C0051"  		value="方向盘位置传感器故障（次级故障）" />
+			<item key="C0052"  		value="方向盘位置传感器信号A不良（次级故障）" />
+			<item key="C0053"  		value="方向盘位置传感器信号B不良（次级故障）" />
+			<item key="C0054"  		value="方向盘位置传感器信号C不良（次级故障）" />
+			<item key="C0055"  		value="方向盘位置传感器信号D不良（次级故障）" />
+			<item key="C0056"  		value="ISO/SAE预留" />
+			<item key="C0057"  		value="ISO/SAE预留" />
+			<item key="C0058"  		value="ISO/SAE预留" />
+			<item key="C0059"  		value="ISO/SAE预留" />
+			<item key="C005A"  		value="ISO/SAE预留" />
+			<item key="C005B"  		value="ISO/SAE预留" />
+			<item key="C005C"  		value="ISO/SAE预留" />
+			<item key="C005D"  		value="ISO/SAE预留" />
+			<item key="C005E"  		value="ISO/SAE预留" />
+			<item key="C005F"  		value="ISO/SAE预留" />
+			<item key="C0060"  		value="ISO/SAE预留" />
+			<item key="C0061"  		value="横向加速度传感器故障（次级故障）" />
+			<item key="C0062"  		value="纵向加速度传感器故障（次级故障）" />
+			<item key="C0063"  		value="横摆率传感器故障（次级故障）" />
+			<item key="C0064"  		value="侧翻率传感器故障" />
+			<item key="C0065"  		value="ISO/SAE预留" />
+			<item key="C0066"  		value="ISO/SAE预留" />
+			<item key="C0067"  		value="ISO/SAE预留" />
+			<item key="C0068"  		value="ISO/SAE预留" />
+			<item key="C0069"  		value="横摆率传感器/纵向传感器故障（次级故障）" />
+			<item key="C006A"  		value="多轴加速度传感器故障（次级故障）" />
+			<item key="C006B"  		value="稳定性系统激活时间过长（次级故障）" />
+			<item key="C006C"  		value="稳定性系统不良" />
+			<item key="C006D"  		value="ISO/SAE预留" />
+			<item key="C006E"  		value="ISO/SAE预留" />
+			<item key="C006F"  		value="ISO/SAE预留" />
+			<item key="C0070"  		value="ISO/SAE预留" />
+			<item key="C0071"  		value="2/4轮驱动状态输入错误（次级故障）" />
+			<item key="C0072"  		value="制动温度太高（次级故障）" />
+			<item key="C0073"  		value="传输的驱动扭矩错误（次级故障）" />
+			<item key="C0074"  		value="请求的驱动扭矩错误（次级故障）" />
+			<item key="C0075"  		value="扩展的制动踏板行程，输出到PCM（次级故障）" />
+			<item key="C0076"  		value="牵引力控制的PWM（脉宽调制）不良（次级故障）" />
+			<item key="C0077"  		value="轮胎压力太低（次级故障）" />
+			<item key="C0078"  		value="轮胎直径（次级故障）" />
+			<item key="C0079"  		value="可变助力转向（次级故障）" />
+			<item key="C007A"  		value="ISO/SAE预留" />
+			<item key="C007B"  		value="ISO/SAE预留" />
+			<item key="C007C"  		value="ISO/SAE预留" />
+			<item key="C007D"  		value="ISO/SAE预留" />
+			<item key="C007E"  		value="ISO/SAE预留" />
+			<item key="C007F"  		value="ISO/SAE预留" />
+			<item key="C0080"  		value="ISO/SAE预留" />
+			<item key="C0081"  		value="ABS（防抱死制动系统）故障指示灯不良（次级故障）" />
+			<item key="C0082"  		value="制动系统故障指示灯不良（次级故障）" />
+			<item key="C0083"  		value="胎压监控器故障指示灯不良（次级故障）" />
+			<item key="C0084"  		value="牵引力作用指示灯不良（次级故障）" />
+			<item key="C0085"  		value="牵引力解除指示灯不良（次级故障）" />
+			<item key="C0086"  		value="车辆动态指示灯不良（次级故障）" />
+			<item key="C0087"  		value="ISO/SAE预留" />
+			<item key="C0088"  		value="ISO/SAE预留" />
+			<item key="C0089"  		value="TCS（牵引力控制系统）解除开关不良（次级故障）" />
+			<item key="C008A"  		value="TCS（牵引力控制系统）模式控制不良（次级故障）" />
+			<item key="C008B"  		value="ISO/SAE预留" />
+			<item key="C008C"  		value="ISO/SAE预留" />
+			<item key="C008D"  		value="ISO/SAE预留" />
+			<item key="C008E"  		value="ISO/SAE预留" />
+			<item key="C008F"  		value="ISO/SAE预留" />
+			<item key="C0090"  		value="ISO/SAE预留" />
+			<item key="C0091"  		value="ISO/SAE预留" />
+			<item key="C0092"  		value="ISO/SAE预留" />
+			<item key="C0093"  		value="ISO/SAE预留" />
+			<item key="C0094"  		value="ISO/SAE预留" />
+			<item key="C0095"  		value="ISO/SAE预留" />
+			<item key="C0096"  		value="ISO/SAE预留" />
+			<item key="C0097"  		value="ISO/SAE预留" />
+			<item key="C0098"  		value="ISO/SAE预留" />
+			<item key="C0099"  		value="ISO/SAE预留" />
+			<item key="C009A"  		value="ISO/SAE预留" />
+			<item key="C009B"  		value="ISO/SAE预留" />
+			<item key="C009C"  		value="ISO/SAE预留" />
+			<item key="C009D"  		value="ISO/SAE预留" />
+			<item key="C009E"  		value="ISO/SAE预留" />
+			<item key="C009F"  		value="ISO/SAE预留" />
+			<item key="C00A0"  		value="ISO/SAE预留" />
+			<item key="B0000"  		value="ISO/SAE预留" />
+			<item key="B0001"  		value="司机正向气囊1级展开控制失效（次级故障）" />
+			<item key="B0002"  		value="司机正向气囊2级展开控制失效（次级故障）" />
+			<item key="B0003"  		value="司机正向气囊3级展开控制失效（次级故障）" />
+			<item key="B0004"  		value="司机膝盖气囊展开控制失效（次级故障）" />
+			<item key="B0005"  		value="伸缩式转向柱展开控制失效（次级故障）" />
+			<item key="B0006"  		value="ISO/SAE预留" />
+			<item key="B0007"  		value="ISO/SAE预留" />
+			<item key="B0008"  		value="ISO/SAE预留" />
+			<item key="B0009"  		value="ISO/SAE预留" />
+			<item key="B000A"  		value="ISO/SAE预留" />
+			<item key="B000B"  		value="ISO/SAE预留" />
+			<item key="B000C"  		value="ISO/SAE预留" />
+			<item key="B000D"  		value="ISO/SAE预留" />
+			<item key="B000E"  		value="ISO/SAE预留" />
+			<item key="B000F"  		value="ISO/SAE预留" />
+			<item key="B0010"  		value="乘客正向气囊1级展开控制失效（次级故障）" />
+			<item key="B0011"  		value="乘客正向气囊2级展开控制失效（次级故障）" />
+			<item key="B0012"  		value="乘客正向气囊3级展开控制失效（次级故障）" />
+			<item key="B0013"  		value="乘客膝盖气囊展开控制失效（次级故障）" />
+			<item key="B0014"  		value="ISO/SAE预留" />
+			<item key="B0015"  		value="ISO/SAE预留" />
+			<item key="B0016"  		value="ISO/SAE预留" />
+			<item key="B0017"  		value="ISO/SAE预留" />
+			<item key="B0018"  		value="ISO/SAE预留" />
+			<item key="B0019"  		value="ISO/SAE预留" />
+			<item key="B001A"  		value="ISO/SAE预留" />
+			<item key="B001B"  		value="ISO/SAE预留" />
+			<item key="B001C"  		value="ISO/SAE预留" />
+			<item key="B001D"  		value="ISO/SAE预留" />
+			<item key="B001E"  		value="ISO/SAE预留" />
+			<item key="B001F"  		value="ISO/SAE预留" />
+			<item key="B0020"  		value="左侧侧向气囊展开控制失效（次级故障）" />
+			<item key="B0021"  		value="左侧窗帘气囊展开控制1失效（次级故障）" />
+			<item key="B0022"  		value="左侧窗帘气囊展开控制2失效（次级故障）" />
+			<item key="B0023"  		value="ISO/SAE预留" />
+			<item key="B0024"  		value="ISO/SAE预留" />
+			<item key="B0025"  		value="ISO/SAE预留" />
+			<item key="B0026"  		value="ISO/SAE预留" />
+			<item key="B0027"  		value="ISO/SAE预留" />
+			<item key="B0028"  		value="右侧侧向气囊展开控制失效（次级故障）" />
+			<item key="B0029"  		value="右侧窗帘气囊展开控制1失效（次级故障）" />
+			<item key="B002A"  		value="右侧窗帘气囊展开控制2失效（次级故障）" />
+			<item key="B002B"  		value="ISO/SAE预留" />
+			<item key="B002C"  		value="ISO/SAE预留" />
+			<item key="B002D"  		value="ISO/SAE预留" />
+			<item key="B002E"  		value="ISO/SAE预留" />
+			<item key="B002F"  		value="ISO/SAE预留" />
+			<item key="B0030"  		value="第2排左侧侧向气囊展开控制失效（次级故障）" />
+			<item key="B0031"  		value="第2排左侧正向气囊1级展开控制失效（次级故障）" />
+			<item key="B0032"  		value="第2排左侧正向气囊2级展开控制失效（次级故障）" />
+			<item key="B0033"  		value="第2排左侧正向气囊3级展开控制失效（次级故障）" />
+			<item key="B0034"  		value="ISO/SAE预留" />
+			<item key="B0035"  		value="ISO/SAE预留" />
+			<item key="B0036"  		value="ISO/SAE预留" />
+			<item key="B0037"  		value="ISO/SAE预留" />
+			<item key="B0038"  		value="第2排右侧向气囊展开控制失效（次级故障）" />
+			<item key="B0039"  		value="第2排右侧正向气囊1级展开控制失效（次级故障）" />
+			<item key="B003A"  		value="第2排右侧正向气囊2级展开控制失效（次级故障）" />
+			<item key="B003B"  		value="第2排右侧正向气囊3级展开控制失效（次级故障）" />
+			<item key="B003C"  		value="ISO/SAE预留" />
+			<item key="B003D"  		value="ISO/SAE预留" />
+			<item key="B003E"  		value="ISO/SAE预留" />
+			<item key="B003F"  		value="ISO/SAE预留" />
+			<item key="B0040"  		value="第3排左侧侧向气囊展开控制失效（次级故障）" />
+			<item key="B0041"  		value="第3排左侧正向气囊1级展开控制失效（次级故障）" />
+			<item key="B0042"  		value="第3排左侧正向气囊2级展开控制失效（次级故障）" />
+			<item key="B0043"  		value="第3排左侧正向气囊3级展开控制失效（次级故障）" />
+			<item key="B0044"  		value="ISO/SAE预留" />
+			<item key="B0045"  		value="ISO/SAE预留" />
+			<item key="B0046"  		value="ISO/SAE预留" />
+			<item key="B0047"  		value="ISO/SAE预留" />
+			<item key="B0048"  		value="第3排右侧侧向气囊展开控制失效（次级故障）" />
+			<item key="B0049"  		value="第3排右侧正向气囊1级展开控制失效（次级故障）" />
+			<item key="B004A"  		value="第3排右侧正向气囊2级展开控制失效（次级故障）" />
+			<item key="B004B"  		value="第3排右侧正向气囊3级展开控制失效（次级故障）" />
+			<item key="B004C"  		value="ISO/SAE预留" />
+			<item key="B004D"  		value="ISO/SAE预留" />
+			<item key="B004E"  		value="ISO/SAE预留" />
+			<item key="B004F"  		value="ISO/SAE预留" />
+			<item key="B0050"  		value="司机座椅安全带传感器故障（次级故障）" />
+			<item key="B0051"  		value="第1排中央座椅安全带传感器故障（次级故障）" />
+			<item key="B0052"  		value="乘客座椅安全带传感器故障（次级故障）" />
+			<item key="B0053"  		value="第2排左侧座椅安全带传感器故障（次级故障）" />
+			<item key="B0054"  		value="第2排中央座椅安全带传感器故障（次级故障）" />
+			<item key="B0055"  		value="第2排右侧座椅安全带传感器故障（次级故障）" />
+			<item key="B0056"  		value="第3排左侧座椅安全带传感器故障（次级故障）" />
+			<item key="B0057"  		value="第3排中央座椅安全带传感器故障（次级故障）" />
+			<item key="B0058"  		value="第3排右侧座椅安全带传感器故障（次级故障）" />
+			<item key="B0059"  		value="ISO/SAE预留" />
+			<item key="B005A"  		value="ISO/SAE预留" />
+			<item key="B005B"  		value="ISO/SAE预留" />
+			<item key="B005C"  		value="ISO/SAE预留" />
+			<item key="B005D"  		value="ISO/SAE预留" />
+			<item key="B005E"  		value="ISO/SAE预留" />
+			<item key="B005F"  		value="ISO/SAE预留" />
+			<item key="B0060"  		value="司机座椅安全带张紧传感器故障（次级故障）" />
+			<item key="B0061"  		value="乘客座椅安全带张紧传感器故障（次级故障）" />
+			<item key="B0062"  		value="ISO/SAE预留" />
+			<item key="B0063"  		value="ISO/SAE预留" />
+			<item key="B0064"  		value="ISO/SAE预留" />
+			<item key="B0065"  		value="ISO/SAE预留" />
+			<item key="B0066"  		value="ISO/SAE预留" />
+			<item key="B0067"  		value="ISO/SAE预留" />
+			<item key="B0068"  		value="ISO/SAE预留" />
+			<item key="B0069"  		value="ISO/SAE预留" />
+			<item key="B006A"  		value="ISO/SAE预留" />
+			<item key="B006B"  		value="ISO/SAE预留" />
+			<item key="B006C"  		value="ISO/SAE预留" />
+			<item key="B006D"  		value="ISO/SAE预留" />
+			<item key="B006E"  		value="ISO/SAE预留" />
+			<item key="B006F"  		value="ISO/SAE预留" />
+			<item key="B0070"  		value="司机座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0071"  		value="第1排中央座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0072"  		value="乘客座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0073"  		value="第2排左侧座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0074"  		value="第2中央座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0075"  		value="第2排右侧座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0076"  		value="第3排左侧座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0077"  		value="第3排中央座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0078"  		value="第3排右侧座椅安全带预紧器展开控制失效（次级故障）" />
+			<item key="B0079"  		value="司机座椅安全带预紧器B展开控制失效（次级故障）" />
+			<item key="B007A"  		value="乘客座椅安全带预紧器B展开控制失效（次级故障）" />
+			<item key="B007B"  		value="ISO/SAE预留" />
+			<item key="B007C"  		value="ISO/SAE预留" />
+			<item key="B007D"  		value="ISO/SAE预留" />
+			<item key="B007E"  		value="ISO/SAE预留" />
+			<item key="B007F"  		value="ISO/SAE预留" />
+			<item key="B0080"  		value="司机座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0081"  		value="第1排中央座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0082"  		value="乘客座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0083"  		value="第2排左侧座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0084"  		value="第2排中央座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0085"  		value="第2排右侧座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0086"  		value="第3排左侧座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0087"  		value="第3排中央座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0088"  		value="第3排右侧座椅安全带限力器展开控制失效（次级故障）" />
+			<item key="B0089"  		value="ISO/SAE预留" />
+			<item key="B008A"  		value="ISO/SAE预留" />
+			<item key="B008B"  		value="ISO/SAE预留" />
+			<item key="B008C"  		value="ISO/SAE预留" />
+			<item key="B008D"  		value="ISO/SAE预留" />
+			<item key="B008E"  		value="ISO/SAE预留" />
+			<item key="B008F"  		value="ISO/SAE预留" />
+			<item key="B0090"  		value="左侧正向气囊传感器故障（次级故障）" />
+			<item key="B0091"  		value="左侧侧向气囊传感器1故障（次级故障）" />
+			<item key="B0092"  		value="左侧侧向气囊传感器2故障（次级故障）" />
+			<item key="B0093"  		value="左侧侧向气囊传感器3故障（次级故障）" />
+			<item key="B0094"  		value="中央正向气囊传感器故障（次级故障）" />
+			<item key="B0095"  		value="右侧正向气囊传感器故障（次级故障）" />
+			<item key="B0096"  		value="右侧侧向气囊传感器1故障（次级故障）" />
+			<item key="B0097"  		value="右侧侧向气囊传感器2故障（次级故障）" />
+			<item key="B0098"  		value="右侧侧向气囊传感器3故障（次级故障）" />
+			<item key="B0099"  		value="侧翻传感器故障（次级故障）" />
+			<item key="B009A"  		value="ISO/SAE预留" />
+			<item key="B009B"  		value="ISO/SAE预留" />
+			<item key="B009C"  		value="ISO/SAE预留" />
+			<item key="B009D"  		value="ISO/SAE预留" />
+			<item key="B009E"  		value="ISO/SAE预留" />
+			<item key="B009F"  		value="ISO/SAE预留" />
+			<item key="B00A0"  		value="入座分级系统故障（次级故障）" />
+			<item key="B00A1"  		value="入座位置系统故障（次级故障）" />
+			<item key="B00A2"  		value="ISO/SAE预留" />
+			<item key="B00A3"  		value="ISO/SAE预留" />
+			<item key="B00A4"  		value="ISO/SAE预留" />
+			<item key="B00A5"  		value="ISO/SAE预留" />
+			<item key="B00A6"  		value="ISO/SAE预留" />
+			<item key="B00A7"  		value="ISO/SAE预留" />
+			<item key="B00A8"  		value="ISO/SAE预留" />
+			<item key="B00A9"  		value="ISO/SAE预留" />
+			<item key="B00AA"  		value="ISO/SAE预留" />
+			<item key="B00AB"  		value="ISO/SAE预留" />
+			<item key="B00AC"  		value="ISO/SAE预留" />
+			<item key="B00AD"  		value="ISO/SAE预留" />
+			<item key="B00AE"  		value="ISO/SAE预留" />
+			<item key="B00AF"  		value="ISO/SAE预留" />
+			<item key="B00B0"  		value="司机座椅入座分级传感器A故障（次级故障）" />
+			<item key="B00B1"  		value="司机座椅入座分级传感器B故障（次级故障）" />
+			<item key="B00B2"  		value="司机座椅入座分级传感器C故障（次级故障）" />
+			<item key="B00B3"  		value="司机座椅入座分级传感器D故障（次级故障）" />
+			<item key="B00B4"  		value="司机座椅入座分级传感器E故障（次级故障）" />
+			<item key="B00B5"  		value="司机座椅滑轨位置传感器故障（次级故障）" />
+			<item key="B00B6"  		value="司机座椅倾斜位置传感器故障（次级故障）" />
+			<item key="B00B7"  		value="司机座椅入座位置传感器A故障（次级故障）" />
+			<item key="B00B8"  		value="司机座椅入座位置传感器B故障（次级故障）" />
+			<item key="B00B9"  		value="司机座椅入座位置传感器C故障（次级故障）" />
+			<item key="B00BA"  		value="司机座椅入座位置传感器D故障（次级故障）" />
+			<item key="B00BB"  		value="司机座椅入座位置传感器E故障（次级故障）" />
+			<item key="B00BC"  		value="ISO/SAE预留" />
+			<item key="B00BD"  		value="ISO/SAE预留" />
+			<item key="B00BE"  		value="ISO/SAE预留" />
+			<item key="B00BF"  		value="ISO/SAE预留" />
+			<item key="B00C0"  		value="乘客座椅入座分级传感器A故障（次级故障）" />
+			<item key="B00C1"  		value="乘客座椅入座分级传感器B故障（次级故障）" />
+			<item key="B00C2"  		value="乘客座椅入座分级传感器C故障（次级故障）" />
+			<item key="B00C3"  		value="乘客座椅入座分级传感器D故障（次级故障）" />
+			<item key="B00C4"  		value="乘客座椅入座分级传感器E故障（次级故障）" />
+			<item key="B00C5"  		value="乘客座椅滑轨位置约束传感器故障（次级故障）" />
+			<item key="B00C6"  		value="乘客座椅倾斜位置约束传感器故障（次级故障）" />
+			<item key="B00C7"  		value="乘客座椅入座位置传感器A故障（次级故障）" />
+			<item key="B00C8"  		value="乘客座椅入座位置传感器B故障（次级故障）" />
+			<item key="B00C9"  		value="乘客座椅入座位置传感器C故障（次级故障）" />
+			<item key="B00CA"  		value="乘客座椅入座位置传感器D故障（次级故障）" />
+			<item key="B00CB"  		value="乘客座椅入座位置传感器E故障（次级故障）" />
+			<item key="B00CC"  		value="ISO/SAE预留" />
+			<item key="B00CD"  		value="ISO/SAE预留" />
+			<item key="B00CE"  		value="ISO/SAE预留" />
+			<item key="B00CF"  		value="ISO/SAE预留" />
+			<item key="B00D0"  		value="司机座椅安全带指示灯不良（次级故障）" />
+			<item key="B00D1"  		value="乘客座椅安全带指示灯不良（次级故障）" />
+			<item key="B00D2"  		value="安全气囊系统故障指示灯1不良（次级故障）" />
+			<item key="B00D3"  		value="安全气囊系统故障指示灯2不良（次级故障）" />
+			<item key="B00D4"  		value="安全气囊系统故障语音提示不良（次级故障）" />
+			<item key="B00D5"  		value="安全气囊系统乘客解除指示灯不良（次级故障）" />
+			<item key="B00D6"  		value="ISO/SAE预留" />
+			<item key="B00D7"  		value="ISO/SAE预留" />
+			<item key="B00D8"  		value="ISO/SAE预留" />
+			<item key="B00D9"  		value="ISO/SAE预留" />
+			<item key="B00DA"  		value="ISO/SAE预留" />
+			<item key="B00DB"  		value="ISO/SAE预留" />
+			<item key="B00DC"  		value="ISO/SAE预留" />
+			<item key="B00DE"  		value="ISO/SAE预留" />
+			<item key="B00DF"  		value="乘客安全气囊解除开关不良（次级故障）" />
+			<item key="B00E0"  		value="ISO/SAE预留" />
+			<item key="B00E1"  		value="ISO/SAE预留" />
+			<item key="B00E2"  		value="ISO/SAE预留" />
+			<item key="B00E3"  		value="ISO/SAE预留" />
+			<item key="B00E4"  		value="ISO/SAE预留" />
+			<item key="B00E5"  		value="ISO/SAE预留" />
+			<item key="B00E6"  		value="ISO/SAE预留" />
+			<item key="B00E7"  		value="ISO/SAE预留" />
+			<item key="B00E8"  		value="ISO/SAE预留" />
+			<item key="B00E9"  		value="ISO/SAE预留" />
+			<item key="B00EA"  		value="ISO/SAE预留" />
+			<item key="B00EB"  		value="ISO/SAE预留" />
+			<item key="B00EF"  		value="ISO/SAE预留" />
+			<item key="B00F0"  		value="ISO/SAE预留" />
+			<item key="B00F1"  		value="ISO/SAE预留" />
+			<item key="B00F2"  		value="ISO/SAE预留" />
+			<item key="B00F3"  		value="ISO/SAE预留" />
+			<item key="B00F4"  		value="ISO/SAE预留" />
+			<item key="B00F5"  		value="ISO/SAE预留" />
+			<item key="B00F6"  		value="ISO/SAE预留" />
+			<item key="B00F7"  		value="ISO/SAE预留" />
+			<item key="B00F8"  		value="ISO/SAE预留" />
+			<item key="B00F9"  		value="ISO/SAE预留" />
+			<item key="B00FA"  		value="ISO/SAE预留" />
+			<item key="B00FB"  		value="ISO/SAE预留" />
+			<item key="B00FC"  		value="ISO/SAE预留" />
+			<item key="B00FD"  		value="ISO/SAE预留" />
+			<item key="B00FE"  		value="ISO/SAE预留" />
+			<item key="B00FF"  		value="ISO/SAE预留" />
+			<item key="U0000"  		value="ISO/SAE预留" />
+			<item key="U0001"  		value="高速CAN通讯总线不良" />
+			<item key="U0002"  		value="高速CAN通讯总线性能不良" />
+			<item key="U0003"  		value="高速CAN通讯总线（+）开路" />
+			<item key="U0004"  		value="高速CAN通讯总线（+）电压低" />
+			<item key="U0005"  		value="高速CAN通讯总线（+）电压高" />
+			<item key="U0006"  		value="高速CAN通讯总线（-）开路" />
+			<item key="U0007"  		value="高速CAN通讯总线（-）电压低" />
+			<item key="U0008"  		value="高速CAN通讯总线（-）电压高" />
+			<item key="U0009"  		value="高速CAN通讯总线（-）对总线（+）短路" />
+			<item key="U0010"  		value="中速CAN通讯总线不良" />
+			<item key="U0011"  		value="中速CAN通讯总线性能不良" />
+			<item key="U0012"  		value="中速CAN通讯总线（+）开路" />
+			<item key="U0013"  		value="中速CAN通讯总线（+）电压低" />
+			<item key="U0014"  		value="中速CAN通讯总线（+）电压高" />
+			<item key="U0015"  		value="中速CAN通讯总线（-）开路" />
+			<item key="U0016"  		value="中速CAN通讯总线（-）电压低" />
+			<item key="U0017"  		value="中速CAN通讯总线（-）电压高" />
+			<item key="U0018"  		value="中速CAN通讯总线（-）对总线（+）短路" />
+			<item key="U0019"  		value="低速CAN通讯总线不良" />
+			<item key="U0020"  		value="低速CAN通讯总线性能不良" />
+			<item key="U0021"  		value="低速CAN通讯总线（+）开路" />
+			<item key="U0022"  		value="低速CAN通讯总线（+）电压低" />
+			<item key="U0023"  		value="低速CAN通讯总线（+）电压高" />
+			<item key="U0024"  		value="低速CAN通讯总线（-）开路" />
+			<item key="U0025"  		value="低速CAN通讯总线（-）电压低" />
+			<item key="U0026"  		value="低速CAN通讯总线（-）电压高" />
+			<item key="U0027"  		value="低速CAN通讯总线（-）对总线（+）短路" />
+			<item key="U0028"  		value="车辆通讯总线A不良" />
+			<item key="U0029"  		value="车辆通讯总线A性能不良" />
+			<item key="U0030"  		value="车辆通讯总线A（+）开路" />
+			<item key="U0031"  		value="车辆通讯总线A（+）电压低" />
+			<item key="U0032"  		value="车辆通讯总线A（+）电压高" />
+			<item key="U0033"  		value="车辆通讯总线A（-）开路" />
+			<item key="U0034"  		value="车辆通讯总线A（-）电压低" />
+			<item key="U0035"  		value="车辆通讯总线A（-）电压高" />
+			<item key="U0036"  		value="车辆通讯总线A（-）对总线A（+）短路" />
+			<item key="U0037"  		value="车辆通讯总线B不良" />
+			<item key="U0038"  		value="车辆通讯总线B性能不良" />
+			<item key="U0039"  		value="车辆通讯总线B（+）开路" />
+			<item key="U0040"  		value="车辆通讯总线B（+）电压低" />
+			<item key="U0041"  		value="车辆通讯总线B（+）电压高" />
+			<item key="U0042"  		value="车辆通讯总线B（-）开路" />
+			<item key="U0043"  		value="车辆通讯总线B（-）电压低" />
+			<item key="U0044"  		value="车辆通讯总线B（-）电压高" />
+			<item key="U0045"  		value="车辆通讯总线B（-）对总线B（+）短路" />
+			<item key="U0046"  		value="车辆通讯总线C不良" />
+			<item key="U0047"  		value="车辆通讯总线C性能不良" />
+			<item key="U0048"  		value="车辆通讯总线C（+）开路" />
+			<item key="U0049"  		value="车辆通讯总线C（+）电压低" />
+			<item key="U0050"  		value="车辆通讯总线C（+）电压高" />
+			<item key="U0051"  		value="车辆通讯总线C（-）开路" />
+			<item key="U0052"  		value="车辆通讯总线C（-）电压低" />
+			<item key="U0053"  		value="车辆通讯总线C（-）电压高" />
+			<item key="U0054"  		value="车辆通讯总线C（-）对总线C（+）短路" />
+			<item key="U0055"  		value="车辆通讯总线D不良" />
+			<item key="U0056"  		value="车辆通讯总线D性能不良" />
+			<item key="U0057"  		value="车辆通讯总线D（+）开路" />
+			<item key="U0058"  		value="车辆通讯总线D（+）电压低" />
+			<item key="U0059"  		value="车辆通讯总线D（+）电压高" />
+			<item key="U0060"  		value="车辆通讯总线D（-）开路" />
+			<item key="U0061"  		value="车辆通讯总线D（-）电压低" />
+			<item key="U0062"  		value="车辆通讯总线D（-）电压高" />
+			<item key="U0063"  		value="车辆通讯总线D（-）对总线D（+）短路" />
+			<item key="U0064"  		value="车辆通讯总线E不良" />
+			<item key="U0065"  		value="车辆通讯总线E性能不良" />
+			<item key="U0066"  		value="车辆通讯总线E（+）开路" />
+			<item key="U0067"  		value="车辆通讯总线E（+）电压低" />
+			<item key="U0068"  		value="车辆通讯总线E（+）电压高" />
+			<item key="U0069"  		value="车辆通讯总线E（-）开路" />
+			<item key="U0070"  		value="车辆通讯总线E（-）电压低" />
+			<item key="U0071"  		value="车辆通讯总线E（-）电压高" />
+			<item key="U0072"  		value="车辆通讯总线E（-）对总线E（+）短路" />
+			<item key="U0073"  		value="控制模块通讯总线关闭" />
+			<item key="U0074"  		value="ISO/SAE预留" />
+			<item key="U0075"  		value="ISO/SAE预留" />
+			<item key="U0076"  		value="ISO/SAE预留" />
+			<item key="U0077"  		value="ISO/SAE预留" />
+			<item key="U0078"  		value="ISO/SAE预留" />
+			<item key="U0079"  		value="ISO/SAE预留" />
+			<item key="U0080"  		value="ISO/SAE预留" />
+			<item key="U0081"  		value="ISO/SAE预留" />
+			<item key="U0082"  		value="ISO/SAE预留" />
+			<item key="U0083"  		value="ISO/SAE预留" />
+			<item key="U0084"  		value="ISO/SAE预留" />
+			<item key="U0085"  		value="ISO/SAE预留" />
+			<item key="U0086"  		value="ISO/SAE预留" />
+			<item key="U0087"  		value="ISO/SAE预留" />
+			<item key="U0088"  		value="ISO/SAE预留" />
+			<item key="U0089"  		value="ISO/SAE预留" />
+			<item key="U0090"  		value="ISO/SAE预留" />
+			<item key="U0091"  		value="ISO/SAE预留" />
+			<item key="U0092"  		value="ISO/SAE预留" />
+			<item key="U0093"  		value="ISO/SAE预留" />
+			<item key="U0094"  		value="ISO/SAE预留" />
+			<item key="U0095"  		value="ISO/SAE预留" />
+			<item key="U0096"  		value="ISO/SAE预留" />
+			<item key="U0097"  		value="ISO/SAE预留" />
+			<item key="U0098"  		value="ISO/SAE预留" />
+			<item key="U0099"  		value="ISO/SAE预留" />
+			<item key="U0100"  		value="与ECM/PCM A失去通讯" />
+			<item key="U0101"  		value="与TCM（变速器控制模块）失去通讯" />
+			<item key="U0102"  		value="与分动箱控制模块失去通讯" />
+			<item key="U0103"  		value="与换档控制模块A失去通讯" />
+			<item key="U0104"  		value="与巡航控制模块失去通讯" />
+			<item key="U0105"  		value="与燃油喷油嘴控制模块失去通讯" />
+			<item key="U0106"  		value="与预热塞控制模块失去通讯" />
+			<item key="U0107"  		value="与节气门执行器控制模块失去通讯" />
+			<item key="U0108"  		value="与代用燃油控制模块失去通讯" />
+			<item key="U0109"  		value="与燃油泵控制模块失去通讯" />
+			<item key="U0110"  		value="与驱动马达控制模块A失去通讯" />
+			<item key="U0111"  		value="与电池能量控制模块A失去通讯" />
+			<item key="U0112"  		value="与电池能量控制模块B失去通讯" />
+			<item key="U0113"  		value="与排放标准控制信息失去通讯" />
+			<item key="U0114"  		value="与四轮驱动离合器控制模块失去通讯" />
+			<item key="U0115"  		value="与ECM/PCM B失去通讯" />
+			<item key="U0116"  		value="与冷却液温度控制模块失去通讯" />
+			<item key="U0117"  		value="与电力PTO（动力输出）控制模块失去通讯" />
+			<item key="U0118"  		value="与燃油添加剂控制模块失去通讯" />
+			<item key="U0119"  		value="与燃料电池控制模块失去通讯" />
+			<item key="U0120"  		value="与起动器/发电机控制模块失去通讯" />
+			<item key="U0121"  		value="与ABS（防抱死制动系统）控制模块失去通讯" />
+			<item key="U0122"  		value="与车辆动态控制模块失去通讯" />
+			<item key="U0123"  		value="与横摆率传感器模块失去通讯" />
+			<item key="U0124"  		value="与横向加速度传感器模块失去通讯" />
+			<item key="U0125"  		value="与多轴加速度传感器模块失去通讯" />
+			<item key="U0126"  		value="与转向角传感器模块失去通讯" />
+			<item key="U0127"  		value="与胎压监控器模块失去通讯" />
+			<item key="U0128"  		value="与泊车制动控制模块失去通讯" />
+			<item key="U0129"  		value="与制动系统控制模块失去通讯" />
+			<item key="U0130"  		value="与转向作用控制模块失去通讯" />
+			<item key="U0131"  		value="与动力转向控制模块失去通讯" />
+			<item key="U0132"  		value="与悬挂控制模块失去通讯" />
+			<item key="U0133"  		value="与主动侧翻控制模块失去通讯" />
+			<item key="U0134"  		value="与后动力转向控制模块失去通讯" />
+			<item key="U0135"  		value="与前差速控制模块失去通讯" />
+			<item key="U0136"  		value="与后差速控制模块失去通讯" />
+			<item key="U0137"  		value="与挂车制动控制模块失去通讯" />
+			<item key="U0138"  		value="与全地形（越野）控制模块失去通讯" />
+			<item key="U0139"  		value="ISO/SAE预留" />
+			<item key="U0140"  		value="与车身控制模块失去通讯" />
+			<item key="U0141"  		value="与车身控制模块A失去通讯" />
+			<item key="U0142"  		value="与车身控制模块B失去通讯" />
+			<item key="U0143"  		value="与车身控制模块C失去通讯" />
+			<item key="U0144"  		value="与车身控制模块D失去通讯" />
+			<item key="U0145"  		value="与车身控制模块E失去通讯" />
+			<item key="U0146"  		value="与网关A失去通讯" />
+			<item key="U0147"  		value="与网关B失去通讯" />
+			<item key="U0148"  		value="与网关C失去通讯" />
+			<item key="U0149"  		value="与网关D失去通讯" />
+			<item key="U0150"  		value="与网关E失去通讯" />
+			<item key="U0151"  		value="与气囊控制模块失去通讯" />
+			<item key="U0152"  		value="与左侧侧向气囊控制模块失去通讯" />
+			<item key="U0153"  		value="与右侧侧向气囊控制模块失去通讯" />
+			<item key="U0154"  		value="与入座分级系统模块失去通讯" />
+			<item key="U0155"  		value="与IPC（仪表板）控制模块失去通讯" />
+			<item key="U0156"  		value="与信息中心A失去通讯" />
+			<item key="U0157"  		value="与信息中心B失去通讯" />
+			<item key="U0158"  		value="与头顶显示设备失去通讯" />
+			<item key="U0159"  		value="与泊车辅助控制模块A失去通讯" />
+			<item key="U0160"  		value="与音频警报控制模块失去通讯" />
+			<item key="U0161"  		value="与罗盘模块失去通讯" />
+			<item key="U0162"  		value="与导航显示模块失去通讯" />
+			<item key="U0163"  		value="与导航控制模块失去通讯" />
+			<item key="U0164"  		value="与暖风空调系统控制模块失去通讯" />
+			<item key="U0165"  		value="与后暖风空调系统控制模块失去通讯" />
+			<item key="U0166"  		value="与辅助加热器控制模块失去通讯" />
+			<item key="U0167"  		value="与车辆防盗系统控制模块失去通讯" />
+			<item key="U0168"  		value="与车辆安全控制模块失去通讯" />
+			<item key="U0169"  		value="与天窗控制模块失去通讯" />
+			<item key="U0170"  		value="与安全气囊系统传感器A失去通讯" />
+			<item key="U0171"  		value="与安全气囊系统传感器B失去通讯" />
+			<item key="U0172"  		value="与安全气囊系统传感器C失去通讯" />
+			<item key="U0173"  		value="与安全气囊系统传感器D失去通讯" />
+			<item key="U0174"  		value="与安全气囊系统传感器E失去通讯" />
+			<item key="U0175"  		value="与安全气囊系统传感器F失去通讯" />
+			<item key="U0176"  		value="与安全气囊系统传感器G失去通讯" />
+			<item key="U0177"  		value="与安全气囊系统传感器H失去通讯" />
+			<item key="U0178"  		value="与安全气囊系统传感器I失去通讯" />
+			<item key="U0179"  		value="与安全气囊系统传感器J失去通讯" />
+			<item key="U017A"  		value="与安全气囊系统传感器K失去通讯" />
+			<item key="U017B"  		value="与安全气囊系统传感器L失去通讯" />
+			<item key="U017C"  		value="与安全气囊系统传感器M失去通讯" />
+			<item key="U017D"  		value="与安全气囊系统传感器N失去通讯" />
+			<item key="U0180"  		value="与自动照明控制模块失去通讯" />
+			<item key="U0181"  		value="与大灯位置控制模块失去通讯" />
+			<item key="U0182"  		value="与前照明控制模块失去通讯" />
+			<item key="U0183"  		value="与后照明控制模块A失去通讯" />
+			<item key="U0184"  		value="与收音机失去通讯" />
+			<item key="U0185"  		value="与天线控制模块失去通讯" />
+			<item key="U0186"  		value="与音频放大器失去通讯" />
+			<item key="U0187"  		value="与数字光盘播放器/转换器模块A失去通讯" />
+			<item key="U0188"  		value="与数字光盘播放器/转换器模块B失去通讯" />
+			<item key="U0189"  		value="与数字光盘播放器/转换器模块C失去通讯" />
+			<item key="U0190"  		value="与数字光盘播放器/转换器模块D失去通讯" />
+			<item key="U0191"  		value="与电视失去通讯" />
+			<item key="U0192"  		value="与个人电脑失去通讯" />
+			<item key="U0193"  		value="与数字音频控制模块A失去通讯" />
+			<item key="U0194"  		value="与数字音频控制模块B失去通讯" />
+			<item key="U0195"  		value="与预定娱乐接收模块失去通讯" />
+			<item key="U0196"  		value="与后娱乐控制模块A失去通讯" />
+			<item key="U0197"  		value="与电话控制模块失去通讯" />
+			<item key="U0198"  		value="与远程信息处理控制模块失去通讯" />
+			<item key="U0199"  		value="与车门控制模块A失去通讯" />
+			<item key="U0200"  		value="与车门控制模块B失去通讯" />
+			<item key="U0201"  		value="与车门控制模块C失去通讯" />
+			<item key="U0202"  		value="与车门控制模块D失去通讯" />
+			<item key="U0203"  		value="与车门控制模块E失去通讯" />
+			<item key="U0204"  		value="与车门控制模块F失去通讯" />
+			<item key="U0205"  		value="与车门控制模块G失去通讯" />
+			<item key="U0206"  		value="与折叠顶篷控制模块失去通讯" />
+			<item key="U0207"  		value="与可移动天窗控制模块失去通讯" />
+			<item key="U0208"  		value="与座椅控制模块A失去通讯" />
+			<item key="U0209"  		value="与座椅控制模块B失去通讯" />
+			<item key="U0210"  		value="与座椅控制模块C失去通讯" />
+			<item key="U0211"  		value="与座椅控制模块D失去通讯" />
+			<item key="U0212"  		value="与转向柱控制模块失去通讯" />
+			<item key="U0213"  		value="与后视镜控制模块A失去通讯" />
+			<item key="U0214"  		value="与遥控功能失去通讯" />
+			<item key="U0215"  		value="与车门开关A失去通讯" />
+			<item key="U0216"  		value="与车门开关B失去通讯" />
+			<item key="U0217"  		value="与车门开关C失去通讯" />
+			<item key="U0218"  		value="与车门开关D失去通讯" />
+			<item key="U0219"  		value="与车门开关E失去通讯" />
+			<item key="U0220"  		value="与车门开关F失去通讯" />
+			<item key="U0221"  		value="与车门开关G失去通讯" />
+			<item key="U0222"  		value="与车门车窗马达A失去通讯" />
+			<item key="U0223"  		value="与车门车窗马达B失去通讯" />
+			<item key="U0224"  		value="与车门车窗马达C失去通讯" />
+			<item key="U0225"  		value="与车门车窗马达D失去通讯" />
+			<item key="U0226"  		value="与车门车窗马达E失去通讯" />
+			<item key="U0227"  		value="与车门车窗马达F失去通讯" />
+			<item key="U0228"  		value="与车门车窗马达G失去通讯" />
+			<item key="U0229"  		value="与加热式方向盘模块失去通讯" />
+			<item key="U0230"  		value="与后门模块失去通讯" />
+			<item key="U0231"  		value="与雨水感应模块失去通讯" />
+			<item key="U0232"  		value="与左侧障碍物检测控制模块失去通讯" />
+			<item key="U0233"  		value="与右侧障碍物检测控制模块失去通讯" />
+			<item key="U0234"  		value="与方便呼叫模块失去通讯" />
+			<item key="U0235"  		value="与巡航控制前面距离范围传感器失去通讯" />
+			<item key="U0236"  		value="与柱锁模块失去通讯" />
+			<item key="U0237"  		value="与数字音频控制模块C失去通讯" />
+			<item key="U0238"  		value="与数字音频控制模块D失去通讯" />
+			<item key="U0239"  		value="与车窗防夹控制模块A失去通讯" />
+			<item key="U0240"  		value="与车窗防夹控制模块B失去通讯" />
+			<item key="U0241"  		value="与大灯控制模块A失去通讯" />
+			<item key="U0242"  		value="与大灯控制模块B失去通讯" />
+			<item key="U0243"  		value="与泊车辅助控制模块B失去通讯" />
+			<item key="U0244"  		value="与脚踏板控制模块A失去通讯" />
+			<item key="U0245"  		value="与前娱乐控制模块失去通讯" />
+			<item key="U0246"  		value="与座椅控制模块E失去通讯" />
+			<item key="U0247"  		value="与座椅控制模块F失去通讯" />
+			<item key="U0248"  		value="与遥控附件模块失去通讯" />
+			<item key="U0249"  		value="与后娱乐控制模块B失去通讯" />
+			<item key="U0250"  		value="与碰撞分级系统模块失去通讯" />
+			<item key="U0251"  		value="与脚踏板控制模块B失去通讯" />
+			<item key="U0252"  		value="与后照明控制模块B失去通讯" />
+			<item key="U0253"  		value="ISO/SAE预留" />
+			<item key="U0254"  		value="ISO/SAE预留" />
+			<item key="U0255"  		value="ISO/SAE预留" />
+			<item key="U0256"  		value="ISO/SAE预留" />
+			<item key="U0257"  		value="ISO/SAE预留" />
+			<item key="U0258"  		value="ISO/SAE预留" />
+			<item key="U0259"  		value="ISO/SAE预留" />
+			<item key="U0260"  		value="ISO/SAE预留" />
+			<item key="U0261"  		value="ISO/SAE预留" />
+			<item key="U0262"  		value="ISO/SAE预留" />
+			<item key="U0263"  		value="ISO/SAE预留" />
+			<item key="U0264"  		value="ISO/SAE预留" />
+			<item key="U0265"  		value="ISO/SAE预留" />
+			<item key="U0266"  		value="ISO/SAE预留" />
+			<item key="U0267"  		value="ISO/SAE预留" />
+			<item key="U0268"  		value="ISO/SAE预留" />
+			<item key="U0269"  		value="ISO/SAE预留" />
+			<item key="U0270"  		value="ISO/SAE预留" />
+			<item key="U0271"  		value="ISO/SAE预留" />
+			<item key="U0272"  		value="ISO/SAE预留" />
+			<item key="U0273"  		value="ISO/SAE预留" />
+			<item key="U0274"  		value="ISO/SAE预留" />
+			<item key="U0275"  		value="ISO/SAE预留" />
+			<item key="U0276"  		value="ISO/SAE预留" />
+			<item key="U0277"  		value="ISO/SAE预留" />
+			<item key="U0278"  		value="ISO/SAE预留" />
+			<item key="U0279"  		value="ISO/SAE预留" />
+			<item key="U0280"  		value="ISO/SAE预留" />
+			<item key="U0281"  		value="ISO/SAE预留" />
+			<item key="U0282"  		value="ISO/SAE预留" />
+			<item key="U0283"  		value="ISO/SAE预留" />
+			<item key="U0284"  		value="ISO/SAE预留" />
+			<item key="U0285"  		value="ISO/SAE预留" />
+			<item key="U0286"  		value="ISO/SAE预留" />
+			<item key="U0287"  		value="ISO/SAE预留" />
+			<item key="U0288"  		value="ISO/SAE预留" />
+			<item key="U0289"  		value="ISO/SAE预留" />
+			<item key="U0290"  		value="ISO/SAE预留" />
+			<item key="U0291"  		value="与换档控制模块B失去通讯" />
+			<item key="U0292"  		value="与驱动马达控制模块B失去通讯" />
+			<item key="U0293"  		value="与混合动力传动控制模块失去通讯" />
+			<item key="U0294"  		value="与动力传动控制监控器模块失去通讯" />
+			<item key="U0295"  		value="与AC到AC转换控制模块失去通讯" />
+			<item key="U0296"  		value="与AC到DC转换控制模块A失去通讯" />
+			<item key="U0297"  		value="与AC到DC转换控制模块B失去通讯" />
+			<item key="U0298"  		value="与DC到DC转换控制模块A失去通讯" />
+			<item key="U0299"  		value="与DC到DC转换控制模块B失去通讯" />
+			<item key="U0300"  		value="内部控制模块软件不兼容" />
+			<item key="U0301"  		value="软件与ECM/PCM不兼容" />
+			<item key="U0302"  		value="软件与变速器控制模块不兼容" />
+			<item key="U0303"  		value="软件与分动箱控制模块不兼容" />
+			<item key="U0304"  		value="软件与换档控制模块A不兼容" />
+			<item key="U0305"  		value="软件与巡航控制模块不兼容" />
+			<item key="U0306"  		value="软件与燃油喷油嘴控制模块不兼容" />
+			<item key="U0307"  		value="软件与预热塞控制模块不兼容" />
+			<item key="U0308"  		value="软件与节气门执行器控制模块不兼容" />
+			<item key="U0309"  		value="软件与代用燃油控制模块不兼容" />
+			<item key="U0310"  		value="软件与燃油泵控制模块不兼容" />
+			<item key="U0311"  		value="软件与驱动马达控制模块不兼容" />
+			<item key="U0312"  		value="软件与电瓶能量控制模块A不兼容" />
+			<item key="U0313"  		value="软件与电瓶能量控制模块B不兼容" />
+			<item key="U0314"  		value="软件与四轮驱动离合器控制模块不兼容" />
+			<item key="U0315"  		value="软件与ABS（防抱死制动系统）控制模块不兼容" />
+			<item key="U0316"  		value="软件与车辆动态控制模块不兼容" />
+			<item key="U0317"  		value="软件与泊车制动控制模块不兼容" />
+			<item key="U0318"  		value="软件与制动系统控制模块不兼容" />
+			<item key="U0319"  		value="软件与转向作用控制模块不兼容" />
+			<item key="U0320"  		value="软件与动力转向控制模块不兼容" />
+			<item key="U0321"  		value="软件与悬挂控制模块不兼容" />
+			<item key="U0322"  		value="软件与车身控制模块不兼容" />
+			<item key="U0323"  		value="软件与仪表板控制模块不兼容" />
+			<item key="U0324"  		value="软件与暖风空调系统控制模块不兼容" />
+			<item key="U0325"  		value="软件与辅助加热器控制模块不兼容" />
+			<item key="U0326"  		value="软件与车辆防盗系统控制模块不兼容" />
+			<item key="U0327"  		value="软件与车辆安全系统控制模块不兼容" />
+			<item key="U0328"  		value="软件与转向角传感器模块不兼容" />
+			<item key="U0329"  		value="软件与转向柱控制模块不兼容" />
+			<item key="U0330"  		value="软件与胎压监控器模块不兼容" />
+			<item key="U0331"  		value="软件与车身控制模块A不兼容" />
+			<item key="U0332"  		value="软件与多轴加速度传感器模块不兼容" />
+			<item key="U0333"  		value="软件与换档控制模块B不兼容" />
+			<item key="U0334"  		value="软件与收音机不兼容" />
+			<item key="U0400"  		value="接收到的数据无效" />
+			<item key="U0401"  		value="来自ECM/PCM A的数据无效" />
+			<item key="U0402"  		value="来自TCM的数据无效" />
+			<item key="U0403"  		value="来自分动箱控制模块的数据无效" />
+			<item key="U0404"  		value="来自换挡控制模块A的数据无效" />
+			<item key="U0405"  		value="来自巡航控制模块的数据无效" />
+			<item key="U0406"  		value="来自燃油喷油嘴控制模块的数据无效" />
+			<item key="U0407"  		value="来自预热塞控制模块的数据无效" />
+			<item key="U0408"  		value="来自节气门执行器控制模块的数据无效" />
+			<item key="U0409"  		value="来自代用燃油控制模块的数据无效" />
+			<item key="U0410"  		value="来自燃油泵控制模块的数据无效" />
+			<item key="U0411"  		value="来自驱动马达控制模块A的数据无效" />
+			<item key="U0412"  		value="来自电瓶能量控制模块A的数据无效" />
+			<item key="U0413"  		value="来自电瓶能量控制模块B的数据无效" />
+			<item key="U0414"  		value="来自4轮驱动离合器控制模块的数据无效" />
+			<item key="U0415"  		value="来自ABS（防抱死制动系统）控制模块的数据无效" />
+			<item key="U0416"  		value="来自车辆动态控制模块的数据无效" />
+			<item key="U0417"  		value="来自泊车制动控制模块的数据无效" />
+			<item key="U0418"  		value="来自制动系统控制模块的数据无效" />
+			<item key="U0419"  		value="来自转向作用控制模块的数据无效" />
+			<item key="U0420"  		value="来自动力转向控制模块的数据无效" />
+			<item key="U0421"  		value="来自悬挂控制模块的数据无效" />
+			<item key="U0422"  		value="来自车身控制模块的数据无效" />
+			<item key="U0423"  		value="来自仪表板控制模块的数据无效" />
+			<item key="U0424"  		value="来自暖风空调系统控制模块的数据无效" />
+			<item key="U0425"  		value="来自辅助加热器控制模块的数据无效" />
+			<item key="U0426"  		value="来自车辆防盗系统控制模块的数据无效" />
+			<item key="U0427"  		value="来自车辆安全系统控制模块的数据无效" />
+			<item key="U0428"  		value="来自转向角传感器模块的数据无效" />
+			<item key="U0429"  		value="来自转向柱控制模块的数据无效" />
+			<item key="U0430"  		value="来自胎压监控器模块的数据无效" />
+			<item key="U0431"  		value="来自车身控制模块A的数据无效" />
+			<item key="U0432"  		value="来自多轴加速度传感器模块的数据无效" />
+			<item key="U0433"  		value="来自巡航控制前面距离范围传感器的数据无效" />
+			<item key="U0434"  		value="来自主动侧翻控制模块的数据无效" />
+			<item key="U0435"  		value="来自后动力转向控制模块的数据无效" />
+			<item key="U0436"  		value="来自前差速控制模块的数据无效" />
+			<item key="U0437"  		value="来自后差速控制模块的数据无效" />
+			<item key="U0438"  		value="来自挂车制动控制模块的数据无效" />
+			<item key="U0439"  		value="来自全地形（越野）控制模块的数据无效" />
+			<item key="U043A"  		value="ISO/SAE预留" />
+			<item key="U0441"  		value="来自排放标准控制信息的数据无效" />
+			<item key="U0442"  		value="来自ECM/PCM B的数据无效" />
+			<item key="U0443"  		value="来自车身控制模块B的数据无效" />
+			<item key="U0444"  		value="来自车身控制模块C的数据无效" />
+			<item key="U0445"  		value="来自车身控制模块D的数据无效" />
+			<item key="U0446"  		value="来自车身控制模块E的数据无效" />
+			<item key="U0447"  		value="来自网关A的数据无效" />
+			<item key="U0448"  		value="来自网关B的数据无效" />
+			<item key="U0449"  		value="来自网关C的数据无效" />
+			<item key="U044A"  		value="来自网关D的数据无效" />
+			<item key="U0451"  		value="来自网关E的数据无效" />
+			<item key="U0452"  		value="来自安全气囊控制模块的数据无效" />
+			<item key="U0453"  		value="来自左侧侧向安全气囊控制模块的数据无效" />
+			<item key="U0454"  		value="来自右侧侧向安全气囊控制模块的数据无效" />
+			<item key="U0455"  		value="来自入座分级系统模块的数据无效" />
+			<item key="U0456"  		value="来自冷却液温度控制模块的数据无效" />
+			<item key="U0457"  		value="来自信息中心A的数据无效" />
+			<item key="U0458"  		value="来自信息中心B的数据无效" />
+			<item key="U0459"  		value="来自头顶显示的数据无效" />
+			<item key="U045A"  		value="来自泊车辅助控制模块A的数据无效" />
+			<item key="U0461"  		value="来自音频警报控制模块的数据无效" />
+			<item key="U0462"  		value="来自罗盘模块的数据无效" />
+			<item key="U0463"  		value="来自导航显示模块的数据无效" />
+			<item key="U0464"  		value="来自导航控制模块的数据无效" />
+			<item key="U0465"  		value="来自电动力输出控制模块的数据无效" />
+			<item key="U0466"  		value="来自后暖风空调系统控制模块的数据无效" />
+			<item key="U0467"  		value="来自燃油添加剂控制模块的数据无效" />
+			<item key="U0468"  		value="来自燃料电池控制模块的数据无效" />
+			<item key="U0469"  		value="来自起动器/发电机控制模块的数据无效" />
+			<item key="U046A"  		value="来自天窗控制模块的数据无效" />
+			<item key="U0471"  		value="来自安全气囊系统传感器A的数据无效" />
+			<item key="U0472"  		value="来自安全气囊系统传感器B的数据无效" />
+			<item key="U0473"  		value="来自安全气囊系统传感器C的数据无效" />
+			<item key="U0474"  		value="来自安全气囊系统传感器D的数据无效" />
+			<item key="U0475"  		value="来自安全气囊系统传感器E的数据无效" />
+			<item key="U0476"  		value="来自安全气囊系统传感器F的数据无效" />
+			<item key="U0477"  		value="来自安全气囊系统传感器G的数据无效" />
+			<item key="U0478"  		value="来自安全气囊系统传感器H的数据无效" />
+			<item key="U0479"  		value="来自安全气囊系统传感器I的数据无效" />
+			<item key="U047A"  		value="来自安全气囊系统传感器J的数据无效" />
+			<item key="U047B"  		value="来自安全气囊系统传感器K的数据无效" />
+			<item key="U047C"  		value="来自安全气囊系统传感器L的数据无效" />
+			<item key="U047D"  		value="来自安全气囊系统传感器M的数据无效" />
+			<item key="U047E"  		value="来自安全气囊系统传感器N的数据无效" />
+			<item key="U0481"  		value="来自自动照明控制模块的数据无效" />
+			<item key="U0482"  		value="来自大灯位置控制模块的数据无效" />
+			<item key="U0483"  		value="来自前照明控制模块的数据无效" />
+			<item key="U0484"  		value="来自后照明控制模块A的数据无效" />
+			<item key="U0485"  		value="来自收音机的数据无效" />
+			<item key="U0486"  		value="来自天线控制模块的数据无效" />
+			<item key="U0487"  		value="来自音频放大器的数据无效" />
+			<item key="U0488"  		value="来自数字光盘播放器/转换器模块A的数据无效" />
+			<item key="U0489"  		value="来自数字光盘播放器/转换器模块B的数据无效" />
+			<item key="U040A"  		value="来自数字光盘播放器/转换器模块C的数据无效" />
+			<item key="U0491"  		value="来自数字光盘播放器/转换器模块D的数据无效" />
+			<item key="U0492"  		value="来自电视的数据无效" />
+			<item key="U0493"  		value="来自个人电脑的数据无效" />
+			<item key="U0494"  		value="来自数字音频控制模块A的数据无效" />
+			<item key="U0495"  		value="来自数字音频控制模块B的数据无效" />
+			<item key="U0496"  		value="来自预定娱乐接收器模块的数据无效" />
+			<item key="U0497"  		value="来自后娱乐控制模块A的数据无效" />
+			<item key="U0498"  		value="来自电话控制模块的数据无效" />
+			<item key="U0499"  		value="来自远程信息处理控制模块的数据无效" />
+			<item key="U049A"  		value="来自车门控制模块A的数据无效" />
+			<item key="U0501"  		value="来自车门控制模块B的数据无效" />
+			<item key="U0502"  		value="来自车门控制模块C的数据无效" />
+			<item key="U0503"  		value="来自车门控制模块D的数据无效" />
+			<item key="U0504"  		value="来自车门控制模块E的数据无效" />
+			<item key="U0505"  		value="来自车门控制模块F的数据无效" />
+			<item key="U0506"  		value="来自车门控制模块G的数据无效" />
+			<item key="U0507"  		value="来自折叠顶篷控制模块的数据无效" />
+			<item key="U0508"  		value="来自可移动天窗控制模块的数据无效" />
+			<item key="U0509"  		value="来自座椅控制模块A的数据无效" />
+			<item key="U050A"  		value="来自座椅控制模块B的数据无效" />
+			<item key="U0511"  		value="来自座椅控制模块C的数据无效" />
+			<item key="U0512"  		value="来自座椅控制模块D的数据无效" />
+			<item key="U0513"  		value="来自横摆率传感器模块的数据无效" />
+			<item key="U0514"  		value="来自后视镜控制模块A的数据无效" />
+			<item key="U0515"  		value="来自遥控功能的数据无效" />
+			<item key="U0516"  		value="来自车门开关A的数据无效" />
+			<item key="U0517"  		value="来自车门开关B的数据无效" />
+			<item key="U0518"  		value="来自车门开关C的数据无效" />
+			<item key="U0519"  		value="来自车门开关D的数据无效" />
+			<item key="U051A"  		value="来自车门开关E的数据无效" />
+			<item key="U0521"  		value="来自车门开关F的数据无效" />
+			<item key="U0522"  		value="来自车门开关G的数据无效" />
+			<item key="U0523"  		value="来自车门车窗马达A的数据无效" />
+			<item key="U0524"  		value="来自车门车窗马达B的数据无效" />
+			<item key="U0525"  		value="来自车门车窗马达C的数据无效" />
+			<item key="U0526"  		value="来自车门车窗马达D的数据无效" />
+			<item key="U0527"  		value="来自车门车窗马达E的数据无效" />
+			<item key="U0528"  		value="来自车门车窗马达F的数据无效" />
+			<item key="U0529"  		value="来自车门车窗马达G的数据无效" />
+			<item key="U052A"  		value="来自加热式方向盘模块的数据无效" />
+			<item key="U0531"  		value="来自后门模块的数据无效" />
+			<item key="U0532"  		value="来自雨水感应模块的数据无效" />
+			<item key="U0533"  		value="来自左侧障碍检测控制模块的数据无效" />
+			<item key="U0534"  		value="来自右侧障碍检测控制模块的数据无效" />
+			<item key="U0535"  		value="来自方便呼叫模块的数据无效" />
+			<item key="U0536"  		value="来自横向加速度传感器模块的数据无效" />
+			<item key="U0537"  		value="来自柱锁模块的数据无效" />
+			<item key="U0538"  		value="来自数字音频控制模块C的数据无效" />
+			<item key="U0539"  		value="来自数字音频控制模块D的数据无效" />
+			<item key="U053A"  		value="来自车窗防夹控制模块A的数据无效" />
+			<item key="U0541"  		value="来自车窗防夹控制模块B的数据无效" />
+			<item key="U0542"  		value="来自大灯控制模块A的数据无效" />
+			<item key="U0543"  		value="来自大灯控制模块B的数据无效" />
+			<item key="U0544"  		value="来自泊车辅助控制模块B的数据无效" />
+			<item key="U0545"  		value="来自脚踏板控制模块的数据无效" />
+			<item key="U0546"  		value="来自前娱乐控制模块的数据无效" />
+			<item key="U0547"  		value="来自座椅控制模块E的数据无效" />
+			<item key="U0548"  		value="来自座椅控制模块F的数据无效" />
+			<item key="U0549"  		value="来自遥控附件模块的数据无效" />
+			<item key="U054A"  		value="来自后娱乐控制模块B的数据无效" />
+			<item key="U0551"  		value="来自碰撞分级系统模块的数据无效" />
+			<item key="U0552"  		value="来自脚踏板控制模块B的数据无效" />
+			<item key="U0553"  		value="来自后照明控制模块B的数据无效" />
+			<item key="U0554"  		value="ISO/SAE预留" />
+			<item key="U0555"  		value="ISO/SAE预留" />
+			<item key="U0556"  		value="ISO/SAE预留" />
+			<item key="U0557"  		value="ISO/SAE预留" />
+			<item key="U0558"  		value="ISO/SAE预留" />
+			<item key="U0559"  		value="ISO/SAE预留" />
+			<item key="U0560"  		value="ISO/SAE预留" />
+			<item key="U0561"  		value="ISO/SAE预留" />
+			<item key="U0562"  		value="ISO/SAE预留" />
+			<item key="U0563"  		value="ISO/SAE预留" />
+			<item key="U0564"  		value="ISO/SAE预留" />
+			<item key="U0565"  		value="ISO/SAE预留" />
+			<item key="U0566"  		value="ISO/SAE预留" />
+			<item key="U0567"  		value="ISO/SAE预留" />
+			<item key="U0568"  		value="ISO/SAE预留" />
+			<item key="U0569"  		value="ISO/SAE预留" />
+			<item key="U0570"  		value="ISO/SAE预留" />
+			<item key="U0571"  		value="ISO/SAE预留" />
+			<item key="U0572"  		value="ISO/SAE预留" />
+			<item key="U0573"  		value="ISO/SAE预留" />
+			<item key="U0574"  		value="ISO/SAE预留" />
+			<item key="U0575"  		value="ISO/SAE预留" />
+			<item key="U0576"  		value="ISO/SAE预留" />
+			<item key="U0577"  		value="ISO/SAE预留" />
+			<item key="U0578"  		value="ISO/SAE预留" />
+			<item key="U0579"  		value="ISO/SAE预留" />
+			<item key="U0580"  		value="ISO/SAE预留" />
+			<item key="U0581"  		value="ISO/SAE预留" />
+			<item key="U0582"  		value="ISO/SAE预留" />
+			<item key="U0583"  		value="ISO/SAE预留" />
+			<item key="U0584"  		value="ISO/SAE预留" />
+			<item key="U0585"  		value="ISO/SAE预留" />
+			<item key="U0586"  		value="ISO/SAE预留" />
+			<item key="U0587"  		value="ISO/SAE预留" />
+			<item key="U0588"  		value="ISO/SAE预留" />
+			<item key="U0589"  		value="ISO/SAE预留" />
+			<item key="U0590"  		value="ISO/SAE预留" />
+			<item key="U0591"  		value="ISO/SAE预留" />
+			<item key="U0592"  		value="来自换档控制模块B的数据无效" />
+			<item key="U0593"  		value="来自驱动马达控制模块B的数据无效" />
+			<item key="U0594"  		value="来自混合动力传动控制模块的数据无效" />
+			<item key="U0595"  		value="来自动力传动控制模块的数据无效" />
+			<item key="U0596"  		value="AC到AC转换控制模块的数据无效" />
+			<item key="U0597"  		value="AC到DC转换控制模块A的数据无效" />
+			<item key="U0598"  		value="AC到DC转换控制模块B的数据无效" />
+			<item key="U0599"  		value="DC到DC转换控制模块A的数据无效" />
+			<item key="U059A"  		value="DC到DC转换控制模块B的数据无效" />
+			<item key="U3000"  		value="控制模块" />
+			<item key="U3001"  		value="控制模块不适当关闭" />
+			<item key="U3002"  		value="车辆识别号" />
+			<item key="U3003"  		value="电瓶电压" />
+			<item key="U3004"  		value="附件电源继电器" />
+			<item key="U3005"  		value="附件电源剩余电量" />
+			<item key="U3006"  		value="控制模块输入电源A" />
+			<item key="U3007"  		value="控制模块输入电源B" />
+			<item key="U3008"  		value="控制模块地线A" />
+			<item key="U3009"  		value="控制模块地线B" />
+			<item key="U300A"  		value="点火开关" />
+			<item key="U300B"  		value="点火输入ACC（附件）/ON（打开）/START（起动）" />
+			<item key="U300C"  		value="点火输入OFF（关闭）/START（起动）" />
+			<item key="U300D"  		value="点火输入ON（打开）/START（起动）" />
+			<item key="U300E"  		value="点火输入ON（打开）" />
+			<item key="U300F"  		value="点火输入ACC（附件）" />
+			<item key="U3010"  		value="点火输入START（起动）" />
+			<item key="U3011"  		value="点火输入OFF（关闭）" />
+		</node>
+
+	</node>
+	<node subfix="widget">
+		<node subfix="tableView">
+			<node subfix="obdfaultlist" >
+				<item key="width" value="750" />
+				<item key="height" value="35" />
+
+				<node subfix="layer" >
+					<item key="mode" value="draw" />
+					<item key="radius" value="0" />
+					<item key="borderWidth" value="0" />
+					<item key="borderColor" value="FEFEFE" />
+					<item key="backgroundColor" value="FEFEFE" />
+					<item key="focusBorderColor" value="ccccff" />
+					<item key="focusBackgroundColor" value="ccccff" />
+				</node>
+				<array subfix="items" >
+					<item key="type" value="abslabel" />
+					<item key="left" value="10" />
+					<item key="top" value="5" />
+					<item key="width" value="730" />
+					<item key="height" value="32" />
+					<item key="field" value="code" />
+					<node subfix="visibile" >
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style" >
+						<node subfix="label" >
+							<item key="align" value="left" />
+							<item key="color" value="ff0000" />
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="obdfaultfault" >
+				<item key="width" value="750" />
+				<item key="height" value="100" />
+
+				<node subfix="layer" >
+					<item key="mode" value="draw" />
+					<item key="radius" value="0" />
+					<item key="borderWidth" value="0" />
+					<item key="borderColor" value="FEFEFE" />
+					<item key="backgroundColor" value="FEFEFE" />
+					<item key="focusBorderColor" value="ccccff" />
+					<item key="focusBackgroundColor" value="ccccff" />
+				</node>
+				<array subfix="items" >
+					<item key="type" value="abslabel" />
+					<item key="left" value="10" />
+					<item key="top" value="5" />
+					<item key="width" value="730" />
+					<item key="height" value="32" />
+					<item key="field" value="code" />
+					<node subfix="visibile" >
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style" >
+						<node subfix="label" >
+							<item key="align" value="left" />
+							<item key="color" value="FF0000" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="absmline" />
+					<item key="left" value="10" />
+					<item key="top" value="40" />
+					<item key="width" value="730" />
+					<item key="height" value="60" />
+					<item key="field" value="msg" />
+					<item key="fontheight" value="26" />
+					<node subfix="visibile" >
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style" >
+						<node subfix="label" >
+							<item key="align" value="left" />
+							<item key="color" value="FF0000" />
+						</node>
+					</node>
+				</array>
+			</node>
+		</node>
+		<node subfix="obd">
+			<node subfix="obd_faultScan">
+				<item key="skipwxapp" value="1" />
+				<item key="title" value="lang.obd.menu.show" />
+				<item key="lineheight" value="100" />
+				<item key="width" value="750" />
+				<item key="height" value="1300" />
+				<item key="bind" value="dev" />
+				<node subfix="background">
+					<item key="image" value="images/obd/obd_bg.png" />
+				</node>
+				<node subfix="titlebar">
+					<node subfix="text">
+						<item key="color" value="FEFEFE" desc="ffa500" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+				</node>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="50" />
+					<item key="top" value="30" />
+					<item key="width" value="650" />
+					<item key="height" value="650" />
+					<item key="logic_width" value="400" />
+					<item key="logic_height" value="400" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="95" />
+						<item key="top" value="32" />
+						<item key="width" value="209" />
+						<item key="height" value="336" />
+						<item key="lineheight" value="3" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/obd/scan_car.png" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absscanami" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="400" />
+						<item key="height" value="400" />
+						<item key="lineheight" value="3" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/obd/scan_box.png" />
+							<item key="line" value="images/obd/scan_line.png" />
+						</node>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="700" />
+					<item key="width" value="750" />
+					<item key="height" value="600" />
+					<item key="lineheight" value="108" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="background">
+							<item key="color" value="FEFEFE" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="abstbform" />
+					<item key="left" value="0" />
+					<item key="top" value="700" />
+					<item key="width" value="750" />
+					<item key="height" value="550" />
+					<item key="faultscroll" value="1" />
+					<item key="id" value="obdfaultlist" />
+					<item key="backGroundColor" value="" />
+					<item key="backGroundImage" value="" />
+					<item key="padding" value="0" />
+					<item key="separator" value="0" />
+					<item key="cell" value="list" />
+					<item key="field" value="scanfin" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+						<item key="1" value="0" />
+					</node>
+					<node subfix="header">
+						<item key="height" value="0" />
+					</node>
+					<node subfix="footer">
+						<item key="height" value="0" />
+					</node>
+					<item key="rows" value="obd.faultrows" />
+					<item key="widget" value="widget.tableView.obdfaultlist" />
+					<node subfix="section">
+						<item key="height" value="35" />
+					</node>
+					<node subfix="header">
+						<item key="height" value="0" />
+					</node>
+					<node subfix="footer">
+						<item key="height" value="0" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="700" />
+					<item key="width" value="750" />
+					<item key="height" value="600" />
+					<item key="lineheight" value="45" />
+					<item key="field" value="scanfin" />
+					<node subfix="visibile">
+						<item key="default" value="0" />
+						<item key="1" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="background">
+							<item key="color" value="FEFEFE" />
+						</node>
+					</node>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitemsweep" />
+						<item key="icon" value="images/obd/sweep_result1.png" />
+						<item key="label" value="lang.obd.fault.engine" />
+						<item key="field" value="lloc.obd.fengine" />
+						<item key="stylefield" value="lloc.obd.fengine" />
+						<node subfix="format">
+							<item key="type" value="dict" />
+							<item key="dict" value="lang.device.dict.obdfault" />
+						</node>
+						<node subfix="style">
+							<item key="defclr" value="0" />
+							<node subfix="def">
+								<item key="color" value="00ff00" />
+							</node>
+							<node subfix="1">
+								<item key="color" value="ff0000" />
+							</node>
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="obdfaultdtl" />
+							</array>
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.obd.faultInfo" />
+							</array>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitemsweep" />
+						<item key="icon" value="images/obd/sweep_result2.png" />
+						<item key="label" value="lang.obd.fault.gearbox" />
+						<item key="field" value="lloc.obd.fgearbox" />
+						<item key="stylefield" value="lloc.obd.fgearbox" />
+						<node subfix="format">
+							<item key="type" value="dict" />
+							<item key="dict" value="lang.device.dict.obdfault" />
+						</node>
+						<node subfix="style">
+							<item key="defclr" value="0" />
+							<node subfix="def">
+								<item key="color" value="00ff00" />
+							</node>
+							<node subfix="1">
+								<item key="color" value="ff0000" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitemsweep" />
+						<item key="icon" value="images/obd/sweep_result3.png" />
+						<item key="label" value="lang.obd.fault.safe" />
+						<item key="field" value="lloc.obd.fsafe" />
+						<item key="stylefield" value="lloc.obd.fsafe" />
+						<node subfix="format">
+							<item key="type" value="dict" />
+							<item key="dict" value="lang.device.dict.obdfault" />
+						</node>
+						<node subfix="style">
+							<item key="defclr" value="0" />
+							<node subfix="def">
+								<item key="color" value="00ff00" />
+							</node>
+							<node subfix="1">
+								<item key="color" value="ff0000" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitemsweep" />
+						<item key="icon" value="images/obd/sweep_result4.png" />
+						<item key="label" value="lang.obd.fault.brake" />
+						<item key="field" value="lloc.obd.fbrake" />
+						<item key="stylefield" value="lloc.obd.fbrake" />
+						<node subfix="format">
+							<item key="type" value="dict" />
+							<item key="dict" value="lang.device.dict.obdfault" />
+						</node>
+						<node subfix="style">
+							<item key="defclr" value="0" />
+							<node subfix="def">
+								<item key="color" value="00ff00" />
+							</node>
+							<node subfix="1">
+								<item key="color" value="ff0000" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitemsweep" />
+						<item key="icon" value="images/obd/sweep_result5.png" />
+						<item key="label" value="lang.obd.fault.other" />
+						<item key="field" value="lloc.obd.fother" />
+						<item key="stylefield" value="lloc.obd.fother" />
+						<node subfix="format">
+							<item key="type" value="dict" />
+							<item key="dict" value="lang.device.dict.obdfault" />
+						</node>
+						<node subfix="style">
+							<item key="defclr" value="0" />
+							<node subfix="def">
+								<item key="color" value="00ff00" />
+							</node>
+							<node subfix="1">
+								<item key="color" value="ff0000" />
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,51 @@
+ue="abslabel" />
+							<item key="label" value="适配问题" />
+							<item key="left" value="0" />
+							<item key="top" value="20" />
+							<item key="width" value="160" />
+							<item key="height" value="36" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="color" value="000000" />
+									<item key="align" value="center" />
+								</node>
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="50" />
+					<item key="ptop" value="430" />
+					<item key="width" value="650" />
+					<item key="pheight" value="780" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="textarea" />
+						<item key="field" value="body" />
+						<item key="label" value="故障描述：" />
+						<item key="labelheight" value="45" />
+						<item key="height" value="600" />
+						<item key="stylelink" value="widget.root.style.textarea" />
+					</array>
+					<array subfix="items">
+						<item key="type" value="space" />
+						<item key="height" value="60" />
+					</array>
+					<array subfix="items">
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="text" value="lang.common.keys.save" />
+						<item key="action" value="actions.deploy.101810" />
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

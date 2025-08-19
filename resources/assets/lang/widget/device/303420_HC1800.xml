@@ -1,0 +1,1486 @@
+tylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4665" />
+							<item key="label" value="lang.device.303420.4665" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F05" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无限制（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="OFF状态无数据控制" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4666" />
+							<item key="label" value="lang.device.303420.4666" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F06" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无切换功能" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="长按开门切换RKEPKE" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="长按功能+开锁键切换PKERKE（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4667" />
+							<item key="label" value="lang.device.303420.4667" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F07" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="待定1（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4668" />
+							<item key="label" value="lang.device.303420.4668" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F08" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="正常检测（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="JEEP油路检测模式" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4669" />
+							<item key="label" value="lang.device.303420.4669" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F09" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无延时（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="ACC延时（老迈腾）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466A" />
+							<item key="label" value="lang.device.303420.466A" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0A" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="供电正常（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="供电加长" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466B" />
+							<item key="label" value="lang.device.303420.466B" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0B" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="状态跟随APP（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="数据锁状态" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466C" />
+							<item key="label" value="lang.device.303420.466C" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0C" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无检测（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="P档检测" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466D" />
+							<item key="label" value="lang.device.303420.466D" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0D" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="门边有递减" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="门边无递减（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466E" />
+							<item key="label" value="lang.device.303420.466E" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0E" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="锁状态有递减" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="锁状态无递减（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="466F" />
+							<item key="label" value="lang.device.303420.466F" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0F" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="根据遥控器类型" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="APP解锁后RKE模式（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="900" />
+							<item key="width" value="1" />
+							<item key="top" value="0" />
+							<item key="height" value="1" />
+							<item key="field" value="addr" />
+							<item key="defval" value="4660" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="complex" />
+							<item key="lineheight" value="45" />
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="text" value="lang.common.keys.query" />
+								<item key="action" value="actions.device.303420_qry" />
+							</array>
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="enable_field" value="value" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="text" value="lang.common.keys.set" />
+								<item key="action" value="actions.device.303420_set" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<item key="didAppear" value="actions.device.303420_qry" />
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="720" />
+						<item key="height" value="1200" />
+						<item key="title" value="lang.device.303420.tab2" />
+						<item key="lineheight" value="45" />
+						<item key="scroll" value="1" />
+						<item key="new_vid" value="1" />
+						<item key="maxheight" value="2000" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4670" />
+							<item key="label" value="lang.device.303420.4670" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F00" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="机械钥匙" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="原车一键" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4671" />
+							<item key="label" value="lang.device.303420.4671" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F01" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="门边报警开" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="门边报警关" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4672" />
+							<item key="label" value="lang.device.303420.4672" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F02" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="OFF状态直接长按锁门启动" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="锁门3S内长按锁门启动（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4673" />
+							<item key="label" value="lang.device.303420.4673" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F03" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="遥控熄火锁门一次（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="遥控熄火锁门二次" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="遥控熄火锁门三次" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4674" />
+							<item key="label" value="lang.device.303420.4674" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F04" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="锁门OFF状态供电（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="锁门OFF状态不供电（欧蓝德）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4675" />
+							<item key="label" value="lang.device.303420.4675" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F05" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="正常（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="MPV" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4676" />
+							<item key="label" value="lang.device.303420.4676" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F06" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="原车一键默认" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="油泵为解防信号" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4677" />
+							<item key="label" value="lang.device.303420.4677" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F07" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="解防供电（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="解防后踩刹车供电" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4678" />
+							<item key="label" value="lang.device.303420.4678" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F08" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="备用转速数据（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="激活467C设置" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="默认" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4679" />
+							<item key="label" value="lang.device.303420.4679" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F09" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467A" />
+							<item key="label" value="lang.device.303420.467A" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0A" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="ON线控OFF遥控器控制" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="线控遥控器同时（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467B" />
+							<item key="label" value="lang.device.303420.467B" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0B" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="开锁不熄火（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="开锁熄火" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467C" />
+							<item key="label" value="lang.device.303420.467C" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0C" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="门把手上锁熄火（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="门把手上锁开锁行车" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467D" />
+							<item key="label" value="lang.device.303420.467D" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0D" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="有卡模式" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="无卡模式（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467E" />
+							<item key="label" value="lang.device.303420.467E" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0E" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="断网休眠" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="断网不休眠（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="467F" />
+							<item key="label" value="lang.device.303420.467F" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0F" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="ID在SIM卡（默认）" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="ID在主机" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="900" />
+							<item key="width" value="1" />
+							<item key="top" value="0" />
+							<item key="height" value="1" />
+							<item key="field" value="addr" />
+							<item key="defval" value="4670" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="complex" />
+							<item key="lineheight" value="45" />
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="text" value="lang.common.keys.query" />
+								<item key="action" value="actions.device.303420_qry" />
+							</array>
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="enable_field" value="value" />
+								<item key="text" value="lang.common.keys.set" />
+								<item key="action" value="actions.device.303420_set" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<item key="didAppear" value="actions.device.303420_qry" />
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="720" />
+						<item key="height" value="1200" />
+						<item key="title" value="lang.device.303420.tab3" />
+						<item key="lineheight" value="45" />
+						<item key="scroll" value="1" />
+						<item key="maxheight" value="2000" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4680" />
+							<item key="label" value="lang.device.303420.4680" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F00" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="默认" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="重启蓝牙" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="重启GSM模块" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="重启主机" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4681" />
+							<item key="label" value="lang.device.303420.4681" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F01" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="有油路检测" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="无油路检测" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4682" />
+							<item key="label" value="lang.device.303420.4682" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F02" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无开门转向灯提示" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="有开门转向灯提示" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4683" />
+							<item key="label" value="lang.device.303420.4683" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F03" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="车门开锁车门" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="车门开不锁车门无提示" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="车门开不锁车门喇叭提示" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4684" />
+							<item key="label" value="lang.device.303420.4684" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F04" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="遥控启动PKE关闭" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="遥控启动PKE使能" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4685" />
+							<item key="label" value="lang.device.303420.4685" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F05" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="PKE遥控器-30" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="通用防盗遥控器-31" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4686" />
+							<item key="label" value="lang.device.303420.4686" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F06" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="通用模式-30" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="老款Q5模式-31" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4687" />
+							<item key="label" value="lang.device.303420.4687" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F07" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="降窗关闭-30" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="降窗打开-31" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4688" />
+							<item key="label" value="lang.device.303420.4688" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F08" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="ACCON2断电-30" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="ACC不断-31" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="ON2不断-32" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="ACCON2不断-33" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4689" />
+							<item key="label" value="lang.device.303420.4689" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F09" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="待定1" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468A" />
+							<item key="label" value="lang.device.303420.468A" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0A" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="待定1" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468B" />
+							<item key="label" value="lang.device.303420.468B" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0B" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="待定1" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468C" />
+							<item key="label" value="lang.device.303420.468C" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0C" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="待定1" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="待定2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468D" />
+							<item key="label" value="lang.device.303420.468D" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0D" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="关闭" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="使能" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468E" />
+							<item key="label" value="lang.device.303420.468E" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0E" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="关闭" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="使能" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="468F" />
+							<item key="label" value="lang.device.303420.468F" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0F" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="关闭" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="使能" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="00" />
+								<item key="key" value="未设置" />
+							</array>
+						</array>
+
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="900" />
+							<item key="width" value="1" />
+							<item key="top" value="0" />
+							<item key="height" value="1" />
+							<item key="field" value="addr" />
+							<item key="defval" value="4680" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="complex" />
+							<item key="lineheight" value="45" />
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="text" value="lang.common.keys.query" />
+								<item key="action" value="actions.device.303420_qry" />
+							</array>
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="enable_field" value="value" />
+								<item key="text" value="lang.common.keys.set" />
+								<item key="action" value="actions.device.303420_set" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<item key="didAppear" value="actions.device.303420_qry" />
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="720" />
+						<item key="height" value="1200" />
+						<item key="title" value="lang.device.303420.tab4" />
+						<item key="lineheight" value="45" />
+						<item key="scroll" value="1" />
+						<item key="maxheight" value="2000" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4690" />
+							<item key="label" value="lang.device.303420.4690" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F00" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="有声模式" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="静音模式" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4691" />
+							<item key="label" value="lang.device.303420.4691" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F01" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="关" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="有ON后锁门升窗-31" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="自动开锁后升窗-32" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="每次锁后升窗-33" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4692" />
+							<item key="label" value="lang.device.303420.4692" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F02" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="遥控启动5分钟" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="遥控启动10分钟" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="遥控启动15分钟" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="34" />
+								<item key="key" value="遥控启动20分钟" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="35" />
+								<item key="key" value="遥控启动30分钟" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="36" />
+								<item key="key" value="遥控启动40分钟" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4693" />
+							<item key="label" value="lang.device.303420.4693" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F03" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="本田锁门升窗间隔1" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="34" />
+								<item key="key" value="本田锁门升窗间隔2" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="35" />
+								<item key="key" value="本田锁门升窗间隔3" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4694" />
+							<item key="label" value="lang.device.303420.4694" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F04" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="无" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="有熄火开锁" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="有刹车落锁熄火开锁" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="有刹车落锁熄火开锁A" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4695" />
+							<item key="label" value="lang.device.303420.4695" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F05" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="不设防" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="设防" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4696" />
+							<item key="label" value="lang.device.303420.4696" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F06" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="ON启动-启动" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="ON锁门启动-启动锁门" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="开锁ON锁门启动-开锁启动锁门" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="开锁锁门启动-(原车一键)" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="34" />
+								<item key="key" value="开锁锁门启动2-(原车一键)-34" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4697" />
+							<item key="label" value="lang.device.303420.4697" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F07" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="等待3S" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="等待6S" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="等待9S" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4698" />
+							<item key="label" value="lang.device.303420.4698" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F08" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="一键ON" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="一键ACC" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="4699" />
+							<item key="label" value="lang.device.303420.4699" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F09" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="丰田数据升窗" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="大众数据升窗" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="32" />
+								<item key="key" value="本田锁线升窗" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="33" />
+								<item key="key" value="大众锁线升窗" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469A" />
+							<item key="label" value="lang.device.303420.469A" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0A" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="不供电" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="供电" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469B" />
+							<item key="label" value="lang.device.303420.469B" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0B" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="不供电" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="供电" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469C" />
+							<item key="label" value="lang.device.303420.469C" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0C" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="门边输出" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="转向灯输出" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469D" />
+							<item key="label" value="lang.device.303420.469D" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0D" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="解锁随时可以启动" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="解锁40S内可以启动" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469E" />
+							<item key="label" value="lang.device.303420.469E" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0E" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="解锁后40S后不自锁" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="解锁后40S内不打开车门自锁" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listpicker" />
+							<item key="stylelink" value="widget.root.style.listpicker" />
+							<item key="field" value="469F" />
+							<item key="label" value="lang.device.303420.469F" />
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.xjhost.F0F" />
+							</node>
+							<array subfix="option">
+								<item key="val" value="30" />
+								<item key="key" value="RKE模式" />
+							</array>
+							<array subfix="option">
+								<item key="val" value="31" />
+								<item key="key" value="PKE模式" />
+							</array>
+						</array>
+
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="900" />
+							<item key="width" value="1" />
+							<item key="top" value="0" />
+							<item key="height" value="1" />
+							<item key="field" value="addr" />
+							<item key="defval" value="4690" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="complex" />
+							<item key="lineheight" value="45" />
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="text" value="lang.common.keys.query" />
+								<item key="action" value="actions.device.303420_qry" />
+							</array>
+							<array subfix="items">
+								<item key="rate" value="50" />
+								<item key="type" value="button" />
+								<item key="stylelink" value="widget.root.style.button" />
+								<item key="field" value="lname" />
+								<item key="enable_field" value="value" />
+								<item key="text" value="lang.common.keys.set" />
+								<item key="action" value="actions.device.303420_set" />
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="space" />
+							<item key="height" value="60" />
+						</array>
+						<item key="didAppear" value="actions.device.303420_qry" />
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

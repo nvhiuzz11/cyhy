@@ -1,0 +1,550 @@
+					<item key="drole" value="303415" />
+					<item key="field" value="303415" />
+					<item key="type" value="listswitch" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="label" value="lang.txncode.mng.303415" />
+					<item key="actionon" value="actions.device.303415_set" />
+					<item key="actionoff" value="actions.device.303415_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303415" />
+					</node>
+				</array>
+				<array subfix="items" desc="关锁自动升窗">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303419" />
+					<item key="field" value="303419" />
+					<item key="type" value="listswitch" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="label" value="lang.txncode.mng.303419" />
+					<item key="actionon" value="actions.device.303419_on" />
+					<item key="actionoff" value="actions.device.303419_off" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303419" />
+					</node>
+				</array>
+				<array subfix="items" desc="喇叭提示">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303417" />
+					<item key="field" value="303417" />
+					<item key="type" value="listswitch" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="label" value="lang.txncode.mng.303417" />
+					<item key="actionon" value="actions.device.303417_set" />
+					<item key="actionoff" value="actions.device.303417_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303417" />
+					</node>
+				</array>
+				<array subfix="items" desc="灯光闪烁">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303418" />
+					<item key="field" value="303418" />
+					<item key="type" value="listswitch" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="label" value="lang.txncode.mng.303418" />
+					<item key="actionon" value="actions.device.303418_set" />
+					<item key="actionoff" value="actions.device.303418_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303418" />
+					</node>
+				</array>
+				<array subfix="items" desc="点火时间">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303410" />
+					<item key="type" value="listpicker" />
+					<item key="field" value="303410" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303410" />
+					<item key="action" value="actions.device.303410_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303410" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_08" />
+						<item key="val" value="8" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_12" />
+						<item key="val" value="12" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_18" />
+						<item key="val" value="18" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_20" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_40" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_50" />
+						<item key="val" value="50" />
+					</array>
+				</array>
+				<array subfix="items" desc="自动熄火时间">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303413" />
+					<item key="type" value="listpicker" />
+					<item key="field" value="303413" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303413" />
+					<item key="action" value="actions.device.303413_set" />
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_5" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_10" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_20" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_40" />
+						<item key="val" value="40" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_60" />
+						<item key="val" value="60" />
+					</array>
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303413" />
+					</node>
+				</array>
+				<array subfix="items" desc="设置尾箱控制参数">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303430" />
+					<item key="type" value="listpicker" />
+					<item key="field" value="303430" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303430" />
+					<item key="action" value="actions.device.303430_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303430" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_3" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_5" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_10" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_20" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_25" />
+						<item key="val" value="25" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_3" />
+						<item key="val" value="131" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_5" />
+						<item key="val" value="133" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_10" />
+						<item key="val" value="138" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_15" />
+						<item key="val" value="143" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_20" />
+						<item key="val" value="148" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_25" />
+						<item key="val" value="153" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303430.delay_2_30" />
+						<item key="val" value="158" />
+					</array>
+				</array>
+				<array subfix="items" desc="设置升窗控制参数">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303431" />
+					<item key="field" value="303431" />
+					<item key="type" value="listpicker" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303431" />
+					<item key="action" value="actions.device.303431_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303431" />
+					</node>
+					<array subfix="option">
+						<item key="key" value="lang.device.303431.mode1" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303431.mode2" />
+						<item key="val" value="1" />
+					</array>
+				</array>
+				<array subfix="items" desc="震动灵敏度">
+					<item key="urole" value="303530" />
+					<item key="drole" value="303530" />
+					<item key="field" value="303530" />
+					<item key="type" value="listpicker" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303530" />
+					<item key="action" value="actions.device.303530_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303530" />
+					</node>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_0" /><item key="val" value="0" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_1" /><item key="val" value="1" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_2" /><item key="val" value="2" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_3" /><item key="val" value="3" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_4" /><item key="val" value="4" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303530.level_5" /><item key="val" value="5" /></array>
+				</array>
+				<array subfix="items" desc="喇叭声音大小">
+					<item key="urole" value="303538" />
+					<item key="drole" value="303538" />
+					<item key="field" value="303538" />
+					<item key="type" value="listpicker" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303538" />
+					<item key="action" value="actions.device.303538_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303538" />
+					</node>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_0" /><item key="val" value="0" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_1" /><item key="val" value="1" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_2" /><item key="val" value="2" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_3" /><item key="val" value="3" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_4" /><item key="val" value="4" /></array>
+					<array subfix="option"><item key="key" value="lang.device.303538.level_5" /><item key="val" value="5" /></array>
+				</array>
+				<array subfix="items" desc="同步里程">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303414" />
+					<item key="field" value="303414" />
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303414" />
+					<item key="field" value="lloc.mileage" />
+					<item key="field_subfix" value="lang.common.unit.km" />
+					<item key="action" value="actions.device.303414" />
+				</array>
+				<!-- <array subfix="items" desc="设置OBD协议车型">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303424" />
+					<item key="field" value="303424" />
+					<item key="type" value="listpicker" />
+					<item key="delay_change" value="1" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="label" value="lang.txncode.mng.303424" />
+					<item key="action" value="actions.device.303424_set" />
+					<node subfix="databind">
+						<item key="type" value="devcfg" />
+						<item key="config" value="303424" />
+					</node>
+					<array subfix="option">
+						<item key="val" value="0000" />
+						<item key="key" value="标准车系(默认)" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0100" />
+						<item key="key" value="大众/奥迪/斯柯达" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0200" />
+						<item key="key" value="别克/雪佛兰/凯迪拉克" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0300" />
+						<item key="key" value="福特/马自达" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0400" />
+						<item key="key" value="丰田/雷克萨斯" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0500" />
+						<item key="key" value="本田/讴歌" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0600" />
+						<item key="key" value="日产/英菲尼迪" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0700" />
+						<item key="key" value="起亚" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0800" />
+						<item key="key" value="现代" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0900" />
+						<item key="key" value="宝马 " />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0A00" />
+						<item key="key" value="奔驰" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0B00" />
+						<item key="key" value="斯巴鲁" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0C00" />
+						<item key="key" value="三菱" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0D00" />
+						<item key="key" value="雷诺" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0E00" />
+						<item key="key" value="标致/雪铁龙" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="0F00" />
+						<item key="key" value="路虎/捷豹" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1000" />
+						<item key="key" value="沃尔沃" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1100" />
+						<item key="key" value="双龙" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1200" />
+						<item key="key" value="克莱斯勒" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1300" />
+						<item key="key" value="奇瑞" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1400" />
+						<item key="key" value="吉利" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1500" />
+						<item key="key" value="比亚迪" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1600" />
+						<item key="key" value="长城" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1700" />
+						<item key="key" value="海马" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1800" />
+						<item key="key" value="中华" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1900" />
+						<item key="key" value="广汽传祺" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1A00" />
+						<item key="key" value="上汽名爵" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1B00" />
+						<item key="key" value="观致" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1C00" />
+						<item key="key" value="长安" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1D00" />
+						<item key="key" value="北汽" />
+					</array>
+					<array subfix="option">
+						<item key="val" value="1E00" />
+						<item key="key" value="上汽荣威" />
+					</array>
+				</array> -->
+				<array subfix="items" desc="学习摇控器">
+					<item key="urole" value="220013" />
+					<item key="drole" value="303103" />
+					<item key="field" value="303103" />
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.ctrl.303103" />
+					<item key="action" value="actions.device.303103" />
+				</array>
+				<array subfix="items" desc="读取固件版本号">
+					<item key="drole" value="303402" />
+					<item key="dmenu" value="303402" />
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="lang.txncode.mng.303402" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303402" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="10" />
+				</array>
+				<array subfix="items" desc="NFC写卡">
+					<item key="urole" value="220013" />
+					<!-- <item key="drole" value="303143" /> -->
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="NFC写卡" />
+					<item key="action" value="actions.device.303167" />
+					<item key="field" value="303167" />
+				</array>
+
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="10" />
+				</array>
+				
+				<array subfix="items">
+					<item key="urole" value="220013" />
+					<item key="mrole" value="dev_noti" />
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.device.menu.notifypushset" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.notifypushset" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="urole" value="220013" />
+					<item key="mrole" value="dev_alert" />
+					<item key="type" value="listitem" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.device.menu.alertpushset" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.alertpushset" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303534" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.mng.303534" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303534" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303535" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.mng.303535" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303535" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303551" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="lang.txncode.mng.303551" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303551" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="69" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

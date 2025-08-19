@@ -1,0 +1,90 @@
+	<item key="mrole" value="ble_mng" />
+						<item key="urole" value="220013" />
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitem" />
+						<item key="label" value="lang.ble.menu.bleset" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.bluebooth.bt_mng" />
+							</array>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="skipwxapp" value="1" />
+						<item key="stylelink" value="widget.root.style.listitem" />
+						<item key="label" value="lang.usr.menu.app_set" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.manager.app_mng" />
+							</array>
+						</node>
+					</array>
+					<!-- <array subfix="items">
+						<item key="skipwxapp" value="1" />
+						<item key="platform" value="ads" />
+						<item key="type" value="listitem" />
+						<item key="stylelink" value="widget.root.style.listitem" />
+						<item key="label" value="lang.toolbox.menu.ins_buy" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="chkphone" />
+								<item key="check" value="phone_unbind" />
+								<item key="main" value="1" />
+								<item key="info" value="lang.usr.alert.need_bphone" />
+								<node subfix="button0">
+									<node subfix="action">
+										<array subfix="steps">
+											<item key="type" value="controller" />
+											<item key="controller" value="FormController" />
+											<item key="widget" value="widget.usr.bindPhone" />
+										</array>
+									</node>
+								</node>
+							</array>
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.web.insurance" />
+							</array>
+						</node>
+					</array> -->
+				</array>
+				<array subfix="items">
+					<item key="skipwxapp" value="1" />
+					<item key="type" value="absbtn" />
+					<item key="left" value="600" />
+					<item key="top" value="30" />
+					<item key="width" value="120" />
+					<item key="pheight" value="120" />
+					<item key="service" value="1" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="30" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="FEFEFE" />
+							<item key="background" value="images/icon_service.png" />
+						</node>
+					</node>
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="getField" value="1" />
+							<item key="type" value="callphone" />
+							<item key="number" value="service" />
+						</array>
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

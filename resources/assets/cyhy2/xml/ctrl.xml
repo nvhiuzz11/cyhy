@@ -1,0 +1,1442 @@
+"type" value="absimg" />
+								<item key="field" value="lloc.dor_rb" />
+								<item key="field1" value="lloc.wnd_rb" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="750" />
+								<item key="height" value="350" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="image">
+									<item key="default" value="cyhy2/car2_dor_rb.png" />
+									<item key="10" value="cyhy2/car2_dor_rb_open.png" />
+									<item key="01" value="cyhy2/car2_dor_rb_wnd.png" />
+									<item key="11" value="cyhy2/car2_dor_rb_open_wnd.png" />
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absimg" />
+								<item key="field" value="lloc.trunk" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="750" />
+								<item key="height" value="350" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="image">
+									<item key="default" value="cyhy2/car2_trunk.png" />
+									<item key="1" value="cyhy2/car2_trunk_open.png" />
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="325" />
+							<item key="ptop" value="320" />
+							<item key="width" value="100" />
+							<item key="height" value="30" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/icon_page_2.png" />
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="312" />
+					<item key="ptop" value="200" />
+					<item key="width" value="126" />
+					<item key="height" value="126" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimgtimeout" />
+						<item key="id" value="stimeout" />
+						<item key="left" value="0" />
+						<item key="ptop" value="0" />
+						<item key="width" value="126" />
+						<item key="height" value="117" />
+						<item key="delay" value="333" />
+						<item key="image1" value="cyhy2/icon_time_3.png" />
+						<item key="image2" value="cyhy2/icon_time_3.png" />
+						<item key="image3" value="cyhy2/icon_time_33.png" />
+						<item key="image4" value="cyhy2/icon_time_2.png" />
+						<item key="image5" value="cyhy2/icon_time_2.png" />
+						<item key="image6" value="cyhy2/icon_time_22.png" />
+						<item key="image7" value="cyhy2/icon_time_1.png" />
+						<item key="image8" value="cyhy2/icon_time_1.png" />
+						<item key="image9" value="cyhy2/icon_time_11.png" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="pheight" value="450" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="-20" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="10" />
+						<item key="top" value="0" />
+						<item key="width" value="730" />
+						<item key="height" value="450" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="0" />
+							<item key="top" value="40" />
+							<item key="width" value="232" />
+							<item key="height" value="176" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_horn.png" />
+								<item key="selected" value="cyhy2/ctrl_horn_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303101" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="0" />
+							<item key="top" value="230" />
+							<item key="width" value="232" />
+							<item key="height" value="176" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_wndup.png" />
+								<item key="selected" value="cyhy2/ctrl_wndup_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303132" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="498" />
+							<item key="top" value="40" />
+							<item key="width" value="232" />
+							<item key="height" value="176" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_ac.png" />
+								<item key="selected" value="cyhy2/ctrl_ac_sel.png" />
+							</node>
+							<node subfix="action">
+								<array subfix="steps">
+									<item key="type" value="fldtouch" />
+									<item key="mode" value="switch" />
+									<item key="bind" value="dev" />
+									<item key="value" value="1" />
+									<node subfix="databind">
+										<item key="type" value="config" />
+										<item key="config" value="showair" />
+									</node>
+								</array>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="498" />
+							<item key="top" value="230" />
+							<item key="width" value="232" />
+							<item key="height" value="176" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_wnddown.png" />
+								<item key="selected" value="cyhy2/ctrl_wnddown_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303133" />
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="15" />
+						<item key="top" value="0" />
+						<item key="width" value="720" />
+						<item key="height" value="450" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<!-- 控制 -->
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="137" />
+							<item key="top" value="0" />
+							<item key="width" value="446" />
+							<item key="height" value="446" />
+							<item key="field" value="lloc.lockst" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/ctrl_circle.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="209" />
+							<item key="top" value="5" />
+							<item key="width" value="302" />
+							<item key="height" value="128" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_trunk.png" />
+								<item key="selected" value="cyhy2/ctrl_trunk_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303130" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="209" />
+							<item key="top" value="310" />
+							<item key="width" value="302" />
+							<item key="height" value="128" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_more.png" />
+								<item key="selected" value="cyhy2/ctrl_more_sel.png" />
+							</node>
+							<node subfix="action">
+								<array subfix="steps">
+									<item key="type" value="fldtouch" />
+									<item key="mode" value="switch" />
+									<item key="bind" value="dev" />
+									<item key="value" value="1" />
+									<node subfix="databind">
+										<item key="type" value="config" />
+										<item key="config" value="showmore" />
+									</node>
+								</array>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="140" />
+							<item key="top" value="70" />
+							<item key="width" value="138" />
+							<item key="height" value="302" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_unlock.png" />
+								<item key="selected" value="cyhy2/ctrl_unlock_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303115" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgbtn" />
+							<item key="left" value="440" />
+							<item key="top" value="70" />
+							<item key="width" value="138" />
+							<item key="height" value="302" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<item key="normal" value="cyhy2/ctrl_lock.png" />
+								<item key="selected" value="cyhy2/ctrl_lock_sel.png" />
+							</node>
+							<item key="action" value="actions.device.303110" />
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgstbtn" />
+							<item key="field" value="lloc.eng" />
+							<item key="left" value="243" />
+							<item key="top" value="100" />
+							<item key="width" value="234" />
+							<item key="height" value="234" />
+							<item key="tkeep" value="3000" />
+							<item key="sound" value="cyhy2/timer" />
+							<item key="amiid" value="stimeout" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="status">
+								<node subfix="default">
+									<item key="normal" value="cyhy2/ctrl_start.png" />
+									<item key="selected" value="cyhy2/ctrl_stop.png" />
+									<item key="action" value="actions.device.303120" />
+								</node>
+								<node subfix="1">
+									<item key="normal" value="cyhy2/ctrl_stop.png" />
+									<item key="selected" value="cyhy2/ctrl_start.png" />
+									<item key="action" value="actions.device.303125" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absani" />
+							<item key="field" value="lloc.eng" />
+							<item key="left" value="243" />
+							<item key="top" value="100" />
+							<item key="width" value="234" />
+							<item key="height" value="234" />
+							<node subfix="visibile">
+								<item key="default" value="0" />
+								<item key="0" value="1" />
+							</node>
+							<node subfix="run">
+								<item key="default" value="1" />
+								<item key="1" value="1" />
+							</node>
+							<item key="image" value="cyhy2/ctrl_stop_ro.png" />
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="ptop" value="70" />
+					<item key="width" value="750" />
+					<item key="height" value="750" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="5" />
+						<item key="ptop" value="0" />
+						<item key="width" value="80" />
+						<item key="height" value="80" />
+						<item key="field" value="ticon" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="dimage">
+								<item key="mode" value="swap" desc="cur" />
+								<item key="prefix" value="images/car/" />
+							</node>
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.form.modelIcon" />
+							</array>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="80" />
+						<item key="top" value="15" />
+						<item key="width" value="250" />
+						<item key="height" value="45" />
+						<item key="field" value="dev_name" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FFFFFF" />
+								<item key="size" value="14" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="580" />
+						<item key="top" value="" />
+						<item key="width" value="160" />
+						<item key="height" value="67" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="lloc.gsmol" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="50" />
+							<item key="height" value="50" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_gsm_of.png" />
+								<item key="1" value="cyhy2/st_gsm_ol.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="btol" />
+							<item key="left" value="50" />
+							<item key="top" value="0" />
+							<item key="width" value="50" />
+							<item key="height" value="50" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_bt_off.png" />
+								<item key="1" value="cyhy2/st_bt_ol.png" />
+								<item key="2" value="cyhy2/st_bt_valid.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="lloc.gpsol" />
+							<item key="left" value="100" />
+							<item key="top" value="0" />
+							<item key="width" value="50" />
+							<item key="height" value="50" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_gps_of.png" />
+								<item key="1" value="cyhy2/st_gps_ol.png" />
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="pheight" value="300" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="center" />
+						<item key="rate" value="0.50" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="field" value="lloc.eng" />
+						<item key="left" value="10" />
+						<item key="top" value="0" />
+						<item key="width" value="727" />
+						<item key="height" value="170" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="cyhy2/st_bg.png" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="10" />
+						<item key="top" value="0" />
+						<item key="width" value="727" />
+						<item key="height" value="170" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="5" />
+							<item key="width" value="727" />
+							<item key="height" value="30" />
+							<item key="label" value="车辆当前状态" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="lloc.eng" />
+							<item key="left" value="30" />
+							<item key="top" value="45" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_eng.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="90" />
+							<item key="top" value="60" />
+							<item key="width" value="150" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.eng" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.eng" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.device.dict.engst" /> 
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="lloc.lockst" />
+							<item key="left" value="250" />
+							<item key="top" value="45" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_unlock.png" />
+								<item key="1" value="cyhy2/st_lock.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="310" />
+							<item key="top" value="60" />
+							<item key="width" value="150" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.lockst" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.lock" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.device.dict.lock" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="490" />
+							<item key="top" value="45" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="lloc.wndst" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_wnd.png" />
+								<item key="1" value="cyhy2/st_wnd_open.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="550" />
+							<item key="top" value="60" />
+							<item key="width" value="170" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.wndst" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.wnd" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.device.dict.wnd" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="30" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_temp.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="90" />
+							<item key="top" value="115" />
+							<item key="width" value="150" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.temp" />
+							<item key="field_prefix" value="" />
+							<item key="field_subfix" value="lang.common.unit.temp2" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.temp_in" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+									<item key="size" value="9" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="field" value="lloc.voltlow" />
+							<item key="left" value="490" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_volt.png" />
+								<!--								<item key="1" value="cyhy2/icon_volt_low.png" />-->
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="550" />
+							<item key="top" value="115" />
+							<item key="width" value="150" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.fmvolt" />
+							<item key="field_subfix" value="lang.common.unit.volt" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.batvolt" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+									<item key="size" value="9" />
+								</node>
+							</node>
+						</array>
+						<!-- 门 -->
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="250" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="dorst" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_car.png" />
+								<item key="1" value="cyhy2/st_dor_open.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="310" />
+							<item key="top" value="115" />
+							<item key="width" value="150" />
+							<item key="height" value="24" />
+							<item key="field" value="lloc.dorst" />
+							<item key="quota" value=":" />
+							<item key="field_prefix" value="lang.device.info.door" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.device.dict.dorlock" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="250" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="lloc.dor_lb" />
+							<node subfix="visibile">
+								<item key="default" value="0" />
+								<item key="1" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_dor_lb.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="250" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="lloc.dor_lf" />
+							<node subfix="visibile">
+								<item key="default" value="0" />
+								<item key="1" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_dor_lf.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="250" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="lloc.dor_rb" />
+							<node subfix="visibile">
+								<item key="default" value="0" />
+								<item key="1" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_dor_rb.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="250" />
+							<item key="top" value="100" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<item key="field" value="lloc.dor_rf" />
+							<node subfix="visibile">
+								<item key="default" value="0" />
+								<item key="1" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_dor_rf.png" />
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="190" />
+						<item key="width" value="750" />
+						<item key="height" value="81" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="10" />
+							<item key="top" value="0" />
+							<item key="width" value="727" />
+							<item key="height" value="81" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/st_addr_bg.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="30" />
+							<item key="top" value="10" />
+							<item key="width" value="60" />
+							<item key="height" value="60" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/icon_gps.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absmline" />
+							<item key="left" value="90" />
+							<item key="top" value="6" />
+							<item key="width" value="630" />
+							<item key="height" value="56" />
+							<item key="fontheight" value="20" />
+							<item key="field" value="lloc.addr" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="ffffff" />
+								</node>
+							</node>
+						</array>
+					</array>
+				</array>
+
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="10" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1300" />
+					<item key="field" value="sysrun.showmore" />
+					<node subfix="visibile">
+						<item key="default" value="0" />
+						<item key="1" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="0" />
+							<item key="borderWidth" value="0" />
+							<item key="borderColor" value="80000000" />
+							<item key="backgroundColor" value="80000000" />
+						</node>
+					</node>
+					<item key="clickable" value="1" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="fldtouch" />
+							<item key="mode" value="set" />
+							<item key="bind" value="dev" />
+							<item key="value" value="0" />
+							<node subfix="databind">
+								<item key="type" value="config" />
+								<item key="config" value="showmore" />
+							</node>
+						</array>
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="45" />
+						<item key="top" value="0" />
+						<item key="width" value="657" />
+						<item key="pheight" value="469" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="layout">
+							<item key="mode" value="center" />
+							<item key="rate" value="0.45" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="657" />
+							<item key="height" value="469" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/more_bg.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="30" />
+							<item key="width" value="657" />
+							<item key="height" value="50" />
+							<item key="label" value="功能选择" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absbtnlst" />
+							<item key="left" value="20" />
+							<item key="top" value="135" />
+							<item key="width" value="617" />
+							<item key="height" value="130" />
+							<item key="cell" value="3" />
+							<item key="rows" value="1" />
+							<item key="iw" value="130" />
+							<item key="ih" value="130" />
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_wndup.png" />
+								<node subfix="action">
+									<item key="loading" value="1" />
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<item key="alert" value="1" />
+										<item key="type" value="confirm" />
+										<item key="info" value="lang.device.alert.303132_confirm" />
+										<node subfix="button0">
+											<node subfix="action">
+												<item key="loading" value="1" />
+												<array subfix="steps">
+													<item key="type" value="fldtouch" />
+													<item key="mode" value="set" />
+													<item key="bind" value="dev" />
+													<item key="value" value="0" />
+													<node subfix="databind">
+														<item key="type" value="config" />
+														<item key="config" value="showmore" />
+													</node>
+												</array>
+												<array subfix="steps">
+													<item key="type" value="cmd" />
+													<item key="code" value="303132" />
+												</array>
+												<array subfix="steps">
+													<item key="type" value="vibrate" />
+												</array>
+												<array subfix="steps">
+													<item key="type" value="tips" />
+													<item key="info" value="lang.device.alert.303132" />
+												</array>
+											</node>
+										</node>
+									</array>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_wnddown.png" />
+								<node subfix="action">
+									<item key="loading" value="1" />
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<item key="alert" value="1" />
+										<item key="type" value="confirm" />
+										<item key="info" value="lang.device.alert.303133_confirm" />
+										<node subfix="button0">
+											<node subfix="action">
+												<item key="loading" value="1" />
+												<array subfix="steps">
+													<item key="type" value="fldtouch" />
+													<item key="mode" value="set" />
+													<item key="bind" value="dev" />
+													<item key="value" value="0" />
+													<node subfix="databind">
+														<item key="type" value="config" />
+														<item key="config" value="showmore" />
+													</node>
+												</array>
+												<array subfix="steps">
+													<item key="type" value="cmd" />
+													<item key="code" value="303133" />
+												</array>
+												<array subfix="steps">
+													<item key="type" value="vibrate" />
+												</array>
+												<array subfix="steps">
+													<item key="type" value="audio" />
+													<item key="file" value="fob_sound2" />
+												</array>
+												<array subfix="steps">
+													<item key="type" value="tips" />
+													<item key="info" value="lang.device.alert.303133" />
+												</array>
+											</node>
+										</node>
+									</array>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_ac.png" />
+								<node subfix="action">
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="switch" />
+										<item key="bind" value="dev" />
+										<item key="value" value="1" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showair" />
+										</node>
+									</array>
+								</node>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absbtnlst" />
+							<item key="left" value="20" />
+							<item key="top" value="270" />
+							<item key="width" value="617" />
+							<item key="height" value="130" />
+							<item key="cell" value="3" />
+							<item key="rows" value="1" />
+							<item key="iw" value="130" />
+							<item key="ih" value="130" />
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_dormid_l.png" />
+								<node subfix="action">
+									<item key="loading" value="1" />
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<node subfix="runvar">
+											<item key="tid" value="runtime.tid" />
+										</node>
+										<item key="type" value="cmdtcp" />
+										<item key="code" value="303136" />
+									</array>
+									<array subfix="steps">
+										<item key="type" value="tips" />
+										<item key="info" value="lang.device.alert.303136" />
+									</array>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_dormid_r.png" />
+								<node subfix="action">
+									<item key="loading" value="1" />
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<node subfix="runvar">
+											<item key="tid" value="runtime.tid" />
+										</node>
+										<item key="type" value="cmdtcp" />
+										<item key="code" value="303137" />
+									</array>
+									<array subfix="steps">
+										<item key="type" value="tips" />
+										<item key="info" value="lang.device.alert.303137" />
+									</array>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="normal" value="cyhy2/more_horn.png" />
+								<node subfix="action">
+									<item key="loading" value="1" />
+									<array subfix="steps">
+										<item key="type" value="fldtouch" />
+										<item key="mode" value="set" />
+										<item key="bind" value="dev" />
+										<item key="value" value="0" />
+										<node subfix="databind">
+											<item key="type" value="config" />
+											<item key="config" value="showmore" />
+										</node>
+									</array>
+									<array subfix="steps">
+										<item key="type" value="cmd" />
+										<item key="code" value="303101" />
+										<item key="getField" value="1" />
+									</array>
+									<array subfix="steps">
+										<item key="type" value="tips" />
+										<item key="info" value="lang.device.alert.303101" />
+									</array>
+								</node>
+							</array>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="10" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1300" />
+					<item key="field" value="sysrun.showair" />
+					<node subfix="visibile">
+						<item key="default" value="0" />
+						<item key="1" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="0" />
+							<item key="borderWidth" value="0" />
+							<item key="borderColor" value="80000000" />
+							<item key="backgroundColor" value="80000000" />
+						</node>
+					</node>
+					<item key="clickable" value="1" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="fldtouch" />
+							<item key="mode" value="set" />
+							<item key="bind" value="dev" />
+							<item key="value" value="0" />
+							<node subfix="databind">
+								<item key="type" value="config" />
+								<item key="config" value="showair" />
+							</node>
+						</array>
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="45" />
+						<item key="top" value="0" />
+						<item key="width" value="657" />
+						<item key="pheight" value="469" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="layout">
+							<item key="mode" value="center" />
+							<item key="rate" value="0.45" />
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="657" />
+							<item key="height" value="469" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/air_bg.png" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="10" />
+							<item key="width" value="657" />
+							<item key="height" value="50" />
+							<item key="label" value="空调调节" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="38" />
+							<item key="top" value="95" />
+							<item key="width" value="211" />
+							<item key="height" value="32" />
+							<item key="field" value="lloc.fmtmp" />
+							<item key="field_prefix" value="lang.device.info.temp_in" />
+							<item key="field_subfix" value="lang.common.keys.unit.temp2" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="000000" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="295" />
+							<item key="top" value="95" />
+							<item key="width" value="133" />
+							<item key="height" value="32" />
+							<item key="field_prefix" value="A/C" />
+							<item key="field" value="ac" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.aircond.ac" />
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.aircond.dict.ac" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimgstbtn" />
+							<item key="left" value="295" />
+							<item key="top" value="95" />
+							<item key="width" value="133" />
+							<item key="height" value="32" />
+							<item key="field" value="ac" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+							<node subfix="status">
+								<node subfix="default">
+									<item key="normal" value="images/transparent.png" />
+									<item key="selected" value="images/transparent.png" />
+									<item key="action" value="actions.device.303106" />
+								</node>
+								<node subfix="1">
+									<item key="normal" value="images/transparent.png" />
+									<item key="selected" value="images/transparent.png" />
+									<item key="action" value="actions.device.303107" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.aircond.ac" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absslider" />
+							<item key="left" value="300" />
+							<item key="top" value="120" />
+							<item key="width" value="360" />
+							<item key="height" value="80" />
+							<item key="min" value="15" />
+							<item key="max" value="32" />
+							<item key="field" value="lf_temp" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.aircond.lf_temp" />
+								<item key="type" value="dict" />
+								<item key="dict" value="lang.aircond.dict.temp" />
+							</node>
+							<item key="action" value="actions.device.303184" />
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absslider" />
+							<item key="left" value="300" />
+							<item key="top" value="250" />
+							<item key="width" value="360" />
+							<item key="height" value="80" />
+							<item key="min" value="1" />
+							<item key="max" value="10" />
+							<item key="field" value="fanlevel" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="image">
+								<item key="default" value="cyhy2/air_fan.png" />
+							</node>
+							<node subfix="format">
+								<item key="struct" value="data.struct.module.aircond.fanlevel" />
+							</node>
+							<item key="action" value="actions.device.303186" />
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FFFFFF" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="100" />
+							<item key="top" value="380" />
+							<item key="width" value="500" />
+							<item key="height" value="70" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items">
+								<item key="type" value="absimgstbtn" />
+								<item key="field" value="sw" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="70" />
+								<item key="height" value="70" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status">
+									<node subfix="default">
+										<item key="normal" value="cyhy2/air_auto.png" />
+										<item key="selected" value="cyhy2/air_auto_on.png" />
+										<item key="action" value="actions.device.303108" />
+									</node>
+									<node subfix="1">
+										<item key="normal" value="cyhy2/air_auto_on.png" />
+										<item key="selected" value="cyhy2/air_auto.png" />
+										<item key="action" value="actions.device.303108" />
+									</node>
+								</node>
+								<node subfix="format">
+									<item key="struct" value="data.struct.module.aircond.sw" />
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absimgstbtn" />
+								<item key="field" value="fw_fog" />
+								<item key="left" value="140" />
+								<item key="top" value="0" />
+								<item key="width" value="70" />
+								<item key="height" value="70" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status">
+									<node subfix="default">
+										<item key="normal" value="cyhy2/air_cow.png" />
+										<item key="selected" value="cyhy2/air_cow_sel.png" />
+										<item key="action" value="actions.device.303180" />
+									</node>
+									<node subfix="1">
+										<item key="normal" value="cyhy2/air_cow_sel.png" />
+										<item key="selected" value="cyhy2/air_cow.png" />
+										<item key="action" value="actions.device.303180_0" />
+									</node>
+								</node>
+								<node subfix="format">
+									<item key="struct" value="data.struct.module.aircond.fw_fog" />
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absimgstbtn" />
+								<item key="field" value="cycle" />
+								<item key="left" value="280" />
+								<item key="top" value="0" />
+								<item key="width" value="70" />
+								<item key="height" value="70" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status">
+									<node subfix="default">
+										<item key="normal" value="cyhy2/air_cyc_out.png" />
+										<item key="selected" value="cyhy2/air_cyc_out_on.png" />
+										<item key="action" value="actions.device.303188" />
+									</node>
+									<node subfix="1">
+										<item key="normal" value="cyhy2/air_cyc_out_on.png" />
+										<item key="selected" value="cyhy2/air_cyc_out.png" />
+										<item key="action" value="actions.device.303188" />
+									</node>
+								</node>
+								<node subfix="format">
+									<item key="struct" value="data.struct.module.aircond.cycle" />
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absimgstbtn" />
+								<item key="field" value="cycle" />
+								<item key="left" value="420" />
+								<item key="top" value="0" />
+								<item key="width" value="70" />
+								<item key="height" value="70" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="status">
+									<node subfix="default">
+										<item key="normal" value="cyhy2/air_cyc_in.png" />
+										<item key="selected" value="cyhy2/air_cyc_in_on.png" />
+										<item key="action" value="actions.device.303187" />
+									</node>
+									<node subfix="0">
+										<item key="normal" value="cyhy2/air_cyc_in_on.png" />
+										<item key="selected" value="cyhy2/air_cyc_in.png" />
+										<item key="action" value="actions.device.303187" />
+									</node>
+								</node>
+								<node subfix="format">
+									<item key="struct" value="data.struct.module.aircond.cycle" />
+								</node>
+							</array>
+						</array>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

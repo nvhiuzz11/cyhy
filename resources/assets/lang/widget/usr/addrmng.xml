@@ -1,0 +1,41 @@
+array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="left" value="200" />
+					<item key="top" value="0" />
+					<item key="width" value="350" />
+					<item key="pheight" value="80" />
+					<item key="label" value="新增地址" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="psub" value="10" />
+					</node>
+                    <node subfix="style" >
+						<node subfix="button">
+							<item key="color" value="FFFFFF" />
+						</node>
+                        <node subfix="layer" >
+                            <item key="mode" value="draw" />
+                            <item key="radius" value="50" />
+                            <item key="borderWidth" value="1" />
+                            <item key="borderColor" value="5bcbfe" />
+                            <item key="backgroundColor" value="5bcbfe" />
+                        </node>
+                    </node>
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.usr.addr_add" />
+						</array>
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,104 @@
+ue="25" />
+						<item key="width" value="257" />
+						<item key="height" value="50" />
+						<item key="field" value="eddt" />
+						<item key="offsec" value="86399" />
+						<item key="fmt" value="Y-m-d" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="color" value="FFFFFF" />
+								<item key="align" value="center" />
+								<item key="size" value="0.65" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="550" />
+						<item key="top" value="0" />
+						<item key="width" value="200" />
+						<item key="height" value="100" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="clickable" value="1" />
+						<item key="rptqry" value="1" />
+						<item key="action" value="actions.report.901050" />
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="2" />
+							<item key="height" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="6d7178" />
+									<item key="backgroundColor" value="6d7178" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="25" />
+							<item key="width" value="250" />
+							<item key="height" value="50" />
+							<item key="label" value="lang.common.keys.query" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="color" value="FFFFFF" />
+									<item key="align" value="center" />
+								</node>
+							</node>
+						</array>
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absdatalist" />
+					<item key="id" value="listview" />
+					<item key="cell" value="list" />
+					<item key="left" value="0" />
+					<item key="ptop" value="100" />
+					<item key="width" value="750" />
+					<item key="pbottom" value="0" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="header">
+						<item key="height" value="0" />
+					</node>
+					<node subfix="footer">
+						<item key="height" value="0" />
+					</node>
+					<item key="tbcell" value="widget.tableView.manager" />
+					<array subfix="sections">
+						<item key="rows" value="rows" />
+						<node subfix="section">
+							<item key="height" value="35" />
+							<item key="space" value="2" />
+						</node>
+						<node subfix="header">
+							<item key="height" value="10" />
+						</node>
+						<node subfix="footer">
+							<item key="height" value="2" />
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

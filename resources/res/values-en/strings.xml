@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cycle_sure">确定</string>
+    <string name="fri">Fri</string>
+    <string name="llang">en</string>
+    <string name="mon">Mon</string>
+    <string name="pickerview_cancel">Cancel</string>
+    <string name="pickerview_day" />
+    <string name="pickerview_hours" />
+    <string name="pickerview_minutes" />
+    <string name="pickerview_month" />
+    <string name="pickerview_seconds" />
+    <string name="pickerview_submit">Confirm</string>
+    <string name="pickerview_year" />
+    <string name="progressActivityEmptyContentPlaceholder">We couldn\'t find anything. Tap the button to take your first image</string>
+    <string name="progressActivityEmptyTitlePlaceholder">未加载到任何内容!</string>
+    <string name="progressActivityErrorButton">重新加载</string>
+    <string name="progressActivityErrorContentPlaceholder">网络不给力哦，加载失败</string>
+    <string name="sat">Sat</string>
+    <string name="srn_drawer_close">Close</string>
+    <string name="srn_drawer_open">Open</string>
+    <string name="srn_ex_bad_content_view">Your content view must contain exactly one child. Make sure you call inject() after setContentView().</string>
+    <string name="srn_ex_no_menu_view">No view for menu provided. You must either call .withMenuView(View) or pass a valid resource id to .withMenuLayout(int)</string>
+    <string name="sun">Sun</string>
+    <string name="thu">Thu</string>
+    <string name="tue">Tue</string>
+    <string name="unknown_device">Unknown device</string>
+    <string name="wed">Wed</string>
+</resources>

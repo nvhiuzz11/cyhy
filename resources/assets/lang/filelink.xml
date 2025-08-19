@@ -1,0 +1,498 @@
+tain">
+				<item key="file" value="lang/widget/device/maintain" />
+			</node>
+			<node subfix="maintain_mng">
+				<item key="file" value="lang/widget/device/maintain_mng" />
+			</node>
+			<node subfix="maintain_add">
+				<item key="file" value="lang/widget/device/maintain_add" />
+			</node>
+			<node subfix="alertpushset">
+				<item key="file" value="lang/widget/device/alertpushset" />
+			</node>
+			<node subfix="func_set">
+				<item key="file" value="lang/widget/device/func_set" />
+			</node>
+			<node subfix="notifypushset">
+				<item key="file" value="lang/widget/device/notifypushset" />
+			</node>
+			<node subfix="device_add_lcdble">
+				<item key="file" value="lang/widget/device/device_add_lcdble" />
+			</node>
+			<node subfix="devaddinfo">
+				<item key="file" value="lang/widget/device/devaddinfo" />
+			</node>
+			<node subfix="device_add">
+				<item key="file" value="lang/widget/device/device_add" />
+			</node>
+			<node subfix="device_icon">
+				<item key="file" value="lang/widget/device/device_icon" />
+			</node>
+			<node subfix="deviceInfo">
+				<item key="file" value="lang/widget/device/deviceInfo" />
+			</node>
+			<node subfix="device_list">
+				<item key="file" value="lang/widget/device/device_list" />
+			</node>
+			<node subfix="device_list_ble">
+				<item key="file" value="lang/widget/device/device_list_ble" />
+			</node>
+			<node subfix="driver">
+				<item key="file" value="lang/widget/device/driver" />
+			</node>
+			<node subfix="model">
+				<item key="file" value="lang/widget/device/model" />
+			</node>
+			<node subfix="modelDesc">
+				<item key="file" value="lang/widget/device/modelDesc" />
+			</node>
+			<node subfix="module_detl">
+				<item key="file" value="lang/widget/device/module_detl" />
+			</node>
+			<node subfix="module_icon">
+				<item key="file" value="lang/widget/device/module_icon" />
+			</node>
+			<node subfix="module_mng">
+				<item key="file" value="lang/widget/device/module_mng" />
+			</node>
+			<node subfix="module_add">
+				<item key="file" value="lang/widget/device/module_add" />
+			</node>
+			<node subfix="module_add_lcdkey">
+				<item key="file" value="lang/widget/device/module_add_lcdkey" />
+			</node>
+			<node subfix="module_add_video">
+				<item key="file" value="lang/widget/device/module_add_video" />
+			</node>
+			<node subfix="module_video_pop">
+				<item key="file" value="lang/widget/device/module_video_pop" />
+			</node>
+			<node subfix="nfc_mng">
+				<item key="file" value="lang/widget/device/nfc_mng" />
+			</node>
+			<node subfix="nfc_detl">
+				<item key="file" value="lang/widget/device/nfc_detl" />
+			</node>
+			<node subfix="dev_nfc_time">
+				<item key="file" value="lang/widget/device/dev_nfc_time" />
+			</node>
+			<node subfix="brand">
+				<item key="file" value="lang/widget/device/brand" />
+			</node>
+			<node subfix="debug">
+				<item key="file" value="lang/widget/form/debug" />
+			</node>
+			<node subfix="uiupload">
+				<item key="file" value="lang/widget/form/uiupload" />
+			</node>
+			<node subfix="msgvoice">
+				<item key="file" value="lang/widget/form/msgvoice" />
+			</node>
+			<node subfix="debug_dtu">
+				<item key="file" value="lang/widget/form/debug_dtu" />
+			</node>
+			<node subfix="debug_host">
+				<item key="file" value="lang/widget/form/debug_host" />
+			</node>
+			<node subfix="schedule_mng">
+				<item key="file" value="lang/widget/device/schedule_mng" />
+			</node>
+			<node subfix="schedule_add">
+				<item key="file" value="lang/widget/device/schedule_add" />
+			</node>
+			<node subfix="about">
+				<item key="file" value="lang/widget/form/about" />
+			</node>
+			<node subfix="about_ble">
+				<item key="file" value="lang/widget/form/about_ble" />
+			</node>
+			<node subfix="customService">
+				<item key="file" value="lang/widget/form/customService" />
+			</node>
+			<node subfix="pay">
+				<item key="file" value="lang/widget/form/pay" />
+			</node>
+			<node subfix="pay_card">
+				<item key="file" value="lang/widget/form/pay_card" />
+			</node>
+			<node subfix="pay_2b">
+				<item key="file" value="lang/widget/form/pay_2b" />
+			</node>
+			<node subfix="series">
+				<item key="file" value="lang/widget/device/series" />
+			</node>
+			<node subfix="skin_color">
+				<item key="file" value="lang/widget/form/skin_color" />
+			</node>
+			<node subfix="app_mng">
+				<item key="file" value="lang/widget/manager/app_mng" />
+			</node>
+			<node subfix="bt_mng">
+				<item key="file" value="lang/widget/bluebooth/bt_mng" />
+			</node>
+			<node subfix="devCfg">
+				<item key="file" value="lang/widget/manager/devCfg" />
+			</node>
+			<node subfix="rpt_trip">
+				<item key="file" value="lang/widget/manager/rpt_trip" />
+			</node>
+			<node subfix="user_menu">
+				<item key="file" value="lang/widget/manager/user_menu" />
+			</node>
+			<node subfix="geofence">
+				<item key="file" value="lang/widget/map/geofence" />
+			</node>
+			<node subfix="mapHistoryList">
+				<item key="file" value="lang/widget/map/mapHistoryList" />
+			</node>
+			<node subfix="track">
+				<item key="file" value="lang/widget/map/track" />
+				<item key="cn" value="lang/widget/map/track_cn" />
+			</node>
+			<node subfix="trackflow">
+				<item key="file" value="lang/widget/map/trackflow" />
+				<item key="cn" value="lang/widget/map/trackflow_cn" />
+			</node>
+			<node subfix="trackmain">
+				<item key="file" value="lang/widget/map/trackmain" />
+			</node>
+			<node subfix="303120">
+				<item key="file" value="lang/widget/pop/303120" />
+			</node>
+			<node subfix="303120_mod">
+				<item key="file" value="lang/widget/pop/303120_mod" />
+			</node>
+			<node subfix="rpt_mng">
+				<item key="file" value="lang/widget/report/rpt_mng" />
+			</node>
+			<node subfix="rpt_charge">
+				<item key="file" value="lang/widget/report/rpt_charge" />
+			</node>
+			<node subfix="rpt_devlog">
+				<item key="file" value="lang/widget/report/rpt_devlog" />
+			</node>
+			<node subfix="rpt_wrntrs">
+				<item key="file" value="lang/widget/report/rpt_wrntrs" />
+			</node>
+			<node subfix="rpt_login">
+				<item key="file" value="lang/widget/report/rpt_login" />
+			</node>
+			<node subfix="rpt_manager">
+				<item key="file" value="lang/widget/report/rpt_manager" />
+			</node>
+			<node subfix="rpt_operator">
+				<item key="file" value="lang/widget/report/rpt_operator" />
+			</node>
+			<node subfix="rpt_trip">
+				<item key="file" value="lang/widget/report/rpt_trip" />
+			</node>
+			<node subfix="rpt_warn">
+				<item key="file" value="lang/widget/report/rpt_warn" />
+			</node>
+			<node subfix="ctrl_more">
+				<item key="file" value="lang/widget/tab/ctrl_more" />
+				<item key="cn" value="lang/widget/tab/ctrl_more_cn" />
+			</node>
+			<node subfix="gpstrack">
+				<item key="file" value="lang/widget/tab/gpstrack" />
+			</node>
+			<node subfix="more">
+				<item key="file" value="lang/widget/tab/more" />
+			</node>
+			<node subfix="more_mng">
+				<item key="file" value="lang/widget/tab/more_mng" />
+			</node>
+			<node subfix="tire">
+				<item key="file" value="lang/widget/tab/tire" />
+			</node>
+			<node subfix="toolbox">
+				<item key="file" value="lang/widget/tab/toolbox" />
+			</node>
+			<node subfix="toolbox_2">
+				<item key="file" value="lang/widget/tab/toolbox_2" />
+			</node>
+			<node subfix="303440">
+				<item key="XJB" value="lang/widget/update/303440_XJB01" />
+				<item key="XXJ" value="lang/widget/update/303440_HC1800" />
+				<item key="HC18" value="lang/widget/update/303440_HC1800" />
+				<item key="YZ" value="lang/widget/update/303440_HC1800" />
+				<item key="OFXJ" value="lang/widget/update/303440_XJB01" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303443">
+				<item key="XXJ" value="lang/widget/update/303443_HC1800" />
+				<item key="HC18" value="lang/widget/update/303443_HC1800" />
+				<item key="YZ" value="lang/widget/update/303443_HC1800" />
+				<item key="OFXJ" value="lang/widget/update/303443_HC1800" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303444">
+				<item key="XXJ" value="lang/widget/update/303444_HC1800" />
+				<item key="HC18" value="lang/widget/update/303444_HC1800" />
+				<item key="YZ" value="lang/widget/update/303444_HC1800" />
+				<item key="OFXJ" value="lang/widget/update/303444_HC1800" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="brand_11">
+				<item key="file" value="lang/widget/update/brand_11" />
+			</node>
+			<node subfix="brand_11_1">
+				<item key="file" value="lang/widget/update/brand_11_1" />
+			</node>
+			<node subfix="model_11">
+				<item key="file" value="lang/widget/update/model_11" />
+			</node>
+			<node subfix="series_11">
+				<item key="file" value="lang/widget/update/series_11" />
+			</node>
+			<node subfix="brand_12">
+				<item key="file" value="lang/widget/update/brand_12" />
+			</node>
+			<node subfix="model_12">
+				<item key="file" value="lang/widget/update/model_12" />
+			</node>
+			<node subfix="series_12">
+				<item key="file" value="lang/widget/update/series_12" />
+			</node>
+			<node subfix="bindClear">
+				<item key="file" value="lang/widget/usr/bindClear" />
+				<item key="cn" value="lang/widget/usr/bindClear_cn" />
+			</node>
+			<node subfix="feedback">
+				<item key="file" value="lang/widget/usr/feedback" />
+			</node>
+			<node subfix="bindModPhone">
+				<item key="file" value="lang/widget/usr/bindModPhone" />
+			</node>
+			<node subfix="bindMove">
+				<item key="file" value="lang/widget/usr/bindMove" />
+			</node>
+			<node subfix="bindPhone">
+				<item key="file" value="lang/widget/usr/bindPhone" />
+				<item key="cn" value="lang/widget/usr/bindPhone_cn" />
+			</node>
+			<node subfix="drawMenu">
+				<item key="file" value="lang/widget/usr/drawMenu" />
+			</node>
+			<node subfix="loginMenu">
+				<item key="file" value="lang/widget/usr/loginMenu" />
+			</node>
+			<node subfix="login_qq">
+				<item key="file" value="lang/widget/usr/login_qq" />
+			</node>
+			<node subfix="login_wx">
+				<item key="file" value="lang/widget/usr/login_wx" />
+			</node>
+			<node subfix="passwdModify">
+				<item key="file" value="lang/widget/usr/passwdModify" />
+			</node>
+			<node subfix="passwdReset">
+				<item key="cn" value="lang/widget/usr/passwdReset_cn" />
+				<item key="file" value="lang/widget/usr/passwdReset" />
+			</node>
+			<node subfix="unlock_login">
+				<item key="file" value="lang/widget/usr/unlock_login" />
+			</node>
+			<node subfix="userContract">
+				<item key="file" value="lang/widget/usr/userContract" />
+			</node>
+			<node subfix="phone_list">
+				<item key="file" value="lang/widget/usr/phone_list" />
+			</node>
+			<node subfix="phone_list_add">
+				<item key="file" value="lang/widget/usr/phone_list_add" />
+			</node>
+			<node subfix="userInfoWnd">
+				<item key="file" value="lang/widget/usr/userInfoWnd" />
+			</node>
+			<node subfix="addrmng">
+				<item key="file" value="lang/widget/usr/addrmng" />
+			</node>
+			<node subfix="addr_add">
+				<item key="file" value="lang/widget/usr/addr_add" />
+			</node>
+			<node subfix="addr_edit">
+				<item key="file" value="lang/widget/usr/addr_edit" />
+			</node>
+			<node subfix="area_add">
+				<item key="file" value="lang/widget/usr/area_add" />
+			</node>
+			<node subfix="areamng">
+				<item key="file" value="lang/widget/usr/areamng" />
+			</node>
+			<node subfix="user_certification">
+				<item key="file" value="lang/widget/usr/user_certification" />
+			</node>
+			<node subfix="userRegisger">
+				<item key="cn" value="lang/widget/usr/userRegisger_cn" />
+				<item key="vn" value="lang/widget/usr/userRegisger_cn" />
+				<item key="file" value="lang/widget/usr/userRegisger" />
+			</node>
+			<node subfix="usr_agent">
+				<item key="file" value="lang/widget/usr/usr_agent" />
+			</node>
+			<node subfix="ecar">
+				<item key="file" value="lang/widget/module/ecar" />
+			</node>
+			<node subfix="manual">
+				<item key="file" value="lang/widget/web/manual" />
+			</node>
+			<node subfix="fqa">
+				<item key="file" value="lang/widget/web/fqa" />
+			</node>
+			<node subfix="insurance">
+				<item key="file" value="lang/widget/web/insurance" />
+			</node>
+			<node subfix="full">
+				<item key="file" value="lang/widget/web/full" />
+			</node>
+			<node subfix="uri">
+				<item key="file" value="lang/widget/web/uri" />
+			</node>
+			<node subfix="websit">
+				<item key="file" value="lang/widget/web/websit" />
+			</node>
+			<node subfix="shop">
+				<item key="file" value="lang/widget/web/shop" />
+			</node>
+			<node subfix="obd_show">
+				<item key="file" value="lang/widget/obd/obd_show" />
+			</node>
+			<node subfix="show_tab">
+				<item key="file" value="lang/widget/obd/show_tab" />
+			</node>
+			<node subfix="obd_stream">
+				<item key="file" value="lang/widget/obd/obd_stream" />
+			</node>
+			<node subfix="obd_faultScan">
+				<item key="file" value="lang/widget/obd/obd_faultScan" />
+			</node>
+			<node subfix="obd_faultInfo">
+				<item key="file" value="lang/widget/obd/obd_faultInfo" />
+			</node>
+			<node subfix="peccancy">
+				<item key="file" value="lang/widget/wz/peccancy" />
+			</node>
+			<node subfix="ofble_more">
+				<item key="file" value="lang/widget/ofble/ofble_more" />
+			</node>
+			<node subfix="ble_app">
+				<item key="file" value="lang/widget/ofble/ble_app" />
+			</node>
+			<node subfix="ble_user">
+				<item key="file" value="lang/widget/ofble/ble_user" />
+			</node>
+			<node subfix="ble_mng">
+				<item key="file" value="lang/widget/ofble/ble_mng" />
+			</node>
+			<node subfix="ble_scan">
+				<item key="file" value="lang/widget/ofble/ble_scan" />
+			</node>
+			<node subfix="bt_apn">
+				<item key="file" value="lang/widget/ofble/bt_apn" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303461_of">
+				<item key="file" value="lang/widget/ofble/303461_of" />
+				<item key="AS" value="lang/widget/ofble/303461_of_as" />
+				<item key="OFMH" value="lang/widget/ofble/303461_of_jbs" />
+				<item key="XY" value="lang/widget/ofble/303461_of_jbs" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303330_of">
+				<item key="file" value="lang/widget/ofble/303330_of" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="ble_nfc_mng">
+				<item key="file" value="lang/widget/ofble/ble_nfc_mng" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303330_ble">
+				<item key="file" value="lang/widget/bluebooth/303330_ble" />
+				<item key="dtype" value="1" />
+			</node>
+			<node subfix="303413_pop">
+				<item key="file" value="lang/widget/device/303413_pop" />
+			</node>
+			<node subfix="web_device">
+				<item key="file" value="lang/widget/mng/web_device" />
+			</node>
+			<node subfix="mng_ctrl">
+				<item key="file" value="lang/widget/mng/mng_ctrl" />
+			</node>
+			<node subfix="mng_dev_fault">
+				<item key="file" value="lang/widget/mng/mng_dev_fault" />
+			</node>
+			<node subfix="mng_devapply">
+				<item key="file" value="lang/widget/mng/mng_devapply" />
+			</node>
+			<node subfix="mng_device">
+				<item key="file" value="lang/widget/mng/mng_device" />
+			</node>
+			<node subfix="mng_devin">
+				<item key="file" value="lang/widget/mng/mng_devin" />
+			</node>
+			<node subfix="mng_devout">
+				<item key="file" value="lang/widget/mng/mng_devout" />
+			</node>
+			<node subfix="mng_devout_ex_send">
+				<item key="file" value="lang/widget/mng/mng_devout_ex_send" />
+			</node>
+			<node subfix="mng_fault_commit">
+				<item key="file" value="lang/widget/mng/mng_fault_commit" />
+			</node>
+			<node subfix="mng_home">
+				<item key="file" value="lang/widget/mng/mng_home" />
+			</node>
+			<node subfix="mng_mch">
+				<item key="file" value="lang/widget/mng/mng_mch" />
+			</node>
+			<node subfix="mng_monitor">
+				<item key="file" value="lang/widget/mng/mng_monitor" />
+			</node>
+			<node subfix="mng_more">
+				<item key="file" value="lang/widget/mng/mng_more" />
+			</node>
+			<node subfix="mng_order">
+				<item key="file" value="lang/widget/mng/mng_order" />
+			</node>
+			<node subfix="mng_rent">
+				<item key="file" value="lang/widget/mng/mng_rent" />
+			</node>
+			<node subfix="mng_rpt">
+				<item key="file" value="lang/widget/mng/mng_rpt" />
+			</node>
+			<node subfix="mng_search">
+				<item key="file" value="lang/widget/mng/mng_search" />
+			</node>
+			<node subfix="mng_task">
+				<item key="file" value="lang/widget/mng/mng_task" />
+			</node>
+			<node subfix="mng_usr">
+				<item key="file" value="lang/widget/mng/mng_usr" />
+			</node>
+			<node subfix="mng_web">
+				<item key="file" value="lang/widget/mng/mng_web" />
+			</node>
+			<node subfix="mng_users">
+				<item key="file" value="lang/widget/mng/mng_users" />
+			</node>
+			<node subfix="mng_devs">
+				<item key="file" value="lang/widget/mng/mng_devs" />
+			</node>
+			<node subfix="mng_devs_rent">
+				<item key="file" value="lang/widget/mng/mng_devs_rent" />
+			</node>
+			<node subfix="mng_carmng">
+				<item key="file" value="lang/widget/mng/mng_carmng" />
+			</node>
+			<node subfix="rent_add">
+				<item key="file" value="lang/widget/carmng/rent_add" />
+			</node>
+			<node subfix="pay_wait">
+				<item key="file" value="lang/widget/pop/pay_wait" />
+			</node>
+		</node>
+	</node>
+</root>
+

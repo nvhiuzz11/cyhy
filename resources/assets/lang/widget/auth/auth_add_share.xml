@@ -1,0 +1,22 @@
+s.authorize" />
+					<item key="action" value="actions.auth.userauthaddusr" />
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="FEFEFE" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="3" />
+							<item key="borderWidth" value="1" />
+							<item key="borderColor" value="0168b7" />
+							<item key="backgroundColor" value="0168b7" />
+							<item key="focusBorderColor" value="87bee8" />
+							<item key="focusBackgroundColor" value="87bee8" />
+						</node>
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,21 @@
+ray>
+					<array subfix="items">
+						<item key="type" value="listitem" />
+						<item key="skipwxapp" value="1" />
+						<item key="stylelink" value="widget.root.style.listitem" />
+						<item key="label" value="lang.usr.menu.app_set" />
+						<item key="icon" value="cxzy/icon_edit.png" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.manager.app_mng" />
+							</array>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

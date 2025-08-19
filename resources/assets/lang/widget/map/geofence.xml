@@ -1,0 +1,278 @@
+m.gisradius.tips" />
+				<item key="layout" value="map" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<item key="showdevname" value="1" />
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+					<node subfix="text">
+						<item key="color" value="FFFFFF" desc="" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="layout">
+						<item key="height" value="40" />
+					</node>
+				</node>
+				<item key="txncode" value="101324" />
+				<item key="delcode" value="101322" />
+				<item key="addcode" value="101323" />
+				<item key="add.action" value="actions.map.101321" />
+				<item key="save.action" value="actions.map.101323" />
+				<item key="cell_widget" value="widget.tableView.geofenceListCell" />
+				<array subfix="items">
+					<item key="type" value="absmapview" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1200" />
+					<item key="id" value="mapview" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absimgbtn" />
+					<item key="id" value="onphone" />
+					<item key="left" value="10" />
+					<item key="top" value="400" />
+					<item key="width" value="100" />
+					<item key="height" value="100" />
+					<item key="id" value="btnphone" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="status">
+						<item key="normal" value="images/map_mobile_normal.png" />
+						<item key="selected" value="images/map_mobile_select.png" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absimgbtn" />
+					<item key="id" value="oncar" />
+					<item key="left" value="10" />
+					<item key="top" value="500" />
+					<item key="width" value="100" />
+					<item key="height" value="100" />
+					<item key="id" value="btncar" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="status">
+						<item key="normal" value="images/map_carpos_normal.png" />
+						<item key="selected" value="images/map_carpos_select.png" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="25" />
+					<item key="top" value="0" />
+					<item key="width" value="700" />
+					<item key="pheight" value="440" />
+					<item key="lineheight" value="40" />
+							<item key="stylelink" value="widget.root.style.tablecell_fill" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="layout">
+						<item key="mode" value="bottom" />
+						<item key="sub" value="5" />
+					</node>
+					<node subfix="style">
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="borderWidth" value="0" />
+							<item key="radius" value="15" />
+							<item key="borderColor" value="FFFFFF" />
+							<item key="backgroundColor" value="fefefe" />
+							<item key="focusBorderColor" value="fefefe" />
+							<item key="focusBackgroundColor" value="FFFFFF" />
+						</node>
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="10" />
+						<item key="width" value="700" />
+						<item key="height" value="80" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absbtn" />
+							<item key="id" value="swlist" />
+							<item key="left" value="20" />
+							<item key="top" value="0" />
+							<item key="width" value="260" />
+							<item key="height" value="80" />
+							<item key="label" value="lang.common.keys.bklist" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="button">
+									<item key="color" value="146cb1" />
+								</node>
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="8" />
+									<item key="borderColor" value="clear" />
+									<item key="backgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absbtn" />
+							<item key="id" value="submit" />
+							<item key="left" value="420" />
+							<item key="top" value="0" />
+							<item key="width" value="260" />
+							<item key="height" value="80" />
+							<item key="label" value="lang.common.keys.save" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="button">
+									<item key="color" value="146cb1" />
+								</node>
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="8" />
+									<item key="borderColor" value="clear" />
+									<item key="backgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="35" />
+						<item key="top" value="100" />
+						<item key="width" value="610" />
+						<item key="height" value="90" />
+						<item key="lineheight" value="45" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="stylelink" value="widget.root.style.abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="20" />
+							<item key="width" value="100" />
+							<item key="height" value="42" />
+							<item key="label" value="lang.map.geofence.radius" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absslider" />
+							<item key="id" value="slider" />
+							<item key="left" value="100" />
+							<item key="top" value="0" />
+							<item key="width" value="400" />
+							<item key="height" value="80" />
+							<item key="min" value="50" />
+							<item key="max" value="1000" />
+							<item key="default" value="30" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="stylelink" value="widget.root.style.abslabel" />
+							<item key="type" value="abslabel" />
+							<item key="left" value="510" />
+							<item key="top" value="20" />
+							<item key="width" value="100" />
+							<item key="height" value="42" />
+							<item key="id" value="meter" />
+							<item key="field" value="swap.geo.radius" />
+							<item key="field_subfix" value="lang.common.keys.km" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="585858" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="multiply" />
+								<item key="rate" value="0.1" />
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="30" />
+						<item key="top" value="190" />
+						<item key="width" value="610" />
+						<item key="height" value="300" />
+						<item key="lineheight" value="40" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="textfield" />
+							<item key="stylelink" value="widget.root.style.textfield" />
+							<item key="field" value="swap.geo.geoname" />
+							<item key="label" value="lang.map.geofence.gen_name" />
+							<item key="placeholder" value="lang.map.geofence.gen_name" />
+							<item key="width" value="608" />
+							<item key="rate" value="0.3" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listswitch" />
+							<item key="stylelink" value="widget.root.style.listswitch" />
+							<item key="label" value="lang.txncode.alert.301502" />
+							<item key="field" value="swap.geo.301502" />
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="4" />
+									<item key="borderColor" value="00FFFFFF" />
+									<item key="backgroundColor" value="00FFFFFF" />
+									<item key="focusBorderColor" value="88efefef" />
+									<item key="focusBackgroundColor" value="88efefef" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="listswitch" />
+							<item key="stylelink" value="widget.root.style.listswitch" />
+							<item key="label" value="lang.txncode.alert.301503" />
+							<item key="field" value="swap.geo.301503" />
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="4" />
+									<item key="borderColor" value="00FFFFFF" />
+									<item key="backgroundColor" value="00FFFFFF" />
+									<item key="focusBorderColor" value="88efefef" />
+									<item key="focusBackgroundColor" value="88efefef" />
+								</node>
+							</node>
+						</array>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

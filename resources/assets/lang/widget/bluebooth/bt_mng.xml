@@ -1,0 +1,33 @@
+" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.ble.info.setshake_7" />
+						<item key="val" value="130" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.ble.info.setshake_8" />
+						<item key="val" value="160" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.ble.info.setshake_9" />
+						<item key="val" value="200" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="urole" value="303902" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="lang.txncode.mng.303902" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303902" />
+						</array>
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

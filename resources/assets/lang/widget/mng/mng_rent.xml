@@ -1,0 +1,985 @@
+ <item key="align" value="right" />
+                                <item key="color" value="64cefe" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="38" />
+                        <item key="top" value="80" />
+                        <item key="width" value="500" />
+                        <item key="height" value="36" />
+                        <item key="field" value="paycnt" />
+                        <item key="quota" value=":" />
+                        <item key="field_prefix" value="支付笔数" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="left" />
+                                <item key="color" value="282728" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="300" />
+                        <item key="top" value="80" />
+                        <item key="width" value="400" />
+                        <item key="height" value="36" />
+                        <item key="field" value="paytot" />
+                        <item key="quota" value=":" />
+                        <item key="field_prefix" value="交易金额" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                            <item key="0" value="0" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="right" />
+                                <item key="color" value="282728" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="abslabel" />
+                        <item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                        <item key="left" value="38" />
+                        <item key="top" value="130" />
+                        <item key="width" value="500" />
+                        <item key="height" value="36" />
+                        <item key="field" value="payamt" />
+                        <item key="quota" value=":" />
+                        <item key="field_prefix" value="入账金额" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="label">
+                                <item key="align" value="left" />
+                                <item key="color" value="282728" />
+                            </node>
+                        </node>
+                        <node subfix="format">
+                            <item key="type" value="multiply" />
+                            <item key="rate" value="0.01" />
+                        </node>
+                        <node subfix="number">
+                            <item key="enable" value="1" />
+                            <item key="gt" value="0" />
+                            <item key="lt" value="0" />
+                            <item key="defclr" value="000000" />
+                            <item key="ltclr" value="d80e0e" />
+                            <item key="gtclr" value="337d21" />
+                        </node>
+                    </array>
+                </array>
+			</node>
+		</node>
+		<node subfix="usr">
+			<node subfix="mng_rent" replace="1">
+				<item key="title" value="网点收益" />
+				<item key="lineheight" value="45" />
+				<item key="width" value="750" />
+				<item key="height" value="1300" />
+				<item key="bind" value="bind" />
+				<item key="cell_t1" value="assetActiveItem" />
+				<item key="cell_t2" value="assetActiveDetl" />
+				<node subfix="titlebar">
+					<item key="bglink" value="widget.root.titlebar.form" />
+					<node subfix="left">
+						<item key="visibile" value="1" />
+					</node>
+					<node subfix="text">
+						<item key="color" value="FEFEFE" desc="ffa500" />
+						<item key="drowicon" value="0" />
+					</node>
+					<node subfix="layout">
+						<item key="height" value="40" />
+					</node>
+				</node>
+				<item key="didAppear" value="actions.acct.601810" />
+                <array subfix="items">
+                    <item key="type" value="absgrp" />
+                    <item key="left" value="50" />
+                    <item key="ptop" value="20" />
+                    <item key="width" value="650" />
+                    <item key="pheight" value="350" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <array subfix="items">
+                        <item key="type" value="absimg" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="650" />
+                        <item key="height" value="300" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <node subfix="style">
+                            <node subfix="layer">
+                                <item key="mode" value="draw" />
+                                <item key="radio" value="5" />
+                                <item key="borderWidth" value="1" />
+                                <item key="borderColor" value="28b1ff" />
+                                <item key="backgroundColor" value="28b1ff" />
+                            </node>
+                        </node>
+                    </array>
+                    <array subfix="items">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="30" />
+                        <item key="top" value="0" />
+                        <item key="width" value="590" />
+                        <item key="height" value="300" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="20" />
+                            <item key="width" value="200" />
+                            <item key="height" value="38" />
+                            <item key="label" value="账户余额（元）" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="color" value="FFFFFF" />
+                                    <item key="align" value="left" />
+                                    <item key="bold" value="1" />
+                                </node>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="70" />
+                            <item key="width" value="200" />
+                            <item key="height" value="70" />
+                            <item key="field" value="runtime.acct.2001.acct_bal" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="color" value="FFFFFF" />
+                                    <item key="align" value="left" />
+                                    <item key="bold" value="1" />
+                                </node>
+                            </node>
+                        </array>
+						<array subfix="items">
+							<item key="type" value="absbtn" />
+							<item key="left" value="420" />
+							<item key="top" value="20" />
+							<item key="width" value="173" />
+							<item key="pheight" value="64" />
+							<item key="label" value="提现" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="button">
+									<item key="color" value="000000" desc="" />
+									<item key="size" value="0.42" desc="" />
+								</node>
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="radius" value="5" />
+									<item key="borderWidth" value="3" />
+									<item key="borderColor" value="ffffff" />
+									<item key="backgroundColor" value="ffffff" />
+								</node>
+							</node>
+							<item key="action" value="actions.pay.cash" />
+						</array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="240" />
+                            <item key="width" value="300" />
+                            <item key="height" value="38" />
+                            <item key="field" value="runtime.acct.2002.acct_bal" />
+                            <item key="field_prefix" value="累计提现：" />
+                            <item key="defval" value="0" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="color" value="FFFFFF" />
+                                    <item key="align" value="left" />
+                                </node>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="300" />
+                            <item key="top" value="240" />
+                            <item key="width" value="320" />
+                            <item key="height" value="38" />
+                            <item key="field_prefix" value="冻结中：" />
+                            <item key="field" value="runtime.acct.2002.frn_amt" />
+                            <item key="defval" value="0" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="color" value="FFFFFF" />
+                                    <item key="align" value="right" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="300" />
+						<item key="top" value="310" />
+						<item key="width" value="320" />
+						<item key="height" value="38" />
+						<item key="label" value="查看提现记录 >>" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="color" value="0b0b0b" />
+								<item key="align" value="right" />
+							</node>
+						</node>
+						<item key="clickable" value="1" />
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.acct.acct_cash_log" />
+							</array>
+						</node>
+					</array>
+                </array>
+				<array subfix="items">
+					<item key="type" value="absscroll" />
+					<item key="left" value="0" />
+					<item key="ptop" value="370" />
+					<item key="width" value="780" />
+					<item key="bottom" value="1300" />
+					<item key="tabs" value="1" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="750" />
+						<item key="height" value="1300" />
+						<item key="title" value="明细" />
+						<item key="lineheight" value="45" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="txncode" value="900610" />
+						<item key="didAppear" value="actions.acct.900610" />
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="750" />
+							<item key="pheight" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="802e343e" />
+									<item key="backgroundColor" value="802e343e" />
+								</node>
+							</node>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="0" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="fmt" value="Y-m-d" />
+								<item key="offset" value="d-7" />
+								<item key="field" value="bgdt" />
+								<item key="fldfmt" value="YMd" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="257" />
+								<item key="top" value="25" />
+								<item key="width" value="36" />
+								<item key="height" value="50" />
+								<item key="label" value="-" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="293" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="field" value="eddt" />
+								<item key="offsec" value="86399" />
+								<item key="fmt" value="Y-m-d" />
+								<item key="fldfmt" value="YMd" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="550" />
+								<item key="top" value="0" />
+								<item key="width" value="200" />
+								<item key="height" value="100" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="clickable" value="1" />
+								<item key="rptqry" value="1" />
+								<item key="action" value="actions.acct.900610" />
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="0" />
+									<item key="top" value="0" />
+									<item key="width" value="2" />
+									<item key="height" value="100" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="layer">
+											<item key="mode" value="draw" />
+											<item key="borderWidth" value="0" />
+											<item key="radius" value="0" />
+											<item key="borderColor" value="6d7178" />
+											<item key="backgroundColor" value="6d7178" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="0" />
+									<item key="top" value="25" />
+									<item key="width" value="250" />
+									<item key="height" value="50" />
+									<item key="label" value="lang.common.keys.query" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="color" value="FFFFFF" />
+											<item key="align" value="center" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absdatalist" />
+							<item key="id" value="listview" />
+							<item key="cell" value="list" />
+							<item key="left" value="0" />
+							<item key="ptop" value="100" />
+							<item key="width" value="750" />
+							<item key="pbottom" value="0" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="header">
+								<item key="height" value="0" />
+							</node>
+							<node subfix="footer">
+								<item key="height" value="0" />
+							</node>
+							<item key="txncode" value="90081103" />
+							<item key="tbcell" value="widget.tableView.rent_detl_" />
+                            <item key="tbcell_field__" value="txncode" />
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="750" />
+						<item key="height" value="1300" />
+						<item key="title" value="lang.common.unit.day2" />
+						<item key="lineheight" value="45" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="didAppear" value="actions.acct.900611" />
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="750" />
+							<item key="pheight" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="802e343e" />
+									<item key="backgroundColor" value="802e343e" />
+								</node>
+							</node>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="0" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="fmt" value="Y-m-d" />
+								<item key="offset" value="d-30" />
+								<item key="field" value="bgdt" />
+								<item key="offsec" value="0" />
+								<item key="fldfmt" value="YMd" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="257" />
+								<item key="top" value="25" />
+								<item key="width" value="36" />
+								<item key="height" value="50" />
+								<item key="label" value="-" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="293" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="field" value="eddt" />
+								<item key="offsec" value="86399" />
+								<item key="fmt" value="Y-m-d" />
+								<item key="fldfmt" value="YMd" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="550" />
+								<item key="top" value="0" />
+								<item key="width" value="200" />
+								<item key="height" value="100" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="clickable" value="1" />
+								<item key="rptqry" value="1" />
+								<item key="action" value="actions.acct.900611" />
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="0" />
+									<item key="top" value="0" />
+									<item key="width" value="2" />
+									<item key="height" value="100" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="layer">
+											<item key="mode" value="draw" />
+											<item key="borderWidth" value="0" />
+											<item key="radius" value="0" />
+											<item key="borderColor" value="6d7178" />
+											<item key="backgroundColor" value="6d7178" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="0" />
+									<item key="top" value="25" />
+									<item key="width" value="250" />
+									<item key="height" value="50" />
+									<item key="label" value="lang.common.keys.query" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="color" value="FFFFFF" />
+											<item key="align" value="center" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absdatalist" />
+							<item key="id" value="listview" />
+							<item key="cell" value="list" />
+							<item key="left" value="0" />
+							<item key="ptop" value="100" />
+							<item key="width" value="750" />
+							<item key="pbottom" value="0" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="header">
+								<item key="height" value="0" />
+							</node>
+							<node subfix="footer">
+								<item key="height" value="0" />
+							</node>
+							<item key="txncode" value="900611" />
+							<item key="tbcell" value="widget.tableView.rent_calc_" />
+                            <item key="tbcell_field__" value="txncode" />
+							<array subfix="sections">
+								<item key="rows" value="rows" />
+								<node subfix="section">
+									<item key="height" value="35" />
+									<item key="space" value="2" />
+								</node>
+								<node subfix="header">
+									<item key="height" value="10" />
+								</node>
+								<node subfix="footer">
+									<item key="height" value="2" />
+								</node>
+							</array>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="750" />
+						<item key="height" value="1300" />
+						<item key="title" value="lang.common.unit.month" />
+						<item key="lineheight" value="45" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="txncode" value="900612" />
+						<item key="didAppear" value="actions.acct.900612" />
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="750" />
+							<item key="pheight" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="802e343e" />
+									<item key="backgroundColor" value="802e343e" />
+								</node>
+							</node>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="0" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="fmt" value="Y-m" />
+								<item key="offset" value="d-365" />
+								<item key="field" value="bgdt" />
+								<item key="offsec" value="0" />
+								<item key="fldfmt" value="YM" />
+								<item key="mode" value="mon" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="257" />
+								<item key="top" value="25" />
+								<item key="width" value="36" />
+								<item key="height" value="50" />
+								<item key="label" value="-" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="293" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="field" value="eddt" />
+								<item key="offsec" value="86399" />
+								<item key="fmt" value="Y-m" />
+								<item key="fldfmt" value="YM" />
+								<item key="mode" value="mon" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="550" />
+								<item key="top" value="0" />
+								<item key="width" value="200" />
+								<item key="height" value="100" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="clickable" value="1" />
+								<item key="rptqry" value="1" />
+								<item key="action" value="actions.acct.900612" />
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="0" />
+									<item key="top" value="0" />
+									<item key="width" value="2" />
+									<item key="height" value="100" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="layer">
+											<item key="mode" value="draw" />
+											<item key="borderWidth" value="0" />
+											<item key="radius" value="0" />
+											<item key="borderColor" value="6d7178" />
+											<item key="backgroundColor" value="6d7178" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="0" />
+									<item key="top" value="25" />
+									<item key="width" value="250" />
+									<item key="height" value="50" />
+									<item key="label" value="lang.common.keys.query" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="color" value="FFFFFF" />
+											<item key="align" value="center" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absdatalist" />
+							<item key="id" value="listview" />
+							<item key="cell" value="list" />
+							<item key="left" value="0" />
+							<item key="ptop" value="100" />
+							<item key="width" value="750" />
+							<item key="pbottom" value="0" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="header">
+								<item key="height" value="0" />
+							</node>
+							<node subfix="footer">
+								<item key="height" value="0" />
+							</node>
+							<item key="txncode" value="900612" />
+							<item key="tbcell" value="widget.tableView.rent_calc_" />
+                            <item key="tbcell_field__" value="txncode" />
+							<array subfix="sections">
+								<item key="rows" value="rows" />
+								<node subfix="section">
+									<item key="height" value="35" />
+									<item key="space" value="2" />
+								</node>
+								<node subfix="header">
+									<item key="height" value="10" />
+								</node>
+								<node subfix="footer">
+									<item key="height" value="2" />
+								</node>
+							</array>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="750" />
+						<item key="height" value="1300" />
+						<item key="title" value="lang.common.unit.year" />
+						<item key="lineheight" value="45" />
+						<item key="new_vid" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<item key="txncode" value="900613" />
+						<item key="didAppear" value="actions.acct.900613" />
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="750" />
+							<item key="pheight" value="100" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="0" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="802e343e" />
+									<item key="backgroundColor" value="802e343e" />
+								</node>
+							</node>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="0" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="fmt" value="Y-m-d" />
+								<item key="offset" value="d-3650" />
+								<item key="field" value="bgdt" />
+								<item key="mode" value="year" />
+								<item key="fldfmt" value="Y" />
+								<item key="fmt" value="Y" />
+								<item key="offsec" value="0" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="abslabel" />
+								<item key="left" value="257" />
+								<item key="top" value="25" />
+								<item key="width" value="36" />
+								<item key="height" value="50" />
+								<item key="label" value="-" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absdate" />
+								<item key="left" value="293" />
+								<item key="top" value="25" />
+								<item key="width" value="257" />
+								<item key="height" value="50" />
+								<item key="field" value="eddt" />
+								<item key="offsec" value="86399" />
+								<item key="mode" value="year" />
+								<item key="fmt" value="Y" />
+								<item key="fldfmt" value="Y" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<node subfix="style">
+									<node subfix="label">
+										<item key="color" value="FFFFFF" />
+										<item key="align" value="center" />
+										<item key="size" value="0.65" />
+									</node>
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="550" />
+								<item key="top" value="0" />
+								<item key="width" value="200" />
+								<item key="height" value="100" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<item key="clickable" value="1" />
+								<item key="rptqry" value="1" />
+								<item key="action" value="actions.acct.900613" />
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="0" />
+									<item key="top" value="0" />
+									<item key="width" value="2" />
+									<item key="height" value="100" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="layer">
+											<item key="mode" value="draw" />
+											<item key="borderWidth" value="0" />
+											<item key="radius" value="0" />
+											<item key="borderColor" value="6d7178" />
+											<item key="backgroundColor" value="6d7178" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="0" />
+									<item key="top" value="25" />
+									<item key="width" value="250" />
+									<item key="height" value="50" />
+									<item key="label" value="lang.common.keys.query" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="color" value="FFFFFF" />
+											<item key="align" value="center" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absdatalist" />
+							<item key="id" value="listview" />
+							<item key="cell" value="list" />
+							<item key="left" value="0" />
+							<item key="ptop" value="100" />
+							<item key="width" value="750" />
+							<item key="pbottom" value="0" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="header">
+								<item key="height" value="0" />
+							</node>
+							<node subfix="footer">
+								<item key="height" value="0" />
+							</node>
+							<item key="txncode" value="900613" />
+							<item key="tbcell" value="widget.tableView.rent_calc_" />
+                            <item key="tbcell_field__" value="txncode" />
+							<array subfix="sections">
+								<item key="rows" value="rows" />
+								<node subfix="section">
+									<item key="height" value="35" />
+									<item key="space" value="2" />
+								</node>
+								<node subfix="header">
+									<item key="height" value="10" />
+								</node>
+								<node subfix="footer">
+									<item key="height" value="2" />
+								</node>
+							</array>
+						</array>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

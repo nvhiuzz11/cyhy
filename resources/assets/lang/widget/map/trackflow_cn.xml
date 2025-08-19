@@ -1,0 +1,171 @@
+<item key="dict" value="lang.device.dict.devst" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="center" />
+								<item key="color" value="000000" />
+								<item key="size" value="12" />
+							</node>
+						</node>
+						<node subfix="style0">
+							<node subfix="label">
+								<item key="color" value="FFFFFF" />
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="radius" value="7" />
+									<item key="borderWidth" value="1" />
+									<item key="borderColor" value="666666" />
+									<item key="backgroundColor" value="666666" />
+									<item key="focusBorderColor" value="666666" />
+									<item key="focusBackgroundColor" value="666666" />
+								</node>
+							</node>
+						</node>
+						<node subfix="style1">
+							<node subfix="label">
+								<item key="color" value="FFFFFF" />
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="radius" value="7" />
+									<item key="borderWidth" value="1" />
+									<item key="borderColor" value="009966" />
+									<item key="backgroundColor" value="009966" />
+									<item key="focusBorderColor" value="009966" />
+									<item key="focusBackgroundColor" value="009966" />
+								</node>
+							</node>
+						</node>
+						<node subfix="style2">
+							<node subfix="label">
+								<item key="color" value="FFFFFF" />
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="radius" value="7" />
+									<item key="borderWidth" value="1" />
+									<item key="borderColor" value="006633" />
+									<item key="backgroundColor" value="006633" />
+									<item key="focusBorderColor" value="006633" />
+									<item key="focusBackgroundColor" value="006633" />
+								</node>
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="5" />
+						<item key="top" value="60" />
+						<item key="width" value="690" />
+						<item key="height" value="2" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="0" />
+								<item key="borderColor" value="dcdcdc" />
+								<item key="backgroundColor" value="dcdcdc" />
+								<item key="focusBorderColor" value="dcdcdc" />
+								<item key="focusBackgroundColor" value="dcdcdc" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="10" />
+						<item key="top" value="60" />
+						<item key="width" value="680" />
+						<item key="height" value="220" />
+						<item key="clickable" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="10" />
+							<item key="top" value="5" />
+							<item key="width" value="700" />
+							<item key="height" value="32" />
+							<item key="field_prefix" value="lang.device.info.pcdis" />
+							<item key="field" value="lloc.pcdis" />
+							<item key="field_subfix" value="lang.common.unit.km" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="080808" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="10" />
+							<item key="top" value="35" />
+							<item key="width" value="680" />
+							<item key="height" value="32" />
+							<item key="field_prefix" value="lang.device.info.sdt" />
+							<item key="field" value="lloc.sdt" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="080808" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="date" />
+								<item key="fmt" value="Y-m-d h:i:s" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="10" />
+							<item key="top" value="65" />
+							<item key="width" value="680" />
+							<item key="height" value="32" />
+							<item key="field_prefix" value="lang.device.info.tdt" />
+							<item key="field" value="lloc.tdt" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="080808" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="date" />
+								<item key="fmt" value="Y-m-d h:i:s" />
+							</node>
+						</array>
+						<!-- <array subfix="items">
+							<item key="type" value="absmline" />
+							<item key="left" value="10" />
+							<item key="top" value="95" />
+							<item key="width" value="680" />
+							<item key="height" value="90" />
+							<item key="fontheight" value="0.25" />
+							<item key="field_prefix" value="lang.device.info.addr" />
+							<item key="field" value="lloc.addr" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="080808" />
+								</node>
+							</node>
+						</array> -->
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

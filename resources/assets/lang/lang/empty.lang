@@ -1,0 +1,12 @@
+# 
+#lang.sys.language.en	English
+#lang.sys.language.cn	简体中文
+#lang.sys.language.hk	中國香港
+#lang.sys.language.lang	语言
+#lang.sys.language.tw	中國臺灣
+#lang.sys.language.vn	Việt nam
+#lang.sys.language.ar	عربى
+#lang.sys.language.es	lengua española
+#lang.sys.language.pt	Português
+#lang.sys.language.ru	Русский
+lang.version	0.0.0

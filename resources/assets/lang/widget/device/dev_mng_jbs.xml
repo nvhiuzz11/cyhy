@@ -1,0 +1,43 @@
+teps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303534" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303535" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.mng.303535" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303535" />
+						</array>
+					</node>
+				</array>
+				<!-- <array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303551" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="lang.txncode.mng.303551" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303551" />
+						</array>
+					</node>
+				</array> -->
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="69" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,21 @@
+ey="label" value="lang.txncode.ctrl.303413" />
+						<node subfix="style">
+							<node subfix="label">
+								<item key="color" value="ffa500" />
+							</node>
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="input" />
+								<item key="cancelable" value="1" />
+								<item key="info" value="lang.input.device.303413_pop" />
+								<item key="widget" value="widget.pop.303413_pop" />
+							</array>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

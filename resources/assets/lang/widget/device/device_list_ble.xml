@@ -1,0 +1,26 @@
+>
+                    <item key="top" value="0" />
+                    <item key="width" value="100" />
+                    <item key="pheight" value="100" />
+                    <item key="id" value="add" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="layout">
+                        <item key="mode" value="bottom" />
+                        <item key="sub" value="50" />
+                    </node>
+                    <node subfix="status">
+                        <item key="normal" value="images/auth_add.png" />
+                        <item key="selected" value="images/auth_add_sel.png" />
+                    </node>
+                    <!--
+					<node subfix="action"><array subfix="steps"><item key="type" value="controller" /><item key="controller" value="FormController" /><item key="widget" value="widget.form.deviceAdd" /></array></node>
+					-->
+                </array>
+            </node>
+        </node>
+    </node>
+</root>
+
+

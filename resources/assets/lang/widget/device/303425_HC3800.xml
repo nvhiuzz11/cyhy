@@ -1,0 +1,169 @@
+value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.5秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1.0秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2.0秒" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="5.0秒" />
+						<item key="val" value="50" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="lock" />
+					<item key="label" value="锁车控制输出" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="0.1秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.2秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.3秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.5秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1.0秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2.0秒" />
+						<item key="val" value="20" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="unlock" />
+					<item key="label" value="开锁控制输出" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="0.1秒" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.2秒" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.3秒" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.5秒" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="1.0秒" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="2.0秒" />
+						<item key="val" value="20" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="hand" />
+					<item key="label" value="拉手类型" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="四线拉手" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="按钮拉手" />
+						<item key="val" value="1" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="丰田新款两线拉手" />
+						<item key="val" value="2" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="大众拉手" />
+						<item key="val" value="3" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="奥迪拉手" />
+						<item key="val" value="4" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="horn" />
+					<item key="label" value="喇叭输出时间" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="0.015秒" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.025秒" />
+						<item key="val" value="25" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.035秒" />
+						<item key="val" value="35" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.05秒" />
+						<item key="val" value="50" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="0.1秒" />
+						<item key="val" value="100" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="complex" />
+					<item key="lineheight" value="45" />
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.query" />
+						<item key="action" value="actions.device.303425_qry" />
+					</array>
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.set" />
+						<item key="action" value="actions.device.303425_set" />
+					</array>
+				</array>
+				<item key="didAppear" value="actions.device.303425_qry" />
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

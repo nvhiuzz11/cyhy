@@ -1,0 +1,402 @@
+row_right_normal.png" />
+					<item key="label" value="开门双闪" />
+					<item key="field" value="flag2" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="5" />
+					</node>
+				</array>
+				<array subfix="items" desc="中控线只在ON档输出">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="中控线只在ON档输出" />
+					<item key="field" value="flag2" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="6" />
+					</node>
+				</array>
+				<!-- <array subfix="items" desc="钥匙检测线输出模式"> -->
+				<!-- <item key="type" value="listswitch" /> -->
+				<!-- <item key="stylelink" value="widget.root.style.listswitch" /> -->
+				<!-- <item key="arrow" value="images/icon_arrow_right_normal.png"/> -->
+				<!-- <item key="label" value="钥匙检测线输出模式" /> -->
+				<!-- <item key="field" value="flag2"/> -->
+				<!-- <node subfix="format"> -->
+				<!-- <item key="type" value="bits" /> -->
+				<!-- <item key="len" value="1" /> -->
+				<!-- <item key="size" value="1" /> -->
+				<!-- <item key="pos" value="0" /> -->
+				<!-- <item key="off" value="7" /> -->
+				<!-- </node> -->
+				<!-- </array> -->
+				<array subfix="items" desc="焊接遥控器断电">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="焊接遥控器断电" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="0" />
+					</node>
+				</array>
+				<array subfix="items" desc="手动挡模式需要预约">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="手动挡模式需要预约" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="1" />
+					</node>
+				</array>
+				<array subfix="items" desc="未关门报警功能">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="未关门报警功能" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="2" />
+					</node>
+				</array>
+				<array subfix="items" desc="开门不上锁功能">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="开门不上锁功能" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="3" />
+					</node>
+				</array>
+				<array subfix="items" desc="非法开门报警功能">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="非法开门报警功能" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="4" />
+					</node>
+				</array>
+				<array subfix="items" desc="使用原厂启动按钮">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="使用原厂启动按钮" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="5" />
+					</node>
+				</array>
+				<array subfix="items" desc="手机解锁禁用主动PKE">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="手机解锁禁用主动PKE" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="6" />
+					</node>
+				</array>
+				<array subfix="items" desc="未关门报警次数">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="未关门报警次数" />
+					<item key="field" value="flag3" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="7" />
+					</node>
+				</array>
+				<array subfix="items" desc="启动断ACC">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="启动断ACC" />
+					<item key="field" value="flag4" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="0" />
+					</node>
+				</array>
+				<array subfix="items" desc="开锁一次有效">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="开锁一次有效" />
+					<item key="field" value="flag4" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="1" />
+					</node>
+				</array>
+				<array subfix="items" desc="开锁执行两次">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="开锁执行两次" />
+					<item key="field" value="flag4" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="2" />
+					</node>
+				</array>
+				<array subfix="items" desc="远程启动踩刹车熄火">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="远程启动踩刹车熄火" />
+					<item key="field" value="flag4" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="3" />
+					</node>
+				</array>
+				<array subfix="items" desc="点火时检测电压">
+					<item key="type" value="listswitch" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="点火时检测电压" />
+					<item key="field" value="flag4" />
+					<node subfix="format">
+						<item key="type" value="bits" />
+						<item key="len" value="1" />
+						<item key="size" value="1" />
+						<item key="pos" value="0" />
+						<item key="off" value="4" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="stop1" />
+					<item key="label" value="燃油预热" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_5" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_10" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_45" />
+						<item key="val" value="45" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_60" />
+						<item key="val" value="60" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="stop2" />
+					<item key="label" value="遥控启动" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_5" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_10" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_45" />
+						<item key="val" value="45" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_60" />
+						<item key="val" value="60" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="stop3" />
+					<item key="label" value="手机启动预热" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_5" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_10" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_15" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_30" />
+						<item key="val" value="30" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_45" />
+						<item key="val" value="45" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303413.delay_60" />
+						<item key="val" value="60" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="wnducent" />
+					<item key="label" value="钥匙检测线输出模式" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="开锁通--锁车断" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="ACC/ON通--OFF断" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="离合辅助输出" />
+						<item key="val" value="15" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="远程启动通--踩刹车断" />
+						<item key="val" value="20" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="预留选项1" />
+						<item key="val" value="30" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listpicker" />
+					<item key="stylelink" value="widget.root.style.listpicker" />
+					<item key="field" value="oilon" />
+					<item key="label" value="柴油车ON热车" />
+					<item key="input" value="text" />
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_00" />
+						<item key="val" value="0" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_50" />
+						<item key="val" value="5" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_70" />
+						<item key="val" value="7" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_100" />
+						<item key="val" value="10" />
+					</array>
+					<array subfix="option">
+						<item key="key" value="lang.device.303410.delay_150" />
+						<item key="val" value="15" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="complex" />
+					<item key="lineheight" value="45" />
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.query" />
+						<item key="action" value="actions.device.303426_qry" />
+					</array>
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.set" />
+						<item key="action" value="actions.device.303426_set" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="120" />
+				</array>
+				<item key="didAppear" value="actions.device.303426_qry" />
+			</node>
+		</node>
+	</node>
+</root>
+

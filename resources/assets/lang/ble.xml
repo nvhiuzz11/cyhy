@@ -1,0 +1,1280 @@
+ode>
+            <node subfix="BT" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF6" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF6" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="5" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="TD" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="ios" >
+                        <item key="a" value="75" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="android" >
+                        <item key="a" value="65" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF4" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="ios" >
+                        <item key="a" value="75" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="android" >
+                        <item key="a" value="65" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF4" />
+                    </node>
+                </node>
+                <node subfix="4" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="ios" >
+                        <item key="a" value="75" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="android" >
+                        <item key="a" value="65" />
+                        <item key="b" value="2.0" />
+                    </node>
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF4" />
+                    </node>
+                </node>
+                <node subfix="5" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="TQ" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF2" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF2" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF3" />
+                    </node>
+                </node>
+				<node subfix="2" >
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE4" />
+						<item key="cfgresp" value="0" />
+						<item key="ctrl" value="FFE4" />
+						<item key="ctrlresp" value="0" />
+						<item key="noti" value="FFE9" />
+					</node>
+				</node>
+                <node subfix="3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FEE7" />
+                        <item key="cfg" value="FEC7" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FEC7" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FEC8" />
+                    </node>
+                </node>
+                <node subfix="4" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="18F0" />
+                        <item key="cfg" value="2AF1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="2AF1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="2AF0" />
+                    </node>
+                </node>
+                <node subfix="5" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FEE7" />
+                        <item key="cfg" value="FEC7" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FEC7" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FEC8" />
+                    </node>
+                </node>
+                <node subfix="6" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="18F0" />
+                        <item key="cfg" value="2AF1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="2AF1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="2AF0" />
+                    </node>
+                </node>
+                <node subfix="7" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="9" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="status" value="0" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="3412" />
+                        <item key="cfg" value="02C0" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="02C0" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="01C0" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="TF" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+                <node subfix="3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="YZ" >
+                <node subfix="B" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="0" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+				<node subfix="3" >
+					<item key="mode" value="02" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+                <node subfix="4" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="5" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="6" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="7" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="8" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="9" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <!-- <node subfix="3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FF10" />
+                        <item key="cfg" value="FF11" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FF11" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FF12" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node> -->
+            </node>
+            <node subfix="GL" >
+                <node subfix="0" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE2" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFE1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE2" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFE1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="XY" >
+                <node subfix="0" >
+                    <item key="mode" value="01" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="OFYZ1" >
+                <item key="mode" value="01" />
+                <node subfix="1" >
+                    <item key="mode" value="01" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac39628a585ae69fec312797725bd" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="OF" >
+                <node subfix="1" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac79128a5d5ae29fec3b2797725bd" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac79128a5d5ae29fec3b2797725bd" />
+                    </node>
+                </node>
+                <node subfix="3" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac79128a5d5ae29fec3b2797725bd" />
+                    </node>
+                </node>
+                <node subfix="4" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+                    </node>
+                </node>
+                <node subfix="BT" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="mode" value="02" />
+                    <node subfix="uuid" >
+                        <item key="mode" value="02" />
+                        <item key="ibeacon" value="" />
+                        <item key="mask" value="2d9ac79128a5d5ae29fec3b2797725bd" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+                <node subfix="CY" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+						<item key="mask" value="c9496c2a140612a56ede6eb83f0b56c6" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="0" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="0" />
+                    </node>
+                </node>
+                <node subfix="YZ" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="mode" value="02" />
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac39628a585ae69fec312797725bd" />
+                        <item key="mode" value="02" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="ZX" >
+                    <item key="mode" value="02" />
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="mode" value="02" />
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="2d9ac79128a5d5ae29fec3b2797725bd" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+				<node subfix="CF" >
+					<item key="mode" value="02" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE2" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE2" />
+						<item key="ctrlresp" value="1" />
+
+                        <item key="noti" value="FFE1" />
+
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="CF1" >
+					<item key="mode" value="02" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE2" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE2" />
+						<item key="ctrlresp" value="1" />
+
+                        <item key="noti" value="FFE1" />
+
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="XJ" >
+					<item key="mode" value="02" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="MH" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="BT1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="WY1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="XJ1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="AA1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+					</node>
+				</node>
+				<node subfix="AN1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="AN2" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="XJ1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="0201" />
+						<item key="cfg" value="0203" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="0203" />
+						<item key="ctrlresp" value="1" />
+                        <item key="noti" value="0202" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="PB1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="EDFEC62E-9910-0BAC-5241-D8BDA6932A2F" />
+						<item key="cfg" value="0783B03E-8535-B5A0-7140-A304D2495CBA" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="0783B03E-8535-B5A0-7140-A304D2495CBA" />
+						<item key="ctrlresp" value="1" />
+                        <item key="noti" value="0783B03E-8535-B5A0-7140-A304D2495CB8" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+				<node subfix="XG1" >
+					<item key="mode" value="01" />
+					<item key="enable" value="1" />
+					<item key="detail" value="1" />
+					<item key="pke" value="1" />
+					<item key="foreground" value="1" />
+					<node subfix="uuid" >
+						<item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+						<item key="service" value="FFE0" />
+						<item key="cfg" value="FFE1" />
+						<item key="cfgresp" value="1" />
+						<item key="ctrl" value="FFE1" />
+						<item key="ctrlresp" value="1" />
+						<item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+					</node>
+					<node subfix="ibeacon" >
+						<item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+					</node>
+				</node>
+                <node subfix="AS" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS4" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS5" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS6" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS7" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+                <node subfix="AS8" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="2" />
+                        <item key="noti" value="1002" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="NX" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF2" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF2" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF3" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="HM" >
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="1000" />
+                        <item key="cfg" value="1001" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="1001" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="1002" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="3" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="FFE0" />
+                        <item key="cfg" value="FFE1" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFE1" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="LK" >
+                <node subfix="0" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="18AB" />
+                        <item key="cfg" value="3AAB" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="3AAB" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="18AB" />
+                        <item key="cfg" value="3AAB" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="3AAB" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="WC" >
+                <node subfix="0" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="service" value="FFF0" />
+                        <item key="cfg" value="FFF2" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="FFF2" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="noti" value="FFF1" />
+                    </node>
+                </node>
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="18AB" />
+                        <item key="cfg" value="3AAB" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="3AAB" />
+                        <item key="ctrlresp" value="1" />
+                        <item key="mask" value="6fd959b9f0e8837eb8baa5616bea23ce" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="JS" >
+                <node subfix="0" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="181C" />
+                        <item key="cfg" value="2B44" />
+                        <item key="cfgresp" value="1" />
+                        <item key="ctrl" value="2B44" />
+                        <item key="ctrlresp" value="1" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="1" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="181C" />
+                        <item key="cfg" value="2B44" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="2B44" />
+                        <item key="ctrlresp" value="0" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+                <node subfix="2" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="181C" />
+                        <item key="cfg" value="2B44" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="2B44" />
+                        <item key="ctrlresp" value="0" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+            <node subfix="BL" >
+                <node subfix="K" >
+                    <item key="enable" value="1" />
+                    <item key="detail" value="1" />
+                    <item key="pke" value="1" />
+                    <item key="foreground" value="1" />
+                    <node subfix="uuid" >
+                        <item key="ibeacon" value="FDA50693-A4E2-4FB1-AFCF-C6EB07647825" />
+                        <item key="service" value="6E400001-B5A3-F393-E0A9-E50E24DCCA9E" />
+                        <item key="cfg" value="6E400002-B5A3-F393-E0A9-E50E24DCCA9E" />
+                        <item key="cfgresp" value="0" />
+                        <item key="ctrl" value="6E400002-B5A3-F393-E0A9-E50E24DCCA9E" />
+                        <item key="ctrlresp" value="0" />
+                        <item key="noti" value="6E400003-B5A3-F393-E0A9-E50E24DCCA9E" />
+                    </node>
+                    <node subfix="ibeacon" >
+                        <item key="layer" value="m:2-3=0215,i:4-19,i:20-21,i:22-23,p:24-24" />
+                    </node>
+                </node>
+            </node>
+        </node>
+    </node>
+</root>

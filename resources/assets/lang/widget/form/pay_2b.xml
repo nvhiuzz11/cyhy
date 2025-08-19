@@ -1,0 +1,174 @@
+ay_pack" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="313131" />
+								</node>
+							</node>
+						</array>
+
+						<array subfix="items">
+							<item key="type" value="btnsel" />
+							<item key="field" value="uuid" />
+							<item key="left" value="0" />
+							<item key="top" value="120" />
+							<item key="width" value="1080" />
+							<item key="height" value="630" />
+							<item key="rows" value="4" />
+							<item key="cell" value="1" />
+							<item key="iw" value="1000" />
+							<item key="ih" value="120" />
+							<item key="hspace" value="10" />
+							<item key="vspace" value="10" />
+							<node subfix="background">
+								<item key="normal" value="images/pay_bg_nor.png" />
+								<item key="selected" value="images/pay_bg_sel.png" />
+							</node>
+							<item key="widget" value="widget.tableView.payItem" />
+						</array>
+					</array>
+
+				</array>
+				<array subfix="items">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="ptop" value="0" />
+					<item key="width" value="1080" />
+					<item key="pheight" value="420" />
+					<item key="hasspace" value="1" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="0" />
+						<item key="ptop" value="20" />
+						<item key="width" value="1080" />
+						<item key="pbottom" value="0" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="radius" value="0" />
+								<item key="borderWidth" value="1" />
+								<item key="borderColor" value="FFFFFF" />
+								<item key="backgroundColor" value="FFFFFF" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="ptop" value="20" />
+						<item key="width" value="1080" />
+						<item key="height" value="400" />
+						<item key="auto_height" value="1" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="50" />
+							<item key="top" value="30" />
+							<item key="width" value="15" />
+							<item key="height" value="45" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="radius" value="0" />
+									<item key="borderWidth" value="1" />
+									<item key="borderColor" value="eb2f06" />
+									<item key="backgroundColor" value="eb2f06" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="80" />
+							<item key="top" value="20" />
+							<item key="width" value="1000" />
+							<item key="height" value="60" />
+							<item key="label" value="lang.usr.pay.pay_mode" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="left" />
+									<item key="color" value="313131" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="btnsel" />
+							<item key="field" value="pay_chnl" />
+							<item key="left" value="0" />
+							<item key="top" value="120" />
+							<item key="width" value="1080" />
+							<item key="height" value="250" />
+							<item key="iw" value="1080" />
+							<item key="ih" value="120" />
+							<item key="rows" value="2" />
+							<item key="cell" value="1" />
+							<node subfix="background">
+								<item key="normal" value="images/pay_chnl_normal.png" />
+								<item key="selected" value="images/pay_chnl_sel.png" />
+							</node>
+							<array subfix="items">
+								<item key="mrole" value="pay_wexin" />
+								<item key="value" value="wxpay" />
+								<node subfix="style">
+									<item key="background" value="images/pay_wxpay.png" />
+								</node>
+							</array>
+							<array subfix="items">
+								<item key="mrole" value="pay_alipay" />
+								<item key="value" value="alipay" />
+								<node subfix="style">
+									<item key="background" value="images/pay_alipay.png" />
+								</node>
+							</array>
+						</array>
+					</array>
+				</array>
+
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="left" value="140" />
+					<item key="top" value="1600" />
+					<item key="width" value="800" />
+					<item key="pheight" value="130" />
+					<item key="label" value="lang.usr.pay.commit" />
+					<item key="stylelink" value="widget.root.style.button" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="FFFFFF" />
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="1" />
+								<item key="radius" value="50" />
+								<item key="borderColor" value="fc6e51" />
+								<item key="backgroundColor" value="fc6e51" />
+								<item key="focusBorderColor" value="efefef" />
+								<item key="focusBackgroundColor" value="efefef" />
+							</node>
+						</node>
+					</node>
+					<item key="action" value="actions.usr.pay_online" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

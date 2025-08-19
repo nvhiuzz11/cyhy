@@ -1,0 +1,716 @@
+t.config.devcfg.301507" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301508" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301508" />
+					<item key="field" value="301508" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301508" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301509" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301509" />
+					<item key="field" value="301509" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301509" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301510" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301510" />
+					<item key="field" value="301510" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301510" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301511" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301511" />
+					<item key="field" value="301511" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301511" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301512" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301512" />
+					<item key="field" value="301512" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301512" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301513" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301513" />
+					<item key="field" value="301513" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301513" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301514" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301514" />
+					<item key="field" value="301514" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301514" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301601" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301601" />
+					<item key="field" value="301601" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301601" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301602" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301602" />
+					<item key="field" value="301602" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301602" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301603" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301603" />
+					<item key="field" value="301603" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301603" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301604" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301604" />
+					<item key="field" value="301604" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301604" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301605" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301605" />
+					<item key="field" value="301605" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301605" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301606" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301606" />
+					<item key="field" value="301606" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301606" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301607" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301607" />
+					<item key="field" value="301607" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301607" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301608" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301608" />
+					<item key="field" value="301608" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301608" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301609" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301609" />
+					<item key="field" value="301609" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301609" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301630" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301630" />
+					<item key="field" value="301630" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301630" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301631" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301631" />
+					<item key="field" value="301631" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301631" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301632" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301632" />
+					<item key="field" value="301632" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301632" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301633" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301633" />
+					<item key="field" value="301633" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301633" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301634" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301634" />
+					<item key="field" value="301634" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301634" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301635" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301635" />
+					<item key="field" value="301635" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301635" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301610" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301610" />
+					<item key="field" value="301610" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301610" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301611" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301611" />
+					<item key="field" value="301611" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301611" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301612" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301612" />
+					<item key="field" value="301612" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301612" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301613" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301613" />
+					<item key="field" value="301613" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301613" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301621" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301621" />
+					<item key="field" value="301621" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301621" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301622" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301622" />
+					<item key="field" value="301622" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301622" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301623" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301623" />
+					<item key="field" value="301623" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301623" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301624" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301624" />
+					<item key="field" value="301624" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301624" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301625" />
+					
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301625" />
+					<item key="field" value="301625" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301625" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301626" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301626" />
+					<item key="field" value="301626" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301626" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301627" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301627" />
+					<item key="field" value="301627" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301627" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301653" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301653" />
+					<item key="field" value="301653" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301653" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301654" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301654" />
+					<item key="field" value="301654" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301654" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301650" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301650" />
+					<item key="field" value="301650" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301650" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301651" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301651" />
+					<item key="field" value="301651" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301651" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301652" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301652" />
+					<item key="field" value="301652" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301652" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301701" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301701" />
+					<item key="field" value="301701" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301701" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301702" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301702" />
+					<item key="field" value="301702" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301702" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301703" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301703" />
+					<item key="field" value="301703" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301703" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301530" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301530" />
+					<item key="field" value="301530" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301530" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301531" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301531" />
+					<item key="field" value="301531" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301531" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301532" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301532" />
+					<item key="field" value="301532" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301532" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="30153201" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.30153201" />
+					<item key="field" value="30153201" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.30153201" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301533" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301533" />
+					<item key="field" value="301533" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301533" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301534" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301534" />
+					<item key="field" value="301534" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301534" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301535" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301535" />
+					<item key="field" value="301535" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301535" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301536" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301536" />
+					<item key="field" value="301536" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301536" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301537" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301537" />
+					<item key="field" value="301537" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301537" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301538" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301538" />
+					<item key="field" value="301538" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301538" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301637" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301637" />
+					<item key="field" value="301637" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301637" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301638" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301638" />
+					<item key="field" value="301638" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301638" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301639" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301639" />
+					<item key="field" value="301639" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301639" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301640" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301640" />
+					<item key="field" value="301640" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301640" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301641" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301641" />
+					<item key="field" value="301641" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301641" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301642" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301642" />
+					<item key="field" value="301642" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301642" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301643" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301643" />
+					<item key="field" value="301643" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301643" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="urole" value="301644" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<item key="label" value="lang.txncode.alert.301644" />
+					<item key="field" value="301644" />
+					<node subfix="format">
+						<item key="struct" value="data.struct.config.devcfg.301644" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="complex" />
+					<item key="lineheight" value="45" />
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.query" />
+						<item key="action" value="actions.device.303553_qry" />
+					</array>
+					<array subfix="items">
+						<item key="rate" value="50" />
+						<item key="type" value="button" />
+						<item key="stylelink" value="widget.root.style.button" />
+						<item key="field" value="lname" />
+						<item key="text" value="lang.common.keys.set" />
+						<item key="action" value="actions.device.303553_set" />
+					</array>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

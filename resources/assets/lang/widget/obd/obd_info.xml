@@ -1,0 +1,993 @@
+" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_trun" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/energy_todaymileage.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="当日行驶里程(KM)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.trip.mileage" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="356" />
+							<item key="top" value="0" />
+							<item key="width" value="354" />
+							<item key="height" value="1200" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/energy_todaympg.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="当日总油耗量(L)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_day_fuel" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/energy_mpg100km.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="百公里油耗(L)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_sm" />
+									<item key="defval" value="10.9" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/energy_todayspend.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="当日花销(RMB)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_day_chage" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="1050" />
+							<item key="width" value="750" />
+							<item key="height" value="50" />
+							<item key="field" value="lloc.o_sdt" />
+							<item key="field_prefix" value="更新时间" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="317586" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="datetime" />
+								<item key="fmt" value="Y-m-d h:i:s" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="1100" />
+							<item key="width" value="750" />
+							<item key="height" value="50" />
+							<item key="label" value="请确保发动机处于点火状态" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FF0000" />
+								</node>
+							</node>
+						</array>
+					</array>
+					<array subfix="items">
+						<item key="type" value="absgrp" />
+						<item key="left" value="0" />
+						<item key="top" value="0" />
+						<item key="width" value="750" />
+						<item key="height" value="1200" />
+						<item key="title" value="负载数据" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="710" />
+							<item key="height" value="920" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="dcdcdc" />
+									<item key="backgroundColor" value="clear" />
+									<item key="focusBorderColor" value="dcdcdc" />
+									<item key="focusBackgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="354" />
+							<item key="top" value="0" />
+							<item key="width" value="2" />
+							<item key="height" value="920" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="dcdcdc" />
+									<item key="backgroundColor" value="clear" />
+									<item key="focusBorderColor" value="dcdcdc" />
+									<item key="focusBackgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="230" />
+							<item key="width" value="710" />
+							<item key="height" value="2" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="dcdcdc" />
+									<item key="backgroundColor" value="clear" />
+									<item key="focusBorderColor" value="dcdcdc" />
+									<item key="focusBackgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="460" />
+							<item key="width" value="710" />
+							<item key="height" value="2" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="dcdcdc" />
+									<item key="backgroundColor" value="clear" />
+									<item key="focusBorderColor" value="dcdcdc" />
+									<item key="focusBackgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absimg" />
+							<item key="left" value="0" />
+							<item key="top" value="690" />
+							<item key="width" value="710" />
+							<item key="height" value="2" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="layer">
+									<item key="mode" value="draw" />
+									<item key="borderWidth" value="1" />
+									<item key="radius" value="0" />
+									<item key="borderColor" value="dcdcdc" />
+									<item key="backgroundColor" value="clear" />
+									<item key="focusBorderColor" value="dcdcdc" />
+									<item key="focusBackgroundColor" value="clear" />
+								</node>
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="354" />
+							<item key="height" value="1200" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_watertempreture.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="水温(°C)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_ect" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_airflow.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="空气流量(g/s)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_air_flow" />
+									<item key="defval" value="78" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_controlmode_voltage.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="控制模块电压(V)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.volt" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="format">
+										<item key="type" value="multiply" />
+										<item key="rate" value="0.1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<!--
+							array subfix="items" >
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="354" />
+							<item key="height" value="230" />
+							<item key="hasspace" value="1" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+							<item key="type" value="absimg" />
+							<item key="left" value="20" />
+							<item key="top" value="30" />
+							<item key="width" value="80" />
+							<item key="height" value="80" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="image" >
+							<item key="default" value="images/obd/load_airdoorpos.png" />
+							</node>
+							</array>
+							<array subfix="items" >
+							<item key="type" value="abslabel" />
+							<item key="left" value="100" />
+							<item key="top" value="45" />
+							<item key="width" value="250" />
+							<item key="height" value="42" />
+							<item key="label" value="节气门绝对位(%)" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="style" >
+							<node subfix="label" >
+							<item key="align" value="left" />
+							<item key="color" value="00000" />
+							</node>
+							</node>
+							</array>
+							<array subfix="items" >
+							<item key="type" value="abslabel" />
+							<item key="left" value="30" />
+							<item key="top" value="110" />
+							<item key="width" value="300" />
+							<item key="height" value="75" />
+							<item key="label" value="100" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="style" >
+							<node subfix="label" >
+							<item key="align" value="center" />
+							<item key="color" value="00000" />
+							</node>
+							</node>
+							</array>
+							</array
+							-->
+						</array>
+						<array subfix="items">
+							<item key="type" value="absgrp" />
+							<item key="left" value="356" />
+							<item key="top" value="0" />
+							<item key="width" value="354" />
+							<item key="height" value="1200" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_airintempreture.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="进气温度(°C)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_air_temp" />
+									<item key="defval" value="30" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_longoilfix.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="长期燃油修正(%)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_fuel_lfix" />
+									<item key="defval" value="38" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<array subfix="items">
+								<item key="type" value="absgrp" />
+								<item key="left" value="0" />
+								<item key="top" value="0" />
+								<item key="width" value="354" />
+								<item key="height" value="230" />
+								<item key="hasspace" value="1" />
+								<node subfix="visibile">
+									<item key="default" value="1" />
+								</node>
+								<array subfix="items">
+									<item key="type" value="absimg" />
+									<item key="left" value="20" />
+									<item key="top" value="30" />
+									<item key="width" value="80" />
+									<item key="height" value="80" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="image">
+										<item key="default" value="images/obd/load_calc.png" />
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="100" />
+									<item key="top" value="45" />
+									<item key="width" value="250" />
+									<item key="height" value="42" />
+									<item key="label" value="负荷计算值(%)" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="left" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+								<array subfix="items">
+									<item key="type" value="abslabel" />
+									<item key="left" value="30" />
+									<item key="top" value="110" />
+									<item key="width" value="300" />
+									<item key="height" value="75" />
+									<item key="field" value="lloc.o_lod" />
+									<node subfix="visibile">
+										<item key="default" value="1" />
+									</node>
+									<node subfix="style">
+										<node subfix="label">
+											<item key="align" value="center" />
+											<item key="color" value="00000" />
+										</node>
+									</node>
+								</array>
+							</array>
+							<!--
+							array subfix="items" >
+							<item key="type" value="absgrp" />
+							<item key="left" value="0" />
+							<item key="top" value="0" />
+							<item key="width" value="354" />
+							<item key="height" value="230" />
+							<item key="hasspace" value="1" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<array subfix="items" >
+							<item key="type" value="absimg" />
+							<item key="left" value="20" />
+							<item key="top" value="30" />
+							<item key="width" value="80" />
+							<item key="height" value="80" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="image" >
+							<item key="default" value="images/obd/load_airpot_fireangle.png" />
+							</node>
+							</array>
+							<array subfix="items" >
+							<item key="type" value="abslabel" />
+							<item key="left" value="100" />
+							<item key="top" value="45" />
+							<item key="width" value="250" />
+							<item key="height" value="42" />
+							<item key="label" value="气缸点火提前角(°)" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="style" >
+							<node subfix="label" >
+							<item key="align" value="left" />
+							<item key="color" value="00000" />
+							</node>
+							</node>
+							</array>
+							<array subfix="items" >
+							<item key="type" value="abslabel" />
+							<item key="left" value="30" />
+							<item key="top" value="110" />
+							<item key="width" value="300" />
+							<item key="height" value="75" />
+							<item key="label" value="100" />
+							<node subfix="visibile" >
+							<item key="default" value="1" />
+							</node>
+							<node subfix="style" >
+							<node subfix="label" >
+							<item key="align" value="center" />
+							<item key="color" value="00000" />
+							</node>
+							</node>
+							</array>
+							</array
+							-->
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="1050" />
+							<item key="width" value="750" />
+							<item key="height" value="50" />
+							<item key="field" value="lloc.o_sdt" />
+							<item key="field_prefix" value="更新时间" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="317586" />
+								</node>
+							</node>
+							<node subfix="format">
+								<item key="type" value="datetime" />
+								<item key="fmt" value="Y-m-d h:i:s" />
+							</node>
+						</array>
+						<array subfix="items">
+							<item key="type" value="abslabel" />
+							<item key="left" value="0" />
+							<item key="top" value="1100" />
+							<item key="width" value="750" />
+							<item key="height" value="50" />
+							<item key="label" value="请确保发动机处于点火状态" />
+							<node subfix="visibile">
+								<item key="default" value="1" />
+							</node>
+							<node subfix="style">
+								<node subfix="label">
+									<item key="align" value="center" />
+									<item key="color" value="FF0000" />
+								</node>
+							</node>
+						</array>
+					</array>
+					<!--
+					array subfix="items" >
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1200" />
+					<item key="title" value="缩合评分" />
+					<node subfix="visibile" >
+					<item key="default" value="1" />
+					</node>
+					<array subfix="items" >
+					<item key="type" value="absweb" />
+					<item key="left" value="0" />
+					<item key="top" value="0" />
+					<item key="width" value="750" />
+					<item key="height" value="1200" />
+					<item key="url" value="http://x.htrack.cn/app/ntx/mod02/info.html" />
+					<node subfix="visibile" >
+					<item key="default" value="1" />
+					</node>
+					</array>
+					</array
+					-->
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

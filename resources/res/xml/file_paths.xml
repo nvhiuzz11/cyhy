@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path
+        name="hm_DCIM"
+        path="down"/>
+    <external-path
+        name="hm_Pictures"
+        path="down"/>
+    <external-path
+        name="image"
+        path="image/"/>
+    <files-path
+        name="hm_private_files"
+        path="down"/>
+    <cache-path
+        name="hm_private_cache"
+        path="down"/>
+    <external-files-path
+        name="hm_external_files"
+        path="down"/>
+    <external-cache-path
+        name="hm_external_cache"
+        path="down"/>
+</paths>

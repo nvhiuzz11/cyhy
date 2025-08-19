@@ -1,0 +1,53 @@
+nk" value="widget.root.style.listitem" />
+					<item key="label" value="关闭匹配设置" />
+					<item key="arrow" value="images/icon_arrow_right_normal.png" />
+					<node subfix="action">
+						<item key="loading" value="1" />
+						<array subfix="steps">
+							<item key="updateField" value="1" />
+							<node subfix="fields">
+								<item key="operator" value="00" />
+								<item key="303409" value="0" />
+							</node>
+							<item key="type" value="cmdtcp" />
+							<item key="code" value="303409" />
+							<node subfix="trans">
+								<item key="tid" value="tid" />
+							</node>
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="listswitch" />
+					<item key="drole" value="303437" />
+					<item key="stylelink" value="widget.root.style.listswitch" />
+					<item key="field" value="303437" />
+					<item key="label" value="熄火断电" />
+					<node subfix="databind">
+						<item key="type" value="appcfg" />
+						<item key="config" value="rev2" />
+					</node>
+					<item key="action" value="actions.device.303437" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="listitem" />
+					<item key="drole" value="303902" />
+					<item key="stylelink" value="widget.root.style.listitem" />
+					<item key="label" value="lang.txncode.mng.303902" />
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="controller" value="FormController" />
+							<item key="widget" value="widget.device.303902" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items" desc="">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

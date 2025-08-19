@@ -1,0 +1,60 @@
+ <item key="top" value="0" />
+                            <item key="width" value="355" />
+                            <item key="pheight" value="90" />
+                            <item key="label" value="lang.common.keys.add" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="button">
+                                    <item key="color" value="0000ff" />
+                                    <item key="size" value="0.38" />
+                                    <node subfix="layer">
+                                        <item key="mode" value="draw" />
+                                        <item key="radius" value="10" />
+                                        <item key="borderWidth" value="1" />
+                                        <item key="borderColor" value="clear" />
+                                        <item key="backgroundColor" value="clear" />
+                                        <item key="focusBorderColor" value="1d2f40" />
+                                        <item key="focusBackgroundColor" value="072646" />
+                                    </node>
+                                </node>
+                            </node>
+                            <node subfix="action">
+				                <item key="loading" value="1" />
+                                <array subfix="steps">
+                                    <item key="getField" value="1" />
+                                    <item key="type" value="fldchk" />
+                                    <item key="field" value="phone" />
+                                    <item key="input" value="field" />
+                                    <item key="minLen" value="6" />
+                                    <item key="alert" value="lang.usr.field.phone" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="fldchk" />
+                                    <item key="field" value="vcode" />
+                                    <item key="input" value="field" />
+                                    <item key="minLen" value="4" />
+                                    <item key="alert" value="lang.usr.field.vcode" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="cmdtcp" />
+                                    <item key="code" value="100231" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="tips" />
+                                    <item key="info" value="lang.common.alert.added" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="input" />
+                                    <item key="mode" value="close" />
+                                </array>
+                            </node>
+                        </array>
+                    </array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

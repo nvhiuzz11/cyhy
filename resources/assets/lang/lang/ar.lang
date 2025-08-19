@@ -1,0 +1,2892 @@
+# "阿拉伯语  عربى"
+lang.airclean.alert.303210.button1	تؤكد
+lang.airclean.alert.303210.image	images/cmd_suc.png
+lang.airclean.alert.303210.message	بدأت بنجاح
+lang.airclean.alert.303210.success	بدأت بنجاح
+lang.airclean.alert.303210.title	عملية ناجحة
+lang.airclean.alert.303210_confirm.button1	تؤكد
+lang.airclean.alert.303210_confirm.button2	يلغي
+lang.airclean.alert.303210_confirm.message	الرجاء تحديد وقت الافتتاح
+lang.airclean.alert.303210_confirm.title	قم بتشغيل تنقية الهواء
+lang.airclean.alert.303210_confirm2.button1	تؤكد
+lang.airclean.alert.303210_confirm2.button2	يلغي
+lang.airclean.alert.303210_confirm2.message	بدء التنقية
+lang.airclean.alert.303210_confirm2.title	تأكيد العملية
+lang.airclean.alert.303211.button1	تؤكد
+lang.airclean.alert.303211.image	images/cmd_suc.png
+lang.airclean.alert.303211.message	تم إغلاقه بنجاح
+lang.airclean.alert.303211.success	تم إغلاقه بنجاح
+lang.airclean.alert.303211.title	عملية ناجحة
+lang.airclean.alert.303211_confirm.button1	تؤكد
+lang.airclean.alert.303211_confirm.button2	يلغي
+lang.airclean.alert.303211_confirm.message	قم بإيقاف تشغيل جهاز التنقية
+lang.airclean.alert.303211_confirm.title	تأكيد العملية
+lang.airclean.alert.303221.button1	تؤكد
+lang.airclean.alert.303221.image	images/cmd_suc.png
+lang.airclean.alert.303221.message	تحديد موعد يبدأ بنجاح
+lang.airclean.alert.303221.success	تحديد موعد يبدأ بنجاح
+lang.airclean.alert.303221.title	عملية ناجحة
+lang.airclean.alert.303222.button1	تؤكد
+lang.airclean.alert.303222.image	images/cmd_suc.png
+lang.airclean.alert.303222.message	تم مسح وقت التصفية بنجاح.
+lang.airclean.alert.303222.success	تم مسح وقت التصفية بنجاح.
+lang.airclean.alert.303222.title	عملية ناجحة
+lang.airclean.alert.303222_confirm.button1	تؤكد
+lang.airclean.alert.303222_confirm.button2	إرجاع
+lang.airclean.alert.303222_confirm.message	هل تريد استبدال الفلتر؟
+lang.airclean.alert.303222_confirm.title	استبدل المرشح
+lang.airclean.alert.303223.button1	تؤكد
+lang.airclean.alert.303223.image	images/cmd_suc.png
+lang.airclean.alert.303223.message	تم تبديل حجم الهواء بنجاح.
+lang.airclean.alert.303223.success	تم تغيير حجم الهواء بنجاح
+lang.airclean.alert.303223.title	عملية ناجحة
+lang.airclean.alert.303223_0.button1	تؤكد
+lang.airclean.alert.303223_0.image	images/cmd_suc.png
+lang.airclean.alert.303223_0.message	قم بالتبديل إلى الوضع التلقائي
+lang.airclean.alert.303223_0.success	قم بالتبديل إلى الوضع التلقائي
+lang.airclean.alert.303223_0.title	عملية ناجحة
+lang.airclean.alert.303223_01.button1	تؤكد
+lang.airclean.alert.303223_01.image	images/cmd_suc.png
+lang.airclean.alert.303223_01.message	قم بالتبديل إلى الوضع اليدوي
+lang.airclean.alert.303223_01.success	قم بالتبديل إلى الوضع اليدوي
+lang.airclean.alert.303223_01.title	عملية ناجحة
+lang.airclean.alert.strainer_expire.button1	تؤكد
+lang.airclean.alert.strainer_expire.message	لقد انتهت صلاحية فلتر جهاز تنقية الهواء ، يرجى استبداله!
+lang.airclean.alert.strainer_expire.title	تلميح
+lang.airclean.ctrl.auto	قدرة مرشح التنقية
+lang.airclean.ctrl.idle	تصفية اليسار
+lang.airclean.ctrl.running	بدء
+lang.airclean.ctrl.strainer_buy	شراء مرشح
+lang.airclean.ctrl.strainer_replace	استبدل بفلتر جديد
+lang.airclean.ctrl.upload1	وقت التعيين 1
+lang.airclean.ctrl.upload2	وقت التعيين 2
+lang.airclean.dict.auto.0	تلقائي
+lang.airclean.dict.auto.default	كتيب
+lang.airclean.dict.auto2.0	الوضع التلقائي
+lang.airclean.dict.auto2.default	الوضع اليدوي
+lang.airclean.dict.fan.0	تلقائي
+lang.airclean.dict.fan.1	صامت
+lang.airclean.dict.fan.3	سرعة
+lang.airclean.dict.fan.default	اساسي
+lang.airclean.dict.pm25_level.0	تدقيق
+lang.airclean.dict.pm25_level.1	سيئة
+lang.airclean.dict.pm25_level.2	حسن
+lang.airclean.dict.pm25_level.default	حسن جدا
+lang.airclean.dict.pm25_refer.1	>150
+lang.airclean.dict.pm25_refer.2	50-150
+lang.airclean.dict.pm25_refer.default	1-50
+lang.airclean.dict.run.1	يركض
+lang.airclean.dict.run.default	انتظر
+lang.airclean.info.active_date	وقت الاستخدام الأول
+lang.airclean.info.pm25_quality	جودة PM2.5 داخل السيارة
+lang.airclean.info.pm25_refer	المرجعي
+lang.airclean.info.strainer_cubic	قدرة مرشح التنقية
+lang.airclean.info.strainer_inf	بالإضافة إلى مرشح PM2.5 / الفورمالديهايد
+lang.airclean.info.strainer_left	تصفية اليسار
+lang.airclean.info.strainer_left2	الفلتر الحالي المتبقي
+lang.airclean.info.strainer_left3	متبقي
+lang.airclean.info.strainer_used	عملية تراكمية
+lang.aircond.dict.ac.1	  ON
+lang.aircond.dict.ac.default	  OFF
+lang.aircond.dict.temp.00	LO
+lang.aircond.dict.temp.01	18
+lang.aircond.dict.temp.02	18.5
+lang.aircond.dict.temp.03	19
+lang.aircond.dict.temp.04	19.5
+lang.aircond.dict.temp.05	20
+lang.aircond.dict.temp.06	20.5
+lang.aircond.dict.temp.07	21
+lang.aircond.dict.temp.08	21.5
+lang.aircond.dict.temp.09	22
+lang.aircond.dict.temp.0A	22.5
+lang.aircond.dict.temp.0B	23
+lang.aircond.dict.temp.0C	23.5
+lang.aircond.dict.temp.0D	24
+lang.aircond.dict.temp.0E	24.5
+lang.aircond.dict.temp.0F	25
+lang.aircond.dict.temp.10	25.5
+lang.aircond.dict.temp.11	26
+lang.aircond.dict.temp.12	26.5
+lang.aircond.dict.temp.13	27
+lang.aircond.dict.temp.14	27.5
+lang.aircond.dict.temp.15	28
+lang.aircond.dict.temp.16	28.5
+lang.aircond.dict.temp.17	29
+lang.aircond.dict.temp.18	29.5
+lang.aircond.dict.temp.19	30
+lang.aircond.dict.temp.1A	30.5
+lang.aircond.dict.temp.1B	31
+lang.aircond.dict.temp.1C	31.5
+lang.aircond.dict.temp.1D	32
+lang.aircond.dict.temp.1F	HI
+lang.aircond.dict.temp.20	16
+lang.aircond.dict.temp.21	16.5
+lang.aircond.dict.temp.22	17
+lang.aircond.dict.temp.23	17.5
+lang.aircond.dict.temp.24	15.5
+lang.aircond.dict.temp.default	-
+lang.auth.alert.authdel.message	نجح في حذف المستخدمين المصرح لهم مؤقتًا!
+lang.auth.alert.authdel.title	عملية ناجحة
+lang.auth.alert.authdel_confirm.button1	حذف
+lang.auth.alert.authdel_confirm.button2	يلغي
+lang.auth.alert.authdel_confirm.message	هل تريد حذف الترخيص المؤقت للمركبة؟
+lang.auth.alert.authdel_confirm.title	تأكيد الحذف
+lang.auth.alert.authsuc.message	المستخدم المصرح له ناجح!
+lang.auth.alert.authsuc.title	عملية ناجحة
+lang.auth.dict.st.1	مخول
+lang.auth.dict.st.default	غير مصرح
+lang.auth.info.auth_begin	وقت البدء:
+lang.auth.info.auth_car	مركبة مرخصة
+lang.auth.info.auth_chnl	القنوات المعتمدة:
+lang.auth.info.auth_end	وقت النهاية
+lang.auth.info.auth_exp	]تاريخ انتهاء الصلاحية:
+lang.auth.info.auth_lname	المستخدمون المعتمدون:
+lang.auth.info.auth_openid	الحساب المعتمد:
+lang.auth.info.auth_tid	السيارة المصرح لها:
+lang.auth.info.auth_time	وقت التفويض:
+lang.auth.info.auth_usr	المستخدم المصرح له
+lang.auth.info.bgsdt	وقت البدء
+lang.auth.info.bt	بلوتوث
+lang.auth.info.edsdt	وقت النهاية
+lang.auth.info.gps	وضع
+lang.auth.info.h5scan	صفحة ويب التحكم في رمز الاستجابة السريعة للسيارة
+lang.auth.info.lname	رقم الهاتف الجوال
+lang.auth.info.lname_hint	رقم الهاتف المتحرك المعتمد
+lang.auth.info.lock	إفتح وقفل
+lang.auth.info.login	تسجيل الدخول
+lang.auth.info.paswd2_hint	تأكيد كلمة المرور
+lang.auth.info.paswd_hint	كلمة مرور التفويض
+lang.auth.info.share	طريقة المشاركة
+lang.auth.info.share_addr	WeChat مشاركة موقع السيارة
+lang.auth.info.share_wxapp	برنامج WeChat Share Mini
+lang.auth.info.start	بدء التشغيل والإغلاق
+lang.auth.info.tid	مركبة مرخصة
+lang.auth.info.vecl_exp	وقت التفويض:
+lang.auth.info.watch	معرف المشاهدة
+lang.auth.info.watchname	اسم المشاهدة
+lang.auth.info.wxapp	مشاركة برنامج WeChat المصغر
+lang.auth.info.wxappscan	مشاركة برنامج Mini Code QR Code
+lang.auth.info.wxh5	مشاركة سيارة التحكم في الويب
+lang.auth.menu.auth_add_phone	ترخيص رقم الهاتف المحمول (حساب جديد)
+lang.auth.menu.auth_add_share	ترخيص المشاركة (حساب موجود)
+lang.auth.menu.auth_add_watch	مشاهدة إذن
+lang.auth.menu.auth_add_wxapp	ترخيص برنامج WeChat المصغر
+lang.auth.menu.authadd	نموذج التفويض
+lang.auth.menu.authmng	إدارة التفويض
+lang.auth.menu.authwxappscan	مشاركة برنامج Mini Code QR
+lang.auth.share.normal.desc	مشاركة التطبيق
+lang.auth.share.normal.title	شارك
+lang.auth.share.normal.url	
+lang.ble.alert.bledoze.button1	تؤكد
+lang.ble.alert.bledoze.message	يجب أن تضيف تطبيقات وظيفة إدخال Bluetooth المريحة التطبيق إلى قائمة تجاهل تحسين البطارية ، يرجى النقر فوق "موافق" ، في مربع الحوار "تجاهل تحسين البطارية" المنبثق ، حدد "نعم".
+lang.ble.alert.bledoze.title	تحسين بطارية الدخول بدون مفتاح
+lang.ble.alert.blennotcon.button1	يلغي
+lang.ble.alert.blennotcon.button2	فتح
+lang.ble.alert.blennotcon.message	يرجى الاتصال بالبلوتوث قبل التشغيل.
+lang.ble.alert.blennotcon.title	فشلت العملية
+lang.ble.alert.bleopen.button1	يلغي
+lang.ble.alert.bleopen.button2	فتح
+lang.ble.alert.bleopen.message	بعد تشغيل وظيفة Bluetooth ، سيتم توصيل التطبيق تلقائيًا.
+lang.ble.alert.bleopen.title	وظيفة البلوتوث قيد التشغيل
+lang.ble.alert.blepke.button1	تؤكد
+lang.ble.alert.blepke.button2	يلغي
+lang.ble.alert.blepke.message	1. يرجى الاحتفاظ بإعدادات Bluetooth الخاصة بهاتفك المحمول قيد التشغيل ؛ \ n2. عند الاضطراب بسبب عوامل بيئية خارجية ، قد تتأثر مسافة الاستشعار ووقت الاستجابة. \ n هذه ظاهرة طبيعية. يمكنك النقر لفتح التطبيق لتحقيق عمليات اتصال سريعة.
+lang.ble.alert.blepke.title	نصائح لاستخدام Bluetooth PKE
+lang.ble.alert.blescan.button1	فتح
+lang.ble.alert.blescan.button2	يلغي
+lang.ble.alert.blescan.message	افتح صفحة البحث عن Bluetooth وقم بالاتصال يدويًا بالبلوتوث؟
+lang.ble.alert.blescan.title	البلوتوث غير متصل
+lang.ble.alert.nearcar.message	يرجى الذهاب إلى السيارة وتشغيل البلوتوث!
+lang.ble.alert.nearcar.title	البلوتوث غير متصل
+lang.ble.alert.notble.message	جهازك لا يدعم تقنية Bluetooth BLE ، أو التطبيق غير مصرح به!
+lang.ble.alert.notble.title	البلوتوث لا يدعم
+lang.ble.alert.openble.message	الرجاء تشغيل البلوتوث!
+lang.ble.alert.openble.title	نصائح
+lang.ble.alert.sendlog.message	تم الرفع بنجاح
+lang.ble.alert.sendlog.title	تم الرفع بنجاح
+lang.ble.conn.dismsg	قطع الاتصال؟
+lang.ble.conn.distitle	افصل الجهاز؟
+lang.ble.conn.setmsg	الرجاء إدخال كلمة المرور
+lang.ble.conn.setpaswd	كلمه السر
+lang.ble.conn.settitle	قم بتوصيل الجهاز
+lang.ble.conn.title	قم بتوصيل البلوتوث
+lang.ble.dict.st.1	افتتح
+lang.ble.dict.st.default	مغلق
+lang.ble.info.auth	إذن بلوتوث
+lang.ble.info.blecon	اتصال بلوتوث
+lang.ble.info.key_303000	انقر نقرًا مزدوجًا فوق وقت التأخير
+lang.ble.info.key_303110	مقفل
+lang.ble.info.key_303115	الغاء القفل
+lang.ble.info.key_303120	بداية
+lang.ble.info.key_303125	اطفئه
+lang.ble.info.key_303130	افتح صندوق الذيل
+lang.ble.info.key_303131	أغلق صندوق الذيل
+lang.ble.info.key_303132	ارتفاع النافذة
+lang.ble.info.key_303133	إسقاط النافذة
+lang.ble.info.key_powdey	تأخير العملية بعد التشغيل
+lang.ble.info.key_powoff	تأخير انقطاع التيار الكهربائي بعد العملية
+lang.ble.info.not_set	1s التنشيط بعد التشغيل
+lang.ble.info.power	حالة البلوتوث
+lang.ble.info.setpke_1	قريب جدا
+lang.ble.info.setpke_2	أغلق
+lang.ble.info.setpke_3	قريب نسبيًا
+lang.ble.info.setpke_5	عادي
+lang.ble.info.setpke_7	بعيد نسبيًا
+lang.ble.info.setpke_8	بعيدا
+lang.ble.info.setpke_9	بعيدا
+lang.ble.info.setshake_1	حساسية عالية
+lang.ble.info.setshake_2	حساس
+lang.ble.info.setshake_3	حساسية منخفضة
+lang.ble.info.setshake_5	عادي
+lang.ble.info.setshake_7	أبطأ
+lang.ble.info.setshake_8	بطيء
+lang.ble.info.setshake_9	بطيء جدا
+lang.ble.menu.blebound	اقتران بلوتوث
+lang.ble.menu.blehostset	بلوتوث PKE
+lang.ble.menu.blelock	قفل تلقائي
+lang.ble.menu.blelog	سجل البلوتوث
+lang.ble.menu.blerole	إعدادات إذن الخلفية
+lang.ble.menu.bleset	إعدادات البلوتوث
+lang.ble.menu.bleshake	هز مفتاح القفل
+lang.ble.menu.bleshakerate	شدة الاهتزاز
+lang.ble.menu.bleunlock	فتح تلقائيا
+lang.ble.menu.bluetooth	بلوتوث
+lang.ble.menu.btlist	مسح بلوتوث
+lang.ble.menu.btnet	إعدادات مستشعر البلوتوث
+lang.ble.menu.btpke	دخول بدون مفتاح
+lang.ble.menu.btpkerate	الاستشعار عن بعد
+lang.ble.menu.btvirbate	الاهتزاز عند توصيل البلوتوث
+lang.ble.menu.shakelock	اهتز للقفل
+lang.ble.menu.shakeunlock	اهتز لفتح
+lang.common.alert.commit.image	images/cmd_send.png
+lang.common.alert.commit.message	تم الإرسال بنجاح
+lang.common.alert.commit.success	تم الإرسال بنجاح
+lang.common.alert.commit.title	عملية ناجحة
+lang.common.alert.invalidResponse.message	عودة غير صحيحة
+lang.common.alert.invalidResponse.title	خطأ
+lang.common.alert.mkdir.message	فشل إنشاء الملف ، التخزين ممتلئ أو عدم وجود إذن تشغيل
+lang.common.alert.mkdir.title	خطأ
+lang.common.alert.need_query.message	يرجى الاستفسار أولا
+lang.common.alert.need_query.title	تلميح
+lang.common.alert.not_open.message	ميزة الطلب ليست مفتوحة بعد
+lang.common.alert.not_open.title	تلميح
+lang.common.alert.not_support.message	ميزة الطلب ليست مدعومة حتى الآن
+lang.common.alert.not_support.title	تلميح
+lang.common.alert.operator_confirm.button1	يلغي
+lang.common.alert.operator_confirm.button2	ينفذ
+lang.common.alert.operator_confirm.message	إصدار تعليمات التشغيل؟
+lang.common.alert.operator_confirm.title	تأكيد العملية
+lang.common.alert.operator_success.message	عملية ناجحة
+lang.common.alert.operator_success.title	تلميح
+lang.common.alert.query.message	بحث ناجح
+lang.common.alert.query.success	عملية ناجحة
+lang.common.alert.query.title	عملية ناجحة
+lang.common.alert.retry_confirm.button1	يلغي
+lang.common.alert.retry_confirm.button2	أعد المحاولة
+lang.common.alert.retry_confirm.message	فشل الإرسال ، حاول مرة أخرى؟
+lang.common.alert.retry_confirm.title	تأكيد العملية
+lang.common.alert.send.message	تم إصدار التعليمات بنجاح
+lang.common.alert.send.success	عملية ناجحة
+lang.common.alert.send.title	عملية ناجحة
+lang.common.alert.unknown.message	خطأ غير معروف
+lang.common.alert.unknown.title	خطأ
+lang.common.alert.unzip.message	فشل في فك ضغط الملف ، التخزين ممتلئ أو لا يوجد إذن تشغيل
+lang.common.alert.unzip.title	خطأ
+lang.common.auth.ble_confirm.button1	تفويض
+lang.common.auth.ble_confirm.button2	يلغي
+lang.common.auth.ble_confirm.message	سيجمع التطبيق بيانات الموقع لدعم ["التحكم في السيارة عبر Bluetooth BLE"]. يتطلب Bluetooth BLE4.0 تشغيل Bluetooth وإذن تحديد المواقع المرخص به للاتصال بالسيارة. تفويض الآن؟
+lang.common.auth.ble_confirm.title	معلومات الموقع
+lang.common.auth.camera	إذن تطبيق الكاميرا مقيد ، يرجى التمكين في الإعدادات
+lang.common.auth.camera_confirm.button1	تفويض
+lang.common.auth.camera_confirm.button2	يلغي
+lang.common.auth.camera_confirm.message	لمسح رمز الاستجابة السريعة ضوئيًا ، يجب عليك تفويض أذونات الكاميرا والتخزين الخارجي ، هل تفوض الآن؟
+lang.common.auth.camera_confirm.title	إذن تطبيق الكاميرا مقيد
+lang.common.auth.local_confirm.button1	تفويض
+lang.common.auth.local_confirm.button2	يلغي
+lang.common.auth.local_confirm.message	سيجمع التطبيق بيانات الموقع لدعم ["عرض موقع الهاتف على الخريطة"] و [التنقل إلى السيارة] و ["التحكم في السيارة عبر Bluetooth BLE"]. لن يتم الحصول على معلومات الموقع عند إيقاف تشغيل هذه الوظيفة أو عدم استخدامها. تفويض الآن؟
+lang.common.auth.local_confirm.title	معلومات الموقع
+lang.common.ctrl.call	إجراء مكالمة
+lang.common.ctrl.dorlmid	الباب الأوسط الأيسر
+lang.common.ctrl.dorrmid	الباب الأوسط الأيمن
+lang.common.ctrl.history	مسار
+lang.common.ctrl.horn	البحث عن سيارة
+lang.common.ctrl.learn	التعلم عن بعد
+lang.common.ctrl.local	موقع
+lang.common.ctrl.local2	الاستعلام عن الموقع
+lang.common.ctrl.lock	مقفل
+lang.common.ctrl.lockunlock	قفل / فتح
+lang.common.ctrl.more	أكثر
+lang.common.ctrl.msg	معلومة
+lang.common.ctrl.mymsg	رسالتي
+lang.common.ctrl.page	المتقدمة
+lang.common.ctrl.painc	ابحث عن سيارة
+lang.common.ctrl.phone	رقم الهاتف الجوال
+lang.common.ctrl.savegeo	احفظ السياج الجغرافي
+lang.common.ctrl.shop	متجر
+lang.common.ctrl.start	بداية
+lang.common.ctrl.stop	اطفئه
+lang.common.ctrl.task	احتياطي
+lang.common.ctrl.taskstop	موعد لإيقاف
+lang.common.ctrl.tire	ضغط الهواء في الإطارات
+lang.common.ctrl.trunk	جذع
+lang.common.ctrl.twndclose	أغلق المنور
+lang.common.ctrl.twndopen	فتح كوة
+lang.common.ctrl.unlock	الغاء القفل
+lang.common.ctrl.untrunk	أغلق صندوق الذيل
+lang.common.ctrl.warn	إنذار
+lang.common.ctrl.wnddown	إسقاط النافذة
+lang.common.ctrl.wndup	نافذة الارتفاع
+lang.common.errcode.EC0000	الرجاء ربط الجهاز أولا
+lang.common.errcode.EC0010	الجهاز غير موجود
+lang.common.errcode.EC0100	كثرة التشغيل
+lang.common.errcode.EC0101	فشل التنفيذ
+lang.common.errcode.EC0110	مساحة تخزين غير كافية
+lang.common.errcode.EC0120	لا يوجد اتصال شبكة
+lang.common.errcode.EC0121	فشلت عملية الاستلام
+lang.common.errcode.EC0122	لم ترد أية نتيجة
+lang.common.errcode.EC0123	انتهت مهلة استلام النتيجة
+lang.common.errcode.EC0130	كلمة المرور الافتراضية مستخدمة حاليًا ، يرجى إعادة تعيين كلمة المرور أولاً
+lang.common.errcode.EC0150	استجابة غير صالحة
+lang.common.errcode.EC0160	توليد رسالة الطلب
+lang.common.errcode.EC0170	الهاتف لا يدعم البلوتوث
+lang.common.errcode.EC0171	يرجى تشغيل البلوتوث
+lang.common.errcode.EC0172	لم يتم العثور علي الجهاز
+lang.common.errcode.EC0173	للتحكم بالبلوتوث ، يرجى إقران الجهاز بالبلوتوث أولاً!
+lang.common.errcode.EC0174	يرجى مزامنة مفتاح Bluetooth أولاً
+lang.common.errcode.EC0175	فشل اتصال البلوتوث
+lang.common.errcode.EC0176	فشل استجابة قراءة البلوتوث
+lang.common.errcode.EC0177	انتهت مهلة استجابة قراءة البلوتوث
+lang.common.errcode.EC0178	مفتاح بلوتوث غير صالح
+lang.common.errcode.EC0179	هذه الميزة غير مدعومة من قبل البلوتوث!
+lang.common.errcode.EC0180	فشلت العملية
+lang.common.errcode.EC0200	لا مسار
+lang.common.errcode.EC1000	في انتظار تحديد المواقع
+lang.common.errcode.EC1001	فشل تحديد المواقع
+lang.common.errcode.EC2000	خطأ في ملف تكوين التحويل!
+lang.common.errcode.EC2100	المستخدم غير مصرح له
+lang.common.errcode.EC2101	فشل إحضار معلومات المستخدم
+lang.common.errcode.EC2110	QQ غير مثبت
+lang.common.errcode.EC2111	لم يتم تثبيت WeChat
+lang.common.errcode.EC9999	أخطاء أخرى
+lang.common.errcode.TE2001	ربط المستخدم
+lang.common.errcode.TE2002	مستخدم غير منضم
+lang.common.errcode.TE2003	ربط
+lang.common.errcode.TE2004	فك
+lang.common.errcode.TE2005	نفذ الوقت
+lang.common.errcode.TE2006	بدأ المحرك
+lang.common.errcode.TE2007	المحرك متوقف
+lang.common.errcode.TE2008	ترس عكسي
+lang.common.errcode.TE2009	ليس في فجوة
+lang.common.errcode.TE2010	بالفعل أحدث إصدار
+lang.common.errcode.TE2011	التحكم بالمفتاح الأصلي ، يفقد التطبيق سلطة التحكم
+lang.common.errcode.TE2012	الباب غير مغلق
+lang.common.errcode.TE2013	غطاء المحرك غير مغلق
+lang.common.errcode.TE2014	الجذع غير مغلق
+lang.common.errcode.TE2015	الباب والغطاء غير مغلقين بشكل صحيح
+lang.common.errcode.TE2016	الباب والجذع غير مغلقين بشكل صحيح
+lang.common.errcode.TE2017	غطاء المحرك وصندوق الذيل غير مغلقين بشكل صحيح
+lang.common.errcode.TE2018	الباب وغطاء المحرك وصندوق الذيل غير مغلقين بشكل صحيح
+lang.common.errcode.TE2019	السيارة الحالية غير مقفلة ، يرجى قفلها أولاً
+lang.common.errcode.TE2020	يبدأ المفتاح الأصلي تشغيل السيارة ، ويفقد التطبيق سلطة التحكم
+lang.common.errcode.TE2021	الوظيفة غير مفتوحة
+lang.common.errcode.TE2022	صندوق الذيل مفتوح
+lang.common.errcode.TE2023	السيارة تبدأ عن بعد ، يرجى القيام بذلك لاحقًا
+lang.common.errcode.TE2025	يرجى التحقق مما إذا كانت السيارة في حالة التشغيل بالفعل
+lang.common.errcode.TE2026	العملية متكررة للغاية
+lang.common.errcode.TE2027	المحرك مغلق
+lang.common.errcode.TE2045	خطئ في التحقق
+lang.common.keys.active	التنشيط
+lang.common.keys.add	اضف إليه
+lang.common.keys.agree	يوافق على
+lang.common.keys.authorize	تفويض
+lang.common.keys.back	إرجاع
+lang.common.keys.bind	ربط
+lang.common.keys.bklist	العودة للقائمة
+lang.common.keys.cancel	يلغي
+lang.common.keys.change	يراجع
+lang.common.keys.clear	صافي
+lang.common.keys.colon	:
+lang.common.keys.command	تعليمات
+lang.common.keys.confirm	تؤكد
+lang.common.keys.connect	الاتصال
+lang.common.keys.delete	حذف
+lang.common.keys.download	تحميل
+lang.common.keys.end	ينهي
+lang.common.keys.finish	ينهي
+lang.common.keys.from	من
+lang.common.keys.gps	وضع
+lang.common.keys.hisqry	الاستعلام عن التاريخ
+lang.common.keys.info	معلومة
+lang.common.keys.km	كم
+lang.common.keys.later	بعد
+lang.common.keys.learn	يكشف
+lang.common.keys.list	قائمة
+lang.common.keys.lock	قفل
+lang.common.keys.login	تسجيل الدخول
+lang.common.keys.meter	م
+lang.common.keys.modify	يراجع
+lang.common.keys.more	أكثر
+lang.common.keys.morectrl	المزيد من المزايا
+lang.common.keys.move	يهاجر
+lang.common.keys.my	الخاص بي
+lang.common.keys.next	الخطوة التالية
+lang.common.keys.next_page	الصفحة التالية
+lang.common.keys.notify	تلميح
+lang.common.keys.ok	تؤكد
+lang.common.keys.pre_page	الصفحة السابقة
+lang.common.keys.query	استعلام
+lang.common.keys.refresh	قم بالتحديث الآن
+lang.common.keys.register	أفتح حساب الأن
+lang.common.keys.remove	حذف
+lang.common.keys.reset	إعادة ضبط
+lang.common.keys.retry	أعد المحاولة
+lang.common.keys.save	حفظ
+lang.common.keys.savegeo	حفظ السور
+lang.common.keys.select	أختر
+lang.common.keys.send	إرسال
+lang.common.keys.set	حفظ
+lang.common.keys.setting	يثبت
+lang.common.keys.share	شارك
+lang.common.keys.start	يبدأ
+lang.common.keys.submit	إرسال
+lang.common.keys.switch	يحول
+lang.common.keys.to	يصل
+lang.common.keys.unbind	فك
+lang.common.keys.update	تجديد
+lang.common.keys.version	الإصدار
+lang.common.txn.build_make	ماركة
+lang.common.txn.build_model	نموذج
+lang.common.txn.build_release	الإصدار
+lang.common.txn.ret_code	رمز الاستجابة
+lang.common.txn.ret_msg	رسالة الرد
+lang.common.txn.rsp_delay	وقت الاستجابة
+lang.common.unit.12hour	12 ساعة
+lang.common.unit.15day	15 يوم
+lang.common.unit.1day	يوم 1
+lang.common.unit.1hour	1 ساعة
+lang.common.unit.1mon	كانون الثاني
+lang.common.unit.1week	أسبوع
+lang.common.unit.1year	سنة واحدة
+lang.common.unit.30min	30 دقيقة
+lang.common.unit.3day	3 أيام
+lang.common.unit.5day	5 ايام
+lang.common.unit.L	L
+lang.common.unit.L100KM	L/100KM
+lang.common.unit.L2	/L
+lang.common.unit.date_unimlined	إلى الأبد
+lang.common.unit.day	يوم
+lang.common.unit.hkm	KM/H
+lang.common.unit.hour	ساعة
+lang.common.unit.hour2	ساعة
+lang.common.unit.hour3	(ساعة)
+lang.common.unit.kap	KAP
+lang.common.unit.km	KM
+lang.common.unit.km2	(KM)
+lang.common.unit.m3	m³
+lang.common.unit.minute	اللحظة
+lang.common.unit.minute2	اللحظة
+lang.common.unit.money	يوان
+lang.common.unit.month	شهر
+lang.common.unit.month2	شهر
+lang.common.unit.pm25	ميكروغرام / م 3
+lang.common.unit.sec	ثانيا
+lang.common.unit.temp	°
+lang.common.unit.temp2	درجة مئوية
+lang.common.unit.temp3	(ج)
+lang.common.unit.times	مرات
+lang.common.unit.volt	الخامس
+lang.common.unit.volt3	(الخامس)
+lang.device.303400.restart	أعد تشغيل الجهاز
+lang.device.303400.title	إعادة تعيين الطوارئ
+lang.device.303410.delay	وقت الاشتعال
+lang.device.303410.delay_00	0s
+lang.device.303410.delay_05	0.5s
+lang.device.303410.delay_06	0.6s
+lang.device.303410.delay_07	0.7s
+lang.device.303410.delay_08	0.8s
+lang.device.303410.delay_09	0.9s
+lang.device.303410.delay_10	1s
+lang.device.303410.delay_100	10s
+lang.device.303410.delay_11	1.1s
+lang.device.303410.delay_12	1.2s
+lang.device.303410.delay_13	1.3s
+lang.device.303410.delay_14	1.4s
+lang.device.303410.delay_15	1.5s
+lang.device.303410.delay_150	15s
+lang.device.303410.delay_16	1.6s
+lang.device.303410.delay_17	1.7s
+lang.device.303410.delay_18	1.8s
+lang.device.303410.delay_19	1.9s
+lang.device.303410.delay_20	2.0s
+lang.device.303410.delay_21	2.1s
+lang.device.303410.delay_22	2.2s
+lang.device.303410.delay_23	2.3s
+lang.device.303410.delay_24	2.4s
+lang.device.303410.delay_25	2.5s
+lang.device.303410.delay_26	2.6s
+lang.device.303410.delay_27	2.7s
+lang.device.303410.delay_28	2.8s
+lang.device.303410.delay_29	2.9s
+lang.device.303410.delay_30	3.0s
+lang.device.303410.delay_31	3.1s
+lang.device.303410.delay_32	3.2s
+lang.device.303410.delay_33	3.3s
+lang.device.303410.delay_34	3.4s
+lang.device.303410.delay_35	3.5s
+lang.device.303410.delay_36	3.6s
+lang.device.303410.delay_37	3.7s
+lang.device.303410.delay_38	3.8s
+lang.device.303410.delay_39	3.9s
+lang.device.303410.delay_40	4.0s
+lang.device.303410.delay_41	4.1s
+lang.device.303410.delay_42	4.2s
+lang.device.303410.delay_43	4.3s
+lang.device.303410.delay_44	4.4s
+lang.device.303410.delay_45	4.5s
+lang.device.303410.delay_46	4.6s
+lang.device.303410.delay_47	4.7s
+lang.device.303410.delay_48	4.8s
+lang.device.303410.delay_49	4.9s
+lang.device.303410.delay_50	5.0s
+lang.device.303410.delay_51	5.1s
+lang.device.303410.delay_52	5.2s
+lang.device.303410.delay_53	5.3s
+lang.device.303410.delay_54	5.4s
+lang.device.303410.delay_55	5.5s
+lang.device.303410.delay_56	5.6s
+lang.device.303410.delay_57	5.7s
+lang.device.303410.delay_58	5.8s
+lang.device.303410.delay_59	5.9s
+lang.device.303410.delay_60	6.0s
+lang.device.303410.delay_61	6.1s
+lang.device.303410.delay_62	6.2s
+lang.device.303410.delay_63	6.3s
+lang.device.303410.delay_64	6.4s
+lang.device.303410.delay_65	6.5s
+lang.device.303410.delay_66	6.6s
+lang.device.303410.delay_67	6.7s
+lang.device.303410.delay_68	6.8s
+lang.device.303410.delay_69	6.9s
+lang.device.303410.delay_70	7.0s
+lang.device.303410.delay_71	7.1s
+lang.device.303410.delay_72	7.2s
+lang.device.303410.delay_73	7.3s
+lang.device.303410.delay_74	7.4s
+lang.device.303410.delay_75	7.5s
+lang.device.303410.delay_76	7.6s
+lang.device.303410.delay_77	7.7s
+lang.device.303410.delay_78	7.8s
+lang.device.303410.delay_79	7.9s
+lang.device.303410.delay_80	8.0s
+lang.device.303410.delay_81	8.1s
+lang.device.303410.delay_82	8.2s
+lang.device.303410.delay_83	8.3s
+lang.device.303410.delay_84	8.4s
+lang.device.303410.delay_85	8.5s
+lang.device.303410.delay_86	8.6s
+lang.device.303410.delay_87	8.7s
+lang.device.303410.delay_88	8.8s
+lang.device.303410.delay_89	8.9s
+lang.device.303410.delay_90	9.0s
+lang.device.303410.delay_91	9.1s
+lang.device.303410.delay_92	9.2s
+lang.device.303410.delay_93	9.3s
+lang.device.303410.delay_94	9.4s
+lang.device.303410.delay_95	9.5s
+lang.device.303410.delay_96	9.6s
+lang.device.303410.delay_97	9.7s
+lang.device.303410.delay_98	9.8s
+lang.device.303410.delay_99	9.9s
+lang.device.303410.delay_c	الخريف
+lang.device.303410.delay_d	شتاء
+lang.device.303410.delay_s	الصيف
+lang.device.303413.delay	تأخير
+lang.device.303413.delay_10	10 دقائق
+lang.device.303413.delay_15	15 دقيقة
+lang.device.303413.delay_20	20 دقيقة
+lang.device.303413.delay_30	30 دقيقة
+lang.device.303413.delay_40	40 دقيقة
+lang.device.303413.delay_45	45 دقيقة
+lang.device.303413.delay_5	5 دقائق
+lang.device.303413.delay_60	60 دقيقة
+lang.device.303413.start	وقت البدء
+lang.device.303420.4660	طريقة قفل الباب
+lang.device.303420.4661	طريقة فتح
+lang.device.303420.4662	افتح الصندوق الخلفي
+lang.device.303420.4663	وقت البدء
+lang.device.303420.4664	يتم تحديدها
+lang.device.303420.4665	طريقة التحكم في البيانات
+lang.device.303420.4666	مفتاح وظيفة PKERKE
+lang.device.303420.4667	يتم تحديدها
+lang.device.303420.4668	وضع الكشف عن دائرة زيت جيب
+lang.device.303420.4669	تأخير ACC
+lang.device.303420.466A	تطول على امدادات الطاقة
+lang.device.303420.466B	حالة قفل البيانات
+lang.device.303420.466C	الكشف عن ملف P.
+lang.device.303420.466D	تصغير بالباب
+lang.device.303420.466E	تقليل حالة القفل
+lang.device.303420.466F	RKE بعد فتح التطبيق
+lang.device.303420.4670	مفتاح ميكانيكي / مفتاح واحد للسيارة الأصلية
+lang.device.303420.4671	إنذار الباب
+lang.device.303420.4672	وضع بدء التحكم عن بعد
+lang.device.303420.4673	عدد مرات قفل الباب بجهاز التحكم عن بعد
+lang.device.303420.4674	مصدر الطاقة عند قفل الباب
+lang.device.303420.4675	نوع الباب
+lang.device.303420.4676	إشارة مضخة الزيت هي إشارة الدفاع المضادة
+lang.device.303420.4677	وضع امدادات الطاقة للتحكم عن بعد
+lang.device.303420.4678	بيانات سرعة النسخ الاحتياطي
+lang.device.303420.4679	يتم تحديدها
+lang.device.303420.467A	إعدادات التحكم عن بعد في الأسلاك
+lang.device.303420.467B	البدء عن بعد ، وفتح ، وإيقاف
+lang.device.303420.467C	وظيفة مقبض الباب
+lang.device.303420.467D	يتم تحديدها
+lang.device.303420.467E	غير متصل ونائم
+lang.device.303420.467F	يتم تحديدها
+lang.device.303420.4680	اعادة التشغيل
+lang.device.303420.4681	لا يوجد وضع للكشف عن دائرة الزيت
+lang.device.303420.4682	موجه إشارة فتح الباب بدوره
+lang.device.303420.4683	الباب يفتح ولا يغلق الباب
+lang.device.303420.4684	بدء التشغيل عن بعد تمكين PKE
+lang.device.303420.4685	يتم تحديدها
+lang.device.303420.4686	يتم تحديدها
+lang.device.303420.4687	يتم تحديدها
+lang.device.303420.4688	يتم تحديدها
+lang.device.303420.4689	يتم تحديدها
+lang.device.303420.468A	يتم تحديدها
+lang.device.303420.468B	يتم تحديدها
+lang.device.303420.468C	يتم تحديدها
+lang.device.303420.468D	يتم تحديدها
+lang.device.303420.468E	يتم تحديدها
+lang.device.303420.468F	يتم تحديدها
+lang.device.303420.4690	الوضع الصامت
+lang.device.303420.4691	أغلق النوافذ عند قفلها
+lang.device.303420.4692	وقت بدء جهاز التحكم عن بعد
+lang.device.303420.4693	هوندا الفاصل الزمني لرفع الباب قفل الباب
+lang.device.303420.4694	يتم إيقاف قفل الفرامل ويتم فتح القفل
+lang.device.303420.4695	ابدأ التحصين
+lang.device.303420.4696	تسلسل البدء
+lang.device.303420.4697	ابدأ وقت الانتظار
+lang.device.303420.4698	بنقرة واحدة ACCON
+lang.device.303420.4699	ارتفاع وضع النافذة
+lang.device.303420.469A	مصدر طاقة النافذة
+lang.device.303420.469B	افتح مصدر الطاقة
+lang.device.303420.469C	يتم تحديدها
+lang.device.303420.469D	بداية مقيدة
+lang.device.303420.469E	قفل تلقائي
+lang.device.303420.469F	وضع PKERKE
+lang.device.303420.alert_query.message	يرجى التحقق قبل الحفظ
+lang.device.303420.alert_query.title	خطأ في إدخال البيانات
+lang.device.303420.tab1	مجموعة واحدة
+lang.device.303420.tab2	تعيين اثنين
+lang.device.303420.tab3	مجموعة ثلاثة
+lang.device.303420.tab4	تعيين أربعة
+lang.device.303426.blepke	نشط PKE
+lang.device.303426.blesw	دالة BLE
+lang.device.303426.findlight	البحث عن تذكير وميض السيارة
+lang.device.303426.findsound	تذكير بوق السيارة
+lang.device.303426.gdlock	قفل ملف د
+lang.device.303426.gpson	تحديد المواقع GPS
+lang.device.303426.gpunlock	فتح ملف P
+lang.device.303426.keycheck	خرج خط الكشف الرئيسي
+lang.device.303426.keychk10	ACC / ON مفتوح - OFF مفتوح
+lang.device.303426.keychk15	خرج مساعد القابض
+lang.device.303426.keychk20	بدء عن بعد من خلال خطوة على الفرامل لكسر
+lang.device.303426.keychk30	الخيار المحجوز 1
+lang.device.303426.keychk5	فتح قفل السيارة من خلال
+lang.device.303426.lckuwnd	اضغط لفترة طويلة لقفل نافذة السيارة
+lang.device.303426.lockuwnd	أغلق السيارة وأغلق فتحة السقف
+lang.device.303426.lockvoic	نغمة ملاحظات قفل الباب
+lang.device.303426.okeyuwnd	نافذة السيارة قفل مفتاح واحد
+lang.device.303426.ulkdwnd	اضغط لفترة طويلة لفتح النافذة السفلية
+lang.device.303426.wnddtime	نافذة التحكم عن بعد
+lang.device.303426.wndsp10	10%
+lang.device.303426.wndsp15	15%
+lang.device.303426.wndsp20	20%
+lang.device.303426.wndsp25	25%
+lang.device.303426.wndsp30	30%
+lang.device.303426.wndsp5	5%
+lang.device.303426.wndtm1	0.5s
+lang.device.303426.wndtm12	6s
+lang.device.303426.wndtm16	8s
+lang.device.303426.wndtm2	1s
+lang.device.303426.wndtm20	10s
+lang.device.303426.wndtm24	12s
+lang.device.303426.wndtm30	15s
+lang.device.303426.wndtm4	2s
+lang.device.303426.wndtm8	4s
+lang.device.303426.wnducent	أسقط النافذة لترك فجوة
+lang.device.303426.wndutime	نافذة التحكم عن بعد
+lang.device.303430.delay	المدة الزمنية
+lang.device.303430.delay_10	1.0 ثانية في كل مرة
+lang.device.303430.delay_15	1.5 ثانية في كل مرة
+lang.device.303430.delay_20	2.0 ثانية في كل مرة
+lang.device.303430.delay_25	2.5 ثانية في كل مرة
+lang.device.303430.delay_2_10	فاصل 1.0 ثانية بين اثنين
+lang.device.303430.delay_2_15	1.5 ثانية بين الاثنين
+lang.device.303430.delay_2_20	2.0 ثانية بين ثانيتين
+lang.device.303430.delay_2_25	2.5 ثانية بين ثانيتين
+lang.device.303430.delay_2_3	0.3 ثانية بين الاثنين
+lang.device.303430.delay_2_30	3.0 ثانية بين ثانيتين
+lang.device.303430.delay_2_5	0.5 ثانية بين مرتين
+lang.device.303430.delay_3	0.3 ثانية في كل مرة
+lang.device.303430.delay_30	3.0 ثانية في كل مرة
+lang.device.303430.delay_5	0.5 ثانية في كل مرة
+lang.device.303430.times	ضرب العد
+lang.device.303431.mode	وضعية التشغيل
+lang.device.303431.mode1	واصلت
+lang.device.303431.mode2	على فترات متقطعة
+lang.device.303532.call	يتصل
+lang.device.303532.phone	مراقبة المكالمة
+lang.device.303532.time_10	10 دقائق
+lang.device.303532.time_20	20 دقيقة
+lang.device.303532.time_3	3 دقائق
+lang.device.303532.time_30	30 دقيقة
+lang.device.303532.time_40	40 دقيقة
+lang.device.303532.time_5	5 دقائق
+lang.device.303532.time_50	50 دقيقة
+lang.device.303532.time_60	60 دقيقة
+lang.device.303532.vecl_time	وقت الاستماع
+lang.device.303534.keep	المدة / ثانية
+lang.device.303534.speed	السرعة القصوى / KMH
+lang.device.303535.volt	الجهد التنبيه
+lang.device.303551.enable	مفتاح GPS
+lang.device.303551.geofence	سياج مكهرب
+lang.device.303551.gps	مفتاح GPS
+lang.device.alert.100101.message	أضف الجهاز بنجاح
+lang.device.alert.100101.success	عملية ناجحة
+lang.device.alert.100101.title	عملية ناجحة
+lang.device.alert.100104.message	تم حذف الجهاز بنجاح
+lang.device.alert.100104.success	عملية ناجحة
+lang.device.alert.100104.title	عملية ناجحة
+lang.device.alert.100104_confirm.button1	حذف
+lang.device.alert.100104_confirm.button2	يلغي
+lang.device.alert.100104_confirm.message	هل تريد حذف السيارة؟
+lang.device.alert.100104_confirm.title	تأكيد العملية
+lang.device.alert.101050.message	تمت إضافة الموعد بنجاح!
+lang.device.alert.101050.title	اضيف بنجاح
+lang.device.alert.101051.message	بدأ حذف الموعد بنجاح!
+lang.device.alert.101051.title	تم الحذف بنجاح
+lang.device.alert.101052.message	بدأ موعد التحديث بنجاح!
+lang.device.alert.101052.title	تحديث الانتهاء
+lang.device.alert.103010.message	اضبط صندوق التروس بنجاح
+lang.device.alert.103010.success	عملية ناجحة
+lang.device.alert.103010.title	عملية ناجحة
+lang.device.alert.103011.message	تم تحديث معلومات السيارة بنجاح
+lang.device.alert.103011.success	عملية ناجحة
+lang.device.alert.103011.title	عملية ناجحة
+lang.device.alert.103012.message	تم تحديث معلومات السيارة بنجاح
+lang.device.alert.103012.success	عملية ناجحة
+lang.device.alert.103012.title	عملية ناجحة
+lang.device.alert.103013.message	تم تحديث معلومات المالك بنجاح
+lang.device.alert.103013.success	عملية ناجحة
+lang.device.alert.103013.title	عملية ناجحة
+lang.device.alert.103015.message	تم تحديث معلومات التأمين بنجاح
+lang.device.alert.103015.success	عملية ناجحة
+lang.device.alert.103015.title	عملية ناجحة
+lang.device.alert.103016.message	تم تحديث معلومات السيارة بنجاح
+lang.device.alert.103016.success	عملية ناجحة
+lang.device.alert.103016.title	عملية ناجحة
+lang.device.alert.103017.message	تحديث Bluetooth PKE بنجاح
+lang.device.alert.103017.success	تم إعداد PKE بنجاح
+lang.device.alert.103017.title	عملية ناجحة
+lang.device.alert.103018.message	اضبط شعار السيارة بنجاح
+lang.device.alert.103018.success	اضبط شعار السيارة بنجاح
+lang.device.alert.103018.title	عملية ناجحة
+lang.device.alert.103210.message	حذف المسار التاريخي بنجاح
+lang.device.alert.103210.title	عملية ناجحة
+lang.device.alert.103210_confirm.button1	حذف
+lang.device.alert.103210_confirm.button2	يلغي
+lang.device.alert.103210_confirm.message	هل تريد حذف مسار السفر هذا؟ غير قابل للاسترداد بعد الحذف!
+lang.device.alert.103210_confirm.title	تأكيد العملية
+lang.device.alert.103211.message	حذف المنبه بنجاح
+lang.device.alert.103211.title	عملية ناجحة
+lang.device.alert.103211_confirm.button1	حذف
+lang.device.alert.103211_confirm.button2	يلغي
+lang.device.alert.103211_confirm.message	هل تريد حذف سجل التنبيه؟ غير قابل للاسترداد بعد الحذف!
+lang.device.alert.103211_confirm.title	تأكيد العملية
+lang.device.alert.302110.message	تم تحديث رمز الوحدة بنجاح
+lang.device.alert.302110.success	عملية ناجحة
+lang.device.alert.302110.title	عملية ناجحة
+lang.device.alert.303099_set.message	اضبط تكوين جهاز الحماية من السرقة بنجاح
+lang.device.alert.303099_set.title	عملية ناجحة
+lang.device.alert.303101.image	الصور / cmd_suc.png
+lang.device.alert.303101.message	تم إرسال أمر البحث عن السيارة بنجاح
+lang.device.alert.303101.success	تم إرسال أمر البحث عن السيارة بنجاح
+lang.device.alert.303101.title	عملية ناجحة
+lang.device.alert.303101_confirm.button1	إرسال
+lang.device.alert.303101_confirm.button2	يلغي
+lang.device.alert.303101_confirm.message	إرسال أمر البحث عن سيارة.
+lang.device.alert.303101_confirm.title	تأكيد العملية
+lang.device.alert.303103.message	تم إرسال تعلم أمر التحكم عن بعد بنجاح
+lang.device.alert.303103.title	عملية ناجحة
+lang.device.alert.303103_confirm.button1	إرسال
+lang.device.alert.303103_confirm.button2	يلغي
+lang.device.alert.303103_confirm.message	ما إذا كان سيتم إرسال أمر تحكم عن بعد معدَّل
+lang.device.alert.303103_confirm.title	تأكيد العملية
+lang.device.alert.303104.message	تم إرسال أمر تشغيل المصابيح الأمامية بنجاح
+lang.device.alert.303104.title	عملية ناجحة
+lang.device.alert.303104_confirm.button1	تؤكد
+lang.device.alert.303104_confirm.button2	يلغي
+lang.device.alert.303104_confirm.message	هل تضيء المصابيح الأمامية؟
+lang.device.alert.303104_confirm.title	تأكيد العملية
+lang.device.alert.303105.message	تم إرسال أمر الصوت بنجاح
+lang.device.alert.303105.title	عملية ناجحة
+lang.device.alert.303105_confirm.button1	تؤكد
+lang.device.alert.303105_confirm.button2	يلغي
+lang.device.alert.303105_confirm.message	هل مكبر الصوت قيد التشغيل؟
+lang.device.alert.303105_confirm.title	تأكيد العملية
+lang.device.alert.303106.message	تم إرسال أمر تشغيل مكيف الهواء بنجاح
+lang.device.alert.303106.title	عملية ناجحة
+lang.device.alert.303106_confirm.button1	تؤكد
+lang.device.alert.303106_confirm.button2	يلغي
+lang.device.alert.303106_confirm.message	هل مكيف الهواء قيد التشغيل؟
+lang.device.alert.303106_confirm.title	تأكيد العملية
+lang.device.alert.303110.image	images/cmd_suc.png
+lang.device.alert.303110.message	تم إرسال أمر التحصين بنجاح
+lang.device.alert.303110.success	تم تحصين المركبة بنجاح
+lang.device.alert.303110.title	عملية ناجحة
+lang.device.alert.303110_confirm.button1	إرسال
+lang.device.alert.303110_confirm.button2	يلغي
+lang.device.alert.303110_confirm.message	تأكد من تقوية الهدف.
+lang.device.alert.303110_confirm.title	تأكيد العملية
+lang.device.alert.303111.image	images/cmd_suc.png
+lang.device.alert.303111.message	تم إرسال أمر رفع نافذة التحصين بنجاح
+lang.device.alert.303111.success	قامت المركبة بتحصين ورفع النافذة بنجاح
+lang.device.alert.303111.title	عملية ناجحة
+lang.device.alert.303115.image	images/cmd_suc.png
+lang.device.alert.303115.message	تم إرسال أمر نزع السلاح بنجاح
+lang.device.alert.303115.success	تم نزع سلاح السيارة بنجاح
+lang.device.alert.303115.title	عملية ناجحة
+lang.device.alert.303115_confirm.button1	إرسال
+lang.device.alert.303115_confirm.button2	يلغي
+lang.device.alert.303115_confirm.message	ملاحظة: يحظر على المركبات استخدام هذه الوظيفة في المواقف الخطرة مثل التزود بالوقود أو الصيانة.
+lang.device.alert.303115_confirm.title	تأكيد العملية
+lang.device.alert.303116.image	images/cmd_suc.png
+lang.device.alert.303116.message	تم إرسال نزع سلاح وخفض أمر النافذة بنجاح
+lang.device.alert.303116.success	تم نزع سلاح السيارة بنجاح وفتح النافذة السفلية
+lang.device.alert.303116.title	عملية ناجحة
+lang.device.alert.303120.image	images/cmd_suc.png
+lang.device.alert.303120.message	تم إرسال أمر البدء بنجاح
+lang.device.alert.303120.success	بدأ المحرك بنجاح
+lang.device.alert.303120.title	عملية ناجحة
+lang.device.alert.303120_confirm.button1	بدء
+lang.device.alert.303120_confirm.button2	يلغي
+lang.device.alert.303120_confirm.message	يرجى التأكد من أن المركبة في وضع الترس المناسب ، ويمنع استخدام المركبة في المواقف الخطرة مثل الصيانة والتزود بالوقود ، وإلا فإنك ستكون مسؤولاً عن جميع العواقب!
+lang.device.alert.303120_confirm.title	موجه بدء التشغيل
+lang.device.alert.303120_confirm.txncode	303120
+lang.device.alert.303120_gearbox_alert.message	لم يتم ضبط علبة التروس ، يرجى ضبط علبة التروس أولاً
+lang.device.alert.303120_gearbox_alert.title	تلميح
+lang.device.alert.303120_gearbox_confirm.button1	بدء
+lang.device.alert.303120_gearbox_confirm.button2	يلغي
+lang.device.alert.303120_gearbox_confirm.message	يرجى تأكيد أن السيارة في حالة محايدة وإلا ستكون مسؤولاً عن جميع العواقب!
+lang.device.alert.303120_gearbox_confirm.title	تأكيد العملية
+lang.device.alert.303120_wait.button1	انتظر
+lang.device.alert.303120_wait.button2	يلغي
+lang.device.alert.303120_wait.message	استلمت السيارة الأمر وانتهت مهلة نتيجة البدء! هل تستمر في انتظار نتيجة العملية؟
+lang.device.alert.303120_wait.title	في انتظار التأكيد
+lang.device.alert.303121.image	images/cmd_suc.png
+lang.device.alert.303121.message	تم إرسال أمر البدء ونزع السلاح بنجاح
+lang.device.alert.303121.success	بدأ المحرك بنجاح
+lang.device.alert.303121.title	عملية ناجحة
+lang.device.alert.303122.image	images/cmd_suc.png
+lang.device.alert.303122.message	تم إرسال الأمر لبدء نزع السلاح وخفض النافذة بنجاح
+lang.device.alert.303122.success	بدأ المحرك بنجاح
+lang.device.alert.303122.title	عملية ناجحة
+lang.device.alert.303123_confirm.button1	بدء
+lang.device.alert.303123_confirm.button2	يلغي
+lang.device.alert.303123_confirm.message	يرجى التأكد من أن المركبة في وضع الترس المناسب ، ويمنع استخدام المركبة في المواقف الخطرة مثل الصيانة والتزود بالوقود ، وإلا فإنك ستكون مسؤولاً عن جميع العواقب!
+lang.device.alert.303123_confirm.title	تذكير التسخين المسبق للوقود
+lang.device.alert.303124.message	تم إرسال أمر flameout بنجاح
+lang.device.alert.303124.success	عملية ناجحة
+lang.device.alert.303124.title	عملية ناجحة
+lang.device.alert.303124_confirm.button1	إرسال
+lang.device.alert.303124_confirm.button2	يلغي
+lang.device.alert.303124_confirm.message	إذا كانت جميع عواقب المماطلة أثناء القيادة على مسؤوليتك الخاصة ، فهل تتعطل؟
+lang.device.alert.303124_confirm.title	تحذير Flameout
+lang.device.alert.303125.image	images/cmd_suc.png
+lang.device.alert.303125.message	تم إرسال أمر flameout بنجاح
+lang.device.alert.303125.success	تم إيقاف تشغيل المحرك بنجاح
+lang.device.alert.303125.title	عملية ناجحة
+lang.device.alert.303125_confirm.button1	إرسال
+lang.device.alert.303125_confirm.button2	يلغي
+lang.device.alert.303125_confirm.message	إذا كانت جميع عواقب المماطلة أثناء القيادة على مسؤوليتك الخاصة ، فهل تتعطل؟
+lang.device.alert.303125_confirm.title	تذكير Flameout
+lang.device.alert.303126.image	images/cmd_suc.png
+lang.device.alert.303126.message	تم إرسال أمر تحصين اللهب بنجاح
+lang.device.alert.303126.success	تم إيقاف تشغيل المحرك بنجاح
+lang.device.alert.303126.title	عملية ناجحة
+lang.device.alert.303127.image	images/cmd_suc.png
+lang.device.alert.303127.message	قم بإغلاق وتحصين أمر رفع النافذة الذي تم إرساله بنجاح
+lang.device.alert.303127.success	تم إيقاف تشغيل المحرك بنجاح
+lang.device.alert.303127.title	عملية ناجحة
+lang.device.alert.303130.image	images/cmd_suc.png
+lang.device.alert.303130.message	تم إرسال أمر مربع الذيل بنجاح
+lang.device.alert.303130.success	تم فتح الحقيبة بنجاح
+lang.device.alert.303130.title	عملية ناجحة
+lang.device.alert.303130_close.message	تم إرسال أمر إغلاق صندوق الذيل بنجاح
+lang.device.alert.303130_close.title	عملية ناجحة
+lang.device.alert.303130_confirm.button1	إرسال
+lang.device.alert.303130_confirm.button2	يلغي
+lang.device.alert.303130_confirm.message	ملاحظة: بالنسبة للسيارات التي لا تحتوي على باب خلفي كهربائي ، بعد فتح باب صندوق الأمتعة ، يجب عليك إغلاق باب صندوق الأمتعة يدويًا وإجراء عملية القفل.
+lang.device.alert.303130_confirm.title	تأكيد العملية
+lang.device.alert.303131.image	images/cmd_suc.png
+lang.device.alert.303131.message	تم إرسال أمر إغلاق صندوق الذيل بنجاح
+lang.device.alert.303131.success	تم إغلاق نصف حقيبة السفر بنجاح
+lang.device.alert.303131.title	عملية ناجحة
+lang.device.alert.303131_confirm.button1	إرسال
+lang.device.alert.303131_confirm.button2	يلغي
+lang.device.alert.303131_confirm.message	ملاحظة: يرجى التأكد من عدم وجود أشياء أخرى عالقة في صندوق الذيل.
+lang.device.alert.303131_confirm.title	تأكيد العملية
+lang.device.alert.303132.image	images/cmd_suc.png
+lang.device.alert.303132.message	تم إرسال أمر إغلاق النوافذ بنجاح
+lang.device.alert.303132.success	السيارة تغلق النوافذ بنجاح
+lang.device.alert.303132.title	عملية ناجحة
+lang.device.alert.303132_confirm.button1	إرسال
+lang.device.alert.303132_confirm.button2	يلغي
+lang.device.alert.303132_confirm.message	لا تمد رأسك ويديك إلى النافذة لتجنب إصابات القرص. إرسال أمر إغلاق النافذة؟
+lang.device.alert.303132_confirm.title	تلميح
+lang.device.alert.303133.image	images/cmd_suc.png
+lang.device.alert.303133.message	تم إرسال أمر نافذة القيادة بنجاح
+lang.device.alert.303133.success	السيارة تفتح النافذة بنجاح
+lang.device.alert.303133.title	عملية ناجحة
+lang.device.alert.303133_confirm.button1	إرسال
+lang.device.alert.303133_confirm.button2	يلغي
+lang.device.alert.303133_confirm.message	يرجى الاحتفاظ بأشياءك الثمينة في السيارة. هل أنت متأكد أنك تريد إرسال تعليمات النافذة؟
+lang.device.alert.303133_confirm.title	تلميح
+lang.device.alert.303134.image	images/cmd_suc.png
+lang.device.alert.303134.message	تم إرسال أمر فتح النافذة بنجاح
+lang.device.alert.303134.success	فتحت المركبة فتحة السقف بنجاح
+lang.device.alert.303134.title	عملية ناجحة
+lang.device.alert.303135.image	images/cmd_suc.png
+lang.device.alert.303135.message	تم إرسال أمر إغلاق فتحة السقف بنجاح
+lang.device.alert.303135.success	أغلقت السيارة فتحة السقف بنجاح
+lang.device.alert.303135.title	عملية ناجحة
+lang.device.alert.303136.message	تم إرسال أمر الباب الأيسر الأوسط بنجاح
+lang.device.alert.303136.title	عملية ناجحة
+lang.device.alert.303137.message	تم إرسال أمر الباب الأوسط الأيمن بنجاح
+lang.device.alert.303137.title	عملية ناجحة
+lang.device.alert.303141.image	images/cmd_suc.png
+lang.device.alert.303141.message	تم إرسال أمر قطع الوقود بنجاح
+lang.device.alert.303141.success	تم تشغيل وضع مكافحة السرقة بنجاح
+lang.device.alert.303141.title	عملية ناجحة
+lang.device.alert.303142.image	images/cmd_suc.png
+lang.device.alert.303142.message	تم إرسال أمر إمداد النفط بنجاح
+lang.device.alert.303142.success	تم إغلاق وضع مكافحة السرقة بنجاح
+lang.device.alert.303142.title	عملية ناجحة
+lang.device.alert.303142_confirm.button1	تؤكد
+lang.device.alert.303142_confirm.button2	يلغي
+lang.device.alert.303142_confirm.message	هل هناك أمر بإيقاف تشغيل زيت وضع مكافحة السرقة والسرقة؟
+lang.device.alert.303142_confirm.title	تأكيد العملية
+lang.device.alert.303143.message	تم فتح وضع ورشة الإصلاح بنجاح!
+lang.device.alert.303143.title	عملية ناجحة
+lang.device.alert.303143_confirm.button1	فتح
+lang.device.alert.303143_confirm.button2	يلغي
+lang.device.alert.303143_confirm.message	هل وضع ورشة العمل قيد التشغيل؟
+lang.device.alert.303143_confirm.title	تأكيد العملية
+lang.device.alert.303144.message	قم بإيقاف تشغيل وضع ورشة الإصلاح بنجاح!
+lang.device.alert.303144.title	عملية ناجحة
+lang.device.alert.303144_confirm.button1	إنهاء
+lang.device.alert.303144_confirm.button2	يلغي
+lang.device.alert.303144_confirm.message	هل تريد إيقاف تشغيل وضع ورشة العمل؟
+lang.device.alert.303144_confirm.title	تأكيد العملية
+lang.device.alert.303145.message	قم بتشغيل البطارية للتسخين بنجاح!
+lang.device.alert.303145.title	عملية ناجحة
+lang.device.alert.303146.message	قم بإيقاف تسخين البطارية بنجاح!
+lang.device.alert.303146.title	عملية ناجحة
+lang.device.alert.303147.message	تم إرسال أمر بدء الطوارئ بنجاح!
+lang.device.alert.303147.title	عملية ناجحة
+lang.device.alert.303148.message	إرسال أمر الإغلاق في حالات الطوارئ
+lang.device.alert.303148.title	عملية ناجحة
+lang.device.alert.303150.message	يتم تشغيل المصابيح الأمامية تلقائيًا بنجاح
+lang.device.alert.303150.success	عملية ناجحة
+lang.device.alert.303150.title	عملية ناجحة
+lang.device.alert.303151.message	تم إطفاء المصابيح الأمامية تلقائيًا بنجاح
+lang.device.alert.303151.success	عملية ناجحة
+lang.device.alert.303151.title	عملية ناجحة
+lang.device.alert.303152.message	تم إرسال أمر الوظيفة الإضافية بنجاح
+lang.device.alert.303152.success	عملية ناجحة
+lang.device.alert.303152.title	عملية ناجحة
+lang.device.alert.303153.message	تم إرسال أمر "إضافة ضوء إغلاق" بنجاح
+lang.device.alert.303153.success	عملية ناجحة
+lang.device.alert.303153.title	عملية ناجحة
+lang.device.alert.303154.message	تم إرسال الافتتاح الترحيبي بنجاح
+lang.device.alert.303154.success	عملية ناجحة
+lang.device.alert.303154.title	عملية ناجحة
+lang.device.alert.303155.message	نرحب بإغلاقه وإرساله بنجاح
+lang.device.alert.303155.success	عملية ناجحة
+lang.device.alert.303155.title	عملية ناجحة
+lang.device.alert.303156.message	تم تشغيل وظيفة ذاكرة الترحيب وإرسالها بنجاح
+lang.device.alert.303156.success	عملية ناجحة
+lang.device.alert.303156.title	عملية ناجحة
+lang.device.alert.303157.message	تم إيقاف تشغيل وظيفة الذاكرة الترحيبية وإرسالها بنجاح
+lang.device.alert.303157.success	عملية ناجحة
+lang.device.alert.303157.title	عملية ناجحة
+lang.device.alert.303158.message	مرحبًا بك ، تم تشغيل برنامج مكافحة السرقة وإرساله بنجاح
+lang.device.alert.303158.success	عملية ناجحة
+lang.device.alert.303158.title	عملية ناجحة
+lang.device.alert.303159.message	أهلا وسهلا بك مكافحة السرقة مغلقة أرسلت بنجاح
+lang.device.alert.303159.success	عملية ناجحة
+lang.device.alert.303159.title	عملية ناجحة
+lang.device.alert.30315A.message	يرافقني إلى المنزل للتشغيل والإرسال بنجاح
+lang.device.alert.30315A.success	عملية ناجحة
+lang.device.alert.30315A.title	عملية ناجحة
+lang.device.alert.30315B.message	رافقني في المنزل قريبًا وأرسل بنجاح
+lang.device.alert.30315B.success	عملية ناجحة
+lang.device.alert.30315B.title	عملية ناجحة
+lang.device.alert.30315C.message	تم تشغيل المصابيح الأمامية التلقائية للترحيب بالضيوف وإرسالها بنجاح
+lang.device.alert.30315C.success	عملية ناجحة
+lang.device.alert.30315C.title	عملية ناجحة
+lang.device.alert.30315D.message	المصابيح الأمامية التلقائية للترحيب بالضيوف وإرسالها بنجاح
+lang.device.alert.30315D.success	عملية ناجحة
+lang.device.alert.30315D.title	عملية ناجحة
+lang.device.alert.30315E.message	تم تشغيل المصابيح الأمامية التلقائية وإرسالها بنجاح
+lang.device.alert.30315E.success	عملية ناجحة
+lang.device.alert.30315E.title	عملية ناجحة
+lang.device.alert.30315F.message	تم إيقاف تشغيل المصابيح الأمامية التلقائية وإرسالها بنجاح
+lang.device.alert.30315F.success	عملية ناجحة
+lang.device.alert.30315F.title	عملية ناجحة
+lang.device.alert.30315G.message	اضبط حساسية المصباح التلقائي بنجاح
+lang.device.alert.30315G.success	عملية ناجحة
+lang.device.alert.30315G.title	عملية ناجحة
+lang.device.alert.303161.message	تم إرسال الأمر بنجاح
+lang.device.alert.303161.title	عملية ناجحة
+lang.device.alert.303162.message	تم إرسال الأمر بنجاح
+lang.device.alert.303162.title	عملية ناجحة
+lang.device.alert.303163.message	بدأ حجز السيارة بنجاح
+lang.device.alert.303163.title	تلميح
+lang.device.alert.303163_confirm.button1	إرسال
+lang.device.alert.303163_confirm.button2	يلغي
+lang.device.alert.303163_confirm.message	هل أنت متأكد أنك تريد تحديد موعد لبدء تشغيل السيارة؟
+lang.device.alert.303163_confirm.title	تلميح
+lang.device.alert.303164.message	نجح تحصين حجز السيارة
+lang.device.alert.303164.title	تلميح
+lang.device.alert.303165.message	التكوين ناجح
+lang.device.alert.303165.success	عملية ناجحة
+lang.device.alert.303165.title	عملية ناجحة
+lang.device.alert.303310.message	تم تعيين الوظيفة بنجاح
+lang.device.alert.303310.title	عملية ناجحة
+lang.device.alert.303311.message	تم تعيين التذكير بنجاح
+lang.device.alert.303311.title	عملية ناجحة
+lang.device.alert.303330.message	تم تغيير كلمة مرور البلوتوث بنجاح
+lang.device.alert.303330.title	عملية ناجحة
+lang.device.alert.303331.message	أذن بلوتوث للهاتف المحمول بنجاح
+lang.device.alert.303331.title	عملية ناجحة
+lang.device.alert.303332.message	تم حذف الهاتف المصرح به بنجاح
+lang.device.alert.303332.title	عملية ناجحة
+lang.device.alert.303333.message	تحقق مما إذا كان الهاتف الرئيسي ناجحًا
+lang.device.alert.303333.title	عملية ناجحة
+lang.device.alert.303334.message	ضبط كلمة المرور للطوارئ بنجاح
+lang.device.alert.303334.title	عملية ناجحة
+lang.device.alert.303335.message	نجح في تعديل اسم البلوتوث
+lang.device.alert.303335.title	عملية ناجحة
+lang.device.alert.303400.message	تم تكوين الجهاز بنجاح
+lang.device.alert.303400.title	عملية ناجحة
+lang.device.alert.303400_confirm.button1	تؤكد
+lang.device.alert.303400_confirm.button2	يلغي
+lang.device.alert.303400_confirm.message	ما إذا كان سيتم تنفيذ تهيئة الجهاز \ n عند إجراء هذه العملية ، سيكون الجهاز غير متصل لبضع دقائق
+lang.device.alert.303400_confirm.title	تأكيد العملية
+lang.device.alert.303410_set.message	اضبط وقت الإشعال بنجاح
+lang.device.alert.303410_set.title	عملية ناجحة
+lang.device.alert.303411_set.message	اضبط وقت القفل التلقائي بعد فتح القفل بنجاح
+lang.device.alert.303411_set.title	عملية ناجحة
+lang.device.alert.303413_set.message	اضبط وقت الاشتعال التلقائي بنجاح
+lang.device.alert.303413_set.title	عملية ناجحة
+lang.device.alert.303414.message	مزامنة الأميال الحالية بنجاح
+lang.device.alert.303414.success	عملية ناجحة
+lang.device.alert.303414.title	عملية ناجحة
+lang.device.alert.303415.message	تم تكوين فتح القفل التلقائي للقيادة بنجاح
+lang.device.alert.303415.success	عملية ناجحة
+lang.device.alert.303415.title	عملية ناجحة
+lang.device.alert.303416.message	التنبيه التلقائي للعودة إلى تكوين الدفاع ناجح
+lang.device.alert.303416.success	عملية ناجحة
+lang.device.alert.303416.title	عملية ناجحة
+lang.device.alert.303417.message	يطالب مكبر الصوت بنجاح التكوين
+lang.device.alert.303417.success	عملية ناجحة
+lang.device.alert.303417.title	عملية ناجحة
+lang.device.alert.303418.message	تم تكوين وميض الضوء بنجاح
+lang.device.alert.303418.success	عملية ناجحة
+lang.device.alert.303418.title	عملية ناجحة
+lang.device.alert.303419.message	يكون التكوين التلقائي للنافذة ناجحًا عند إغلاق القفل
+lang.device.alert.303419.success	عملية ناجحة
+lang.device.alert.303419.title	عملية ناجحة
+lang.device.alert.303420.message	تم تكوين وظيفة المضيف بنجاح
+lang.device.alert.303420.success	عملية ناجحة
+lang.device.alert.303420.title	عملية ناجحة
+lang.device.alert.303421.message	تم تكوين وظيفة المضيف بنجاح
+lang.device.alert.303421.success	عملية ناجحة
+lang.device.alert.303421.title	عملية ناجحة
+lang.device.alert.303422.message	تم تكوين المضيف بنجاح
+lang.device.alert.303422.success	عملية ناجحة
+lang.device.alert.303422.title	عملية ناجحة
+lang.device.alert.303423.message	تم تكوين بروتوكول المضيف بنجاح
+lang.device.alert.303423.success	عملية ناجحة
+lang.device.alert.303423.title	عملية ناجحة
+lang.device.alert.303424.message	تم تكوين نموذج المضيف بنجاح
+lang.device.alert.303424.success	عملية ناجحة
+lang.device.alert.303424.title	عملية ناجحة
+lang.device.alert.303427.message	تم تكوين وظيفة المضيف بنجاح
+lang.device.alert.303427.success	عملية ناجحة
+lang.device.alert.303427.title	عملية ناجحة
+lang.device.alert.303430.message	نجاح تكوين التحكم في الصندوق الخلفي
+lang.device.alert.303430.success	عملية ناجحة
+lang.device.alert.303430.title	عملية ناجحة
+lang.device.alert.303431.message	تم تكوين نافذة الرفع بنجاح
+lang.device.alert.303431.success	عملية ناجحة
+lang.device.alert.303431.title	عملية ناجحة
+lang.device.alert.303432.message	التكوين ناجح
+lang.device.alert.303432.success	عملية ناجحة
+lang.device.alert.303432.title	عملية ناجحة
+lang.device.alert.303434.message	التكوين ناجح
+lang.device.alert.303434.success	عملية ناجحة
+lang.device.alert.303434.title	عملية ناجحة
+lang.device.alert.303501_confirm.button1	إرسال
+lang.device.alert.303501_confirm.button2	يلغي
+lang.device.alert.303501_confirm.message	ما إذا كان سيتم إرسال تعليمات استدعاء قائمة المعدات
+lang.device.alert.303501_confirm.title	تأكيد العملية
+lang.device.alert.303504.message	أعد تشغيل الجهاز بنجاح
+lang.device.alert.303504.title	عملية ناجحة
+lang.device.alert.303504_confirm.button1	إرسال
+lang.device.alert.303504_confirm.button2	يلغي
+lang.device.alert.303504_confirm.message	ما إذا كان سيتم إرسال تعليمات إعادة تشغيل الجهاز
+lang.device.alert.303504_confirm.title	تأكيد العملية
+lang.device.alert.303506_confirm.button1	إرسال
+lang.device.alert.303506_confirm.button2	يلغي
+lang.device.alert.303506_confirm.message	ما إذا كان سيتم إرسال أمر إعادة تعيين مفتاح البلوتوث
+lang.device.alert.303506_confirm.title	تأكيد العملية
+lang.device.alert.303530.message	ضبط حساسية الاهتزاز بنجاح
+lang.device.alert.303530.success	عملية ناجحة
+lang.device.alert.303530.title	عملية ناجحة
+lang.device.alert.303530_set.message	ضبط حساسية الاهتزاز بنجاح
+lang.device.alert.303530_set.title	عملية ناجحة
+lang.device.alert.303531.message	يستمر الاهتزاز لنجاح الوقت
+lang.device.alert.303531.success	عملية ناجحة
+lang.device.alert.303531.title	عملية ناجحة
+lang.device.alert.303532_set.message	ضبط رقم الهاتف المحمول للمراقبة بنجاح
+lang.device.alert.303532_set.title	عملية ناجحة
+lang.device.alert.303533.message	تم إرسال طلب الاتصال بنجاح
+lang.device.alert.303533.title	عملية ناجحة
+lang.device.alert.303534.message	ضبط إنذار السرعة الزائدة بنجاح
+lang.device.alert.303534.title	عملية ناجحة
+lang.device.alert.303535.message	ضبط إنذار الجهد المنخفض بنجاح
+lang.device.alert.303535.title	عملية ناجحة
+lang.device.alert.303540.message	تم إصدار أمر الترقية بنجاح
+lang.device.alert.303540.title	عملية ناجحة
+lang.device.alert.303551_set.message	تم تمكين GPS وتعيينه بنجاح
+lang.device.alert.303551_set.title	عملية ناجحة
+lang.device.alert.303552_set.message	ذكر أن إعداد الدفع ناجح
+lang.device.alert.303552_set.title	عملية ناجحة
+lang.device.alert.303553_set.message	إعداد دفع التنبيه ناجح
+lang.device.alert.303553_set.title	عملية ناجحة
+lang.device.alert.303553_set_2.message	تم تعيين إشعار الدفع بنجاح
+lang.device.alert.303553_set_2.title	عملية ناجحة
+lang.device.alert.303553_set_3.message	المطالبة بنجاح الإعداد
+lang.device.alert.303553_set_3.title	عملية ناجحة
+lang.device.alert.303554_set.message	تم ضبط عتبة التنبيه بنجاح
+lang.device.alert.303554_set.title	عملية ناجحة
+lang.device.alert.303856_set.message	اضبط النموذج بنجاح
+lang.device.alert.303856_set.title	عملية ناجحة
+lang.device.alert.303863_set.message	قم بإعداد جهاز التحكم عن بعد بنجاح
+lang.device.alert.303863_set.title	عملية ناجحة
+lang.device.alert.901011_confirm.button1	التحقق من
+lang.device.alert.901011_confirm.button2	يلغي
+lang.device.alert.901011_confirm.message	هل تريد التحقق من مسار السفر لهذا الجزء؟
+lang.device.alert.901011_confirm.title	تأكيد العملية
+lang.device.alert.901011_empty.message	لا يوجد مسار سفر في هذه الفترة الزمنية
+lang.device.alert.901011_empty.success	عملية ناجحة
+lang.device.alert.901011_empty.title	عملية ناجحة
+lang.device.alert.bymod01.message	الرجاء شراء الوحدة أولا
+lang.device.alert.bymod01.success	عملية ناجحة
+lang.device.alert.bymod01.title	خطأ العملية
+lang.device.alert.obd.message	مسح رمز الخطأ بنجاح!
+lang.device.alert.obd.title	عملية ناجحة
+lang.device.alert.operator_confirm.button1	إرسال
+lang.device.alert.operator_confirm.button2	يلغي
+lang.device.alert.operator_confirm.message	ما إذا كان سيتم إرسال التعليمات أم لا
+lang.device.alert.operator_confirm.title	تأكيد العملية
+lang.device.alert.scheduledel.button1	حذف
+lang.device.alert.scheduledel.button2	يلغي
+lang.device.alert.scheduledel.message	ما إذا كان سيتم حذف الموعد المحدد للبدء!
+lang.device.alert.scheduledel.title	تأكيد الحذف
+lang.device.alert.update_confirm.button1	إرسال
+lang.device.alert.update_confirm.button2	يلغي
+lang.device.alert.update_confirm.message	ما إذا كان سيتم إرسال تعليمات الترقية أم لا
+lang.device.alert.update_confirm.title	تأكيد العملية
+lang.device.deviceAdd.brand	اختر ماركة
+lang.device.deviceAdd.brand_hint	الرجاء تحديد علامة تجارية
+lang.device.deviceAdd.ccid	CCID
+lang.device.deviceAdd.ccid_hint	الرجاء إدخال 20 رقم CCID
+lang.device.deviceAdd.dev_name_hint	اسم عرض الجهاز
+lang.device.deviceAdd.gearbox	ناقل الحركة
+lang.device.deviceAdd.gearbox_A	تلقائي
+lang.device.deviceAdd.gearbox_M	كتيب
+lang.device.deviceAdd.model	اختر طراز السيارة
+lang.device.deviceAdd.model_hint	الرجاء تحديد نموذج
+lang.device.deviceAdd.subtitle	رقم جهاز الربط
+lang.device.deviceAdd.tcode	رمز التفعيل
+lang.device.deviceAdd.tid	معرف الجهاز
+lang.device.deviceAdd.tid_hint	معرف المحطة
+lang.device.deviceAdd.title	جهاز ربط
+lang.device.deviceAdd.tphone	هاتف الجهاز
+lang.device.deviceAdd.tphone_hint	رقم بطاقة الهاتف المحمول للجهاز
+lang.device.deviceAdd.tsphone	هاتف SOS
+lang.device.deviceAdd.tsphone_hint	رقم هاتف جهة اتصال SOS
+lang.device.deviceAdd.valid	رمز التحقق
+lang.device.deviceAdd.valid_hint	الرجاء إدخال رمز التحقق
+lang.device.dict.active.0	لم يتم تنشيط وحدة الجهاز
+lang.device.dict.active.default	تم تنشيط وحدة الجهاز
+lang.device.dict.active.empty	لم يتم تنشيط وحدة الجهاز
+lang.device.dict.bt.0	BT غير متصل
+lang.device.dict.bt.1	اتصال BT
+lang.device.dict.bt.2	BT غير معتمد
+lang.device.dict.bt.default	BT غير متصل
+lang.device.dict.devst.0	غير متصل على الانترنت
+lang.device.dict.devst.1	ما زال
+lang.device.dict.devst.2	القيادة
+lang.device.dict.devst.9	في المخزن
+lang.device.dict.devst.all	الكل
+lang.device.dict.devst.default	غير متصل على الانترنت
+lang.device.dict.devst.dor0	مغلق
+lang.device.dict.devst.dor1	فتح الباب
+lang.device.dict.devst.enf0	غير متصل على الانترنت
+lang.device.dict.devst.eng1	ما زال
+lang.device.dict.devst.eng2	القيادة
+lang.device.dict.devst.eng3	السرعة البطيئة
+lang.device.dict.devst.eng4	بدء
+lang.device.dict.devst.eng5	معطل
+lang.device.dict.devst.gsmst0	غير متصل على الانترنت
+lang.device.dict.devst.gsmst1	إشارة شبكة سيئة
+lang.device.dict.devst.gsmst2	إشارة شبكة سيئة
+lang.device.dict.devst.gsmst3	إشارة شبكة جيدة
+lang.device.dict.devst.gsmst4	إشارة الشبكة جيدة جدًا
+lang.device.dict.devst.idl	في المخزن
+lang.device.dict.devst.lock0	مفتوحة
+lang.device.dict.devst.lock1	مقفل
+lang.device.dict.devst.ofl	غير متصل على الانترنت
+lang.device.dict.devst.onl	متصل
+lang.device.dict.devst.state1	متصل
+lang.device.dict.devst.state2	غير متصل على الانترنت
+lang.device.dict.devst.state3	انذار
+lang.device.dict.devst.state4	السرعة البطيئة
+lang.device.dict.devst.state5	موقف سيارات
+lang.device.dict.devst.state6	غير مستهدف
+lang.device.dict.dor.0	مغلق
+lang.device.dict.dor.1	افتتح
+lang.device.dict.dor.default	مغلق
+lang.device.dict.dorlock.0	الباب غير مفتوح
+lang.device.dict.dorlock.1	فتح الباب
+lang.device.dict.dorlock.default	الباب غير مفتوح
+lang.device.dict.engst.0	اطفئه
+lang.device.dict.engst.1	بداية
+lang.device.dict.engst.default	اطفئه
+lang.device.dict.gearbox.A	تلقائي
+lang.device.dict.gearbox.D	D
+lang.device.dict.gearbox.M	M
+lang.device.dict.gearbox.N	N
+lang.device.dict.gearbox.P	P
+lang.device.dict.gearbox.R	R
+lang.device.dict.gearbox.default	غير معروف
+lang.device.dict.gps.0	GPS غير موجود
+lang.device.dict.gps.1	يقع GPS
+lang.device.dict.gps.default	GPS غير موجود
+lang.device.dict.gsm.0	GSM حاليا
+lang.device.dict.gsm.1	GSM على الإنترنت
+lang.device.dict.gsm.default	GSM حاليا
+lang.device.dict.idletime.1	وقت القيادة
+lang.device.dict.idletime.default	وقت وقوف السيارات
+lang.device.dict.lock.0	مفتوحة
+lang.device.dict.lock.1	مقفل
+lang.device.dict.lock.default	مقفل
+lang.device.dict.shake.1	مفعل
+lang.device.dict.shake.default	مفتوح
+lang.device.dict.support.0	لا يدعم
+lang.device.dict.support.default	الدعم
+lang.device.dict.trunk.0	الصندوق الخلفي مغلق
+lang.device.dict.trunk.1	صندوق الذيل مفتوح
+lang.device.dict.trunk.default	الصندوق الخلفي مغلق
+lang.device.dict.wnd.0	مغلق
+lang.device.dict.wnd.1	افتتح
+lang.device.dict.wnd.default	مغلق
+lang.device.driver.drv_iddate	رخصة قيادة
+lang.device.driver.drv_iddate_hint	الرجاء إدخال رخصة القيادة
+lang.device.driver.drv_idno	رخصة قيادة
+lang.device.driver.drv_idno_hint	الرجاء إدخال رخصة القيادة
+lang.device.driver.drv_name	أسم المالك
+lang.device.driver.drv_name_hint	الرجاء إدخال اسم المالك
+lang.device.driver.drv_phone	الهاتف المحمول للمالك
+lang.device.driver.drv_phone_hint	الرجاء إدخال هاتف المالك
+lang.device.driver.drv_postaddr	عنوان المراسلة
+lang.device.driver.drv_postaddr_hint	الرجاء إدخال عنوان المراسلة
+lang.device.driver.drv_sos2name	الاتصال الثاني
+lang.device.driver.drv_sos2name_hint	الرجاء إدخال جهة الاتصال الثانية
+lang.device.driver.drv_sos2phone	رقم الاتصال 2
+lang.device.driver.drv_sos2phone_hint	الرجاء إدخال رقم هاتف جهة الاتصال الثاني
+lang.device.driver.drv_sosname	الاتصال الاول
+lang.device.driver.drv_sosname_hint	الرجاء إدخال جهة الاتصال الأولى
+lang.device.driver.drv_sosphone	رقم الاتصال 1
+lang.device.driver.drv_sosphone_hint	الرجاء إدخال هاتف الاتصال الأول
+lang.device.field.brand.message	لا يمكن أن تكون ماركة السيارة فارغة
+lang.device.field.brand.title	خطأ في إدخال البيانات
+lang.device.field.by_mileage_km.message	لا يمكن أن تكون المسافة المقطوعة للصيانة فارغة
+lang.device.field.by_mileage_km.title	خطأ في إدخال البيانات
+lang.device.field.color.message	لا يمكن أن يكون لون السيارة فارغًا
+lang.device.field.color.title	خطأ في إدخال البيانات
+lang.device.field.drv_name.message	اسمان مالكان على الأقل
+lang.device.field.drv_name.title	خطأ في إدخال البيانات
+lang.device.field.drv_phone.message	ما لا يقل عن 6 من أصحاب الهواتف المحمولة
+lang.device.field.drv_phone.title	خطأ في إدخال البيانات
+lang.device.field.engdis.message	لا يمكن أن تكون إزاحة المحرك فارغة
+lang.device.field.engdis.title	خطأ في إدخال البيانات
+lang.device.field.engsn.message	لا يمكن أن يكون رقم المحرك أقل من 6 أرقام
+lang.device.field.engsn.title	خطأ في إدخال البيانات
+lang.device.field.ins_compary.message	لا يمكن أن يكون اسم الشركة أقل من 3 أحرف
+lang.device.field.ins_compary.title	خطأ في إدخال البيانات
+lang.device.field.ins_phone.message	لا يمكن أن تكون مكالمة الخدمة أقل من 6 أحرف
+lang.device.field.ins_phone.title	خطأ في إدخال البيانات
+lang.device.field.ins_policy.message	لا يمكن أن يكون رقم السياسة أقل من 8 أحرف
+lang.device.field.ins_policy.title	خطأ في إدخال البيانات
+lang.device.field.lowvolt.message	لا يمكن أن يكون جهد الإنذار فارغًا
+lang.device.field.lowvolt.title	خطأ في إدخال البيانات
+lang.device.field.lpn.message	لا يمكن أن يكون رقم لوحة الترخيص فارغًا
+lang.device.field.lpn.title	خطأ في إدخال البيانات
+lang.device.field.mid.message	لا يمكن أن يكون معرف الوحدة النمطية أقل من 8 أرقام
+lang.device.field.mid.title	خطأ في إدخال البيانات
+lang.device.field.model.message	لا يمكن أن يكون طراز السيارة فارغًا
+lang.device.field.model.title	خطأ في إدخال البيانات
+lang.device.field.sphone.message	الرجاء إدخال رقم هاتف الاتصال SOS
+lang.device.field.sphone.title	خطأ في إدخال البيانات
+lang.device.field.tcode.message	الرجاء إدخال رمز التفعيل المكون من 10 أرقام
+lang.device.field.tcode.title	خطأ في إدخال البيانات
+lang.device.field.tid.message	الرجاء إدخال معرف الجهاز
+lang.device.field.tid.title	خطأ في إدخال البيانات
+lang.device.field.tname.message	الرجاء إدخال اسم عرض الجهاز
+lang.device.field.tname.title	خطأ في إدخال البيانات
+lang.device.field.tphone.message	الرجاء إدخال رقم بطاقة الهاتف المحمول للجهاز
+lang.device.field.tphone.title	خطأ في إدخال البيانات
+lang.device.field.tsphone.message	الرجاء إدخال رقم بطاقة الهاتف المحمول للجهاز SOS
+lang.device.field.tsphone.title	خطأ في إدخال البيانات
+lang.device.field.vcode.message	الرجاء إدخال رمز التحقق المكون من 6 أرقام
+lang.device.field.vcode.title	خطأ في إدخال البيانات
+lang.device.field.vecl_osp_keep.message	لا يمكن أن تكون مدة السرعة الزائدة فارغة
+lang.device.field.vecl_osp_keep.title	خطأ في إدخال البيانات
+lang.device.field.vecl_speed.message	السرعة الزائدة لا يقل عن اثنين
+lang.device.field.vecl_speed.title	خطأ في إدخال البيانات
+lang.device.field.vin.message	لا يمكن أن يكون رقم الإطار أقل من 6
+lang.device.field.vin.title	خطأ في إدخال البيانات
+lang.device.firmware.chk_firm_ver	يرجى تأكيد ما إذا كان رقم الإصدار قد تمت ترقيته
+lang.device.firmware.file_not_exist	الملف غير موجود ، يرجى التحديد مرة أخرى
+lang.device.firmware.file_ver	إصدار الملف
+lang.device.firmware.force_update	الترقية الإلزامية
+lang.device.firmware.select	أختر
+lang.device.firmware.step_firmchk	التحقق من ملف تنزيل البرنامج الثابت
+lang.device.firmware.step_firmdata	بيانات ملف تنزيل البرامج الثابتة
+lang.device.firmware.step_firminfo	معلومات ملف تنزيل البرنامج الثابت
+lang.device.firmware.step_firmres	نتيجة تحديث البرامج الثابتة
+lang.device.firmware.step_firmres_fail	فشل تحديث البرنامج الثابت
+lang.device.firmware.step_firmres_suc	تم تحديث البرنامج الثابت بنجاح
+lang.device.firmware.step_sharehand	في انتظار مصافحة Bluetooth
+lang.device.firmware.step_version	قراءة إصدار البرنامج الثابت
+lang.device.firmware.step_wait_update	الرجاء تأكيد إصدار الترقية وإصدار البرنامج الثابت ، ثم انقر فوق ترقية
+lang.device.firmware.term_ver	نسخة المضيف
+lang.device.firmware.tips	الرجاء تحديد ملف الترقية أولاً ، ثم انقر فوق ترقية.
+lang.device.firmware.title.update	ترقية البرامج الثابتة
+lang.device.firmware.update	تطوير
+lang.device.info.ActiveDate	وقت التنشيط
+lang.device.info.ExpireDate	تاريخ انتهاء الصلاحية
+lang.device.info.Firmware	نسخة برنامج ثابت
+lang.device.info.TermType	نوع الآداة
+lang.device.info.active_date_prefix	وقت التفعيل:
+lang.device.info.active_date_suffix	
+lang.device.info.addr	تبوك
+lang.device.info.batpower	طاقة البطارية
+lang.device.info.battemp	درجة حرارة البطارية
+lang.device.info.batvolt	قوة البطارية
+lang.device.info.ble	بلوتوث
+lang.device.info.brand	ماركة
+lang.device.info.brand_hint	الرجاء تحديد علامة تجارية
+lang.device.info.bt	BT
+lang.device.info.buydt	تاريخ الشراء
+lang.device.info.buydt_hint	الرجاء إدخال تاريخ الشراء
+lang.device.info.carAuthor	ترخيص WeChat
+lang.device.info.carOwner	مالك السيارة
+lang.device.info.carSelect	المحدد
+lang.device.info.carUnselect	غير محدد
+lang.device.info.close	إنهاء
+lang.device.info.color	اللون
+lang.device.info.color_hint	الرجاء إدخال اللون
+lang.device.info.conbat	قم باستعادة التيار الكهربائي
+lang.device.info.create_date	وقت الابتكار
+lang.device.info.ctlphone1	التحكم في رقم الهاتف المحمول 1
+lang.device.info.ctlphone2	التحكم في رقم الهاتف المحمول 2
+lang.device.info.cutbat	إيقاف تشغيل مضاد للسرقة
+lang.device.info.dev_name	رقم لوحة سيارته
+lang.device.info.dev_name_hint	اسم عرض الجهاز
+lang.device.info.dev_name_prefix	اسم:
+lang.device.info.dev_name_suffix	
+lang.device.info.devst	حالة المركبة
+lang.device.info.door	باب السيارة
+lang.device.info.dtype_prefix	نموذج:
+lang.device.info.dtype_suffix	
+lang.device.info.eng	محرك
+lang.device.info.engdis	سعة المحرك
+lang.device.info.engdis_hint	الرجاء تحديد إزاحة المحرك
+lang.device.info.engsn	رقم المحرك
+lang.device.info.engsn_hint	الرجاء إدخال رقم المحرك (اختياري)
+lang.device.info.engstart	بدء
+lang.device.info.engstop	لهب من
+lang.device.info.firmware	نسخة برنامج ثابت
+lang.device.info.fuel	حجم الزيت
+lang.device.info.fueltype	نوع الوقود
+lang.device.info.fueltype_diesel	ديزل
+lang.device.info.fueltype_gas	الغازولين
+lang.device.info.gearbox	ناقل الحركة
+lang.device.info.gearbox_A	تلقائي (AT)
+lang.device.info.gearbox_M	يدوي (MT)
+lang.device.info.gearbox_prefix	ناقل الحركة:
+lang.device.info.gearbox_suffix	
+lang.device.info.gps	GPS
+lang.device.info.gsm	GSM
+lang.device.info.hcode	كود المضيف
+lang.device.info.horn	البحث عن سيارة
+lang.device.info.idletime	وقت وقوف السيارات
+lang.device.info.imie	رقم IMIE
+lang.device.info.license	رخصة قيادة
+lang.device.info.license_hint	الرجاء إدخال تصريح القيادة
+lang.device.info.lock	قفل مركزي
+lang.device.info.lock2	حصن
+lang.device.info.lockunlock	تحصين / نزع سلاح
+lang.device.info.loctype	نوع المجموعة
+lang.device.info.lpn	رقم لوحة سيارته
+lang.device.info.lpn_hint	الرجاء إدخال رقم لوحة الترخيص (لاحظ أنه حساس لحالة الأحرف)
+lang.device.info.mileage	مجموع الأميال
+lang.device.info.mileage_day	الأميال المقطوعة اليوم
+lang.device.info.mileage_left	إعادة شحن الأميال
+lang.device.info.mileage_service	أميال الصيانة
+lang.device.info.model	طراز السيارة
+lang.device.info.model_hint	الرجاء تحديد نموذج
+lang.device.info.open	شغله
+lang.device.info.pcdis	مسافه: بعد
+lang.device.info.phone	رقم جوال المالك
+lang.device.info.qryhint	IMIE / رقم لوحة الترخيص / اسم السيارة
+lang.device.info.runtime	وقت القيادة
+lang.device.info.sdt	تحديث الوقت
+lang.device.info.series	طراز السيارة
+lang.device.info.series_hint	الرجاء تحديد السيارة
+lang.device.info.speed	سرعة القيادة
+lang.device.info.speed1	سرعة
+lang.device.info.subtitle	رقم جهاز الربط
+lang.device.info.task	بدء الموعد
+lang.device.info.tasklock	تحصين المواعيد
+lang.device.info.taskset	إعدادات المواعيد
+lang.device.info.tccid	بطاقة SIM CCID
+lang.device.info.tccid_hint	بطاقة الهاتف المحمول للجهاز CCID
+lang.device.info.tcode	رمز التفعيل
+lang.device.info.tcode_hint	رمز التفعيل المكون من 10 أرقام
+lang.device.info.tdt	الوقت لتحديد المواقع
+lang.device.info.temp	درجة الحرارة
+lang.device.info.temp_in	درجة حرارة السيارة
+lang.device.info.temp_out	درجة حرارة المدينة
+lang.device.info.term_name	اسم الجهاز
+lang.device.info.tid	معرف الجهاز
+lang.device.info.tid_hint	معرف المحطة
+lang.device.info.tid_prefix	بطاقة تعريف
+lang.device.info.tid_suffix	
+lang.device.info.title	جهاز ربط
+lang.device.info.tname	رقم لوحة سيارته
+lang.device.info.tname_hint	الرجاء إدخال اسم السيارة
+lang.device.info.tphone	هاتف منبه
+lang.device.info.tphone_hint	استلام رقم الهاتف المحمول الخاص بالمنبه (اختياري)
+lang.device.info.tphone_prefix	هاتف الجهاز:
+lang.device.info.tphone_suffix	
+lang.device.info.trunk	صندوق الذيل
+lang.device.info.tsphone	هاتف SOS
+lang.device.info.tsphone_hint	رقم هاتف جهة اتصال SOS
+lang.device.info.tsphone_prefix	هاتف SOS:
+lang.device.info.tsphone_suffix	
+lang.device.info.unlock2	نزع سلاح
+lang.device.info.vin	كود VIN
+lang.device.info.vin_hint	الرجاء إدخال رمز VIN (اختياري)
+lang.device.info.volt	الجهد االكهربى
+lang.device.info.watch	معرف المشاهدة
+lang.device.info.watchname	اسم المشاهدة
+lang.device.info.wnd	نافذة السيارة
+lang.device.input.103019.cancel	يلغي
+lang.device.input.103019.field	vel_lpn
+lang.device.input.103019.label	لوحة الأرقام
+lang.device.input.103019.ok	تؤكد
+lang.device.input.103019.title	تعديل لوحة الترخيص
+lang.device.input.103019.unit	
+lang.device.input.303414.cancel	يلغي
+lang.device.input.303414.field	عدد الأميال الشيطانية
+lang.device.input.303414.label	الكيلومترات الحالية
+lang.device.input.303414.ok	تؤكد
+lang.device.input.303414.title	إعداد الكيلومتر
+lang.device.input.303414.unit	KM
+lang.device.insurance.compary	شركة تأمين على السيارات
+lang.device.insurance.policy_date	تاريخ نفاذ الوثيقة
+lang.device.insurance.policy_end	تاريخ انتهاء الوثيقة
+lang.device.insurance.policy_no	رقم تأمين المركبة
+lang.device.insurance.policy_no_hint	الرجاء إدخال رقم تأمين السيارة
+lang.device.insurance.svc_phone	هاتف خدمة عملاء التأمين
+lang.device.insurance.svc_phone_call	خدمة عملاء التأمين
+lang.device.insurance.svc_phone_hint	الرجاء إدخال هاتف العميل
+lang.device.insurance.svc_report	هاتف تقرير التأمين
+lang.device.insurance.svc_report_call	تقرير التأمين
+lang.device.insurance.svc_report_hint	الرجاء إدخال رقم هاتف التقرير
+lang.device.insurance.svc_sos	هاتف SOS
+lang.device.insurance.svc_sos_hint	الرجاء إدخال هاتف SOS
+lang.device.maintain.by_date	وقت الصيانة الأخير
+lang.device.maintain.by_date_next	وقت الصيانة القادم
+lang.device.maintain.by_keep	فترة صيانة
+lang.device.maintain.by_mil	الأميال التي قطعتها الصيانة الأخيرة
+lang.device.maintain.by_mil_next	الأميال التي قطعتها الصيانة التالية
+lang.device.maintain.driver	المراجعة السنوية لرخصة القيادة
+lang.device.maintain.insurance	انتهاء التأمين
+lang.device.maintain.mileage	مجموع الأميال
+lang.device.maintain.mileage_repair	أميال الصيانة المتبقية
+lang.device.maintain.oil_life	عمر الزيت / شهر
+lang.device.maintain.vehicle	المراجعة السنوية للمركبة
+lang.device.maintain.volt	قوة البطارية
+lang.device.menu.CKeyAdd	مفتاح LCD
+lang.device.menu.alertpushset	إعدادات دفع التنبيه
+lang.device.menu.alertset	إعدادات التنبيه
+lang.device.menu.authadd	نموذج التفويض
+lang.device.menu.authmng	إدارة التفويض
+lang.device.menu.binddev	الرجاء ربط الجهاز أولا
+lang.device.menu.brand	ماركة السيارة
+lang.device.menu.debug	التصحيح
+lang.device.menu.dev_list	إدارة المركبات
+lang.device.menu.dev_mng	إعدادات المحطة
+lang.device.menu.device_add	ربط الجهاز
+lang.device.menu.device_add_lcdble	أضف مفتاح Bluetooth LCD
+lang.device.menu.device_add_lcdkey	أضف مفتاح LCD
+lang.device.menu.driver	إعداد معلومات المالك
+lang.device.menu.info	إعداد معلومات السيارة
+lang.device.menu.insurance	إعدادات معلومات التأمين
+lang.device.menu.maintain	معلومات الصيانة
+lang.device.menu.maintain_mng	اعمال صيانة
+lang.device.menu.model	طراز السيارة
+lang.device.menu.modelDetl	معلومات الوحدة
+lang.device.menu.module_add	وحدة ملزمة
+lang.device.menu.module_mng	إدارة الوحدة
+lang.device.menu.notifypushset	إعدادات دفع التذكير
+lang.device.menu.prestart	بدء الموعد
+lang.device.menu.prestartadd	جدولة بدء الإعداد
+lang.device.menu.series	سلسلة السيارات
+lang.device.schedule.created	وقت الابتكار
+lang.device.schedule.creator	إنشاء مستخدم
+lang.device.schedule.date	زمن
+lang.device.schedule.lastrun	أعدم مؤخرا
+lang.device.schedule.nextrun    وقت التنفيذ المقبل
+lang.device.schedule.notrun	لم تتم
+lang.device.schedule.one	رنين مرة واحدة فقط
+lang.device.schedule.repeat	كرر
+lang.device.schedule.settitle	تعيين التكرار
+lang.device.schedule.w1	في يوم الاثنين
+lang.device.schedule.w2	يوم الثلاثاء
+lang.device.schedule.w3	الأربعاء
+lang.device.schedule.w4	يوم الخميس
+lang.device.schedule.w5	جمعة
+lang.device.schedule.w6	السبت
+lang.device.schedule.w7	الأحد
+lang.device.schedule.wall	كل يوم
+lang.device.sim.sim_active_sp	تاريخ تفعيل الجهاز:
+lang.device.sim.sim_balance	رصيد البطاقة
+lang.device.sim.sim_expire	نهاية الخدمة
+lang.device.sim.sim_expire_sp	الموعد النهائي للخدمة:
+lang.device.sim.sim_free_sp	الموعد النهائي للخبرة:
+lang.device.sim.sim_open	تاريخ فتح البطاقة
+lang.device.sim.sim_package	اسم الحزمة
+lang.device.sim.sim_surplus	تدفق الشهر
+lang.device.sim.sim_update	تحديث الوقت
+lang.device.tooltip.301201	منبه بدء السيارة
+lang.device.tooltip.301202	تذكير عند توقف السيارة
+lang.device.tooltip.301203	تذكير رحلة السيارة
+lang.device.tooltip.301204	تذكير بتحصين المركبة
+lang.device.tooltip.301205	تذكير بنزع سلاح السيارة
+lang.device.tooltip.301206	تذكير عند فتح الصندوق الخلفي للسيارة
+lang.device.tooltip.301207	تذكير عندما يكون الصندوق الخلفي للسيارة مغلقًا
+lang.device.tooltip.301301	إنذار بطارية السيارة الاحتياطية
+lang.device.tooltip.301302	المركبة بها إنذار الجهد المنخفض
+lang.device.tooltip.301501	نقطة اتصال السيارة داخل وخارج التنبيه
+lang.device.tooltip.301502	إنذار عند دخول مركبة في سياج إلكتروني
+lang.device.tooltip.301503	يحدث إنذار سياج إلكتروني معين عندما تكون السيارة
+lang.device.tooltip.301504	إنذار وقوف المركبات للعمل الإضافي
+lang.device.tooltip.301505	إنذار إرهاق القيادة للمركبة
+lang.device.tooltip.301506	إنذار زيادة سرعة السيارة
+lang.device.tooltip.301507	إنذار مستوى وقود السيارة
+lang.device.tooltip.301508	انحراف المركبة في إنذار التروس المحايد
+lang.device.tooltip.301509	إنذار حزام الأمان في السيارة
+lang.device.tooltip.301510	السيارة بها إنذار فرامل طارئ
+lang.device.tooltip.301511	إنذار عند قفل الباب وعدم إغلاقه
+lang.device.tooltip.301512	إنذار بالموجات فوق الصوتية
+lang.device.tooltip.301601	إنذار اهتزاز السيارة
+lang.device.tooltip.301602	السيارة لديها إنذار فتح الباب بشكل غير قانوني
+lang.device.tooltip.301603	إنذار بدء تشغيل السيارة بشكل غير قانوني
+lang.device.tooltip.301604	يحدث إنذار SOS في السيارة
+lang.device.tooltip.301605	إنذار قطر السيارة
+lang.device.tooltip.301606	السيارة بها إنذار انقطاع التيار الكهربائي
+lang.device.tooltip.301607	يحدث الإنذار المحيطي في السيارة
+lang.device.tooltip.301608	إنذار الصندوق الخلفي للسيارة
+lang.device.tooltip.301609	إنذار بالموجات فوق الصوتية في السيارة
+lang.device.tooltip.30160X	يُطلق الباب الجانبي أو فرامل القدم إنذارًا
+lang.device.tooltip.alm_acc	إنذار الاشتعال غير القانوني في السيارة
+lang.device.tooltip.alm_bat	البطاريات الاحتياطية لمعدات السيارات
+lang.device.tooltip.alm_belt_m	لا ينزعج حزام مقعد السائق الرئيسي عند اصطدام السيارة
+lang.device.tooltip.alm_belt_s	لا ينزعج حزام مقعد الراكب عند اصطدام السيارة
+lang.device.tooltip.alm_dfg	إنذار إرهاق القيادة للمركبة
+lang.device.tooltip.alm_dor	السيارة لديها إنذار فتح الباب بشكل غير قانوني
+lang.device.tooltip.alm_ful_off	حالة الوقود والكهرباء الحالية للمركبة
+lang.device.tooltip.alm_sos	يحدث إنذار SOS في السيارة
+lang.device.tooltip.alm_spd	إنذار زيادة سرعة السيارة
+lang.device.tooltip.alm_tow	إنذار عند قطر السيارة
+lang.device.tooltip.alm_vib	إنذار اهتزاز السيارة
+lang.device.tooltip.charge	تنتهي صلاحية مركبتك في [{tname}] [{يوم}] يوم! الرجاء إعادة الشحن في الوقت المناسب!
+lang.device.tooltip.exit	اضغط مرة أخرى للخروج
+lang.device.tooltip.expire	انتهت صلاحية سيارتك [{tname}] في [{يوم}] يوم! الرجاء إعادة الشحن في الوقت المناسب!
+lang.device.tooltip.repair	السيارة في وضع ورشة الإصلاح
+lang.gps.dict.st.1	افتتح
+lang.gps.dict.st.default	مغلق
+lang.gps.info.auth	ترخيص الموقع
+lang.gps.info.power	وضع تحديد المواقع
+lang.login.bindThird	ربط حساب جهة خارجية
+lang.login.btnBind	ربط
+lang.login.btnBle	التحكم بالبلوتوث
+lang.login.btnLogin	تسجيل الدخول
+lang.login.btnPaswd	هل نسيت كلمة السر
+lang.login.btnReg	تسجيل
+lang.login.cancel	يلغي
+lang.login.change	تغيير المستخدم
+lang.login.free	تجربة الهبوط
+lang.login.hintname	الرجاء إدخال الحساب
+lang.login.hintpaswd	الرجاء إدخال كلمة المرور
+lang.login.loginTitle	تسجيل الدخول
+lang.login.maptype	خرائط جوجل
+lang.login.name	رقم الحساب أو الهاتف المحمول
+lang.login.paswd	كلمه السر
+lang.login.set	تؤكد
+lang.login.third	بنقرة واحدة تسجيل الدخول بحساب طرف ثالث
+lang.map.alert.addr.desc	الوضع الحالي للسيارة
+lang.map.alert.addr.title	مشاركة الموقع
+lang.map.alert.geofencedel.button1	حذف
+lang.map.alert.geofencedel.button2	يلغي
+lang.map.alert.geofencedel.message	ما إذا كان سيتم حذف السياج الإلكتروني المحدد!
+lang.map.alert.geofencedel.title	تأكيد الحذف
+lang.map.alert.gisadd.message	نجحت في إضافة سياج إلكتروني!
+lang.map.alert.gisadd.title	اضيف بنجاح
+lang.map.alert.loca_faile.message	فشل تحديد المواقع!
+lang.map.alert.loca_faile.title	انتقل إلى السيارة
+lang.map.alert.navi_call.button1	يمشي
+lang.map.alert.navi_call.button1	قيادة
+lang.map.alert.navi_call.button2	يلغي
+lang.map.alert.navi_call.message	الرجاء تحديد طريقة التنقل إلى السيارة!
+lang.map.alert.navi_call.title	تأكيد التنقل
+lang.map.alert.navi_faile.message	فشل مسار البحث في التنقل!
+lang.map.alert.navi_faile.title	انتقل إلى السيارة
+lang.map.alert.no_gps.message	لم تقم بتثبيت وحدة تحديد المواقع بيدو
+lang.map.alert.no_gps.title	الوظيفة غير مدعومة
+lang.map.field.geoname.message	لا يمكن أن يكون اسم السياج فارغًا
+lang.map.field.geoname.title	خطأ في إدخال البيانات
+lang.map.geofence.addr	تبوك
+lang.map.geofence.gen_name	اسم السور
+lang.map.geofence.latlng	خط العرض وخط الطول
+lang.map.geofence.radius	نصف القطر
+lang.map.history.avgmpg_prefix	معدل
+lang.map.history.avgmpg_suffix	L/100KM
+lang.map.history.bgaddr_prefix	موقع:
+lang.map.history.bgaddr_suffix	
+lang.map.history.bgsdt_prefix	وقت البدء:
+lang.map.history.bgsdt_suffix	
+lang.map.history.cancel	يلغي
+lang.map.history.edaddr_prefix	موقع:
+lang.map.history.edaddr_suffix	
+lang.map.history.edsdt_prefix	وقت النهاية:
+lang.map.history.edsdt_suffix	
+lang.map.history.fuel_bg	يبدأ:
+lang.map.history.fuel_ed	ينهي:
+lang.map.history.fuel_prefix	استهلاك وقود السكتة الدماغية:
+lang.map.history.fuel_suffix	/L
+lang.map.history.hisfmt	سرعة٪ s:٪ d كم / ساعة عدد الأميال:٪ .2f كيلومترات
+lang.map.history.hisfmt1	   سرعة:
+lang.map.history.hisfmt2	كم / ساعة عدد الكيلومترات:
+lang.map.history.hisfmt3	كيلومتر
+lang.map.history.last_hour	قبل ساعة
+lang.map.history.mileage_prefix	الأميال:
+lang.map.history.mileage_suffix	كم
+lang.map.history.mpg_prefix	إجمالي استهلاك الوقود:
+lang.map.history.mpg_suffix	إل
+lang.map.history.part	معلمة القسم
+lang.map.history.select	الرجاء اختيار الوقت
+lang.map.history.time	زمن
+lang.map.history.title	المسار التاريخي
+lang.map.history.today	اليوم
+lang.map.history.top_prefix	الأعلى
+lang.map.history.top_suffix	كم / ح
+lang.map.history.topspeed_prefix	الأعلى:
+lang.map.history.topspeed_suffix	كم / ح
+lang.map.history.trip_bg	يبدأ:
+lang.map.history.trip_ed	ينهي:
+lang.map.history.trip_prefix	عدد الأميال
+lang.map.history.trip_suffix	كم
+lang.map.history.user_set	يعدل أو يكيف
+lang.map.history.wait	مدة الأقامة
+lang.map.history.yesterday	في الامس
+lang.map.history.yesterday2	أول أمس
+lang.map.info.btime	مستخدم من قبل
+lang.map.info.call	مكالمة هاتفية
+lang.map.info.dis	بعيدا عنك
+lang.map.info.driver	قيادة
+lang.map.info.fee	التكلفة الحالية
+lang.map.info.gps_off	يرجى تشغيل تحديد المواقع عبر نظام تحديد المواقع العالمي (GPS) للهاتف المحمول أولاً
+lang.map.info.navi	ارشاد
+lang.map.info.walk	يمشي
+lang.map.input.101321_radius.cancel	يلغي
+lang.map.input.101321_radius.field	swap.geo.radius
+lang.map.input.101321_radius.label	نصف القطر
+lang.map.input.101321_radius.multiply	10
+lang.map.input.101321_radius.ok	تؤكد
+lang.map.input.101321_radius.title	تعيين نصف قطر السياج
+lang.map.input.101321_radius.unit	كم
+lang.map.menu.gisrange	سياج مكهرب
+lang.map.near.help	ينقذ
+lang.map.near.oil	محطة غاز
+lang.map.near.park	ساحة لانتظار السيارات
+lang.map.near.repair	إصلاح السيارات
+lang.map.param.gisradius.10	10 كم
+lang.map.param.gisradius.15	15 كم
+lang.map.param.gisradius.20	20 كيلومترا
+lang.map.param.gisradius.30	30 كم
+lang.map.param.gisradius.40	40 كم
+lang.map.param.gisradius.5	5 كم
+lang.map.param.gisradius.50	50 كم
+lang.map.param.gisradius.commit	إرسال سياج الكتروني
+lang.map.param.gisradius.label	تعيين نصف القطر
+lang.map.param.gisradius.tips	عيّن مسافة نصف القطر مع الوضع الحالي للسيارة كمركز للدائرة ، أقرب 5 كيلومترات ، وأبعد 50 كيلومترًا ، بعد هذه المسافة ، سيتم إنشاء سياج إلكتروني عبر الحدود.
+lang.map.title.history	المسار التاريخي
+lang.map.title.locgaode	تحديد المواقع Gaode
+lang.map.title.locgoogle	استهداف جوجل
+lang.map.title.traffic	حركة المرور المحيطة
+lang.map.toolbox.cmd2	تعليمات
+lang.map.toolbox.geofence2	سياج مكهرب
+lang.map.toolbox.history	المسار التاريخي
+lang.map.toolbox.history2	المسار التاريخي
+lang.map.toolbox.info2	معلومة
+lang.map.toolbox.locgaode	تحديد المواقع Gaode
+lang.map.toolbox.locgoogle	استهداف جوجل
+lang.map.toolbox.navi	انتقل إلى السيارة
+lang.map.toolbox.navi2	انتقل إلى السيارة
+lang.map.toolbox.pay	تعبئة رصيد
+lang.map.toolbox.rpt	نقل
+lang.map.toolbox.set2	إعدادات السيارة
+lang.map.toolbox.track2	التتبع في الوقت الحقيقي
+lang.map.toolbox.traffic	حركة المرور المحيطة
+lang.module.alert.100111.message	تمت إضافة الوحدة بنجاح
+lang.module.alert.100111.success	عملية ناجحة
+lang.module.alert.100111.title	عملية ناجحة
+lang.module.alert.100111_confirm.button1	التنشيط
+lang.module.alert.100111_confirm.button2	يلغي
+lang.module.alert.100111_confirm.message	سواء لربط الوحدة؟ يرجى التحقق من معلمات الإدخال!
+lang.module.alert.100111_confirm.title	تأكيد العملية
+lang.module.alert.100112.message	تم حذف الوحدة النمطية بنجاح
+lang.module.alert.100112.success	عملية ناجحة
+lang.module.alert.100112.title	عملية ناجحة
+lang.module.alert.100112_confirm.button1	حذف
+lang.module.alert.100112_confirm.button2	يلغي
+lang.module.alert.100112_confirm.message	هل تريد حذف الوحدة؟
+lang.module.alert.100112_confirm.title	تأكيد العملية
+lang.module.alert.100113.message	تم تحديث معلومات الوحدة بنجاح
+lang.module.alert.100113.success	عملية ناجحة
+lang.module.alert.100113.title	عملية ناجحة
+lang.module.alert.100115.message	أضف المفتاح بنجاح
+lang.module.alert.100115.success	عملية ناجحة
+lang.module.alert.100115.title	عملية ناجحة
+lang.module.alert.100115_confirm.button1	التنشيط
+lang.module.alert.100115_confirm.button2	يلغي
+lang.module.alert.100115_confirm.message	هل تريد ربط مفتاح LCD؟ يرجى التحقق من معلمات الإدخال!
+lang.module.alert.100115_confirm.title	تأكيد العملية
+lang.module.info.Version	رقم الإصدار
+lang.module.info.ckey	مفتاح LCD
+lang.module.info.ckey_hint	إدخال أو مسح مفتاح LCD
+lang.module.info.ckeyname	اسم المفتاح
+lang.module.info.ckeyname_hint	الرجاء إدخال اسم مفتاح LCD الخاص بك
+lang.module.info.mid	معرف الوحدة
+lang.module.info.mid_hint	الرجاء إدخال معرف الوحدة
+lang.module.info.mid_name_prefix	وحدة:
+lang.module.info.module_type	نوع الوحدة
+lang.module.info.serial	معرف الوحدة
+lang.module.menu.add_lcdkey	أضف مفتاح LCD
+lang.module.menu.add_module	إضافة وحدة
+lang.module.menu.add_watch	أضف ساعة
+lang.module.menu.lcdkey	مفتاح LCD
+lang.module.menu.module_add	وحدة ملزمة
+lang.module.tips.0D.action	Actions.module.pay_0D
+lang.module.tips.0D.delay	10000
+lang.module.tips.0D.icon	0 د
+lang.module.tips.0D.msg	يتبقى٪ s أيام للحصول على تجربة مجانية لتطبيق تحديد المواقع GPS ، وتحتاج هذه الوظيفة إلى التنشيط وإعادة الشحن لاستخدامها بشكل دائم
+lang.module.tips.0D.title	تلميح
+lang.module.tips.18.action	action.module.pay_18
+lang.module.tips.18.delay	10000
+lang.module.tips.18.icon	18
+lang.module.tips.18.msg	متبقي٪ s أيام للتجربة المجانية لتطبيق قفل السيارة ورفع النوافذ. تحتاج هذه الوظيفة إلى التنشيط وإعادة الشحن لاستخدامها بشكل دائم
+lang.module.tips.18.title	تلميح
+lang.module.tips.19.action	action.module.pay_19
+lang.module.tips.19.delay	10000
+lang.module.tips.19.icon	18
+lang.module.tips.19.msg	بقي٪ s أيام للتجربة المجانية لتطبيق القفل عن بعد. تحتاج هذه الوظيفة إلى التنشيط وإعادة الشحن لاستخدامها بشكل دائم
+lang.module.tips.19.title	تلميح
+lang.obd.fault.brake	نظام الفرامل
+lang.obd.fault.engine	نظام المحرك
+lang.obd.fault.gearbox	نظام النقل
+lang.obd.fault.other	أنظمة أخرى
+lang.obd.fault.safe	نظام الأمن
+lang.obd.field.mileage	عدد الأميال
+lang.obd.field.o_air_flow	تدفق الهواء
+lang.obd.field.o_air_oil	معامل نسبة الهواء إلى الوقود
+lang.obd.field.o_air_pre	ضغط المدخول
+lang.obd.field.o_air_temp	درجة حرارة الهواء المدخول
+lang.obd.field.o_ect	حرارة المبرد
+lang.obd.field.o_fire_angle	زاوية تقدم الاشتعال
+lang.obd.field.o_fuel	الزيت المتبقي
+lang.obd.field.o_lod	حمولة المحرك
+lang.obd.field.o_oil_fix	تصحيح الوقود على المدى الطويل
+lang.obd.field.o_oil_pre	ضغط الوقود
+lang.obd.field.o_oil_temp	درجة حرارة زيت المحرك
+lang.obd.field.o_rpm	سرعة المحرك
+lang.obd.field.o_sm	استهلاك الوقود لكل مائة كيلومتر
+lang.obd.field.o_tp	موقف الخانق المطلق
+lang.obd.field.o_tp_abs	موقف الخانق النسبي
+lang.obd.field.o_xh	استهلاك فوري للوقود
+lang.obd.field.obdstream	تدفق البيانات
+lang.obd.field.rpm	سرعة المحرك
+lang.obd.field.speed	سرعة السيارة
+lang.obd.field.updatedate	تحديث الوقت
+lang.obd.field.veclcheck	فحص السيارة
+lang.obd.field.volt	قوة البطارية
+lang.obd.menu.chkresult	نتائج الإختبار
+lang.obd.menu.field	dev.mileage
+lang.obd.menu.show	كشف OBD
+lang.obd.menu.unit	KM
+lang.report.info.term_expire	صالح حتى
+lang.report.info.total_amt	مبلغ الدفع
+lang.report.info.txndate	الوقت إعادة تعبئة الرصيد
+lang.report.menu.charge	سجل الشحن
+lang.report.menu.login	سجل التسجيل
+lang.report.menu.maintain	سجلات الصيانة
+lang.report.menu.manager	سجلات الإدارة
+lang.report.menu.operator	سجل العملية
+lang.report.menu.rpt_mng	تقرير المستخدم
+lang.report.menu.run	سجل قيد التشغيل
+lang.report.menu.trip	سجل الأميال
+lang.report.menu.tripday	الأميال يوميا
+lang.report.menu.tripmon	تقرير الأميال الشهري
+lang.report.menu.triprpt	تقرير الأميال
+lang.report.menu.tripseason	تقرير الأميال ربع السنوي
+lang.report.menu.tripyear	تقرير الأميال السنوي
+lang.report.menu.warn	سجل التنبيه
+lang.sys.alert.outofmemory.button1	تؤكد
+lang.sys.alert.outofmemory.image	images/cmd_warn.png
+lang.sys.alert.outofmemory.message	ذاكرة الهاتف غير كافية.
+lang.sys.alert.outofmemory.title	خطأ
+lang.sys.alert.widget_empty.button1	تؤكد
+lang.sys.alert.widget_empty.image	الصور / cmd_warn.png
+lang.sys.alert.widget_empty.message	الصفحة لم يتم تكوينها ، يرجى الاتصال بالمطور.
+lang.sys.alert.widget_empty.title	خطأ
+lang.sys.code.EC0000	الرجاء ربط الجهاز أولا
+lang.sys.code.EC0010	الجهاز غير موجود
+lang.sys.code.EC0100	السيطرة بشكل متكرر
+lang.sys.code.EC0101	المضيف يعيد فشل التنفيذ
+lang.sys.code.EC0110	مساحة تخزين غير كافية
+lang.sys.code.EC0120	خطأ في الشبكة! يرجى التأكد من أن شبكة الهاتف المحمول سلسة
+lang.sys.code.EC0121	فشلت عملية الاستلام
+lang.sys.code.EC0122	فشل استلام نتيجة التنفيذ
+lang.sys.code.EC0123	تلقت السيارة أمر البدء وانتهت مهلة نتيجة البدء!
+lang.sys.code.EC0124	فشل الاتصال
+lang.sys.code.EC0130	كلمة المرور الافتراضية مستخدمة حاليًا ، يرجى إعادة تعيين كلمة المرور أولاً
+lang.sys.code.EC0150	استجابة غير صالحة
+lang.sys.code.EC0160	توليد رسالة الطلب
+lang.sys.code.EC0170	الهاتف لا يدعم البلوتوث
+lang.sys.code.EC0171	يرجى تشغيل البلوتوث
+lang.sys.code.EC0172	لم يتم العثور علي الجهاز
+lang.sys.code.EC0173	للتحكم بالبلوتوث ، يرجى إقران الجهاز بالبلوتوث أولاً!
+lang.sys.code.EC0174	يرجى مزامنة مفتاح Bluetooth أولاً
+lang.sys.code.EC0175	فشل اتصال البلوتوث
+lang.sys.code.EC0176	فشل استجابة قراءة البلوتوث
+lang.sys.code.EC0177	انتهت مهلة استجابة قراءة البلوتوث
+lang.sys.code.EC0178	مفتاح بلوتوث غير صالح
+lang.sys.code.EC0179	هذه الميزة غير مدعومة من قبل البلوتوث!
+lang.sys.code.EC0180	فشلت العملية
+lang.sys.code.EC0181	يرجى إيقاف تشغيل Bluetooth قبل التشغيل
+lang.sys.code.EC0182	للتحكم بالبلوتوث ، يرجى توصيل البلوتوث أولاً!
+lang.sys.code.EC0190	تم تحديث تكوين المضيف ، يرجى الاتصال بالبلوتوث وسيتم مزامنة التطبيق تلقائيًا.
+lang.sys.code.EC0191	تم تحديث تكوين المضيف بنجاح
+lang.sys.code.EC0200	لا مسار
+lang.sys.code.EC1000	في انتظار تحديد المواقع
+lang.sys.code.EC1001	فشل تحديد المواقع
+lang.sys.code.EC2000	خطأ في ملف تكوين التحويل!
+lang.sys.code.EC2100	المستخدم غير مصرح له
+lang.sys.code.EC2101	فشل إحضار معلومات المستخدم
+lang.sys.code.EC2110	QQ غير مثبت
+lang.sys.code.EC2111	لم يتم تثبيت WeChat
+lang.sys.code.EC9999	أخطاء أخرى
+lang.sys.code.TE2001	ربط المستخدم
+lang.sys.code.TE2002	مستخدم غير منضم
+lang.sys.code.TE2003	ربط
+lang.sys.code.TE2004	فك
+lang.sys.code.TE2005	نفذ الوقت
+lang.sys.code.TE2006	السيارة قيد التشغيل بالفعل
+lang.sys.code.TE2007	توقف السيارة
+lang.sys.code.TE2008	عكس ترس السيارة
+lang.sys.code.TE2009	السيارة ليست في الحياد
+lang.sys.code.TE2010	بالفعل أحدث إصدار
+lang.sys.code.TE2011	تم الاستيلاء على مفتاح السيارة الأصلي وفقد APP التحكم في السيارة
+lang.sys.code.TE2012	الباب غير مغلق
+lang.sys.code.TE2013	غطاء المحرك غير مغلق
+lang.sys.code.TE2014	الجذع غير مغلق
+lang.sys.code.TE2015	الباب والغطاء غير مغلقين بشكل صحيح
+lang.sys.code.TE2016	الباب والجذع غير مغلقين بشكل صحيح
+lang.sys.code.TE2017	غطاء المحرك وصندوق الذيل غير مغلقين بشكل صحيح
+lang.sys.code.TE2018	الباب وغطاء المحرك وصندوق الذيل غير مغلقين بشكل صحيح
+lang.sys.code.TE2019	السيارة الحالية غير مقفلة ، يرجى قفلها أولاً
+lang.sys.code.TE2020	بدأ مفتاح السيارة الأصلي في تشغيل السيارة ، ويفقد التطبيق التحكم في السيارة
+lang.sys.code.TE2021	الوظيفة غير مفتوحة
+lang.sys.code.TE2022	صندوق الذيل مفتوح
+lang.sys.code.TE2023	السيارة تبدأ عن بعد ، يرجى القيام بذلك لاحقًا
+lang.sys.code.TE2025	يرجى التحقق مما إذا كانت السيارة في حالة التشغيل بالفعل
+lang.sys.code.TE2026	العملية متكررة للغاية
+lang.sys.code.TE2027	المحرك مغلق
+lang.sys.code.TE2045	وأخطاء التحقق من الصحة
+lang.sys.code.TE2081	يتم تنفيذ أوامر أخرى ، يرجى الانتظار
+lang.sys.code.TE2082	السيارة متوقفة ولا يمكن إجراء هذه العملية
+lang.sys.code.TE2083	فشل التوقف ، ترس السيارة ليس في وضع الترس P.
+lang.sys.code.TE2084	فشل في البدء ، تم تشغيل وضع مكافحة السرقة ، يرجى إزالة وضع مكافحة السرقة قبل التشغيل
+lang.sys.code.TE2085	فشل في البدء ، لم يتم إغلاق الباب
+lang.sys.code.TE2086	فشل بدء التشغيل ، السيارة ليست في حالة توقف
+lang.sys.code.TE2087	السيارة ليست على ترس P ومن الممنوع بدء تشغيلها
+lang.sys.code.TE2088	فشل التحصين والباب لم يغلق
+lang.sys.code.TE2089	فشل العثور على السيارة ، ترس السيارة ليس في وضع الترس P.
+lang.sys.code.TE208A	فشل فتح صندوق السيارة ولم تتوقف السيارة
+lang.sys.code.TE208B	فشل في رفع النافذة السيارة ليست متوقفة
+lang.sys.code.TE208C	فشل قفل السيارة ، ترس السيارة ليس في الوضع P.
+lang.sys.code.TE208D	فشل في خفض النافذة ، لم يتم إيقاف السيارة
+lang.sys.code.TE208E	فشل فتح القفل ، لم يكن ترس السيارة في الوضع P.
+lang.sys.code.TE208F	فشل صندوق الأمتعة في الإغلاق ولم تتوقف السيارة
+lang.sys.code.TE2090	فشلت العملية ، يرجى تأكيد ما إذا كان صندوق الذيل به وظيفة الإغلاق عن بعد
+lang.sys.code.TE20FF	خطأ الأمر
+lang.sys.code.TE2701	الأضواء ليست مطفأة.
+lang.sys.code.TE2702	جهد السيارة منخفض جدًا ، يرجى الشحن في الوقت المناسب (معطل)
+lang.sys.code.TE2703	السيارة غير مقفلة
+lang.sys.code.TE2704	نافذة مفتوحة
+lang.sys.code.TE2705	السيارة غير متوقفة
+lang.sys.code.TE2706	يبدأ الجهد المنخفض تلقائيًا في الشحن (معطل)
+lang.sys.code.TE2707	بدء التوقيت (معطل)
+lang.sys.code.TE2708	تم تشغيل السيارة بشكل غير قانوني ، يرجى الانتباه إلى سلامة السيارة
+lang.sys.code.TE2709	فشل بدء الجهد المنخفض (معطل)
+lang.sys.code.TE270A	فشل البدء الموقوت (معطل)
+lang.sys.code.TE270B	فشل في التنشيط
+lang.sys.code.TE270C	فشل في فتح
+lang.sys.code.TE270D	فشل في إغلاق القفل
+lang.sys.code.TE270E	فشلت ترقية النافذة
+lang.sys.code.TE270F	فشل في إسقاط النافذة
+lang.sys.code.TE2710	فشل في فتح الصندوق الخلفي
+lang.sys.code.TE2711	فشل في إغلاق الصندوق الخلفي
+lang.sys.code.TE2712	فشل Flameout
+lang.sys.code.TE2713	يتم إعادة تشغيل الشريحة الرئيسية للإرسال ثلاث مرات ، وتأخير إعادة التعيين لمدة 10 ثوانٍ
+lang.sys.code.TE2714	تذكير القيادة بالتعب
+lang.sys.code.TE2715	ذكر أن صندوق الذيل غير مغلق
+lang.sys.code.TE2716	تذكير انقطاع التيار الكهربائي للمتهرب
+lang.sys.code.TE2717	السيارة لم يتم إيقاف تشغيلها
+lang.sys.code.TE2718	بدء تشغيل مفتاح السيارة
+lang.sys.code.TE2719	فتح مفتاح السيارة
+lang.sys.code.TE271A	قفل مفتاح السيارة
+lang.sys.code.TE271B	قم بإيقاف تشغيل مفتاح السيارة
+lang.sys.code.TE271C	صندوق ذيل التحكم في مفتاح السيارة
+lang.sys.code.TE271D	تذكير تلقائي بإطفاء الحريق
+lang.sys.code.TE271E	الباب غير مغلق
+lang.sys.code.TE2720	الأضواء غير مطفأة (تذكير بالهاتف)
+lang.sys.code.TE2721	السيارة غير مقفلة (تذكير بالهاتف)
+lang.sys.code.TE2722	النافذة مفتوحة (تذكير بالهاتف)
+lang.sys.code.TE2723	السيارة غير متوقفة (تذكير بالهاتف)
+lang.sys.code.TE2724	الصندوق الخلفي غير مغلق (تذكير بالهاتف)
+lang.sys.code.TE2725	السيارة لم يتم إيقاف تشغيلها (تذكير هاتفي)
+lang.sys.code.TE2726	الباب غير مغلق (تذكير بالهاتف)
+lang.sys.code.TE2727	تم إقران مفتاح السيارة بنجاح
+lang.sys.code.TE2728	فشل إقران مفتاح السيارة
+lang.sys.code.TE2729	تم فك مفتاح السيارة بنجاح
+lang.sys.language.code	ar
+lang.sys.language.def	نظام المتابعة
+lang.sys.language.lang	لغة
+lang.sys.tab.camera	فيديو
+lang.sys.tab.camerahis	اعادتها
+lang.sys.tab.cloudctrl	التحكم في السحابة
+lang.sys.tab.control	سيارة تحكم
+lang.sys.tab.ctrl	مراقبة
+lang.sys.tab.free	خبرة
+lang.sys.tab.info	معلومة
+lang.sys.tab.list	قائمة
+lang.sys.tab.locale	وضع
+lang.sys.tab.main	الصفحة الأمامية
+lang.sys.tab.maintain	الصيانة
+lang.sys.tab.map	خريطة
+lang.sys.tab.maphis	مسار
+lang.sys.tab.more	أكثر
+lang.sys.tab.more_ctrl	مزيد من التحكم
+lang.sys.tab.more_title	يثبت
+lang.sys.tab.msg	معلومة
+lang.sys.tab.obd	OBD
+lang.sys.tab.pay	تعبئة رصيد
+lang.sys.tab.service	تخدم
+lang.sys.tab.status	حالة
+lang.sys.tab.toolbox	طلب
+lang.sys.tab.track	خريطة
+lang.sys.tab.user	المستعمل
+lang.sys.tab.video	فيديو
+lang.sys.tab.warn	اتصل بالشرطة
+lang.toolbox.menu.call_sos	SOS
+lang.toolbox.menu.dev_locak	التتبع في الوقت الحقيقي
+lang.toolbox.menu.dev_phone	هاتف ما بعد البيع
+lang.toolbox.menu.dev_track	المسار التاريخي
+lang.toolbox.menu.exit	نظام الخروج
+lang.toolbox.menu.for_help	نقرة واحدة لتخفيف الحوادث
+lang.toolbox.menu.geofence	سياج مكهرب
+lang.toolbox.menu.go_company	نقرة واحدة للعودة إلى الشركة
+lang.toolbox.menu.go_home	الصفحة الرئيسية بنقرة واحدة
+lang.toolbox.menu.info	معلومات الجهاز
+lang.toolbox.menu.ins_lllegal	الاستعلام عن المخالفة
+lang.toolbox.menu.ins_phone	تقرير التأمين
+lang.toolbox.menu.lcdkey	مفتاح LCD
+lang.toolbox.menu.modifypaswd	تغيير كلمة السر
+lang.toolbox.menu.oil	مريحة للتزود بالوقود
+lang.toolbox.menu.payonline	أريد إعادة الشحن
+lang.toolbox.menu.peccancy	الاستعلام عن المخالفة
+lang.toolbox.menu.share_gps	مشاركة الموقع
+lang.toolbox.menu.shop	مول قطع غيار السيارات
+lang.toolbox.menu.showdidi	ديدي ترافيل
+lang.toolbox.menu.state_history	سجل الحالة
+lang.toolbox.menu.state_warn	سجل التنبيه
+lang.toolbox.menu.tachograph	مسجل القيادة
+lang.toolbox.menu.trunkopen	صندوق الذيل مفتوح
+lang.txncode.alert.301000	الزناد التنبيه
+lang.txncode.alert.301001	إنذار الإخطار
+lang.txncode.alert.301002	تذكير انتهاء صلاحية الجهاز
+lang.txncode.alert.301003	توجيه الإنذار
+lang.txncode.alert.301101	جهاز إنذار إعادة تشغيل وحدة GPRS
+lang.txncode.alert.301102	إرسال سجل وحدة GPRS
+lang.txncode.alert.301103	استلام سجل وحدة GPRS
+lang.txncode.alert.301104	الجهد الزائد لنظام تحديد المواقع العالمي (GPS)
+lang.txncode.alert.301105	زيادة التيار GPS
+lang.txncode.alert.301110	تصحيح أخطاء GSM
+lang.txncode.alert.301201	بدء تذكير
+lang.txncode.alert.301202	تذكير Flameout
+lang.txncode.alert.301203	تذكير بخط سير الرحلة
+lang.txncode.alert.301204	تذكير التحصين
+lang.txncode.alert.301205	تذكير نزع السلاح
+lang.txncode.alert.301206	تذكير بفتح صندوق الذيل
+lang.txncode.alert.301207	تذكير إغلاق الصندوق الخلفي
+lang.txncode.alert.301211	بدء تشغيل السيارة (جهاز التحكم عن بعد)
+lang.txncode.alert.301212	قم بإيقاف تشغيل السيارة (جهاز التحكم عن بعد)
+lang.txncode.alert.301214	تحصين المركبات (التحكم عن بعد)
+lang.txncode.alert.301215	نزع سلاح السيارة (جهاز التحكم عن بعد)
+lang.txncode.alert.301216	صندوق السيارة مفتوح (جهاز التحكم عن بعد)
+lang.txncode.alert.301217	صندوق السيارة مغلق (جهاز التحكم عن بعد)
+lang.txncode.alert.301218	نافذة السيارة (جهاز التحكم عن بعد)
+lang.txncode.alert.301219	نافذة إسقاط السيارة (جهاز التحكم عن بعد)
+lang.txncode.alert.301301	إنذار انقطاع التيار الكهربائي
+lang.txncode.alert.301302	إنذار الجهد المنخفض
+lang.txncode.alert.301303	إنذار الجهد المنخفض للغاية
+lang.txncode.alert.301501	نقطة ساخنة داخل وخارج التنبيه
+lang.txncode.alert.301502	إنذار دخول السياج
+lang.txncode.alert.301503	إنذار الخروج من السياج
+lang.txncode.alert.301504	إنذار وقوف السيارات لوقت إضافي
+lang.txncode.alert.301505	إنذار القيادة التعب
+lang.txncode.alert.301506	إنذار السرعة
+lang.txncode.alert.301507	مستوى وقود غير طبيعي للمركبة
+lang.txncode.alert.301508	إنذار السواحل المحايدة
+lang.txncode.alert.301509	إنذار حزام الأمان
+lang.txncode.alert.301510	إنذار فرامل الطوارئ
+lang.txncode.alert.301511	إنذار ضغط الإطارات
+lang.txncode.alert.301512	فشل الفرامل
+lang.txncode.alert.301513	فشل المقود / فشل الدوار المحظور
+lang.txncode.alert.301514	فشل المماطلة
+lang.txncode.alert.301530	فشل في التنشيط
+lang.txncode.alert.301531	فشل في فتح
+lang.txncode.alert.301532	فشل في إغلاق القفل
+lang.txncode.alert.301533	فشلت ترقية النافذة
+lang.txncode.alert.301534	فشل في إسقاط النافذة
+lang.txncode.alert.301535	فشل في فتح الصندوق الخلفي
+lang.txncode.alert.301536	فشل في إغلاق الصندوق الخلفي
+lang.txncode.alert.301537	فشل Flameout
+lang.txncode.alert.301538	تتم إعادة تشغيل الشريحة الرئيسية وإرسالها ثلاث مرات لإعادة التعيين مع تأخير لمدة 10 ثوانٍ
+lang.txncode.alert.301601	إنذار الاهتزاز
+lang.txncode.alert.301602	إنذار فتح الباب غير القانوني
+lang.txncode.alert.301603	إنذار بدء غير قانوني
+lang.txncode.alert.301604	إنذار SOS
+lang.txncode.alert.301605	إنذار القطر / إزاحة المركبة بشكل غير قانوني
+lang.txncode.alert.301606	تحذير الاصطدام
+lang.txncode.alert.301607	تصريح النقل البري فشل وحدة البطاقة الممغنطة
+lang.txncode.alert.301608	تحذير التمرير
+lang.txncode.alert.301609	إنذار OBD
+lang.txncode.alert.301610	إنذار بالموجات فوق الصوتية
+lang.txncode.alert.301611	إنذار عند قفل الباب وعدم إغلاقه
+lang.txncode.alert.301612	إنذار فصل المحرك
+lang.txncode.alert.301621	تنبيه عند عدم إغلاق فتحة السقف
+lang.txncode.alert.301622	افتح إنذار نافذة السيارة
+lang.txncode.alert.301623	إنذار الباب مفتوح
+lang.txncode.alert.301624	إنذار عند عدم إطفاء الأضواء
+lang.txncode.alert.301625	السيارة غير مسلحة للشرطة
+lang.txncode.alert.301626	الاسترداد التلقائي للتنبيه ضد السرقة
+lang.txncode.alert.301627	إنذار فتح الأمتعة
+lang.txncode.alert.301630	تحذير المخاطر
+lang.txncode.alert.301631	LCD أو فشل العرض
+lang.txncode.alert.301632	وقت القيادة غير كاف / طويل
+lang.txncode.alert.301633	إنذار انحراف المسار
+lang.txncode.alert.301634	تراكم العمل الإضافي للقيادة خلال اليوم
+lang.txncode.alert.301635	خلل في عمل الكاميرا
+lang.txncode.alert.301637	فشل المركبة VSS
+lang.txncode.alert.301638	داخل وخارج الطريق
+lang.txncode.alert.301639	تحذير السرعة
+lang.txncode.alert.301640	تحذير القيادة المتعبة
+lang.txncode.alert.301641	 سرقة السيارة (عن طريق جهاز مكافحة سرقة السيارة)
+lang.txncode.alert.301642	وحدة GPS معطلة
+lang.txncode.alert.301643	هوائي GPS مفقود أو مقطوع
+lang.txncode.alert.301644	هوائي GPS ماس كهربائى
+lang.txncode.alert.301650	تم تشغيل السيارة بشكل غير قانوني ، يرجى الانتباه إلى سلامة السيارة
+lang.txncode.alert.301651	تذكير انقطاع التيار الكهربائي للمتهرب
+lang.txncode.alert.301652	إنذار عندما لا يتم إيقاف تشغيل السيارة
+lang.txncode.alert.301653	أضواء السيارة غير المقلوبة صوت البوق
+lang.txncode.alert.301654	إنذار عند عدم توقف السيارة
+lang.txncode.alert.301701	إشعار تلوث الهواء
+lang.txncode.alert.301702	إخطار الهواء داخل السيارة
+lang.txncode.alert.301703	تصفية التنبيه منتهية الصلاحية
+lang.txncode.ctrl.301201	بدء تذكير
+lang.txncode.ctrl.301202	تذكير Flameout
+lang.txncode.ctrl.301203	تذكير بخط سير الرحلة
+lang.txncode.ctrl.301204	تذكير التحصين
+lang.txncode.ctrl.301205	تذكير نزع السلاح
+lang.txncode.ctrl.301206	تذكير بفتح صندوق الذيل
+lang.txncode.ctrl.301207	تذكير إغلاق الصندوق الخلفي
+lang.txncode.ctrl.301211	بدء السيارة
+lang.txncode.ctrl.301212	كشك السيارة
+lang.txncode.ctrl.301213	خط سير السيارة
+lang.txncode.ctrl.301214	تحصين المركبات
+lang.txncode.ctrl.301215	السيارة منزوعة السلاح
+lang.txncode.ctrl.301216	صندوق السيارة مفتوح
+lang.txncode.ctrl.301217	صندوق السيارة مغلق
+lang.txncode.ctrl.303101	البحث عن سيارة
+lang.txncode.ctrl.303102	اخترق
+lang.txncode.ctrl.303103	التعلم عن بعد
+lang.txncode.ctrl.303104	قم بتشغيل المصابيح الأمامية
+lang.txncode.ctrl.303105	قم بتشغيل مكبر الصوت
+lang.txncode.ctrl.303106	شغل المكيف الهوائي
+lang.txncode.ctrl.303110	قفل السيارة
+lang.txncode.ctrl.303111	قفل نافذة السيارة
+lang.txncode.ctrl.303112	بلوتوث قفل استشعار السيارة
+lang.txncode.ctrl.303113	هز قفل السيارة
+lang.txncode.ctrl.303115	الغاء القفل
+lang.txncode.ctrl.303116	افتح النافذة السفلية
+lang.txncode.ctrl.303117	فتح مستشعر البلوتوث
+lang.txncode.ctrl.303118	اهتز لفتح
+lang.txncode.ctrl.303120	بدء
+lang.txncode.ctrl.303121	ابدأ فتح
+lang.txncode.ctrl.303122	ابدأ في فتح وخفض النافذة
+lang.txncode.ctrl.303123	التسخين المسبق للوقود
+lang.txncode.ctrl.303124	اشتعال إجباري
+lang.txncode.ctrl.303125	لهب من
+lang.txncode.ctrl.303126	أوقف السيارة وقفلها
+lang.txncode.ctrl.303127	أغلق وأغلق نافذة السيارة
+lang.txncode.ctrl.303130	افتح صندوق الذيل
+lang.txncode.ctrl.303131	أغلق صندوق الذيل
+lang.txncode.ctrl.303132	نافذة الارتفاع
+lang.txncode.ctrl.303133	إسقاط النافذة
+lang.txncode.ctrl.303134	فتح كوة
+lang.txncode.ctrl.303135	أغلق المنور
+lang.txncode.ctrl.303136	الباب الأوسط الأيسر
+lang.txncode.ctrl.303137	الباب الأوسط الأيمن
+lang.txncode.ctrl.303138	أغلق الباب الأوسط الأيسر
+lang.txncode.ctrl.303139	أغلق الباب الأوسط الأيمن
+lang.txncode.ctrl.303141	أدخل وضع مكافحة السرقة
+lang.txncode.ctrl.303142	اخرج من وضع مكافحة السرقة
+lang.txncode.ctrl.303143	أدخل وضع ورشة الإصلاح
+lang.txncode.ctrl.303144	وضع الخروج من ورشة العمل
+lang.txncode.ctrl.303145	تسخين البطارية قيد التشغيل
+lang.txncode.ctrl.303146	إيقاف تسخين البطارية
+lang.txncode.ctrl.303150	قم بتشغيل المصابيح الأمامية تلقائيًا
+lang.txncode.ctrl.303151	يتم إيقاف تشغيل المصابيح الأمامية تلقائيًا
+lang.txncode.ctrl.303152	نعمة على
+lang.txncode.ctrl.303153	نعمة
+lang.txncode.ctrl.303154	ترحيب كرسي مفتوح
+lang.txncode.ctrl.303155	كرسي الترحيب مغلق
+lang.txncode.ctrl.303156	تم تشغيل وظيفة ذاكرة الترحيب
+lang.txncode.ctrl.303157	ترحيب وظيفة الذاكرة
+lang.txncode.ctrl.303158	مرحبا بكم في فتح مكافحة السرقة
+lang.txncode.ctrl.303159	مرحبا بكم في مكافحة السرقة مغلقة
+lang.txncode.ctrl.30315A	اتبعني المنزل مفتاح التشغيل
+lang.txncode.ctrl.30315B	اتبعني المنزل أغلق
+lang.txncode.ctrl.30315C	مصابيح أمامية أوتوماتيكية للترحيب بالضيوف
+lang.txncode.ctrl.30315D	المصابيح الأمامية الأوتوماتيكية للترحيب بالضيوف
+lang.txncode.ctrl.30315E	تم تشغيل المصابيح الأمامية التلقائية
+lang.txncode.ctrl.30315F	المصابيح الأمامية الأوتوماتيكية إيقاف تلقائي
+lang.txncode.ctrl.30315G	حساسية ضبط المصباح التلقائي
+lang.txncode.ctrl.303161	ملحق 1
+lang.txncode.ctrl.303162	ملحق 2
+lang.txncode.ctrl.303163	إعدادات المواعيد
+lang.txncode.ctrl.303164	تحصين المواعيد
+lang.txncode.ctrl.303171	رمز خطأ واضح OBD
+lang.txncode.ctrl.303172	كود الاستعلام OBD
+lang.txncode.ctrl.303400	إعادة تعيين
+lang.txncode.ctrl.303401	وضع الاستعلام
+lang.txncode.ctrl.303402	اقرأ رقم إصدار البرنامج الثابت
+lang.txncode.ctrl.303403	إشعار تحديث تنزيل AGPS
+lang.txncode.ctrl.303404	حزمة تحديث تحميل AGPS
+lang.txncode.ctrl.303410	وقت الاشتعال
+lang.txncode.ctrl.303411	وقت القفل التلقائي
+lang.txncode.ctrl.303412	الفاصل الزمني للتحميل
+lang.txncode.ctrl.303413	وقت الاشتعال التلقائي
+lang.txncode.ctrl.303414	مزامنة الأميال
+lang.txncode.ctrl.303415	فتح تلقائيا عند القيادة
+lang.txncode.ctrl.303416	تحذير تلقائي يعود للدفاع
+lang.txncode.ctrl.303417	نصائح القرن
+lang.txncode.ctrl.303418	الأضواء الساطعة
+lang.txncode.ctrl.303419	ارفع النافذة تلقائيًا بعد إغلاق القفل
+lang.txncode.ctrl.303420	تكوين وظيفة المضيف
+lang.txncode.ctrl.303421	تكوين وظيفة المضيف
+lang.txncode.ctrl.303422	تكوين المضيف
+lang.txncode.ctrl.303423	تعيين نوع المضيف
+lang.txncode.ctrl.303424	تعيين نموذج اتفاق
+lang.txncode.ctrl.303425	إعدادات الجهاز المتقدمة
+lang.txncode.ctrl.303426	إضفاء الطابع الشخصي على المستخدم
+lang.txncode.ctrl.303427	رمز تحميل الاشتعال و flameout
+lang.txncode.ctrl.303430	ضبط معلمات التحكم في صندوق الذيل
+lang.txncode.ctrl.303431	قم بإعداد معلمات التحكم في النافذة
+lang.txncode.ctrl.303432	إعدادات تكييف الهواء
+lang.txncode.ctrl.303433	الاستعلام عن حالة مكيف الهواء
+lang.txncode.ctrl.303434	استعلام عن حالة النافذة
+lang.txncode.ctrl.303435	مفتاح وظيفة PKE
+lang.txncode.ctrl.303440	تحديث المضيف TCP
+lang.txncode.ctrl.303441	تحديث المضيف FTP
+lang.txncode.ctrl.303451	كود خطأ الاستعلام OBD
+lang.txncode.ctrl.303452	رمز خطأ واضح OBD
+lang.txncode.ctrl.303471	وقت انتهاء صلاحية تفويض جهاز الاستعلام
+lang.txncode.ctrl.303500	افصل رابط GPS
+lang.txncode.ctrl.303501	GSM نداء
+lang.txncode.ctrl.303502	انتقال جي إس إم شفاف
+lang.txncode.ctrl.303503	معرف المجموعة
+lang.txncode.ctrl.303504	أعد تشغيل الجهاز
+lang.txncode.ctrl.303505	وضع الاستعلام
+lang.txncode.ctrl.303506	إعادة تعيين مفتاح البلوتوث
+lang.txncode.ctrl.303510	الخادم الرئيسي
+lang.txncode.ctrl.303511	خادم الاستعداد
+lang.txncode.ctrl.303520	CCID الاستعلام
+lang.txncode.ctrl.303521	احصل على رقم إصدار الجهاز
+lang.txncode.ctrl.303522	الفاصل الزمني لتحميل GPS
+lang.txncode.ctrl.303523	استعلام عن IMEI
+lang.txncode.ctrl.303530	ضبط حساسية الاهتزاز
+lang.txncode.ctrl.303531	مدة الاهتزاز
+lang.txncode.ctrl.303532	ضبط رقم الهاتف المحمول للمراقبة
+lang.txncode.ctrl.303533	طلب الاستماع إلى معاودة الاتصال
+lang.txncode.ctrl.303534	إعداد إنذار السرعة
+lang.txncode.ctrl.303535	إعداد إنذار الجهد المنخفض
+lang.txncode.ctrl.303540	ترقية GPS TCP
+lang.txncode.ctrl.303541	ترقية GPS FTP
+lang.txncode.ctrl.303543	ترقية GPS SMS
+lang.txncode.ctrl.303551	ضبط الوظيفة ، GPS تمكين الإعداد
+lang.txncode.ctrl.303552	إعدادات دفع التذكير
+lang.txncode.ctrl.303553	إعدادات دفع التنبيه
+lang.txncode.ctrl.303554	إعداد عتبة التنبيه
+lang.txncode.ctrl.303555	إعدادات وظيفة Bluetooth
+lang.txncode.ctrl.303590	تحديد الإصدار / تاريخ انتهاء الصلاحية
+lang.txncode.mng.10001002	تسجيل الدخول عبر الهاتف المتحرك
+lang.txncode.mng.10001003	تسجيل الدخول عبر الهاتف المتحرك
+lang.txncode.mng.101321	تمت إضافة السور
+lang.txncode.mng.101322	إزالة السياج
+lang.txncode.mng.101323	تحديث السياج
+lang.txncode.mng.101324	الاستعلام عن السياج
+lang.txncode.mng.303400	إعادة تعيين
+lang.txncode.mng.303401	وضع الاستعلام
+lang.txncode.mng.303402	اقرأ رقم إصدار البرنامج الثابت
+lang.txncode.mng.303403	إشعار تحديث تنزيل AGPS
+lang.txncode.mng.303404	حزمة تحديث تحميل AGPS
+lang.txncode.mng.303405	ضبط بروتوكول المضيف
+lang.txncode.mng.303406	أعد تشغيل المضيف
+lang.txncode.mng.303407	حالة الحافلات
+lang.txncode.mng.303410	وقت الاشتعال
+lang.txncode.mng.303411	وقت القفل التلقائي
+lang.txncode.mng.303412	الفاصل الزمني للتحميل
+lang.txncode.mng.303413	وقت الاشتعال التلقائي
+lang.txncode.mng.303414	مزامنة الأميال
+lang.txncode.mng.303415	فتح تلقائيا عند القيادة
+lang.txncode.mng.303416	تحذير تلقائي يعود للدفاع
+lang.txncode.mng.303417	نصائح القرن
+lang.txncode.mng.303418	الأضواء الساطعة
+lang.txncode.mng.303419	ارفع النافذة تلقائيًا بعد إغلاق القفل
+lang.txncode.mng.303420	تكوين المضيف واحد
+lang.txncode.mng.303421	تكوين المضيف الثاني
+lang.txncode.mng.303422	تكوين المضيف ثلاثة
+lang.txncode.mng.303423	تعيين نوع المضيف
+lang.txncode.mng.303424	تعيين نموذج بروتوكول OBD
+lang.txncode.mng.303425	إعدادات الجهاز المتقدمة
+lang.txncode.mng.303426	إضفاء الطابع الشخصي على المستخدم
+lang.txncode.mng.303427	رمز تحميل الاشتعال و flameout
+lang.txncode.mng.303428	تكوين المضيف أربعة
+lang.txncode.mng.303429	تكوين المضيف خمسة
+lang.txncode.mng.303430	ضبط معلمات التحكم في صندوق الذيل
+lang.txncode.mng.303431	قم بإعداد معلمات التحكم في النافذة
+lang.txncode.mng.303432	إعدادات تكييف الهواء
+lang.txncode.mng.303433	الاستعلام عن حالة مكيف الهواء
+lang.txncode.mng.303434	استعلام عن حالة النافذة
+lang.txncode.mng.303435	مفتاح وظيفة PKE
+lang.txncode.mng.303436	قفل بلوتوث تلقائي
+lang.txncode.mng.303440	استضافة ترقية TCP عبر الإنترنت
+lang.txncode.mng.303441	ترقية استضافة FTP
+lang.txncode.mng.303442	تم إصدار نماذج بلوتوث
+lang.txncode.mng.303443	النماذج الصادرة عن المضيف عبر الإنترنت
+lang.txncode.mng.303444	النماذج الصادرة عن المضيف Bluetooth
+lang.txncode.mng.303449	الاستعلام عن تقدم الترقية
+lang.txncode.mng.303451	كود خطأ الاستعلام OBD
+lang.txncode.mng.303452	رمز خطأ واضح OBD
+lang.txncode.mng.303471	وقت انتهاء صلاحية تفويض جهاز الاستعلام
+lang.txncode.mng.303500	افصل رابط GPS
+lang.txncode.mng.303501	GSM نداء
+lang.txncode.mng.303502	انتقال جي إس إم شفاف
+lang.txncode.mng.303503	معرف المجموعة
+lang.txncode.mng.303504	أعد تشغيل الجهاز
+lang.txncode.mng.303505	وضع الاستعلام
+lang.txncode.mng.303506	إعادة تعيين مفتاح البلوتوث
+lang.txncode.mng.303507	ضبط بروتوكول GPS
+lang.txncode.mng.303508	قم بتشغيل وضع التصحيح
+lang.txncode.mng.303509	وضع إيقاف التصحيح
+lang.txncode.mng.303510	الخادم الرئيسي
+lang.txncode.mng.303511	خادم الاستعداد
+lang.txncode.mng.303520	CCID الاستعلام
+lang.txncode.mng.303521	احصل على رقم إصدار الجهاز
+lang.txncode.mng.303522	الفاصل الزمني لتحميل GPS
+lang.txncode.mng.303523	استعلام عن IMEI
+lang.txncode.mng.303530	ضبط حساسية الاهتزاز
+lang.txncode.mng.303531	مدة الاهتزاز
+lang.txncode.mng.303532	ضبط رقم الهاتف المحمول للمراقبة
+lang.txncode.mng.303533	طلب الاستماع إلى معاودة الاتصال
+lang.txncode.mng.303534	إعداد إنذار السرعة
+lang.txncode.mng.303535	إعداد إنذار الجهد المنخفض
+lang.txncode.mng.303540	ترقية GPS TCP
+lang.txncode.mng.303541	ترقية GPS FTP
+lang.txncode.mng.303546	أمر نقل النص الشفاف
+lang.txncode.mng.303551	إعدادات وظيفة GPS
+lang.txncode.mng.303552	إعدادات دفع التذكير
+lang.txncode.mng.303553	إعدادات دفع التنبيه
+lang.txncode.mng.303554	إعداد عتبة التنبيه
+lang.txncode.mng.303555	إعدادات وظيفة Bluetooth
+lang.txncode.mng.303590	تحديد الإصدار / تاريخ انتهاء الصلاحية
+lang.txncode.mng.303599	يفتح العميل التطبيق ويستيقظ GPS
+lang.txncode.mng.303902	تكوين الجهاز
+lang.txncode.mng.dtu	تكوين الوحدة
+lang.txncode.mng.host	تكوين المضيف
+lang.txncode.module.00	افتراضي (نظام)
+lang.txncode.module.01	النظام
+lang.txncode.module.02	محسن
+lang.txncode.module.03	المصابيح الأمامية الأوتوماتيكية
+lang.txncode.module.04	مقعد الترحيب
+lang.txncode.module.05	البدء عن بعد
+lang.txncode.module.06	مفتاح واحد / بدء التشغيل بدون مفتاح
+lang.txncode.module.07	دخول بدون مفتاح
+lang.txncode.module.08	نافذة رفع بمفتاح واحد
+lang.txncode.module.09	مساعدة المنطقة اليسرى العمياء
+lang.txncode.module.0A	مساعدة المنطقة العمياء اليمنى
+lang.txncode.module.0B	الرادار الأمامي
+lang.txncode.module.0C	البدء عن بعد
+lang.txncode.module.0D	تحديد المواقع GPS
+lang.txncode.module.0E	جهاز مكافحة السرقة
+lang.txncode.module.0F	وحدة بلوتوث
+lang.txncode.module.10	يمكن وحدة
+lang.txncode.module.11	مراقبة ضغط الإطارات
+lang.txncode.module.12	بطارية بتلر
+lang.txncode.module.13	المراقبة بالفيديو
+lang.txncode.module.14	وحدة OBD
+lang.txncode.module.15	مفتاح LCD
+lang.txncode.module.16	بلوتوث PKE
+lang.txncode.module.17	اهتزاز بلوتوث
+lang.txncode.module.18	يؤدي قفل السيارة إلى رفع النافذة تلقائيًا
+lang.txncode.module.19	قفل التبديل عن بعد
+lang.txncode.module.1A	التحكم في تكييف الهواء
+lang.txncode.module.1B	لتنقية الهواء
+lang.txncode.module.20	إنقاذ بطاقة الجناح
+lang.txncode.module.default	إعادة شحن البيانات
+lang.usr.100012.bemail	بريد الالكتروني
+lang.usr.100012.bemail_hint	عنوان البريد الالكترونى
+lang.usr.100012.bphone	ربط الهاتف
+lang.usr.100012.bphone_hint	رقم الهاتف المحمول للربط
+lang.usr.100012.bphone_email	ربط صندوق البريد
+lang.usr.100012.bphone_hint_email   لرقم البريد
+lang.usr.100012.name	طباعة الحساب
+lang.usr.100012.name_hint	تغليف المعدات طباعة حساب تسجيل الدخول
+lang.usr.100012.name_hint_new	حساب تسجيل دخول الجهاز الجديد
+lang.usr.100012.name_hint_old	حساب تسجيل الدخول للجهاز القديم
+lang.usr.100012.name_new	حساب جديد
+lang.usr.100012.name_old	حساب قديم
+lang.usr.100012.paswd_old	كلمة سر قديمة
+lang.usr.100012.paswd_old_old	كلمة مرور تسجيل الدخول القديمة للمركبة
+lang.usr.100012.phone_hint_old	رقم الهاتف المحمول القديم لتسجيل الدخول
+lang.usr.100012.phone_old	رقم الهاتف القديم
+lang.usr.100012.tcode	رمز التفعيل
+lang.usr.100012.tcode_hint	رمز التفعيل المكون من 10 أرقام
+lang.usr.100012.tid	معرف الجهاز
+lang.usr.100012.tid_hint	معرف طرف بت
+lang.usr.100012.tpwd	كلمه مرور الجهاز
+lang.usr.100012.tpwd_hint	الرجاء إدخال كلمة مرور الجهاز
+lang.usr.100012.vcode	رمز التحقق
+lang.usr.100012.vcode_hint	رمز التحقق من الهاتف
+lang.usr.about.cphone	رقم الاتصال
+lang.usr.about.email	بريد الالكتروني
+lang.usr.about.logout	خروج
+lang.usr.about.mpwx	حساب WeChat العام
+lang.usr.about.sphone	خدمة الخط الساخن
+lang.usr.about.tbsit	موقع Taobao
+lang.usr.about.websit	الموقع الرسمي
+lang.usr.about.wx	WeChat
+lang.usr.alert.100012.message	اربط الهاتف بنجاح
+lang.usr.alert.100012.title	ربط الهاتف
+lang.usr.alert.100064.button1	يهاجر
+lang.usr.alert.100064.button2	إرجاع
+lang.usr.alert.100064.message	تم تعديل رقم الهاتف المحمول بنجاح
+lang.usr.alert.100064.title	عملية ناجحة
+lang.usr.alert.100064_confirm.button1	يهاجر
+lang.usr.alert.100064_confirm.button2	إرجاع
+lang.usr.alert.100064_confirm.message	سواء كنت تريد تغيير رقم الهاتف المحمول المرتبط ، لا يمكن تسجيل الدخول إلى رقم الهاتف المحمول القديم بعد الاستبدال!
+lang.usr.alert.100064_confirm.title	نصائح عملية
+lang.usr.alert.authdel.message	نجح في حذف المستخدمين المصرح لهم مؤقتًا!
+lang.usr.alert.authdel.title	عملية ناجحة
+lang.usr.alert.authdel_confirm.button1	حذف
+lang.usr.alert.authdel_confirm.button2	يلغي
+lang.usr.alert.authdel_confirm.message	هل تريد حذف الترخيص المؤقت للمركبة؟
+lang.usr.alert.authdel_confirm.title	تأكيد الحذف
+lang.usr.alert.authlogin.message	تسجيل الدخول المصرح به ناجح!
+lang.usr.alert.authlogin.title	عملية ناجحة
+lang.usr.alert.authlogin_confirm.button1	تفويض
+lang.usr.alert.authlogin_confirm.button2	يلغي
+lang.usr.alert.authlogin_confirm.message	هل تريد إضافة تسجيل دخول ترخيص السيارة؟
+lang.usr.alert.authlogin_confirm.title	إضافة تأكيد
+lang.usr.alert.auththird.message	تم حذف ترخيص تسجيل الدخول بنجاح!
+lang.usr.alert.auththird.title	عملية ناجحة
+lang.usr.alert.auththirddel_confirm.button1	حذف
+lang.usr.alert.auththirddel_confirm.button2	يلغي
+lang.usr.alert.auththirddel_confirm.message	هل تريد حذف إذن تسجيل الدخول المصرح به؟
+lang.usr.alert.auththirddel_confirm.title	تأكيد الحذف
+lang.usr.alert.authtmp.message	نجح في تفويض المستخدمين المؤقتين!
+lang.usr.alert.authtmp.title	عملية ناجحة
+lang.usr.alert.bind.button1	الزبون ملزم
+lang.usr.alert.bind.button2	اختبار التحميل
+lang.usr.alert.bind.message	يمكن استخدام الهاتف المحمول المرتبط كحساب تسجيل دخول أو إعادة تعيين كلمة المرور عبر الرسائل القصيرة. هل هي ملزمة؟
+lang.usr.alert.bind.title	ربط الهاتف
+lang.usr.alert.bindClear.button1	صافي
+lang.usr.alert.bindClear.button2	إرجاع
+lang.usr.alert.bindClear.message	تم بنجاح مسح رقم الهاتف المحمول المربوط
+lang.usr.alert.bindClear.title	قم بفك ربط الهاتف
+lang.usr.alert.bindClear_confirm.button1	صافي
+lang.usr.alert.bindClear_confirm.button2	إرجاع
+lang.usr.alert.bindClear_confirm.message	هل تريد مسح رقم الهاتف المحمول المرتبط؟
+lang.usr.alert.bindClear_confirm.title	قم بفك ربط الهاتف
+lang.usr.alert.bindMove.button1	يهاجر
+lang.usr.alert.bindMove.button2	إرجاع
+lang.usr.alert.bindMove.message	الهجرة الناجحة
+lang.usr.alert.bindMove.title	الهجرة وإعادة الشحن
+lang.usr.alert.bindMove_confirm.button1	يهاجر
+lang.usr.alert.bindMove_confirm.button2	إرجاع
+lang.usr.alert.bindMove_confirm.message	هل تريد ترحيل سجل إعادة الشحن للجهاز القديم إلى الجهاز الجديد؟ عند استبدال الجهاز ، يرجى تغيير بطاقة sim القديمة إلى الجهاز الجديد.
+lang.usr.alert.bindMove_confirm.title	الهجرة وإعادة الشحن
+lang.usr.alert.bindckey.button1	ربط
+lang.usr.alert.bindckey.button2	إرجاع
+lang.usr.alert.bindckey.message	لم تقم بربط الجهاز بعد ، هل تريد ربطه الآن؟
+lang.usr.alert.bindckey.title	جهاز ربط
+lang.usr.alert.binddev.button1	ربط
+lang.usr.alert.binddev.button2	إرجاع
+lang.usr.alert.binddev.message	لم تقم بربط الجهاز بعد ، هل تريد ربطه الآن؟
+lang.usr.alert.binddev.title	جهاز ربط
+lang.usr.alert.bphone.button1	الزبون ملزم
+lang.usr.alert.bphone.button2	اختبار التحميل
+lang.usr.alert.bphone.message	يمكن استخدام الهاتف المحمول المرتبط كحساب تسجيل دخول ، أو يمكن إعادة تعيين كلمة المرور عبر الرسائل النصية للهاتف المحمول. هل تريد الارتباط فورًا؟
+lang.usr.alert.bphone.title	الرجاء ربط رقم هاتفك المحمول!
+lang.usr.alert.bquest.button1	يثبت
+lang.usr.alert.bquest.button2	إرجاع
+lang.usr.alert.bquest.message	بعد تعيين السؤال السريع ، يمكنك إعادة تعيين كلمة المرور من خلال السؤال والإجابة الفوريين!
+lang.usr.alert.bquest.title	من فضلك ضع سؤال تلميح!
+lang.usr.alert.drawpwd_set.button1	يلغي
+lang.usr.alert.drawpwd_set.button2	تؤكد
+lang.usr.alert.drawpwd_set.message	استمر في تشغيل "فتح الإيماءة" \ n سيتم إيقاف "فتح القفل ببصمة الإصبع"
+lang.usr.alert.drawpwd_set.title	تلميح
+lang.usr.alert.last_ver.message	هو حاليا أحدث إصدار!
+lang.usr.alert.last_ver.title	تلميح
+lang.usr.alert.login.button1	كلمة مرور الإيماءة
+lang.usr.alert.login.button2	يلغي
+lang.usr.alert.login.message	هل تم تعيين كلمة مرور غير متصلة بالإنترنت بعد اجتياز التحقق من الحساب؟
+lang.usr.alert.login.title	تم تسجيل الدخول بنجاح
+lang.usr.alert.logout.button1	استقال
+lang.usr.alert.logout.button2	إرجاع
+lang.usr.alert.logout.message	هل ترغب بالخروج؟
+lang.usr.alert.logout.title	تأكيد الخروج
+lang.usr.alert.logoutclear.button1	إلغاء ربط حساب الهاتف المحمول!
+lang.usr.alert.logoutclear.button2	تغير الحساب!
+lang.usr.alert.logoutclear.button3	يلغي
+lang.usr.alert.logoutclear.message	سواء كنت تريد تسجيل الخروج! بعد تسجيل الخروج ، يمكنك تسجيل الدخول على الهواتف المحمولة الأخرى!
+lang.usr.alert.logoutclear.title	تأكيد الخروج
+lang.usr.alert.need_bphone.button1	يلغي
+lang.usr.alert.need_bphone.button2	ربط
+lang.usr.alert.need_bphone.message	يجب ربط هذه الوظيفة برقم الهاتف المحمول قبل استخدامها ، هل تريد ربطها الآن؟
+lang.usr.alert.need_bphone.title	الرجاء ربط رقم هاتفك المحمول!
+lang.usr.alert.notlogin.button1	قم بتسجيل دخولك الآن
+lang.usr.alert.notlogin.button2	لا تسجل الدخول
+lang.usr.alert.notlogin.message	لم تقم بتسجيل الدخول ، يرجى تسجيل الدخول ثم العمل!
+lang.usr.alert.notlogin.title	تسجيل الدخول
+lang.usr.alert.passwd_auth.message	نجح في تفويض المستخدمين المؤقتين!
+lang.usr.alert.passwd_auth.title	عملية ناجحة
+lang.usr.alert.passwd_modify.message	تغيير كلمة المرور بنجاح
+lang.usr.alert.passwd_modify.title	عملية ناجحة
+lang.usr.alert.passwd_reset.message	إعادة تعيين كلمة المرور بنجاح
+lang.usr.alert.passwd_reset.title	عملية ناجحة
+lang.usr.alert.pay_charge.button1	يؤجل
+lang.usr.alert.pay_charge.button2	يلغي
+lang.usr.alert.pay_charge.message	خدمة التحكم في السيارة على وشك الانتهاء. حتى لا تؤثر على استخدامك ، يرجى إعادة الشحن في أسرع وقت ممكن!
+lang.usr.alert.pay_charge.title	السيارة المستحقة
+lang.usr.alert.pay_confirm.button1	للدفع
+lang.usr.alert.pay_confirm.button2	يلغي
+lang.usr.alert.pay_confirm.message	يرجى تأكيد نوع الدفع وفترة الشحن!
+lang.usr.alert.pay_confirm.title	تأكيد الدفعة
+lang.usr.alert.pay_confirm_success.button1	نجاح
+lang.usr.alert.pay_confirm_success.button2	يفشل
+lang.usr.alert.pay_confirm_success.message	يرجى تأكيد ما إذا كان الدفع ناجحًا!
+lang.usr.alert.pay_confirm_success.title	تأكيد نتيجة الدفع
+lang.usr.alert.pay_expire.button1	يؤجل
+lang.usr.alert.pay_expire.button2	يلغي
+lang.usr.alert.pay_expire.message	انتهت صلاحية خدمة التحكم في سيارتك ، وسيتم إيقاف الخدمات ذات الصلة في أي وقت ، يرجى إعادة الشحن في أقرب وقت ممكن!
+lang.usr.alert.pay_expire.title	السيارة المستحقة
+lang.usr.alert.pay_fail.message	عملية الدفع فشلت!
+lang.usr.alert.pay_fail.title	عملية الدفع فشلت
+lang.usr.alert.pay_success.message	تم الدفع بنجاح!
+lang.usr.alert.pay_success.title	الدفع ناجح
+lang.usr.alert.register.message	تم التسجيل بنجاح ، يرجى تسجيل الدخول مرة أخرى
+lang.usr.alert.register.title	نجاح التسجيل
+lang.usr.alert.relogin.message	انتهت صلاحية تسجيل الدخول إلى الحساب الحالي ، يرجى تسجيل الدخول مرة أخرى.
+lang.usr.alert.relogin.title	خطأ
+lang.usr.alert.reqphone.button1	ربط الهاتف
+lang.usr.alert.reqphone.button2	يلغي
+lang.usr.alert.reqphone.message	يمكن استخدام الهاتف المحمول المرتبط كحساب تسجيل دخول ، أو يمكن إعادة تعيين كلمة المرور عبر الرسائل النصية للهاتف المحمول. هل تريد الارتباط فورًا؟
+lang.usr.alert.reqphone.title	الرجاء ربط رقم هاتفك أولا
+lang.usr.alert.resetPaswd.button1	يراجع
+lang.usr.alert.resetPaswd.button2	يلغي
+lang.usr.alert.resetPaswd.message	كلمة المرور الافتراضية مستخدمة حاليًا ، يرجى تغيير كلمة المرور أولاً
+lang.usr.alert.resetPaswd.title	خطأ
+lang.usr.alert.retry_force.button1	استمر
+lang.usr.alert.retry_force.button2	يلغي
+lang.usr.alert.retry_force.message	يرجى تأكيد ما إذا كنت تريد إجراء هذه العملية!
+lang.usr.alert.retry_force.title	تأكيد تنفيذ العملية
+lang.usr.alert.settouch.button1	يلغي
+lang.usr.alert.settouch.button2	تؤكد
+lang.usr.alert.settouch.message	ما إذا كنت تريد إعداد تسجيل الدخول ببصمة الإصبع أو تسجيل الدخول بالإيماءات؟
+lang.usr.alert.settouch.title	تلميح
+lang.usr.alert.showphone.button1	ربط الهاتف
+lang.usr.alert.showphone.button2	يلغي
+lang.usr.alert.showphone.message	يمكن استخدام الهاتف المحمول المرتبط كحساب تسجيل دخول ، أو يمكن إعادة تعيين كلمة المرور عبر الرسائل النصية للهاتف المحمول. هل تريد الارتباط فورًا؟
+lang.usr.alert.showphone.title	الرجاء ربط رقم هاتفك المحمول!
+lang.usr.alert.touchid_notsupport.button1	تؤكد
+lang.usr.alert.touchid_notsupport.message	الجهاز الحالي لا يدعم التحقق البيومتري
+lang.usr.alert.touchid_notsupport.title	تلميح
+lang.usr.alert.touchid_set.button1	يلغي
+lang.usr.alert.touchid_set.button2	تؤكد
+lang.usr.alert.touchid_set.message	استمر في تشغيل "فتح القفل ببصمة الإصبع" \ n قم بإيقاف "فتح الإيماءة"
+lang.usr.alert.touchid_set.title	تلميح
+lang.usr.alert.touchid_suc.button1	تؤكد
+lang.usr.alert.touchid_suc.message	نجح التحقق من بصمة الإصبع!
+lang.usr.alert.touchid_suc.title	تلميح
+lang.usr.alert.user_lock.button1	فتح SMS
+lang.usr.alert.user_lock.button2	يلغي
+lang.usr.alert.user_lock.message	يرجى تسجيل الدخول إلى هاتفك المحمول والنقر لتسجيل الخروج قبل أن تتمكن من تسجيل الدخول إلى الهواتف المحمولة الأخرى.
+lang.usr.alert.user_lock.title	تأكيد تنفيذ العملية
+lang.usr.alert.usercontract.message	تحديث جهة اتصال الطوارئ بنجاح!
+lang.usr.alert.usercontract.title	تحديث الانتهاء
+lang.usr.alert.userinfo.message	تم تحديث معلومات المستخدم بنجاح!
+lang.usr.alert.userinfo.title	تحديث الانتهاء
+lang.usr.alert.vcode.button1	تؤكد
+lang.usr.alert.vcode.message	تم إرسال رمز التحقق بنجاح إلى مشغل الرسائل القصيرة!
+lang.usr.alert.vcode.title	أرسلت بنجاح
+lang.usr.app.alert	تأكيد التنبيه
+lang.usr.app.alertset	إعدادات التنبيه
+lang.usr.app.cmdmode	وضع التحكم
+lang.usr.app.cmdmode_bt	بلوتوث
+lang.usr.app.cmdmode_net	الإنترنت
+lang.usr.app.cmdmode_sms	رسالة قصيرة
+lang.usr.app.maptype	خريطة
+lang.usr.app.maptype_apple	خريطة التفاح
+lang.usr.app.maptype_baidu	خريطة بايدو
+lang.usr.app.maptype_gaode	خريطة Gaode
+lang.usr.app.maptype_google	خرائط جوجل
+lang.usr.app.maptype_tencent	خريطة تينسنت
+lang.usr.app.oprconfirm	التأكيد الفوري للعملية
+lang.usr.app.pushnotify	تذكير دفع
+lang.usr.app.pushsound	دفع الصوت
+lang.usr.app.skin_color	استبدال واجهة المستخدم
+lang.usr.app.slience	الوضع الصامت
+lang.usr.app.soscall	إعدادات هاتف الطوارئ
+lang.usr.app.sound	عملية الصوت الفوري
+lang.usr.app.sucnoti	عملية البث الصوتي
+lang.usr.app.virbate	اهتزاز الهاتف
+lang.usr.change_phone.phone_new	الرجاء إدخال رقم هاتف جديد
+lang.usr.change_phone.phone_new2	الرجاء إدخال رقم الهاتف
+lang.usr.change_phone.phone_old	رقم هاتفك المحمول السابق هو
+lang.usr.change_phone.step1	استبدل الهاتف المحمول المرتبط - تحقق من الهاتف المحمول الأصلي
+lang.usr.change_phone.step2	استبدل الهاتف المحمول المرتبط - تحقق من الهاتف المحمول الجديد
+lang.usr.change_phone.step3	استبدل رابط الهاتف المحمول المرتبط بنجاح
+lang.usr.change_phone.success	مبروك أنه تم تعديل هاتفك
+lang.usr.change_phone.valid	الرجاء إدخال رمز التحقق في رسالة SMS
+lang.usr.change_user	تغيير المستخدم
+lang.usr.field.agreement.message	الرجاء الموافقة على الاتفاقية أولا
+lang.usr.field.agreement.title	خطأ
+lang.usr.field.binddevice.message	الرجاء ربط الجهاز أولا
+lang.usr.field.binddevice.title	خطأ في التحكم
+lang.usr.field.birthday.message	لا يمكن أن يكون تاريخ الميلاد فارغًا!
+lang.usr.field.birthday.title	خطأ
+lang.usr.field.contract_person.message	ما لا يقل عن اسمي جهة اتصال
+lang.usr.field.contract_person.title	خطأ في إدخال البيانات
+lang.usr.field.contract_phone.message	6 أرقام اتصال على الأقل
+lang.usr.field.contract_phone.title	خطأ في إدخال البيانات
+lang.usr.field.lname.message	6 أسماء مستخدمين على الأقل
+lang.usr.field.lname.title	خطأ في إدخال البيانات
+lang.usr.field.modify.message	تغيير كلمة المرور بنجاح
+lang.usr.field.modify.title	عملية ناجحة
+lang.usr.field.new_old_eq.message	نفس كلمة المرور القديمة والجديدة
+lang.usr.field.new_old_eq.title	خطأ في إدخال البيانات
+lang.usr.field.paswd.message	كلمة السر لا تقل عن 6 أرقام
+lang.usr.field.paswd.title	خطأ في إدخال البيانات
+lang.usr.field.paswd6.message	الرجاء إدخال كلمة مرور مكونة من 6 أرقام
+lang.usr.field.paswd6.title	خطأ في إدخال البيانات
+lang.usr.field.paswdcmp.message	كلمة المرور مرتين ، يرجى إعادة إدخالها
+lang.usr.field.paswdcmp.title	خطأ في إدخال البيانات
+lang.usr.field.pay_chnl.message	الرجاء اختيار طريقة الدفع!
+lang.usr.field.pay_chnl.title	خطأ
+lang.usr.field.phone.button	أعد المحاولة
+lang.usr.field.phone.message	رقم الهاتف المحمول 6 أرقام على الأقل
+lang.usr.field.phone.title	خطأ في إدخال البيانات
+lang.usr.field.uname.message	اسمي مستخدمين على الأقل
+lang.usr.field.uname.title	خطأ في إدخال البيانات
+lang.usr.field.uuid.message	الرجاء تحديد وقت إعادة الشحن!
+lang.usr.field.uuid.title	خطأ
+lang.usr.field.vcode.message	الرجاء إدخال رمز التحقق المكون من 6 أرقام
+lang.usr.field.vcode.title	خطأ في إدخال البيانات
+lang.usr.info.bindThird	ربط حساب جهة خارجية
+lang.usr.info.btnBind	ربط
+lang.usr.info.btnBle	التحكم بالبلوتوث
+lang.usr.info.btnLogin	تسجيل الدخول
+lang.usr.info.btnPaswd	هل نسيت كلمة السر
+lang.usr.info.btnReg	تسجيل
+lang.usr.info.cancel	يلغي
+lang.usr.info.change	تغيير المستخدم
+lang.usr.info.free	تجربة الهبوط
+lang.usr.info.hintname	الرجاء إدخال الحساب
+lang.usr.info.hintpaswd	الرجاء إدخال كلمة المرور
+lang.usr.info.loginTitle	تسجيل الدخول
+lang.usr.info.maptype	خرائط جوجل
+lang.usr.info.name	رقم الحساب أو الهاتف المحمول
+lang.usr.info.paswd	كلمه السر
+lang.usr.info.set	تؤكد
+lang.usr.info.third	بنقرة واحدة تسجيل الدخول بحساب طرف ثالث
+lang.usr.menu.about	معلومات عنا
+lang.usr.menu.alilogin	تسجيل الدخول Alipay
+lang.usr.menu.app_set	اعدادات النظام
+lang.usr.menu.appleid	تسجيل الدخول إلى حساب Apple
+lang.usr.menu.auth_add_share	ترخيص رقم الهاتف المحمول
+lang.usr.menu.authadd	نموذج التفويض
+lang.usr.menu.authaddtemp	إذن مؤقت
+lang.usr.menu.authmng	إدارة التفويض
+lang.usr.menu.authwatch	مشاهدة إذن
+lang.usr.menu.bindClear	مسح الهاتف منضم
+lang.usr.menu.bindphone	ربط الهاتف
+lang.usr.menu.checkupdate	تحقق من وجود تحديثات
+lang.usr.menu.cust	خدمة الزبائن
+lang.usr.menu.custcall	الخط الساخن لخدمة العملاء
+lang.usr.menu.drawpwd	كلمة مرور الإيماءة
+lang.usr.menu.drawpwd_check	تحقق من كلمة مرور الإيماءة
+lang.usr.menu.drawpwd_reset	تغيير كلمة السر لفتة
+lang.usr.menu.feekback	تعليق
+lang.usr.menu.fglogin	تسجيل الدخول بالبصمة
+lang.usr.menu.login_paswd	تسجيل الدخول كلمة المرور
+lang.usr.menu.logout	تسجيل خروج
+lang.usr.menu.modifyBindPhone	تعديل الهاتف المحمول المرتبط
+lang.usr.menu.modifyPaswdQuest	تعديل السؤال الفوري
+lang.usr.menu.passwdModify	تغيير كلمة السر
+lang.usr.menu.passwdQuest	تعيين الحماية بكلمة مرور
+lang.usr.menu.passwdReset	إعادة تعيين كلمة المرور
+lang.usr.menu.passwdResetQuest	إعادة تعيين كلمة المرور
+lang.usr.menu.pay_online	رسوم الشحن والمتابعة
+lang.usr.menu.qqlogin	QQ تسجيل الدخول
+lang.usr.menu.resetLogin	إعادة تعيين هاتف تسجيل الدخول
+lang.usr.menu.safelogin	اعدادات الامان
+lang.usr.menu.service_policy	بنود الخدمة وخصوصية السياسة
+lang.usr.menu.user_menu	ادارة الحساب
+lang.usr.menu.userinfo	إعدادات المعلومات الشخصية
+lang.usr.menu.usrcenter	المركز الشخصي
+lang.usr.menu.wxlogin	تسجيل الدخول إلى WeChat
+lang.usr.mnglist.FQA	مشكلة شائعة
+lang.usr.mnglist.LightAuto	المصابيح الأمامية الأوتوماتيكية
+lang.usr.mnglist.LightIntens	محسن
+lang.usr.mnglist.bind	ربط الهاتف
+lang.usr.mnglist.bindClear	مسح الهاتف منضم
+lang.usr.mnglist.bindMove	جهاز بديل
+lang.usr.mnglist.bindchg	استبدل الهاتف المحمول المرتبط
+lang.usr.mnglist.changePhone	استبدل الهاتف المحمول المرتبط
+lang.usr.mnglist.contract	الاتصال بالطوارىء
+lang.usr.mnglist.help	دليل العمليه
+lang.usr.mnglist.instructions	تعليمات الاستخدام
+lang.usr.mnglist.login	دينغكسون
+lang.usr.mnglist.logout	مستخدم تسجيل الخروج
+lang.usr.mnglist.manual	دليل
+lang.usr.mnglist.passwd	تغيير كلمة السر
+lang.usr.mnglist.quest	تعيين الحماية بكلمة مرور
+lang.usr.mnglist.userinfo	إعدادات المعلومات الشخصية
+lang.usr.passwdModify.new_passwd	كلمة السر الجديدة
+lang.usr.passwdModify.new_passwd_hint	الرجاء إدخال كلمة مرور جديدة
+lang.usr.passwdModify.old_passwd	كلمة سر قديمة
+lang.usr.passwdModify.old_passwd_hint	الرجاء إدخال كلمة المرور القديمة
+lang.usr.passwdModify.rep_passwd	تأكيد كلمة المرور
+lang.usr.passwdModify.rep_passwd_hint	الرجاء إدخال كلمة المرور الجديدة مرة أخرى
+lang.usr.passwdReset.lname	تسجيل الدخول
+lang.usr.passwdReset.lname_label	تسجيل الدخول
+lang.usr.passwdReset.new_pwd	كلمة السر الجديدة
+lang.usr.passwdReset.new_pwd_hint	الرجاء إدخال كلمة المرور الجديدة مرة أخرى
+lang.usr.passwdReset.new_pwd_hint1	الرجاء إدخال كلمة مرور جديدة
+lang.usr.passwdReset.phone	رقم الهاتف الجوال
+lang.usr.passwdReset.phone_hint	الرجاء إدخال رقم الهاتف المحمول المرتبط
+lang.usr.passwdReset.phone_label	ربط الهاتف
+lang.usr.passwdReset.tips	موجه الإجابة
+lang.usr.passwdReset.vcode	رمز التحقق
+lang.usr.passwdReset.vcode_hint	الرجاء إدخال رمز التحقق من الهاتف
+lang.usr.pattern_input	الرجاء إدخال كلمة المرور لفتة
+lang.usr.pay.charge.button1	يؤجل
+lang.usr.pay.charge.button2	يلغي
+lang.usr.pay.charge.message	خدمة التحكم في السيارة على وشك الانتهاء. حتى لا تؤثر على استخدامك ، يرجى إعادة الشحن في أسرع وقت ممكن!
+lang.usr.pay.charge.title	السيارة المستحقة
+lang.usr.pay.commit	ادفع على الفور
+lang.usr.pay.confirm.button1	للدفع
+lang.usr.pay.confirm.button2	يلغي
+lang.usr.pay.confirm.message	يرجى تأكيد نوع الدفع وفترة الشحن!
+lang.usr.pay.confirm.title	تأكيد الدفعة
+lang.usr.pay.confirmSuccess.button1	نجاح
+lang.usr.pay.confirmSuccess.button2	يفشل
+lang.usr.pay.confirmSuccess.message	يرجى تأكيد ما إذا كان الدفع ناجحًا!
+lang.usr.pay.confirmSuccess.title	تأكيد نتيجة الدفع
+lang.usr.pay.daysexp	عدد الأيام المتبقية:
+lang.usr.pay.devexp	مدة الخدمة
+lang.usr.pay.expire.button1	يؤجل
+lang.usr.pay.expire.button2	يلغي
+lang.usr.pay.expire.message	انتهت صلاحية خدمة التحكم في سيارتك ، وسيتم إيقاف الخدمات ذات الصلة في أي وقت ، يرجى إعادة الشحن في أقرب وقت ممكن!
+lang.usr.pay.expire.title	السيارة المستحقة
+lang.usr.pay.expire_prefix	الموعد النهائي للخدمة
+lang.usr.pay.fail.message	عملية الدفع فشلت!
+lang.usr.pay.fail.title	عملية الدفع فشلت
+lang.usr.pay.lpn_prefix	رقم لوحة سيارته
+lang.usr.pay.pay_mode	طريقة الدفع او السداد
+lang.usr.pay.pay_pack	اختيار الحزمة
+lang.usr.pay.paydev	مركبة معاد شحنها
+lang.usr.pay.success.message	تم الدفع بنجاح!
+lang.usr.pay.success.title	الدفع ناجح
+lang.usr.pay.tid_prefix	معرف الجهاز
+lang.usr.pay.tips	يرجى إعادة الشحن في الوقت المناسب لتجنب انتهاء صلاحية بطاقة البيانات لإزالة الرقم!
+lang.usr.pay.title	الدفع الالكتروني
+lang.usr.register.commit	ينهي
+lang.usr.register.paswd	ضبط كلمة السر
+lang.usr.register.paswd2	تأكيد كلمة المرور
+lang.usr.register.paswd2_hint	الرجاء إدخال كلمة المرور مرة أخرى
+lang.usr.register.paswd_hint	الرجاء إدخال كلمة المرور
+lang.usr.register.phone	رقم هاتفي
+lang.usr.register.phone_hint	الرجاء إدخال رقم الهاتف
+lang.usr.register.title	تسجيل المستخدم
+lang.usr.register.valid	رمز التحقق
+lang.usr.register.valid_hint	الرجاء إدخال رمز التحقق
+lang.usr.tips.bind_phone	يرجى الاحتفاظ بكلمة المرور بشكل صحيح لمنعها من التسريب ، وإلا ستكون على مسؤوليتك الخاصة!
+lang.usr.tips.blefore	تدخل راحة البلوتوث إلى خدمة الخلفية
+lang.usr.tips.check_result	تم إرسال التعليمات بنجاح!
+lang.usr.tips.command	توليد تعليمات الطلب
+lang.usr.tips.conn_tcp	الاتصال بالخادم
+lang.usr.tips.failed	فشلت العملية
+lang.usr.tips.leftmovedel	اسحب إلى اليسار لحذف المحتوى!
+lang.usr.tips.loading	جار التحميل
+lang.usr.tips.parser	اشرح الرد
+lang.usr.tips.request	ارسل طلب
+lang.usr.tips.res_unknown	نظرًا لأن إشارة الشبكة ضعيفة وتأخر التعليقات ، يرجى الانتظار قليلاً ثم التحقق من حالة السيارة.
+lang.usr.tips.response	تحميل نتيجة العملية
+lang.usr.tips.share_hand	استلمت السيارة أمر البدء
+lang.usr.tips.success	عملية ناجحة
+lang.usr.tips.wait_execute	إرسال التعليمات إلى السيارة ، في انتظار تنفيذ السيارة
+lang.usr.tips.wait_srv	في انتظار معالجة الخادم
+lang.usr.tips.wait_start	انتظر حتى تبدأ السيارة
+lang.usr.tips.wait_start2	انتظر حتى تبدأ السيارة
+lang.usr.touch.draw_4p	الرجاء توصيل٪ @ من النقاط على الأقل
+lang.usr.touch.draw_errpwd	كلمة مرور خاطئة
+lang.usr.touch.draw_modify	تغيير كلمة السر لفتة
+lang.usr.touch.draw_pwd	يرجى التمرير لتعيين كلمة مرور جديدة
+lang.usr.touch.draw_pwd2	الرجاء إعادة إدخال تأكيد كلمة المرور
+lang.usr.touch.draw_pwddif	إدخال كلمة المرور غير متسق مرة أخرى
+lang.usr.touch.draw_pwdmod	الرجاء إدخال كلمة المرور القديمة
+lang.usr.touch.draw_setsuc	تم تعيين كلمة المرور بنجاح!
+lang.usr.touch.draw_success	كلمة المرور صحيحة
+lang.usr.touch.draw_unlock	فتح الإيماءة
+lang.usr.touch.draw_valid	يرجى التمرير لإدخال كلمة المرور
+lang.usr.touch.drawpaswd	تعيين كلمة مرور لفتة
+lang.usr.touch.facemsg	اجتياز التحقق من Face ID الحالي!
+lang.usr.touch.login	تسجيل الدخول كلمة المرور
+lang.usr.touch.touch_check	انقر لتسجيل الدخول ببصمة الإصبع
+lang.usr.touch.touch_fail	بصمات الأصابع غير متطابقة
+lang.usr.touch.touch_unlock	فتح بصمة الإصبع
+lang.usr.touch.touch_valid	يرجى التحقق من البصمة
+lang.usr.touch.touchid	تحقق من بصمة الإصبع الموجودة من خلال مفتاح Home
+lang.usr.touch.touchmsg	اجتياز التحقق من معرف اللمس الموجود!
+lang.usr.update.button1	تجديد
+lang.usr.update.button2	لم يتم تحديثه بعد
+lang.usr.update.cancel	إلغاء التحديث
+lang.usr.update.check	التحقق من وجود التحديث
+lang.usr.update.down	تم تنزيل ملف التحديث بنجاح
+lang.usr.update.downfail	فشل تحميل ملف التحديث
+lang.usr.update.download	تجديد
+lang.usr.update.fail	فشل التحديث
+lang.usr.update.info.process	كم لم ترسلها
+lang.usr.update.last	حاليا أحدث إصدار
+lang.usr.update.later	لم يتم تحديثه بعد
+lang.usr.update.menu.gps_car	تحديث نماذج GSM
+lang.usr.update.menu.gps_cfg	تحديث تكوين GSM
+lang.usr.update.menu.gps_firmware	تحديث البرامج الثابتة SGM
+lang.usr.update.menu.host_car	تحديث نموذج المضيف
+lang.usr.update.menu.host_firmware	تحديث البرامج الثابتة للمضيف
+lang.usr.update.message	تم الكشف عن إصدار جديد ، قم بتحديثه الآن
+lang.usr.update.notsup	إصدار WeChat الحالي منخفض جدًا لاستخدام هذه الوظيفة. يرجى الترقية إلى أحدث إصدار من WeChat والمحاولة مرة أخرى.
+lang.usr.update.redown	الإصدار الجديد متصل ، يرجى حذف البرنامج الحالي ، والبحث مرة أخرى وفتحه!
+lang.usr.update.suc	تحديث الانتهاء
+lang.usr.update.tips	تم الكشف عن إصدار جديد ، قم بتحديثه الآن
+lang.usr.update.title	تحديث النظام
+lang.usr.update.updating	التحديث
+lang.usr.userinfo.birthday	عيد ميلاد
+lang.usr.userinfo.contract_name	الشخص الذي يمكن الاتصال به
+lang.usr.userinfo.contract_phone	رقم الاتصال
+lang.usr.userinfo.name	اسم
+lang.usr.userinfo.name_hint	الرجاء كتابة اسمك
+lang.usr.userinfo.sex	جنس تذكير أو تأنيث
+lang.usr.userinfo.sex_female	أنثى
+lang.usr.userinfo.sex_male	الذكر
+lang.usr.userinfo.sign	إمضاء
+lang.usr.userinfo.sign_hint	الرجاء إدخال إجابتك الشخصية
+lang.usr.voice_code.audio	خطأ في التعرف: مشكلة في الصوت
+lang.usr.voice_code.client	خطأ في التعرف: أخطاء أخرى للعميل
+lang.usr.voice_code.denied	رفض المستخدم تخويل التعرف على الكلام
+lang.usr.voice_code.determined	رفض المستخدم تخويل التعرف على الكلام
+lang.usr.voice_code.insufficient_permissions	خطأ في التعرف: أذونات غير كافية
+lang.usr.voice_code.network	خطأ في التعريف: مشكلة في الشبكة
+lang.usr.voice_code.network_timeout	خطأ في التعرف: انقضت مهلة الاتصال
+lang.usr.voice_code.no_match	خطأ في التعرف: لا توجد نتيجة التعرف المطابقة
+lang.usr.voice_code.recognizer_busy	خطأ في التعرف: المحرك مشغول
+lang.usr.voice_code.record	تسجيل
+lang.usr.voice_code.restricted	الجهاز لا يدعم التعرف على الصوت
+lang.usr.voice_code.server	خطأ في التعرف: خطأ في الخادم
+lang.usr.voice_code.speech_timeout	خطأ في التعرف: لا يوجد إدخال صوتي
+lang.usr.voice_code.unknown	أمر غير معرف:
+lang.web.menu.privacy	سياسة الخصوصية
+lang.web.menu.service	اتفاقية البرنامج
+lang.web.privacy.cancel	تعارض
+lang.web.privacy.login	تسجيل الدخول للموافقة على التطبيق
+lang.web.privacy.ok	يوافق على
+lang.web.privacy.privacy	سياسة الخصوصية
+lang.web.privacy.quota	و
+lang.web.privacy.service	اتفاقية البرنامج
+lang.web.privacy.usr	طلب

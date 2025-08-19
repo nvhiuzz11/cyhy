@@ -1,0 +1,2956 @@
+lang.airclean.alert.303210.button1	Chắc chắn
+lang.airclean.alert.303210_confirm2.button1	Xác nhận
+lang.airclean.alert.303210_confirm2.button2	Hủy bỏ
+lang.airclean.alert.303210_confirm2.message	Bắt đầu làm sạch
+lang.airclean.alert.303210_confirm2.title	Hoạt động xác nhận
+lang.airclean.alert.303210_confirm.button1	Xác nhận
+lang.airclean.alert.303210_confirm.button2	Hủy bỏ
+lang.airclean.alert.303210_confirm.message	Vui lòng chọn thời gian khởi động
+lang.airclean.alert.303210_confirm.title	Bật lọc không khí
+lang.airclean.alert.303210.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303210.message	Khởi động thành công
+lang.airclean.alert.303210.success	Khởi động thành công
+lang.airclean.alert.303210.title	Hoạt động thành công
+lang.airclean.alert.303211.button1	Chắc chắn
+lang.airclean.alert.303211_confirm.button1	xác nhận
+lang.airclean.alert.303211_confirm.button2	Hủy bỏ
+lang.airclean.alert.303211_confirm.message	Tắt máy lọc
+lang.airclean.alert.303211_confirm.title	Xác nhận hoạt động
+lang.airclean.alert.303211.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303211.message	Đã đóng thành công
+lang.airclean.alert.303211.success	Đã đóng thành công
+lang.airclean.alert.303211.title	Hoạt động thành công
+lang.airclean.alert.303221.button1	Chắc chắn
+lang.airclean.alert.303221.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303221.message	Thiết lập hẹn giờ khởi động thành công
+lang.airclean.alert.303221.success	Thiết lập hẹn giờ khởi động thành công
+lang.airclean.alert.303221.title	Hoạt động thành công
+lang.airclean.alert.303222.button1	Chắc chắn
+lang.airclean.alert.303222_confirm.button1	Chắc chắn
+lang.airclean.alert.303222_confirm.button2	trở lại
+lang.airclean.alert.303222_confirm.message	Bạn có muốn thay thế bộ lọc?
+lang.airclean.alert.303222_confirm.title	Thay thế bộ lọc
+lang.airclean.alert.303222.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303222.message	Đã xóa thời gian lọc thành công.
+lang.airclean.alert.303222.success	Đã xóa thời gian lọc thành công.
+lang.airclean.alert.303222.title	Hoạt động thành công
+lang.airclean.alert.303223_01.button1	Chắc chắn
+lang.airclean.alert.303223_01.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303223_01.message	Chuyển sang chế độ thủ công
+lang.airclean.alert.303223_01.success	Chuyển sang chế độ thủ công
+lang.airclean.alert.303223_01.title	Hoạt động thành công
+lang.airclean.alert.303223_0.button1	Chắc chắn
+lang.airclean.alert.303223_0.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303223_0.message	Chuyển sang chế độ tự động
+lang.airclean.alert.303223_0.success	Chuyển sang chế độ tự động
+lang.airclean.alert.303223_0.title	Hoạt động thành công
+lang.airclean.alert.303223.button1	Chắc chắn
+lang.airclean.alert.303223.image	hình ảnh/cmd_suc.png
+lang.airclean.alert.303223.message	Chuyển đổi cấp độ gió thành công
+lang.airclean.alert.303223.success	Chuyển đổi cấp độ gió thành công
+lang.airclean.alert.303223.title	Hoạt động thành công
+lang.airclean.alert.strainer_expire.button1	xác nhận
+lang.airclean.alert.strainer_expire.message	Bộ lọc máy lọc không khí đã hết hạn sử dụng, hãy thay thế nó!
+lang.airclean.alert.strainer_expire.title	nhắc nhở
+
+lang.airclean.ctrl.auto	Lọc và lọc
+lang.airclean.ctrl.idle	Bộ lọc còn lại
+lang.airclean.ctrl.running	Khởi động
+lang.airclean.ctrl.strainer_buy	Mua bộ lọc
+lang.airclean.ctrl.strainer_replace	Thay thế các bộ lọc mới
+lang.airclean.ctrl.upload1	Cuộc hẹn thời gian 1
+lang.airclean.ctrl.upload2	Cuộc hẹn thời gian 2
+lang.airclean.dict.auto.0	Tự động
+lang.airclean.dict.auto2.0	Chế độ tự động
+lang.airclean.dict.auto2.default	Chế độ hướng dẫn sử dụng
+lang.airclean.dict.auto.default	Tay này
+lang.airclean.dict.fan.0	Tự động
+lang.airclean.dict.fan.1	Tắt tiếng
+lang.airclean.dict.fan.3	Cực nhanh
+lang.airclean.dict.fan.default	Tiêu chuẩn
+lang.airclean.dict.pm25_level.0	Phát hiện
+lang.airclean.dict.pm25_level.1	tệ
+lang.airclean.dict.pm25_level.2	orléans
+lang.airclean.dict.pm25_level.default	Eusebius sinh
+lang.airclean.dict.pm25_refer.1	] 150
+lang.airclean.dict.pm25_refer.2	50-150
+lang.airclean.dict.pm25_refer.default	1-50
+lang.airclean.dict.run.1	Khởi động
+lang.airclean.dict.run.default	Nghỉ tạm
+lang.airclean.info.active_date	Lần đầu tiên sử dụng thời gian
+lang.airclean.info.pm25_quality	Chất lượng PM2.5 trong xe
+lang.airclean.info.pm25_refer	Giá trị tham khảo
+lang.airclean.info.strainer_cubic	Lọc và lọc
+lang.airclean.info.strainer_inf	Ngoài PM2.5/ formaldehyde lọc
+lang.airclean.info.strainer_left	Bộ lọc còn lại
+lang.airclean.info.strainer_left2	Bộ lọc hiện tại sử dụng phần còn lại
+lang.airclean.info.strainer_left3	Còn sót lại
+lang.airclean.info.strainer_used	Chạy tích lũy
+lang.aircond.dict.ac.1	ON
+lang.aircond.dict.ac.default	OFF
+lang.aircond.dict.temp.00	LO
+lang.aircond.dict.temp.01	18
+lang.aircond.dict.temp.02	18.5
+lang.aircond.dict.temp.03	19
+lang.aircond.dict.temp.04	19.5
+lang.aircond.dict.temp.05	20
+lang.aircond.dict.temp.06	20.5
+lang.aircond.dict.temp.07	21
+lang.aircond.dict.temp.08	21.5
+lang.aircond.dict.temp.09	22
+lang.aircond.dict.temp.0A	22.5
+lang.aircond.dict.temp.0B	23
+lang.aircond.dict.temp.0C	23.5
+lang.aircond.dict.temp.0D	24
+lang.aircond.dict.temp.0E	24.5
+lang.aircond.dict.temp.0F	25
+lang.aircond.dict.temp.10	25.5
+lang.aircond.dict.temp.11	26
+lang.aircond.dict.temp.12	26.5
+lang.aircond.dict.temp.13	27
+lang.aircond.dict.temp.14	27.5
+lang.aircond.dict.temp.15	28
+lang.aircond.dict.temp.16	28.5
+lang.aircond.dict.temp.17	29
+lang.aircond.dict.temp.18	29.5
+lang.aircond.dict.temp.19	30
+lang.aircond.dict.temp.1A	30.5
+lang.aircond.dict.temp.1B	31
+lang.aircond.dict.temp.1C	31.5
+lang.aircond.dict.temp.1D	32
+lang.aircond.dict.temp.1E	HI
+lang.aircond.dict.temp.1F	HI
+lang.aircond.dict.temp.20	16
+lang.aircond.dict.temp.21	16.5
+lang.aircond.dict.temp.22	17
+lang.aircond.dict.temp.23	17.5
+lang.aircond.dict.temp.24	15.5
+lang.aircond.dict.temp.default	-
+
+lang.auth.alert.authdel_confirm.button1	Xoá bỏ
+lang.auth.alert.authdel_confirm.button2	Hủy bỏ
+lang.auth.alert.authdel_confirm.message	Loại bỏ giấy phép tạm thời của phương tiện?
+lang.auth.alert.authdel_confirm.title	Xác nhận xóa
+lang.auth.alert.authdel.message	Xóa người dùng ủy quyền tạm thời thành công!
+lang.auth.alert.authdel.title	Hoạt động thành công
+lang.auth.alert.authsuc.message	Người dùng được ủy quyền thành công!
+lang.auth.alert.authsuc.title	Hoạt động thành công
+lang.auth.dict.st.1	Đã ủy quyền
+lang.auth.dict.st.default	Không được phép
+lang.auth.info.auth_begin	Thời gian bắt đầu:
+lang.auth.info.auth_car	Cho phép xe hơi [
+lang.auth.info.auth_chnl	Kênh ủy quyền:
+lang.auth.info.auth_end	Thời gian kết thúc
+lang.auth.info.auth_exp	] thời hạn:
+lang.auth.info.auth_lname	Người dùng cho phép:
+lang.auth.info.auth_openid	Tài khoản ủy quyền:
+lang.auth.info.auth_tid	Xe được phép:
+lang.auth.info.auth_time	Tempo de autorização:
+lang.auth.info.auth_usr	Ghi chú
+lang.auth.info.bgsdt	thời gian bắt đầu
+lang.auth.info.bgsdt	Thời gian bắt đầu
+lang.auth.info.bt	Thấp xuống
+lang.auth.info.edsdt	Thời gian kết thúc
+lang.auth.info.gps	Định vị
+lang.auth.info.h5scan	Trang web điều khiển xe mã qr
+lang.auth.info.lname	mã số
+lang.auth.info.lname_hint	Số điện thoại di động được ủy quyền
+lang.auth.info.lock	Chuyển khóa
+lang.auth.info.login	Đăng nhập tài khoản
+lang.auth.info.paswd2_hint	Xác nhận mật khẩu
+lang.auth.info.paswd_hint	Mật khẩu ủy quyền
+lang.auth.info.share	Cách chia sẻ
+lang.auth.info.share_addr	Chia sẻ vị trí xe trên WeChat
+lang.auth.info.share_wxapp	Ứng dụng chia sẻ nhỏ
+lang.auth.info.start	Bắt đầu tắt
+lang.auth.info.tid	xe được ủy quyền
+lang.auth.info.vecl_exp	Thời gian cho phép:
+lang.auth.info.watch	ID đồng hồ
+lang.auth.info.watchname	tên đồng hồ
+lang.auth.info.wxapp	Chia sẻ ứng dụng nhỏ
+lang.auth.info.wxappscan	Chia sẻ mã qr của một ứng dụng nhỏ
+lang.auth.info.wxh5	Chia sẻ trang web điều khiển xe hơi
+lang.auth.menu.authadd	Chế độ ủy quyền
+
+lang.auth.menu.auth_add_phone	Ủy quyền số điện thoại di động (tài khoản mới)
+lang.auth.menu.auth_add_share	Ủy quyền chia sẻ (đã có tài khoản)
+lang.auth.menu.auth_add_watch	ủy quyền đồng hồ thông minh
+lang.auth.menu.auth_add_wxapp	Ủy quyền WeChat Mini
+lang.auth.menu.authmng	Quản lý ủy quyền
+lang.auth.menu.authwxappscan	Chia sẻ mã qr của một ứng dụng nhỏ
+lang.auth.share.normal.desc	APP chia sẻ
+lang.auth.share.normal.title	Chia sẻ
+lang.ble.alert.bledoze.button1	Chắc chắn
+lang.ble.alert.bledoze.message	Ứng dụng chức năng nhập tiện ích Bluetooth phải thêm APP vào danh sách bỏ qua tối ưu hóa pin. Vui lòng nhấp vào "OK" và chọn "Có" trong hộp thoại "Bỏ qua tối ưu hóa pin" bật lên.
+lang.ble.alert.bledoze.title	Tối ưu hóa pin vào cửa không cần chìa khóa
+lang.ble.alert.blennotcon.button1	Hủy bỏ
+lang.ble.alert.blennotcon.button2	Mở ra
+lang.ble.alert.blennotcon.message	Xin vui lòng kết nối với bluetooth và sau đó hoạt động.
+lang.ble.alert.blennotcon.title	Hoạt động thất bại
+lang.ble.alert.bleopen.button1	Hủy bỏ
+lang.ble.alert.bleopen.button2	Mở ra
+lang.ble.alert.bleopen.message	Sau khi bluetooth được bật, ứng dụng sẽ tự động kết nối.
+lang.ble.alert.bleopen.title	Bluetooth mở
+lang.ble.alert.blepke.button1	Chắc chắn
+lang.ble.alert.blepke.button2	Hủy bỏ
+lang.ble.alert.blepke.message	1. Vui lòng bật cài đặt Bluetooth của điện thoại;\n2. Khi bị ảnh hưởng bởi các yếu tố môi trường bên ngoài, khoảng cách cảm nhận và thời gian phản hồi có thể bị ảnh hưởng.\nĐây là hiện tượng bình thường. thao tác kết nối nhanh chóng.
+lang.ble.alert.blepke.title	Cảnh báo sử dụng Bluetooth PKE
+lang.ble.alert.blescan.button1	Mở
+lang.ble.alert.blescan.button2	Hủy bỏ
+lang.ble.alert.blescan.message	Mở trang quét Bluetooth và kết nối Bluetooth theo cách thủ công?
+lang.ble.alert.blescan.title	Bluetooth không được kết nối
+
+lang.ble.apn.apn	APN
+lang.ble.apn.apn_paswd	Mật khẩu APN
+lang.ble.apn.apn_usr	tên người dùng APN
+lang.ble.apn.name	Tên Bluetooth
+lang.ble.apn.port	cổng
+lang.ble.apn.server	máy chủ
+
+lang.ble.alert.nearcar.message	Hãy đến chỗ chiếc xe và bật bluetooth lên!
+lang.ble.alert.nearcar.title	Bluetooth không kết nối
+lang.ble.alert.notble.message	Thiết bị của bạn không hỗ trợ bluetooth BLE, hoặc không cho phép ứng dụng!
+lang.ble.alert.notble.title	Bluetooth không hỗ trợ
+lang.ble.alert.openble.message	Làm ơn bật bluetooth lên!
+lang.ble.alert.openble.title	Lời khuyên
+lang.ble.alert.sendlog.message	Tải lên bản ghi bluetooth thành công!
+lang.ble.alert.sendlog.title	Tải lên thành công
+lang.ble.conn.dismsg	Cho dù bị ngắt kết nối
+lang.ble.conn.distitle	Ngắt thiết bị
+lang.ble.conn.setmsg	Vui lòng nhập mật khẩu kết nối
+lang.ble.conn.setpaswd	Mật khẩu
+lang.ble.conn.settitle	Kết nối các thiết bị
+lang.ble.conn.title	Kết nối bluetooth
+lang.ble.dict.st.1	Đã được mở
+lang.ble.dict.st.default	Đóng cửa
+lang.ble.info.auth	Quyền bluetooth
+lang.ble.info.blecon	Kết nối bluetooth
+lang.ble.info.key_303000	Nhấn gấp đôi vào thời gian trì hoãn
+lang.ble.info.key_303110	Khóa chiếc xe
+lang.ble.info.key_303115	Cái khóa
+lang.ble.info.key_303120	Khởi động
+lang.ble.info.key_303125	Tắt máy
+lang.ble.info.key_303130	Mở đuôi tàu
+lang.ble.info.key_303131	Đóng hộp
+lang.ble.info.key_303132	Lít cửa sổ
+lang.ble.info.key_303133	Xuống cửa sổ
+lang.ble.info.key_powdey	Sự trì hoãn hoạt động sau khi nạp điện
+lang.ble.info.key_powoff	Mất điện sau khi hoạt động
+lang.ble.info.not_set	Kích hoạt 1s
+lang.ble.info.power	Trạng thái bluetooth
+lang.ble.info.setpke_1	Rất gần
+lang.ble.info.setpke_2	Gần
+lang.ble.info.setpke_3	tương đối gần
+lang.ble.info.setpke_5	Bình thường
+lang.ble.info.setpke_7	tương đối xa
+lang.ble.info.setpke_8	Xa
+lang.ble.info.setpke_9	Rất xa
+lang.ble.info.setshake_1	Độ nhạy cao
+lang.ble.info.setshake_2	nhạy cảm
+lang.ble.info.setshake_3	Độ nhạy thấp
+lang.ble.info.setshake_5	Bình thường
+lang.ble.info.setshake_7	chậm hơn
+lang.ble.info.setshake_8	chậm
+lang.ble.info.setshake_9	Rất chậm
+lang.ble.menu.blebound	Ghép nối điện thoại Bluetooth
+lang.ble.menu.blehostset	Cấu hình PKE Bluetooth
+lang.ble.menu.blelock	Tự động đóng cửa
+lang.ble.menu.blelog	Tải lên nhật ký Bluetooth
+lang.ble.menu.blerole	Thiết lập quyền truy cập phía sau
+lang.ble.menu.bleset	cài đặt Bluetooth
+lang.ble.menu.bleshake	Lắc để đóng mở khoá
+lang.ble.menu.bleshakerate	lắc mạnh
+lang.ble.menu.bleunlock	Tự động mở khóa
+lang.ble.menu.bluetooth	Bluetooth
+lang.ble.menu.btlist	Quét Bluetooth
+lang.ble.menu.btnet	Thiết lập cảm ứng bluetooth
+lang.ble.menu.btpke	lối vào không cần chìa khóa
+lang.ble.menu.btpkerate	Khoảng cách cảm nhận tự động
+lang.ble.menu.btvirbate	Kết nối Bluetooth rung
+lang.ble.menu.shakelock	Lắc để đóng cửa xe
+lang.ble.menu.shakeunlock	Lắc ổ khóa lái xe
+lang.common.alert.commit.image	images/cmd_send.png
+lang.common.alert.commit.message	Gửi thành công
+lang.common.alert.commit.success	Gửi thành công
+lang.common.alert.commit.title	Hoạt động thành công
+lang.common.alert.invalidResponse.message	Trở về không hợp lệ
+lang.common.alert.invalidResponse.title	Sai lầm
+lang.common.alert.mkdir.message	Việc tạo tập tin bị lỗi, lưu trữ đầy hoặc không có quyền thao tác
+lang.common.alert.mkdir.title	Sai lầm
+lang.common.alert.need_query.message	Xin vui lòng truy vấn trước khi hành động
+lang.common.alert.need_query.title	Gợi ý
+lang.common.alert.not_open.message	Chức năng yêu cầu chưa được mở
+lang.common.alert.not_open.title	Gợi ý
+lang.common.alert.not_support.message	Chức năng yêu cầu không được hỗ trợ
+lang.common.alert.not_support.title	Gợi ý
+lang.common.alert.operator_confirm.button1	Hủy bỏ
+lang.common.alert.operator_confirm.button2	Thi hành
+lang.common.alert.operator_confirm.message	Cho dù chỉ thị!
+lang.common.alert.operator_confirm.title	Hoạt động xác nhận
+lang.common.alert.operator_success.message	Hoạt động thành công
+lang.common.alert.operator_success.title	Nhắc nhở
+lang.common.alert.query.message	Truy vấn thành công
+lang.common.alert.query.success	Hoạt động thành công
+lang.common.alert.query.title	Hoạt động thành công
+lang.common.alert.retry_confirm.button1	Hủy bỏ
+lang.common.alert.retry_confirm.button2	Thử lại
+lang.common.alert.retry_confirm.message	Chỉ thị thất bại cho dù thử lại!
+lang.common.alert.retry_confirm.title	Hoạt động xác nhận
+lang.common.alert.send.message	Phát lệnh thành công
+lang.common.alert.send.success	Hoạt động thành công
+lang.common.alert.send.title	Hoạt động thành công
+lang.common.alert.unknown.message	Không biết lỗi
+lang.common.alert.unknown.title	Sai lầm
+lang.common.alert.unzip.message	Việc giải nén tập tin bị lỗi, lưu trữ đầy hoặc không có quyền thao tác
+lang.common.alert.unzip.title	Sai lầm
+lang.common.auth.ble_confirm.button1	Cho phép
+lang.common.auth.ble_confirm.button2	Hủy bỏ
+lang.common.auth.ble_confirm.message	APP thu thập dữ liệu vị trí để hỗ trợ [" điều khiển phương tiện thông qua bluetooth BLE "], bluetooth 4.0 cần phải bật bluetooth và cấp phép định vị để kết nối với phương tiện. Cho phép ngay bây giờ?
+lang.common.auth.ble_confirm.title	Thông tin vị trí
+lang.common.auth.camera	Áp dụng quyền hạn máy ảnh, hãy bật thiết lập
+lang.common.auth.camera_confirm.button1	Cho phép
+lang.common.auth.camera_confirm.button2	Hủy bỏ
+lang.common.auth.camera_confirm.message	Để quét mã qr, phải cho phép máy ảnh và lưu trữ bên ngoài.
+lang.common.auth.camera_confirm.title	Áp dụng camera bị hạn chế
+lang.common.auth.local_confirm.button1	Cho phép
+lang.common.auth.local_confirm.button2	Hủy bỏ
+lang.common.auth.local_confirm.message	APP sẽ thu thập dữ liệu vị trí để hỗ trợ [" hiển thị vị trí của điện thoại di động trên bản đồ "], [điều hướng đến phương tiện] và [" điều khiển phương tiện thông qua bluetooth BLE "], chức năng này bị tắt hoặc không sử dụng sẽ không nhận được thông tin vị trí. Cho phép ngay bây giờ?
+lang.common.auth.local_confirm.title	Thông tin vị trí
+lang.common.ctrl.call	Phát sóng cuộc gọi
+lang.common.ctrl.dorlmid	Cửa trái trung tâm
+lang.common.ctrl.dorrmid	Cánh cửa phải
+lang.common.ctrl.history	Quỹ đạo
+lang.common.ctrl.horn	Tìm được xe
+lang.common.ctrl.learn	Tìm hiểu điều khiển từ xa
+lang.common.ctrl.local	Vị trí
+lang.common.ctrl.local2	Truy vấn vị trí
+lang.common.ctrl.lock	Trại được
+lang.common.ctrl.lockunlock	Phòng thủ/rút lui
+lang.common.ctrl.more	Nhiều hơn
+lang.common.ctrl.msg	Tin tức
+lang.common.ctrl.mymsg	Tin nhắn của tôi
+lang.common.ctrl.page	Cao cấp
+lang.common.ctrl.painc	Tìm được xe
+lang.common.ctrl.phone	Số điện thoại di động
+lang.common.ctrl.savegeo	Bảo quản hàng rào điện tử
+lang.common.ctrl.shop	Cửa hàng
+lang.common.ctrl.start	Khởi động
+lang.common.ctrl.stop	Tắt máy
+lang.common.ctrl.task	Cuộc hẹn
+lang.common.ctrl.taskstop	Cuộc hẹn tắt
+lang.common.ctrl.tire	Lốp trơn gỗ dán
+lang.common.ctrl.trunk	Va li
+lang.common.ctrl.twndclose	Cửa sổ trần
+lang.common.ctrl.twndopen	Cửa sổ mái
+lang.common.ctrl.unlock	CheFang
+lang.common.ctrl.untrunk	Đóng hộp
+lang.common.ctrl.warn	Cảnh sát
+lang.common.ctrl.wnddown	Xuống cửa sổ
+lang.common.ctrl.wndup	Lít cửa sổ
+lang.common.keys.active	Kích hoạt
+lang.common.keys.add	thêm
+lang.common.keys.agree	Đồng ý
+lang.common.keys.authorize	Ủy quyền
+lang.common.keys.back	Trở về
+lang.common.keys.bind	trị
+lang.common.keys.bklist	Quay lại danh sách
+lang.common.keys.cancel	Hủy bỏ
+lang.common.keys.change	Sửa đổi
+lang.common.keys.clear	Làm sạch
+lang.common.keys.colon	:
+lang.common.keys.command	Hướng dẫn
+lang.common.keys.confirm	Xác nhận
+lang.common.keys.connect	Kết nối
+lang.common.keys.delete	xóa bỏ
+lang.common.keys.download	Tải về
+lang.common.keys.end	Kết thúc
+lang.common.keys.finish	Hoàn thành
+lang.common.keys.from	từ
+lang.common.keys.gps	Định vị
+lang.common.keys.hisqry	kiểm tra ngày
+lang.common.keys.info	Thông tin
+lang.common.keys.km	km
+lang.common.keys.later	Sau đó
+lang.common.keys.learn	Kiểm tra
+lang.common.keys.list	Danh sách
+lang.common.keys.lock	Lock
+lang.common.keys.meter	mét
+lang.common.keys.modify	Sửa
+lang.common.keys.more	Nhiều hơn
+lang.common.keys.morectrl	Nhiều chức năng hơn
+lang.common.keys.move	Di cư
+lang.common.keys.my	Của tôi
+lang.common.keys.next	Bước tiếp theo
+lang.common.keys.next_page	Trang tiếp theo
+lang.common.keys.notify	Gợi ý
+lang.common.keys.ok	Chắc chắn
+lang.common.keys.pre_page	Trang trước
+lang.common.keys.query	kiểm tra
+lang.common.keys.refresh	Ngay lập tức làm mới
+lang.common.keys.register	Đăng ký ngay bây giờ
+lang.common.keys.remove	Xoá bỏ
+lang.common.keys.reset	Cài đặt lại 
+lang.common.keys.retry	Thử lại
+lang.common.keys.save	Bảo lưu
+lang.common.keys.savegeo	Bảo vệ hàng rào
+lang.common.keys.select	Sự lựa chọn
+lang.common.keys.send	gửi
+lang.common.keys.set	Bảo lưu
+lang.common.keys.setting	Thiết lập
+lang.common.keys.share	Chia sẻ
+lang.common.keys.start	Start
+lang.common.keys.submit	Được gửi đi.
+lang.common.keys.switch	đổi
+lang.common.keys.to	đến
+lang.common.keys.unbind	Giải trói
+lang.common.keys.update	cập nhật
+lang.common.keys.version	Phiên bản
+lang.common.txn.build_make	thương hiệu
+lang.common.txn.build_model	Mô hình của máy
+lang.common.txn.build_release	Phiên bản
+lang.common.txn.ret_code	Mã đáp ứng
+lang.common.txn.ret_msg	tin nhắn phản hồi
+lang.common.txn.rsp_delay	Thời gian đáp ứng
+lang.common.unit.12hour	12 giờ
+lang.common.unit.15day	15 ngày
+lang.common.unit.1day	1 ngày
+lang.common.unit.1hour	1 giờ
+lang.common.unit.1mon	1 tháng
+lang.common.unit.1week	1 tuần
+lang.common.unit.1year	1 năm
+lang.common.unit.30min	30 phút
+lang.common.unit.3day	3 ngày
+lang.common.unit.5day	5 ngày
+lang.common.unit.L	L
+lang.common.unit.L100KM	L/100KM
+lang.common.unit.L2	/L
+lang.common.unit.date_unimlined	Vĩnh viễn
+lang.common.unit.day	Chúa ơi
+lang.common.unit.hkm	KM/H
+lang.common.unit.hour	khi
+lang.common.unit.hour2	Tiếng đồng hồ
+lang.common.unit.hour3	(tiếng)
+lang.common.unit.kap	KAP
+lang.common.unit.km	KM
+lang.common.unit.km2	(KM)
+lang.common.unit.m3	Chữ m ³
+lang.common.unit.minute	phút
+lang.common.unit.minute2	phút
+lang.common.unit.money	Đô la
+lang.common.unit.month	tháng
+lang.common.unit.month2	Một tháng
+lang.common.unit.pm25	μ g/m3
+lang.common.unit.sec	giây
+lang.common.unit.temp	°
+lang.common.unit.temp2	°C
+lang.common.unit.temp3	(C)
+lang.common.unit.times	lần
+lang.common.unit.volt	V.
+lang.common.unit.volt3	(V)
+lang.device.303400.restart	Khởi động lại thiết bị
+lang.device.303400.title	Thiết lập lại khẩn cấp
+lang.device.303410.delay	Thời gian khởi động
+lang.device.303410.delay_00	0 giây
+lang.device.303410.delay_05	0.5 giây
+lang.device.303410.delay_06	0.6 giây
+lang.device.303410.delay_07	0.7 giây
+lang.device.303410.delay_08	0.8 giây
+lang.device.303410.delay_09	0,9 giây
+lang.device.303410.delay_10	1.0 giây
+lang.device.303410.delay_100	10,0 giây
+lang.device.303410.delay_11	1.1 giây
+lang.device.303410.delay_12	2 giây
+lang.device.303410.delay_13	Khoảng 1.3 giây
+lang.device.303410.delay_14	140 giây
+lang.device.303410.delay_15	1 giây rưỡi
+lang.device.303410.delay_150	15 giây
+lang.device.303410.delay_16	1.6 giây
+lang.device.303410.delay_17	1.7 giây
+lang.device.303410.delay_18	1.8 giây
+lang.device.303410.delay_19	1.9 giây
+lang.device.303410.delay_20	2.0 giây
+lang.device.303410.delay_21	2.1 giây
+lang.device.303410.delay_22	2.2 giây
+lang.device.303410.delay_23	2.3 giây
+lang.device.303410.delay_24	, 40 giây
+lang.device.303410.delay_25	2.5 giây
+lang.device.303410.delay_26	260 giây
+lang.device.303410.delay_27	Tới 2.7 giây
+lang.device.303410.delay_28	2.8 giây
+lang.device.303410.delay_29	2.9 giây
+lang.device.303410.delay_30	Giới 3.0 giây
+lang.device.303410.delay_31	3.1 giây
+lang.device.303410.delay_32	Tới 3.2 giây
+lang.device.303410.delay_33	3.3 giây
+lang.device.303410.delay_34	3.4 giây
+lang.device.303410.delay_35	3, 5 giây
+lang.device.303410.delay_36	3.6 giây
+lang.device.303410.delay_37	3.7 giây
+lang.device.303410.delay_38	Hưởng lợi giây
+lang.device.303410.delay_39	3.9 giây
+lang.device.303410.delay_40	… phương giây
+lang.device.303410.delay_41	4,1 giây
+lang.device.303410.delay_42	Ra 4.2 giây
+lang.device.303410.delay_43	4.3 giây
+lang.device.303410.delay_44	4.4 giây
+lang.device.303410.delay_45	Bốn giây
+lang.device.303410.delay_46	4.6 giây
+lang.device.303410.delay_47	4.7 giây
+lang.device.303410.delay_48	4.8 giây
+lang.device.303410.delay_49	4,9 giây
+lang.device.303410.delay_50	5,0 giây
+lang.device.303410.delay_51	5.1 giây
+lang.device.303410.delay_52	5.2 giây
+lang.device.303410.delay_53	5.3 giây
+lang.device.303410.delay_54	5.4 giây
+lang.device.303410.delay_55	Đến 5.5 giây
+lang.device.303410.delay_56	5,6 giây
+lang.device.303410.delay_57	5.7 giây
+lang.device.303410.delay_58	5.8 giây
+lang.device.303410.delay_59	5,9 giây
+lang.device.303410.delay_60	6,0 giây
+lang.device.303410.delay_61	6.1 giây
+lang.device.303410.delay_62	6.2 giây
+lang.device.303410.delay_63	6.3 giây
+lang.device.303410.delay_64	6.4 giây
+lang.device.303410.delay_65	Thiệu vài giây
+lang.device.303410.delay_66	6.6 giây
+lang.device.303410.delay_67	6.7 giây
+lang.device.303410.delay_68	6.8 giây
+lang.device.303410.delay_69	6.9 giây
+lang.device.303410.delay_70	Đó giây
+lang.device.303410.delay_71	7.1 giây
+lang.device.303410.delay_72	7.2 giây
+lang.device.303410.delay_73	7,3 giây
+lang.device.303410.delay_74	Là 7.4 giây
+lang.device.303410.delay_75	7.5 giây
+lang.device.303410.delay_76	7.6 giây
+lang.device.303410.delay_77	7.7 giây
+lang.device.303410.delay_78	7,8 giây
+lang.device.303410.delay_79	7.9 giây
+lang.device.303410.delay_80	8,0 giây
+lang.device.303410.delay_81	8.1 giây
+lang.device.303410.delay_82	8.2 giây
+lang.device.303410.delay_83	8.3 giây
+lang.device.303410.delay_84	84 giây
+lang.device.303410.delay_85	8.5 giây
+lang.device.303410.delay_86	8,6 giây
+lang.device.303410.delay_87	8,7 giây
+lang.device.303410.delay_88	8.8 giây
+lang.device.303410.delay_89	8,9 giây
+lang.device.303410.delay_90	9,0 giây
+lang.device.303410.delay_91	9.1 giây
+lang.device.303410.delay_92	9,2 giây
+lang.device.303410.delay_93	9.3 giây
+lang.device.303410.delay_94	9,4 giây
+lang.device.303410.delay_95	9.5 giây
+lang.device.303410.delay_96	9,6 giây
+lang.device.303410.delay_97	9.7 giây
+lang.device.303410.delay_98	9.8 giây
+lang.device.303410.delay_99	9,9 giây
+lang.device.303410.delay_c	Mùa thu
+lang.device.303410.delay_d	Mùa đông
+lang.device.303410.delay_s	Mùa hè
+lang.device.303413.delay	Trì hoãn thời gian
+lang.device.303413.delay_10	10 phút
+lang.device.303413.delay_15	15 phút
+lang.device.303413.delay_20	20 phút
+lang.device.303413.delay_30	30 phút
+lang.device.303413.delay_40	40 phút
+lang.device.303413.delay_45	45 phút
+lang.device.303413.delay_5	5 phút
+lang.device.303413.delay_60	60 phút
+lang.device.303413.start	Thời gian khởi động
+lang.device.303420.4660	Khóa cửa
+lang.device.303420.4661	Cách mở khóa
+lang.device.303420.4662	Mở hộp sau
+lang.device.303420.4663	Thời gian khởi động
+lang.device.303420.4664	không
+lang.device.303420.4665	Dữ liệu điều khiển phương tiện
+lang.device.303420.4666	Chuyển đổi chức năng PKERKE
+lang.device.303420.4667	không
+lang.device.303420.4668	Chế độ phát hiện nhiên liệu JEEP
+lang.device.303420.4669	ACC chậm trễ
+lang.device.303420.466A	Cung cấp thêm năng lượng
+lang.device.303430.delay0	Nhấn và giữ
+lang.device.303420.466C	Phát hiện kênh P
+lang.device.303420.466D	Cạnh cửa giảm
+lang.device.303420.466E	Trạng thái khóa giảm
+lang.device.303420.466F	RKE sau khi mở khóa APP
+lang.device.303420.4670	Một phím cơ khí/xe gốc
+lang.device.303420.4671	Cửa báo động
+lang.device.303420.4672	Điều khiển từ xa điều khiển từ xa khởi động
+lang.device.303420.4673	Điều khiển từ xa tắt số lần khóa cửa
+lang.device.303420.4674	Nguồn năng lượng khi khóa cửa đã tắt
+lang.device.303420.4675	Loại cửa
+lang.device.303420.4676	Tín hiệu bơm dầu là tín hiệu chống
+lang.device.303420.4677	Điều khiển từ xa quyền lực
+lang.device.303420.4678	Thay thế dữ liệu tốc độ
+lang.device.303420.4679	không
+lang.device.303420.467A	Điều khiển dòng điều khiển điều khiển từ xa thiết lập
+lang.device.303420.467B	Điều khiển từ xa bắt đầu mở khóa tắt
+lang.device.303420.467C	Chức năng tay nắm cửa
+lang.device.303420.467D	không
+lang.device.303420.467E	Mạng không hoạt động
+lang.device.303420.467F	không
+lang.device.303420.4680	Khởi động
+lang.device.303420.4681	Chế độ phát hiện nhiên liệu không có
+lang.device.303420.4682	Ánh sáng hướng dẫn mở cửa
+lang.device.303420.4683	Cửa xe mở cửa không khóa
+lang.device.303420.4684	Điều khiển từ xa cho phép PKE
+lang.device.303420.4685	không
+lang.device.303420.4686	không
+lang.device.303420.4687	không
+lang.device.303420.4688	không
+lang.device.303420.4689	không
+lang.device.303420.468A	không
+lang.device.303420.468B	không
+lang.device.303420.468C	không
+lang.device.303420.468D	không
+lang.device.303420.468E	không
+lang.device.303420.468F	không
+lang.device.303420.4690	Chế độ im lặng
+lang.device.303420.4691	Khóa cửa sổ lại
+lang.device.303420.4692	Thời gian khởi động điều khiển từ xa
+lang.device.303420.4693	Honda khóa cửa sổ
+lang.device.303420.4694	Phanh đặt khóa tắt mở khóa
+lang.device.303420.4695	Bắt đầu phòng thủ
+lang.device.303420.4696	Trên trình tự khởi động
+lang.device.303420.4697	Bắt đầu thời gian chờ đợi
+lang.device.303420.4698	ACCON một phím
+lang.device.303420.4699	Chế độ cửa sổ
+lang.device.303420.469A	Nâng lên cửa sổ nguồn cung cấp
+lang.device.303420.469B	Mở khóa nguồn cung cấp
+lang.device.303420.469C	không
+lang.device.303420.469D	Giới hạn bắt đầu
+lang.device.303420.469E	Tự động khóa
+lang.device.303420.469F	Chế độ PKERKE
+lang.device.303420.alert_query.message	Xin vui lòng truy vấn trước khi lưu
+lang.device.303420.alert_query.title	Lỗi nhập
+lang.device.303420.tab1	Thiết lập một
+lang.device.303420.tab2	Thiết lập thứ hai
+lang.device.303420.tab3	Thiết lập ba
+lang.device.303420.tab4	Thiết lập bốn
+lang.device.303426.blepke	Hoạt động PKE.
+lang.device.303426.blesw	Chức năng mở
+lang.device.303426.findlight	Tìm kiếm đèn flash nhắc nhở
+lang.device.303426.findsound	Còi xe cảnh báo
+lang.device.303426.gdlock	Gài số D
+lang.device.303426.gpson	Định vị GPS
+lang.device.303426.gpunlock	Số P mở khóa
+lang.device.303426.keycheck	Kết xuất dây phát hiện chìa khóa
+lang.device.303426.keychk10	ACC/ on-call tắt
+lang.device.303426.keychk15	Đầu ra phụ trợ ly hợp
+lang.device.303426.keychk20	Khởi động từ xa - phanh bị hỏng
+lang.device.303426.keychk30	Tùy chọn dành riêng 1
+lang.device.303426.keychk5	Mở khóa - khóa xe bị hỏng
+lang.device.303426.lckuwnd	Kéo dài khóa cửa sổ
+lang.device.303426.lockuwnd	Khóa xe và đóng cửa sổ
+lang.device.303426.lockvoic	Phản hồi từ khóa cửa
+lang.device.303426.okeyuwnd	Khóa cửa sổ bằng một chìa khóa
+lang.device.303426.ulkdwnd	Kéo dài mở cửa sổ xuống
+lang.device.303426.wnddtime	Cửa sổ điều khiển từ xa
+lang.device.303426.wndsp10	10%
+lang.device.303426.wndsp15	15%
+lang.device.303426.wndsp20	20%
+lang.device.303426.wndsp25	25%
+lang.device.303426.wndsp30	30 phần trăm
+lang.device.303426.wndsp5	5%
+lang.device.303426.wndtm1	0.5 giây
+lang.device.303426.wndtm12	6 giây
+lang.device.303426.wndtm16	8 giây
+lang.device.303426.wndtm2	1 giây
+lang.device.303426.wndtm20	10 giây
+lang.device.303426.wndtm24	12 giây
+lang.device.303426.wndtm30	15 giây
+lang.device.303426.wndtm4	2 giây
+lang.device.303426.wndtm8	4 giây
+lang.device.303426.wnducent	Mở cửa sổ
+lang.device.303426.wndutime	Điều khiển từ xa cửa sổ
+lang.device.303430.delay	Thời gian
+lang.device.303430.delay_10	Một lần 1.0 giây
+lang.device.303430.delay_15	1, 5 giây
+lang.device.303430.delay_20	2.0 giây tại một thời điểm
+lang.device.303430.delay_2_10	Khoảng cách giữa 2 lần là 1.0 giây
+lang.device.303430.delay_2_15	Hai lần cách nhau 1.5 giây
+lang.device.303430.delay_2_20	Khoảng cách 2, 0 giây
+lang.device.303430.delay_2_25	Khoảng cách 2, 5 giây
+lang.device.303430.delay_2_3	Khoảng cách 0, 3 giây
+lang.device.303430.delay_2_30	Khoảng cách 3 giây
+lang.device.303430.delay_25	2, 5 giây
+lang.device.303430.delay_2_5	Khoảng cách giữa 2 lần là 0.5 giây
+lang.device.303430.delay_3	0.3 giây
+lang.device.303430.delay_30	Trong 3 giây
+lang.device.303430.delay_5	Một 0.5 giây
+lang.device.303430.times	Số lượt truy cập
+lang.device.303431.mode	Chế độ hoạt động
+lang.device.303431.mode1	Kéo dài
+lang.device.303431.mode2	Liên tục
+lang.device.303532.call	gọi
+lang.device.303532.phone	Nghe lén điện thoại
+lang.device.303532.time_10	10 phút
+lang.device.303532.time_20	20 phút
+lang.device.303532.time_3	3 phút
+lang.device.303532.time_30	30 phút
+lang.device.303532.time_40	40 phút
+lang.device.303532.time_5	5 phút
+lang.device.303532.time_50	50 phút
+lang.device.303532.time_60	60 phút
+lang.device.303532.vecl_time	Nghe thời gian
+lang.device.303534.keep	Thời gian/giây
+lang.device.303534.speed	Tốc độ tối đa /KMH
+lang.device.303535.volt	Điện áp báo động
+lang.device.303538.level_0	chế độ im lặng
+lang.device.303538.level_1	tiếng nhỏ
+lang.device.303538.level_2	Tương đối nhỏ
+lang.device.303538.level_3	bình thường
+lang.device.303538.level_4	Tiếng to
+lang.device.303538.level_5	Tương đối to
+lang.device.303551.enable	Công tắc GPS
+lang.device.303551.geofence	Hàng rào điện tử
+lang.device.303551.gps	Công tắc GPS
+lang.device.alert.100101.message	Đã thêm thiết bị thành công
+lang.device.alert.100101.success	Hoạt động thành công
+lang.device.alert.100101.title	Hoạt động thành công
+lang.device.alert.100104_confirm.button1	xóa bỏ
+lang.device.alert.100104_confirm.button2	Hủy bỏ
+lang.device.alert.100104_confirm.message	Xóa phương tiện?
+lang.device.alert.100104_confirm.title	Xác nhận hoạt động
+lang.device.alert.100104.message	Đã xóa thiết bị thành công
+lang.device.alert.100104.success	Hoạt động thành công
+lang.device.alert.100104.title	Hoạt động thành công
+lang.device.alert.101050.message	Đã thêm hẹn giờ khởi động xe thành công!
+lang.device.alert.101050.title	Đã thêm thành công
+lang.device.alert.101051.message	Xóa lệnh hẹn giờ khởi động xe thành công!
+lang.device.alert.101051.title	Xóa thành công
+
+lang.device.alert.101052.message	Hẹn cập nhật đã khởi động thành công!
+lang.device.alert.101052.title	Cập nhật thành công
+lang.device.alert.103010.message	Thiết lập hộp số thành công
+lang.device.alert.103010.success	Hoạt động thành công
+lang.device.alert.103010.title	Hoạt động thành công
+
+lang.device.alert.103011.message	Thông tin xe được cập nhật thành công
+lang.device.alert.103011.success	Hoạt động thành công
+lang.device.alert.103011.title	Hoạt động thành công
+lang.device.alert.103012.message	Thông tin xe được cập nhật thành công
+lang.device.alert.103012.success	Hoạt động thành công
+lang.device.alert.103012.title	Hoạt động thành công
+lang.device.alert.103013.message	Cập nhật thông tin chủ xe thành công
+lang.device.alert.103013.success	Hoạt động thành công
+lang.device.alert.103013.title	Hoạt động thành công
+lang.device.alert.103015.message	Thông tin bảo hiểm được cập nhật thành công
+lang.device.alert.103015.success	Hoạt động thành công
+lang.device.alert.103015.title	Hoạt động thành công
+lang.device.alert.103016.message	Thông tin xe được cập nhật thành công
+lang.device.alert.103016.success	Hoạt động thành công
+lang.device.alert.103016.title	Hoạt động thành công
+lang.device.alert.103017.message	Cập nhật Bluetooth PKE thành công
+lang.device.alert.103017.success	PKE thiết lập thành công
+lang.device.alert.103017.title	Hoạt động thành công
+lang.device.alert.103018.message	Đặt logo ô tô thành công
+lang.device.alert.103018.success	Đặt logo ô tô thành công
+lang.device.alert.103018.title	Hoạt động thành công
+lang.device.alert.103210_confirm.button1	xóa bỏ
+lang.device.alert.103210_confirm.button2	Hủy bỏ
+lang.device.alert.103210_confirm.message	Xóa hành trình này? Nó không thể được phục hồi sau khi xóa!
+lang.device.alert.103210_confirm.title	Xác nhận hoạt động
+lang.device.alert.103210.message	Xóa lịch sử hành trình thành công
+lang.device.alert.103210.title	Hoạt động thành công
+lang.device.alert.103211_confirm.button1	xóa bỏ
+lang.device.alert.103211_confirm.button2	Hủy bỏ
+lang.device.alert.103211_confirm.message	Xóa bản ghi cảnh báo? Nó không thể được phục hồi sau khi xóa!
+lang.device.alert.103211_confirm.title	Xác nhận hoạt động
+lang.device.alert.103211.message	Xóa cảnh báo thành công
+lang.device.alert.103211.title	Hoạt động thành công
+lang.device.alert.302110.message	Mô-đun biểu tượng cập nhật thành công
+lang.device.alert.302110.success	Hoạt động thành công
+lang.device.alert.302110.title	Hoạt động thành công
+lang.device.alert.303099_set.message	Cài đặt cấu hình chống trộm thành công
+lang.device.alert.303099_set.title	Hoạt động thành công
+lang.device.alert.303101_confirm.button1	Gửi đi
+lang.device.alert.303101_confirm.button2	Hủy bỏ
+lang.device.alert.303101_confirm.message	Gửi lệnh tìm kiếm.
+lang.device.alert.303101_confirm.title	Hoạt động xác nhận
+lang.device.alert.303101.image	images/cmd_suc.png
+lang.device.alert.303101.message	Lệnh tìm kiếm ô tô đã được gửi thành công
+lang.device.alert.303101.success	Lệnh tìm kiếm ô tô đã được gửi thành công
+lang.device.alert.303101.title	Thao tác thành công
+lang.device.alert.303103_confirm.button1	Gửi đi
+lang.device.alert.303103_confirm.button2	Hủy bỏ
+lang.device.alert.303103_confirm.message	Có gửi lệnh điều chỉnh điều khiển từ xa hay không
+lang.device.alert.303103_confirm.title	Xác nhận hoạt động
+lang.device.alert.303103.message	Học lệnh điều khiển từ xa đã được gửi thành công
+lang.device.alert.303103.title	Hoạt động thành công
+lang.device.alert.303104_confirm.button1	Chắc chắn
+lang.device.alert.303104_confirm.button2	Hủy bỏ
+lang.device.alert.303104_confirm.message	Bật đèn pha hay không?
+lang.device.alert.303104_confirm.title	Hoạt động xác nhận
+lang.device.alert.303104.message	Đèn pha lệnh gửi thành công
+lang.device.alert.303104.title	Hoạt động thành công
+lang.device.alert.303105_confirm.button1	Chắc chắn
+lang.device.alert.303105_confirm.button2	Hủy bỏ
+lang.device.alert.303105_confirm.message	Bật âm thanh?
+lang.device.alert.303105_confirm.title	Hoạt động xác nhận
+lang.device.alert.303105.message	Chỉ thị âm thanh gửi thành công
+lang.device.alert.303105.title	Hoạt động thành công
+lang.device.alert.303106_confirm.button1	Chắc chắn
+lang.device.alert.303106_confirm.button2	Hủy bỏ
+lang.device.alert.303106_confirm.message	Cho dù máy lạnh?
+lang.device.alert.303106_confirm.title	Hoạt động xác nhận
+lang.device.alert.303106.message	Máy lạnh lệnh gửi thành công
+lang.device.alert.303106.title	Hoạt động thành công
+lang.device.alert.303110_confirm.button1	Gửi đi
+lang.device.alert.303110_confirm.button2	Hủy bỏ
+lang.device.alert.303110_confirm.message	Hãy chắc chắn để bảo vệ mục tiêu.
+lang.device.alert.303110_confirm.title	Hoạt động xác nhận
+lang.device.alert.303110.image	images/cmd_suc.png
+lang.device.alert.303110.message	Lệnh phòng thủ đã được gửi thành công
+lang.device.alert.303110.success	Gia cố phương tiện thành công
+lang.device.alert.303110.title	Hoạt động thành công
+lang.device.alert.303111.image	images/cmd_suc.png
+lang.device.alert.303111.message	Lệnh nâng cao cửa sổ đã được gửi
+lang.device.alert.303111.success	Cửa sổ được bảo vệ thành công
+lang.device.alert.303111.title	Hoạt động thành công
+lang.device.alert.303115_confirm.button1	Gửi đi
+lang.device.alert.303115_confirm.button2	Hủy bỏ
+lang.device.alert.303115_confirm.message	Lưu ý: không cho phép phương tiện trong các tình huống nguy hiểm như tiếp nhiên liệu hoặc bảo trì sử dụng chức năng này.
+lang.device.alert.303115_confirm.title	Hoạt động xác nhận
+lang.device.alert.303115.image	images/cmd_suc.png
+lang.device.alert.303115.message	Lệnh vô hiệu hóa đã được gửi thành công
+lang.device.alert.303115.success	Vô hiệu hóa xe thành công
+lang.device.alert.303115.title	Hoạt động thành công
+lang.device.alert.303116.image	images/cmd_suc.png
+lang.device.alert.303116.message	Lệnh hạ cánh đã gửi thành công
+lang.device.alert.303116.success	Xe ô tô loại bỏ cửa sổ thành công
+lang.device.alert.303116.title	Hoạt động thành công
+lang.device.alert.303120_confirm.button1	Khởi động
+lang.device.alert.303120_confirm.button2	Hủy bỏ
+lang.device.alert.303120_confirm.message	Xin vui lòng xác nhận xe ô tô ở đúng bánh xe, cấm xe trong các trường hợp nguy hiểm như bảo trì và tiếp nhiên liệu, hoặc tất cả các hậu quả của bản thân mình!
+lang.device.alert.303120_confirm.title	Gợi ý khởi động
+lang.device.alert.303120_confirm.txncode	303120
+lang.device.alert.303120_gearbox_alert.message	Không thiết lập hộp số, xin vui lòng thiết lập hộp số
+lang.device.alert.303120_gearbox_alert.title	Gợi ý
+lang.device.alert.303120_gearbox_confirm.button1	Khởi động
+lang.device.alert.303120_gearbox_confirm.button2	Hủy bỏ
+lang.device.alert.303120_gearbox_confirm.message	Xin vui lòng xác nhận rằng các phương tiện đang trong tình trạng trống, nếu không tất cả các hậu quả của bản thân!
+lang.device.alert.303120_gearbox_confirm.title	Hoạt động xác nhận
+lang.device.alert.303120.image	images/cmd_suc.png
+lang.device.alert.303120.message	Lệnh khởi động xe gửi đi thành công
+lang.device.alert.303120.success	Động cơ khởi động thành công
+lang.device.alert.303120.title	Hoạt động thành công
+lang.device.alert.303120_wait.button1	Chờ đợi
+lang.device.alert.303120_wait.button2	Hủy bỏ
+lang.device.alert.303120_wait.message	Chiếc xe đã nhận được chỉ dẫn, nhận kết quả khởi động quá giờ! Tiếp tục chờ kết quả hoạt động?
+lang.device.alert.303120_wait.title	Chờ xác nhận
+lang.device.alert.303121.image	images/cmd_suc.png
+lang.device.alert.303121.message	Bắt đầu rút lệnh gửi thành công
+lang.device.alert.303121.success	Động cơ khởi động thành công
+lang.device.alert.303121.title	Hoạt động thành công
+lang.device.alert.303122.image	images/cmd_suc.png
+lang.device.alert.303122.message	Khởi động lệnh thả cửa sổ gửi thành công
+lang.device.alert.303122.success	Động cơ khởi động thành công
+lang.device.alert.303122.title	Hoạt động thành công
+lang.device.alert.303123_confirm.button1	Khởi động
+lang.device.alert.303123_confirm.button2	Hủy bỏ
+lang.device.alert.303123_confirm.message	Xin vui lòng xác nhận xe ô tô ở đúng bánh xe, cấm xe trong các trường hợp nguy hiểm như bảo trì và tiếp nhiên liệu, hoặc tất cả các hậu quả của bản thân mình!
+lang.device.alert.303123_confirm.title	Nhiên liệu nóng nhắc nhở
+lang.device.alert.303124_confirm.button1	Gửi đi
+lang.device.alert.303124_confirm.button2	Hủy bỏ
+lang.device.alert.303124_confirm.message	Nếu tất cả các hậu quả của sự trì hoãn, cho dù nó là tắt?
+lang.device.alert.303124_confirm.title	Cảnh báo cháy
+lang.device.alert.303124.message	Lệnh tắt đã được gửi
+lang.device.alert.303124.success	Hoạt động thành công
+lang.device.alert.303124.title	Hoạt động thành công
+lang.device.alert.303125_confirm.button1	Gửi đi
+lang.device.alert.303125_confirm.button2	Hủy bỏ
+lang.device.alert.303125_confirm.message	Nếu tất cả các hậu quả của sự trì hoãn, cho dù nó là tắt?
+lang.device.alert.303125_confirm.title	Tắt lời khuyên
+lang.device.alert.303125.image	images/cmd_suc.png
+lang.device.alert.303125.message	Lệnh tắt máy gửi đi thành công
+lang.device.alert.303125.success	Tắt động cơ thành công
+lang.device.alert.303125.title	Hoạt động thành công
+lang.device.alert.303126.image	images/cmd_suc.png
+lang.device.alert.303126.message	Lệnh bảo vệ đã được gửi
+lang.device.alert.303126.success	Động cơ tắt thành công
+lang.device.alert.303126.title	Hoạt động thành công
+lang.device.alert.303127.image	images/cmd_suc.png
+lang.device.alert.303127.message	Khóa cửa sổ lệnh gửi thành công
+lang.device.alert.303127.success	Động cơ tắt thành công
+lang.device.alert.303127.title	Hoạt động thành công
+lang.device.alert.303130_close.message	Lệnh đóng cửa đã gửi thành công
+lang.device.alert.303130_close.title	Hoạt động thành công
+lang.device.alert.303130_confirm.button1	Gửi đi
+lang.device.alert.303130_confirm.button2	Hủy bỏ
+lang.device.alert.303130_confirm.message	Lưu ý: Đối với xe không có cửa cốp chỉnh điện, sau khi mở cốp phải đóng và khóa cốp bằng tay.
+lang.device.alert.303130_confirm.title	Xác nhận hoạt động
+lang.device.alert.303130.image	images/cmd_suc.png
+lang.device.alert.303130.message	Lệnh cốp đã được gửi thành công
+lang.device.alert.303130.success	Khoang hành lý gửi đi thành công
+lang.device.alert.303130.title	Hoạt động thành công
+lang.device.alert.303131_confirm.button1	Gửi đi
+lang.device.alert.303131_confirm.button2	Hủy bỏ
+lang.device.alert.303131_confirm.message	Lưu ý: Hãy đảm bảo rằng không có vật gì khác bị kẹt trong cốp xe.
+lang.device.alert.303131_confirm.title	Xác nhận hoạt động
+lang.device.alert.303131.image	images/cmd_suc.png
+lang.device.alert.303131.message	Lệnh đóng cốp xe đã được gửi thành công
+lang.device.alert.303131.success	Vali đóng một nửa thành công
+lang.device.alert.303131.title	Hoạt động thành công
+lang.device.alert.303132_confirm.button1	gửi
+lang.device.alert.303132_confirm.button2	Hủy bỏ
+lang.device.alert.303132_confirm.message	Không đưa đầu hoặc tay ra phía cửa sổ để tránh bị kẹp. Gửi lệnh đóng cửa sổ?
+lang.device.alert.303132_confirm.title	Nhắc nhở
+lang.device.alert.303132.image	images/cmd_suc.png
+lang.device.alert.303132.message	Lệnh đóng cửa kính gửi đi thành công
+lang.device.alert.303132.success	Đóng cửa kính xe thành công
+lang.device.alert.303132.title	Hoạt động thành công
+lang.device.alert.303133_confirm.button1	gửi
+lang.device.alert.303133_confirm.button2	Hủy bỏ
+lang.device.alert.303133_confirm.message	Hãy giữ đồ có giá trị của bạn trong xe an toàn. Bạn có chắc chắn muốn gửi lệnh mở cửa sổ không?
+lang.device.alert.303133_confirm.title	Nhắc nhở
+lang.device.alert.303133.image	images/cmd_suc.png
+lang.device.alert.303133.message	Lệnh mở cửa kính gửi đi thành công
+lang.device.alert.303133.success	Mở cửa kính thành công
+lang.device.alert.303133.title	Thao tác thành công
+lang.device.alert.303134.image	images/cmd_suc.png
+lang.device.alert.303134.message	Lệnh mở cửa sổ đã gửi thành công
+lang.device.alert.303134.success	Xe hơi mở cửa thành công
+lang.device.alert.303134.title	Hoạt động thành công
+lang.device.alert.303135.image	images/cmd_suc.png
+lang.device.alert.303135.message	Lệnh tắt cửa sổ đã được gửi
+lang.device.alert.303135.success	Xe hơi đóng cửa thành công
+lang.device.alert.303135.title	Hoạt động thành công
+lang.device.alert.303136.message	Lệnh mở cửa sau bên trái thành công
+lang.device.alert.303136.title	Thao tác thành công
+lang.device.alert.303137.message	Lệnh cửa giữa bên phải đã được gửi thành công
+lang.device.alert.303137.title	Hoạt động thành công
+lang.device.alert.303141.image	images/cmd_suc.png
+lang.device.alert.303141.message	Lệnh cắt dầu đã được gửi thành công
+lang.device.alert.303141.success	Chế độ chống cướp được bật thành công
+lang.device.alert.303141.title	Hoạt động thành công
+lang.device.alert.303142_confirm.button1	Chắc chắn
+lang.device.alert.303142_confirm.button2	Hủy bỏ
+lang.device.alert.303142_confirm.message	Cho dù tắt chế độ bảo vệ chống trộm dầu chỉ dẫn?
+lang.device.alert.303142_confirm.title	Hoạt động xác nhận
+lang.device.alert.303142.image	images/cmd_suc.png
+lang.device.alert.303142.message	Lệnh lưu lượng dầu gửi đi thành công
+lang.device.alert.303142.success	Tắt chế độ chống trộm thành công
+lang.device.alert.303142.title	Hoạt động thành công
+lang.device.alert.303143_confirm.button1	Mở
+lang.device.alert.303143_confirm.button2	Hủy bỏ
+lang.device.alert.303143_confirm.message	Bạn có muốn bật chế độ cửa hàng sửa chữa không?
+lang.device.alert.303143_confirm.title	Xác nhận hoạt động
+lang.device.alert.303143.message	Chế độ cửa hàng sửa chữa thành công!
+lang.device.alert.303143.title	Hoạt động thành công
+lang.device.alert.303144_confirm.button1	đóng cửa
+lang.device.alert.303144_confirm.button2	Hủy bỏ
+lang.device.alert.303144_confirm.message	Bạn có muốn tắt chế độ cửa hàng sửa chữa không?
+lang.device.alert.303144_confirm.title	Xác nhận hoạt động
+lang.device.alert.303144.message	Đóng chế độ cửa hàng sửa chữa thành công!
+lang.device.alert.303144.title	Hoạt động thành công
+lang.device.alert.303145.message	Bật pin để làm nóng thành công!
+lang.device.alert.303145.title	Hoạt động thành công
+lang.device.alert.303146.message	Tắt hệ thống sưởi thành công!
+lang.device.alert.303146.title	Hoạt động thành công
+lang.device.alert.303147.message	Lệnh khởi động khẩn cấp đã được gửi!
+lang.device.alert.303147.title	Hoạt động thành công
+lang.device.alert.303148.message	Gửi lệnh tắt khẩn cấp
+lang.device.alert.303148.title	Hoạt động thành công
+lang.device.alert.303150.message	Đèn pha tự động bật thành công
+lang.device.alert.303150.success	Hoạt động thành công
+lang.device.alert.303150.title	Hoạt động thành công
+lang.device.alert.303151.message	Đèn pha tự động tắt thành công
+lang.device.alert.303151.success	Hoạt động thành công
+lang.device.alert.303151.title	Hoạt động thành công
+lang.device.alert.303152.message	Vinh quang bắt đầu lệnh gửi thành công
+lang.device.alert.303152.success	Hoạt động thành công
+lang.device.alert.303152.title	Hoạt động thành công
+lang.device.alert.303153.message	Glowing tắt lệnh gửi thành công
+lang.device.alert.303153.success	Hoạt động thành công
+lang.device.alert.303153.title	Hoạt động thành công
+lang.device.alert.303154.message	Chào mừng bắt đầu gửi thành công
+lang.device.alert.303154.success	Hoạt động thành công
+lang.device.alert.303154.title	Hoạt động thành công
+lang.device.alert.303155.message	Sự đóng cửa chào đón đã thành công
+lang.device.alert.303155.success	Hoạt động thành công
+lang.device.alert.303155.title	Hoạt động thành công
+lang.device.alert.303156.message	Bộ nhớ chào đón bắt đầu gửi thành công
+lang.device.alert.303156.success	Hoạt động thành công
+lang.device.alert.303156.title	Hoạt động thành công
+lang.device.alert.303157.message	Bộ nhớ chào đón tắt gửi thành công
+lang.device.alert.303157.success	Hoạt động thành công
+lang.device.alert.303157.title	Hoạt động thành công
+lang.device.alert.303158.message	Đối tượng chống trộm mở thành công
+lang.device.alert.303158.success	Hoạt động thành công
+lang.device.alert.303158.title	Hoạt động thành công
+lang.device.alert.303159.message	Chào mừng chống trộm đóng gửi thành công
+lang.device.alert.303159.success	Hoạt động thành công
+lang.device.alert.303159.title	Hoạt động thành công
+lang.device.alert.30315A.message	Tôi trở về nhà để bắt đầu gửi thành công
+lang.device.alert.30315A.success	Hoạt động thành công
+lang.device.alert.30315A.title	Hoạt động thành công
+lang.device.alert.30315B.message	Tôi về nhà để đóng gửi thành công
+lang.device.alert.30315B.success	Hoạt động thành công
+lang.device.alert.30315B.title	Hoạt động thành công
+lang.device.alert.30315C.message	Đèn pha tự động mở thành công
+lang.device.alert.30315C.success	Hoạt động thành công
+lang.device.alert.30315C.title	Hoạt động thành công
+lang.device.alert.30315D.message	Đèn pha tự động tắt gửi thành công
+lang.device.alert.30315D.success	Hoạt động thành công
+lang.device.alert.30315D.title	Hoạt động thành công
+lang.device.alert.30315E.message	Đèn pha tự động bật Auto đã gửi thành công
+lang.device.alert.30315E.success	Hoạt động thành công
+lang.device.alert.30315E.title	Hoạt động thành công
+lang.device.alert.30315F.message	Đèn pha tự động tự động tắt khả năng phát tín hiệu thành công
+lang.device.alert.30315F.success	Hoạt động thành công
+lang.device.alert.30315F.title	Hoạt động thành công
+lang.device.alert.30315G.message	Thiết lập độ nhạy cảm đèn pha tự động
+lang.device.alert.30315G.success	Hoạt động thành công
+lang.device.alert.30315G.title	Hoạt động thành công
+lang.device.alert.303161.message	Hướng dẫn gửi thành công
+lang.device.alert.303161.title	Hoạt động thành công
+lang.device.alert.303162.message	Hướng dẫn gửi thành công
+lang.device.alert.303162.title	Hoạt động thành công
+lang.device.alert.303163_confirm.button1	Gửi đi
+lang.device.alert.303163_confirm.button2	Hủy bỏ
+lang.device.alert.303163_confirm.message	Bạn có chắc chắn muốn tiến hành hẹn giờ khởi động xe không?
+lang.device.alert.303163_confirm.title	Nhắc nhở
+lang.device.alert.303163.message	Hẹn giờ khởi động xe thành công
+lang.device.alert.303163.title	Nhắc nhở
+lang.device.alert.303164.message	Hẹn giờ bảo vệ xe thành công
+lang.device.alert.303164.title	Nhắc nhở
+lang.device.alert.303165.message	Cấu hình thành công
+lang.device.alert.303165.success	Hoạt động thành công
+lang.device.alert.303165.title	Hoạt động thành công
+lang.device.alert.303167_confirm.button1	gửi
+lang.device.alert.303167_confirm.button2	Hủy bỏ
+lang.device.alert.303167_confirm.message	Gửi lệnh ghi thẻ NFC?
+lang.device.alert.303167_confirm.title	Nhắc nhở
+lang.device.alert.303167.message	Ghi thẻ NFC thành công
+lang.device.alert.303167.title	nhắc nhở
+lang.device.alert.303168_confirm.button1	gửi
+lang.device.alert.303168_confirm.button2	Hủy bỏ
+lang.device.alert.303168_confirm.message	Gửi lệnh xóa NFC?
+lang.device.alert.303168_confirm.title	nhắc nhở
+lang.device.alert.303168.message	Xóa NFC thành công
+lang.device.alert.303168.title	nhắc nhở
+lang.device.alert.303310.message	Thiết lập chức năng thành công
+lang.device.alert.303310.title	Hoạt động thành công
+lang.device.alert.303311.message	Cảnh báo thiết lập thành công
+lang.device.alert.303311.title	Hoạt động thành công
+lang.device.alert.303330.message	Đã sửa đổi mật khẩu Bluetooth thành công
+lang.device.alert.303330.title	Hoạt động thành công
+lang.device.alert.303331.message	Điện thoại di động được ủy quyền Bluetooth thành công
+lang.device.alert.303331.title	Hoạt động thành công
+lang.device.alert.303332.message	Xóa thành công điện thoại di động được ủy quyền
+lang.device.alert.303332.title	Hoạt động thành công
+lang.device.alert.303333.message	Kiểm tra xem điện thoại chính có thành công không
+lang.device.alert.303333.title	Hoạt động thành công
+lang.device.alert.303334.message	Đã đặt mật khẩu khẩn cấp thành công
+lang.device.alert.303334.title	Hoạt động thành công
+lang.device.alert.303335.message	Đã sửa đổi tên Bluetooth thành công
+lang.device.alert.303335.title	Hoạt động thành công
+lang.device.alert.303400_confirm.button1	Chắc chắn
+lang.device.alert.303400_confirm.button2	Hủy bỏ
+lang.device.alert.303400_confirm.message	Cho dù thiết bị thi hành có khởi động \n thiết bị thi hành hành động này sẽ ngưng hoạt động trong vài phút
+lang.device.alert.303400_confirm.title	Hoạt động xác nhận
+lang.device.alert.303400.message	Cấu hình thiết bị thành công
+lang.device.alert.303400.title	Hoạt động thành công
+lang.device.alert.303410_set.message	Đặt thời gian nổ máy thành công
+lang.device.alert.303410_set.title	Hoạt động thành công
+lang.device.alert.303411_set.message	Cài đặt thời gian khóa tự động sau khi mở khóa thành công
+lang.device.alert.303411_set.title	Hoạt động thành công
+lang.device.alert.303413_set.message	Cài đặt thời gian tắt máy tự động thành công
+lang.device.alert.303413_set.title	Hoạt động thành công
+lang.device.alert.303414.message	Đồng bộ hóa số km hiện tại thành công
+lang.device.alert.303414.success	Hoạt động thành công
+lang.device.alert.303414.title	Hoạt động thành công
+lang.device.alert.303415.message	Cấu hình khóa tự động khi lái xe thành công
+lang.device.alert.303415.success	Hoạt động thành công
+lang.device.alert.303415.title	Hoạt động thành công
+lang.device.alert.303416.message	Cấu hình quay lại chế độ bảo vệ thành công
+lang.device.alert.303416.success	Hoạt động thành công
+lang.device.alert.303416.title	Hoạt động thành công
+lang.device.alert.303417.message	Loa nhắc cấu hình thành công
+lang.device.alert.303417.success	Hoạt động thành công
+lang.device.alert.303417.title	Hoạt động thành công
+lang.device.alert.303418.message	Cấu hình flash nhẹ thành công
+lang.device.alert.303418.success	Hoạt động thành công
+lang.device.alert.303418.title	Hoạt động thành công
+lang.device.alert.303419.message	Cấu hình khóa và tự động nâng cửa sổ thành công
+lang.device.alert.303419.success	Hoạt động thành công
+lang.device.alert.303419.title	Hoạt động thành công
+lang.device.alert.303420.message	Cấu hình chức năng máy chủ thành công
+lang.device.alert.303420.success	Hoạt động thành công
+lang.device.alert.303420.title	Hoạt động thành công
+lang.device.alert.303421.message	Cấu hình chức năng máy chủ thành công
+lang.device.alert.303421.success	Hoạt động thành công
+lang.device.alert.303421.title	Hoạt động thành công
+lang.device.alert.303422.message	Cấu hình máy chủ thành công
+lang.device.alert.303422.success	Hoạt động thành công
+lang.device.alert.303422.title	Hoạt động thành công
+lang.device.alert.303423.message	Cấu hình giao thức máy chủ thành công
+lang.device.alert.303423.success	Hoạt động thành công
+lang.device.alert.303423.title	Hoạt động thành công
+lang.device.alert.303424.message	Cấu hình mô hình máy chủ thành công
+lang.device.alert.303424.success	Hoạt động thành công
+lang.device.alert.303424.title	Hoạt động thành công
+lang.device.alert.303427.message	Cấu hình chức năng máy chủ thành công
+lang.device.alert.303427.success	Hoạt động thành công
+lang.device.alert.303427.title	Hoạt động thành công
+lang.device.alert.303430.message	Cấu hình kiểm soát đuôi tàu đã thành công
+lang.device.alert.303430.success	Hoạt động thành công
+lang.device.alert.303430.title	Hoạt động thành công
+lang.device.alert.303431.message	Cấu hình cửa sổ nâng thành công
+lang.device.alert.303431.success	Hoạt động thành công
+lang.device.alert.303431.title	Hoạt động thành công
+lang.device.alert.303432.message	Cấu hình thành công
+lang.device.alert.303432.success	Hoạt động thành công
+lang.device.alert.303432.title	Hoạt động thành công
+lang.device.alert.303434.message	Cấu hình thành công
+lang.device.alert.303434.success	Hoạt động thành công
+lang.device.alert.303434.title	Hoạt động thành công
+lang.device.alert.303501_confirm.button1	gửi
+lang.device.alert.303501_confirm.button2	Hủy bỏ
+lang.device.alert.303501_confirm.message	Có gửi lệnh đặt tên thiết bị hay không
+lang.device.alert.303501_confirm.title	Xác nhận hoạt động
+lang.device.alert.303504_confirm.button1	gửi
+lang.device.alert.303504_confirm.button2	Hủy bỏ
+lang.device.alert.303504_confirm.message	Có gửi lệnh khởi động lại thiết bị hay không
+lang.device.alert.303504_confirm.title	Xác nhận hoạt động
+lang.device.alert.303504.message	Khởi động lại thiết bị thành công
+lang.device.alert.303504.title	Hoạt động thành công
+lang.device.alert.303506_confirm.button1	gửi
+lang.device.alert.303506_confirm.button2	Hủy bỏ
+lang.device.alert.303506_confirm.message	Có gửi lệnh đặt lại chìa khóa Bluetooth hay không
+lang.device.alert.303506_confirm.title	Xác nhận hoạt động
+lang.device.alert.303530.message	Đặt độ nhạy rung thành công
+lang.device.alert.303530_set.message	Thiết lập độ nhạy chấn động thành công
+lang.device.alert.303530_set.title	Hoạt động thành công
+lang.device.alert.303530.success	Hoạt động thành công
+lang.device.alert.303530.title	Hoạt động thành công
+lang.device.alert.303531.message	Tiếp tục chế độ rung thành công
+lang.device.alert.303531.success	Hoạt động thành công
+lang.device.alert.303531.title	Hoạt động thành công
+lang.device.alert.303532_set.message	Thiết lập giám sát số điện thoại di động thành công
+lang.device.alert.303532_set.title	Hoạt động thành công
+lang.device.alert.303533.message	Yêu cầu cuộc gọi đã được gửi thành công
+lang.device.alert.303533.title	Hoạt động thành công
+lang.device.alert.303534.message	Đặt cảnh báo tốc độ thành công
+lang.device.alert.303534.title	Hoạt động thành công
+lang.device.alert.303535.message	Đặt báo động điện áp thấp thành công
+lang.device.alert.303535.title	Hoạt động thành công
+lang.device.alert.303540.message	Lệnh nâng cấp thành công
+lang.device.alert.303540.title	Hoạt động thành công
+lang.device.alert.303551_set.message	Cài đặt bật GPS thành công
+lang.device.alert.303551_set.title	Hoạt động thành công
+lang.device.alert.303552_set.message	Đã thiết lập thành công tính năng nhắc nhở
+lang.device.alert.303552_set.title	Hoạt động thành công
+lang.device.alert.303553_set_2.message	Thiết lập thông báo đẩy đã thành công
+lang.device.alert.303553_set_2.title	Hoạt động thành công
+lang.device.alert.303553_set_3.message	Mẹo thiết lập thành công
+lang.device.alert.303553_set_3.title	Hoạt động thành công
+lang.device.alert.303553_set.message	Đã thiết lập thành công tính năng đẩy cảnh báo
+lang.device.alert.303553_set.title	Hoạt động thành công
+lang.device.alert.303554_set.message	Ngưỡng báo động được đặt thành công
+lang.device.alert.303554_set.title	Hoạt động thành công
+lang.device.alert.303856_set.message	Thiết lập mô hình thành công
+lang.device.alert.303856_set.title	Hoạt động thành công
+lang.device.alert.303863_set.message	Thiết lập điều khiển từ xa thành công
+lang.device.alert.303863_set.title	Hoạt động thành công
+lang.device.alert.901011_confirm.button1	Kiểm tra
+lang.device.alert.901011_confirm.button2	Hủy bỏ
+lang.device.alert.901011_confirm.message	Bạn có thấy đường đi không?
+lang.device.alert.901011_confirm.title	Hoạt động xác nhận
+lang.device.alert.901011_empty.message	Không có dấu vết trong khoảng thời gian đó
+lang.device.alert.901011_empty.success	Hoạt động thành công
+lang.device.alert.901011_empty.title	Hoạt động thành công
+lang.device.alert.bymod01.message	Xin vui lòng mua mô-đun
+lang.device.alert.bymod01.success	Hoạt động thành công
+lang.device.alert.bymod01.title	Hoạt động lỗi
+lang.device.alert.device_vin.button1	Chắc chắn
+lang.device.alert.device_vin.message	Số khung không hợp lệ, vui lòng nhập lại.
+lang.device.alert.device_vin.title	Số khung là bất hợp pháp
+lang.device.alert.obd.message	Đã xóa mã lỗi thành công!
+lang.device.alert.obd.title	Hoạt động thành công
+lang.device.alert.operator_confirm.button1	Gửi đi
+lang.device.alert.operator_confirm.button2	Hủy bỏ
+lang.device.alert.operator_confirm.message	Gửi hướng dẫn
+lang.device.alert.operator_confirm.title	Hoạt động xác nhận
+lang.device.alert.scheduledel.button1	xóa bỏ
+lang.device.alert.scheduledel.button2	Hủy bỏ
+lang.device.alert.scheduledel.message	Có nên xóa cuộc hẹn đã chọn và khởi động nó không!
+lang.device.alert.scheduledel.title	Xóa xác nhận
+lang.device.alert.update_confirm.button1	Gửi đi
+lang.device.alert.update_confirm.button2	Hủy bỏ
+lang.device.alert.update_confirm.message	Gửi lệnh nâng cấp hay không
+lang.device.alert.update_confirm.title	Hoạt động xác nhận
+lang.device.deviceAdd.brand	Chọn thương hiệu
+lang.device.deviceAdd.brand_hint	Hãy chọn thương hiệu
+lang.device.deviceAdd.ccid	CCID
+lang.device.deviceAdd.ccid_hint	Hãy nhập 20 CCID
+lang.device.deviceAdd.dev_name_hint	Thiết bị hiển thị tên
+lang.device.deviceAdd.gearbox	Hộp số
+lang.device.deviceAdd.gearbox_A	Tự động
+lang.device.deviceAdd.gearbox_M	Tay này
+lang.device.deviceAdd.model	Chọn mô hình
+lang.device.deviceAdd.model_hint	Xin vui lòng chọn mô hình
+lang.device.deviceAdd.subtitle	Số thiết bị bị ràng buộc
+lang.device.deviceAdd.tcode	Mã kích hoạt
+lang.device.deviceAdd.tid	ID thiết bị.
+lang.device.deviceAdd.tid_hint	ID terminal.
+lang.device.deviceAdd.title	Thiết bị bị ràng buộc
+lang.device.deviceAdd.tphone	Điện thoại di động thiết bị
+lang.device.deviceAdd.tphone_hint	Số điện thoại di động thẻ điện thoại
+lang.device.deviceAdd.tsphone	Điện thoại SOS
+lang.device.deviceAdd.tsphone_hint	Số điện thoại liên lạc SOS
+lang.device.deviceAdd.valid	captcha
+lang.device.deviceAdd.valid_hint	Hãy nhập captcha
+lang.device.dict.active.0	Mô-đun thiết bị không hoạt động
+lang.device.dict.active.default	Mô-đun thiết bị đã kích hoạt
+lang.device.dict.active.empty	Mô-đun thiết bị không hoạt động
+lang.device.dict.bt.0	BT không kết nối
+lang.device.dict.bt.1	BT kết nối
+lang.device.dict.bt.2	BT không được chứng nhận
+lang.device.dict.bt.default	BT không kết nối
+lang.device.dict.devst.0	offline
+lang.device.dict.devst.1	tĩnh
+lang.device.dict.devst.2	Xe đang chạy
+lang.device.dict.devst.4	Cảnh báo
+lang.device.dict.devst.5	Đến hạn
+lang.device.dict.devst.9	trong kho
+lang.device.dict.devst.all	tất cả
+lang.device.dict.devst.asd1	bảo vệ
+lang.device.dict.devst.asd2	bỏ phòng thủ
+lang.device.dict.devst.asd3	khởi động
+lang.device.dict.devst.asd5	Xe đang chạy
+lang.device.dict.devst.default	Ngoại tuyến
+lang.device.dict.devst.dor0	Đã đóng
+lang.device.dict.devst.dor1	Đã mở
+lang.device.dict.devst.enf0	Ngoại tuyến
+lang.device.dict.devst.eng1	tĩnh
+lang.device.dict.devst.eng2	xe đang chạy
+lang.device.dict.devst.eng3	chạy không tải
+lang.device.dict.devst.eng4	khởi động
+lang.device.dict.devst.eng5	Chưa kích hoạt
+lang.device.dict.devst.gsmst0	Ngoại tuyến
+lang.device.dict.devst.gsmst1	Tín hiệu mạng kém
+lang.device.dict.devst.gsmst2	Tín hiệu mạng bình thường
+lang.device.dict.devst.gsmst3	Tín hiệu mạng tốt
+lang.device.dict.devst.gsmst4	Tín hiệu mạng mạnh và tốt
+lang.device.dict.devst.idl	kho
+lang.device.dict.devst.lock0	Đã mở khóa
+lang.device.dict.devst.lock1	bị khóa
+lang.device.dict.devst.ofl	Ngoại tuyến
+lang.device.dict.devst.onl	trực tuyến
+lang.device.dict.devst.state1	trực tuyến
+lang.device.dict.devst.state2	Ngoại tuyến
+lang.device.dict.devst.state3	Cảnh báo
+lang.device.dict.devst.state4	chạy không tải
+lang.device.dict.devst.state5	Dừng xe
+lang.device.dict.devst.state6	Không định vị
+lang.device.dict.dor.0	Đóng cửa
+lang.device.dict.dor.1	Đã được mở
+lang.device.dict.dor.default	Đóng cửa
+lang.device.dict.dorlock.0	Không mở cửa
+lang.device.dict.dorlock.1	Cửa đã mở
+lang.device.dict.dorlock.default	Không mở cửa
+lang.device.dict.engst.0	Tắt máy
+lang.device.dict.engst.1	Khởi động
+lang.device.dict.engst.default	Tắt máy
+lang.device.dict.gearbox.A	Tự động
+lang.device.dict.gearbox.D	D
+lang.device.dict.gearbox.M	Tay này
+lang.device.dict.gearbox.N	N
+lang.device.dict.gearbox.P	P
+lang.device.dict.gearbox.R	R
+lang.device.dict.gearbox.default	Chưa được biết đến
+lang.device.dict.gps.0	GPS không định vị được
+lang.device.dict.gps.1	GPS đã xác định vị trí
+lang.device.dict.gps.default	GPS không định vị được
+lang.device.dict.gsm.0	GSM offline
+lang.device.dict.gsm.1	GSM trên mạng
+lang.device.dict.gsm.default	GSM offline
+lang.device.dict.idletime.1	Thời gian lái xe
+lang.device.dict.idletime.default	Thời gian đậu xe
+lang.device.dict.lock.0	Đã mở khóa
+lang.device.dict.lock.1	Đã bị khóa
+lang.device.dict.lock.default	Đã bị khóa
+lang.device.dict.onoff2.1	Mở ra
+lang.device.dict.onoff2.2	Chứng nhận
+lang.device.dict.onoff2.default	Đóng cửa
+lang.device.dict.openclose.1	Đã được mở
+lang.device.dict.openclose.default	Đóng cửa
+lang.device.dict.shake.1	Đã được mở
+lang.device.dict.shake.default	Không mở
+lang.device.dict.support.0	Không được hỗ trợ
+lang.device.dict.support.default	Ủng hộ
+lang.device.dict.trunk.0	Đuôi đóng cửa
+lang.device.dict.trunk.1	Khởi hành
+lang.device.dict.trunk.default	Đuôi đóng cửa
+lang.device.dict.wnd.0	Đóng cửa
+lang.device.dict.wnd.1	Đã được mở
+lang.device.dict.wnd.default	Đóng cửa
+lang.device.driver.drv_iddate	Giấy phép lái xe giấy phép
+lang.device.driver.drv_iddate_hint	Xin vui lòng nhập giấy phép lái xe và giấy phép
+lang.device.driver.drv_idno	Giấy phép lái xe
+lang.device.driver.drv_idno_hint	Vui lòng nhập giấy phép lái xe
+lang.device.driver.drv_name	Chủ sở hữu tên
+lang.device.driver.drv_name_hint	Xin nhập tên chủ sở hữu
+lang.device.driver.drv_phone	Chủ sở hữu điện thoại di động
+lang.device.driver.drv_phone_hint	Xin vui lòng nhập điện thoại chủ sở hữu
+lang.device.driver.drv_postaddr	Địa chỉ liên lạc
+lang.device.driver.drv_postaddr_hint	Hãy nhập địa chỉ liên lạc
+lang.device.driver.drv_sos2name	Liên lạc thứ hai
+lang.device.driver.drv_sos2name_hint	Hãy nhập số liên lạc thứ hai
+lang.device.driver.drv_sos2phone	Số liên lạc 2
+lang.device.driver.drv_sos2phone_hint	Vui lòng nhập số liên lạc thứ hai
+lang.device.driver.drv_sosname	Đầu tiên liên lạc
+lang.device.driver.drv_sosname_hint	Hãy nhập số liên lạc đầu tiên
+lang.device.driver.drv_sosphone	Số liên lạc 1
+lang.device.driver.drv_sosphone_hint	Xin vui lòng nhập số liên lạc đầu tiên
+lang.device.field.brand.message	Thương hiệu xe không thể trống rỗng
+lang.device.field.brand.title	Lỗi nhập
+lang.device.field.by_mileage_km.message	Số Km bảo trì không được để trống
+lang.device.field.by_mileage_km.title	nhập thông tin sai
+lang.device.field.color.message	Màu xe không phải là trống rỗng
+lang.device.field.color.title	Lỗi nhập
+lang.device.field.drv_name.message	Tên người dùng ít nhất 2 ký tự
+lang.device.field.drv_name.title	Nhập thông tin sai
+lang.device.field.drv_phone.message	Số điện thoại người dùng ít nhất 6 số
+lang.device.field.drv_phone.title	Nhập thông tin sai
+lang.device.field.engdis.message	Khí thải động cơ không thể rỗng
+lang.device.field.engdis.title	Lỗi nhập
+lang.device.field.engsn.message	Không thể ít hơn 6 chữ số động cơ
+lang.device.field.engsn.title	Lỗi nhập
+lang.device.field.ins_compary.message	Tên công ty không được ít hơn 3 ký tự
+lang.device.field.ins_compary.title	Nhập thông tin sai
+lang.device.field.ins_phone.message	Số điện thoại dịch vụ không được ít hơn 6 ký tự
+lang.device.field.ins_phone.title	nhập thông tin sai
+lang.device.field.ins_policy.message	Số chính sách không thể ít hơn 8 ký tự
+lang.device.field.ins_policy.title	nhập thông tin sai
+lang.device.field.lowvolt.message	Điện áp báo động không được để trống
+lang.device.field.lowvolt.title	nhập thông tin sai
+lang.device.field.lpn.message	Số biển số xe không được để trống
+lang.device.field.lpn.title	nhập thông tin sai
+lang.device.field.mid.message	Không thể có ít hơn 8 chữ số trong môđun
+lang.device.field.mid.title	Lỗi nhập
+lang.device.field.model.message	Mô hình xe không phải là trống rỗng
+lang.device.field.model.title	Lỗi nhập
+lang.device.field.sphone.message	Hãy nhập số điện thoại di động SOS
+lang.device.field.sphone.title	Lỗi nhập
+lang.device.field.tcode.message	Vui lòng nhập mã kích hoạt gồm 10 chữ số
+lang.device.field.tcode.title	nhập thông tin sai
+lang.device.field.tid.message	Vui lòng nhập ID thiết bị
+lang.device.field.tid.title	nhập thông tin sai
+lang.device.field.tname.message	Vui lòng nhập tên hiển thị của thiết bị
+lang.device.field.tname.title	nhập thông tin sai
+lang.device.field.tphone.message	Vui lòng nhập số thẻ di động của thiết bị
+lang.device.field.tphone.title	nhập thông tin sai
+lang.device.field.tsphone.message	Vui lòng nhập số thẻ di động SOS của thiết bị
+lang.device.field.tsphone.title	nhập thông tin sai
+lang.device.field.vcode.message	Hãy nhập captcha 6 bit
+lang.device.field.vcode.title	Lỗi nhập
+lang.device.field.vecl_osp_keep.message	Thời gian vượt tốc không được để trống
+lang.device.field.vecl_osp_keep.title	nhập thông tin sai
+lang.device.field.vecl_speed.message	Siêu tốc độ phải có ít nhất hai chữ số
+lang.device.field.vecl_speed.title	nhập thông tin sai
+lang.device.field.vin.message	Không thể ít hơn 6 người
+lang.device.field.vin.title	Lỗi nhập
+lang.device.firmware.chk_firm_ver	Hãy xác nhận là phiên bản đã được nâng cấp
+lang.device.firmware.file_not_exist	Tập tin không tồn tại, hãy chọn lại
+lang.device.firmware.file_ver	Phiên bản tập tin
+lang.device.firmware.force_update	Sự nâng cấp bắt buộc
+lang.device.firmware.select	Sự lựa chọn
+lang.device.firmware.step_firmchk	Kiểm tra tập tin phần mềm tải về
+lang.device.firmware.step_firmdata	Phần mềm tải dữ liệu tập tin
+lang.device.firmware.step_firminfo	Phần mềm tải thông tin tập tin
+lang.device.firmware.step_firmres	Kết quả cập nhật phần mềm
+lang.device.firmware.step_firmres_fail	Cập nhật phần mềm thất bại
+lang.device.firmware.step_firmres_suc	Phần mềm cập nhật thành công
+lang.device.firmware.step_sharehand	Chờ đợi cho một cái bắt tay bluetooth
+lang.device.firmware.step_version	Đọc các phiên bản phần mềm
+lang.device.firmware.step_wait_update	Hãy xác nhận phiên bản nâng cấp và phần mềm, và nhấn vào phần nâng cấp
+lang.device.firmware.term_ver	Phiên bản máy chủ
+lang.device.firmware.tips	Hãy chọn tập tin nâng cấp và nhấn vào nâng cấp.
+lang.device.firmware.title.update	Nâng cấp phần mềm
+lang.device.firmware.update	Nâng cấp
+lang.device.info.ActiveDate	Thời gian kích hoạt
+lang.device.info.ExpireDate	Thời gian hết hạn
+lang.device.info.Firmware	Phiên bản phần mềm
+lang.device.info.TermType	Loại thiết bị
+lang.device.info.active_date_prefix	Thời gian kích hoạt:
+lang.device.info.addr	Địa chỉ
+lang.device.info.batpower	Pin pin
+lang.device.info.battemp	Nhiệt độ pin
+lang.device.info.batvolt	Pin điện áp
+lang.device.info.ble	Thấp xuống
+lang.device.info.brand	Thương hiệu
+lang.device.info.brand_hint	Hãy chọn thương hiệu
+lang.device.info.bt	BT
+lang.device.info.buydt	Ngày mua xe
+lang.device.info.buydt_hint	Vui lòng nhập ngày mua xe
+lang.device.info.carAuthor	Vi ủy quyền
+lang.device.info.carOwner	Người chủ
+lang.device.info.carSelect	chọn
+lang.device.info.carUnselect	Không được chọn
+lang.device.info.close	Đóng cửa
+lang.device.info.color	Màu sắc
+lang.device.info.color_hint	Hãy nhập màu sắc
+lang.device.info.conbat	Khôi phục sức mạnh
+lang.device.info.create_date	Tạo thời gian
+lang.device.info.ctlphone1	Di động số 1
+lang.device.info.ctlphone2	Di động số 2
+lang.device.info.cutbat	Mất điện chống trộm
+lang.device.info.dev_name	biển số xe
+lang.device.info.dev_name_hint	Tên hiển thị thiết bị
+lang.device.info.dev_name_prefix	Tên:
+lang.device.info.devst	Tình trạng xe hơi
+lang.device.info.door	cửa
+lang.device.info.dtype_prefix	Mô hình:
+lang.device.info.eng	Động cơ
+lang.device.info.engdis	Khí thải động cơ
+lang.device.info.engdis_hint	Hãy chọn lượng khí thải của động cơ
+lang.device.info.engsn	Số động cơ
+lang.device.info.engsn_hint	Vui lòng nhập số máy (tùy chọn)
+lang.device.info.engstart	Khởi động
+lang.device.info.engstop	Tắt máy
+lang.device.info.firmware	Phiên bản phần mềm
+lang.device.info.fuel	Lượng dầu
+lang.device.info.fueltype	Nhiên liệu kiểu
+lang.device.info.fuel_avg	bình quân lượng tiêu thụ
+lang.device.info.fueltype_diesel	Mùi dầu
+lang.device.info.fueltype_gas	Xăng dầu
+lang.device.info.gearbox	Hộp số
+lang.device.info.gearbox_A	Tự động (AT)
+lang.device.info.gearbox_M	Hướng dẫn sử dụng (MT)
+lang.device.info.gearbox_prefix	Hộp số:
+lang.device.info.gps	GPS
+lang.device.info.gsm	GSM
+lang.device.info.hcode	Mã máy chủ
+lang.device.info.horn	Tìm được xe
+lang.device.info.idletime	Thời gian đậu xe
+lang.device.info.imie	Số IMIE
+lang.device.info.license	Giấy phép lái xe
+lang.device.info.license_hint	Vui lòng nhập giấy phép lái xe
+lang.device.info.lock	Trung tâm điều khiển khóa
+lang.device.info.lock2	Trại được
+lang.device.info.lockunlock	Phòng thủ/rút lui
+lang.device.info.loctype	loại
+lang.device.info.lpn	biển số xe
+lang.device.info.lpn_hint	Vui lòng nhập biển số xe (lưu ý có phân biệt chữ hoa chữ thường)
+lang.device.info.mileage	tổng số km
+lang.device.info.mileage_day	Hôm nay mileage
+lang.device.info.mileage_left	Dặm du lịch
+lang.device.info.mileage_service	Bảo trì mileage
+lang.device.info.model	mẫu xe hơi
+lang.device.info.model_hint	Xin vui lòng chọn mô hình
+lang.device.info.open	Mở ra
+lang.device.info.pcdis	khoảng cách
+lang.device.info.phone	Chủ sở hữu số điện thoại di động
+lang.device.info.qryhint	IMIE/ biển số xe/tên xe
+lang.device.info.runtime	Thời gian lái xe
+lang.device.info.sdt	Thời gian cập nhật
+lang.device.info.series	mẫu xe hơi
+lang.device.info.series_hint	Hãy chọn bộ phận xe
+lang.device.info.speed	Tốc độ
+lang.device.info.speed1	Chiếc xe
+lang.device.info.subtitle	Số thiết bị bị ràng buộc
+lang.device.info.task	Cuộc hẹn bắt đầu
+lang.device.info.tasklock	Đặt phòng
+lang.device.info.taskset	Thiết lập một cuộc hẹn
+lang.device.info.tccid	CCID thẻ SIM
+lang.device.info.tccid_hint	Thiết bị thẻ điện thoại di động CCID
+lang.device.info.tcode	Mã kích hoạt
+lang.device.info.tcode_hint	Mã kích hoạt 10 bit
+lang.device.info.tdt	thời gian định vị
+lang.device.info.temp	nhiệt độ
+lang.device.info.temp_in	Nhiệt độ trong xe
+lang.device.info.temp_out	Nhiệt độ thành phố
+lang.device.info.term_name	Tên thiết bị
+lang.device.info.tid	ID thiết bị
+lang.device.info.tid_hint	ID thiết bị đầu cuối
+lang.device.info.tid_prefix	ID
+lang.device.info.title	Thiết bị bị ràng buộc
+lang.device.info.tname	Biển số
+lang.device.info.tname_hint	Xin nhập tên phương tiện
+lang.device.info.tphone	Điện thoại di động nhận được báo động
+lang.device.info.tphone_hint	Số điện thoại di động để nhận báo động (tùy chọn)
+lang.device.info.tphone_prefix	Điện thoại di động:
+lang.device.info.trunk	Đuôi thùng
+lang.device.info.tsphone	Điện thoại SOS
+lang.device.info.tsphone_hint	Số điện thoại liên lạc SOS
+lang.device.info.tsphone_prefix	Điện thoại SOS:
+lang.device.info.unlock2	CheFang
+lang.device.info.vin	Số khung xe (VIN)
+lang.device.info.vin_hint	Vui lòng nhập số khung xe (mã VIN) (tùy chọn)
+lang.device.info.volt	Điện áp
+lang.device.info.watch	ID đồng hồ.
+lang.device.info.watchname	Tên đồng hồ
+lang.device.info.wnd	Cửa sổ
+lang.device.input.103019.cancel	Hủy bỏ
+lang.device.input.103019.field	vel_lpn
+lang.device.input.103019.label	biển số xe
+lang.device.input.103019.ok	Chắc chắn
+lang.device.input.103019.title	Sửa biển số xe
+lang.device.input.103019.unit	-
+lang.device.input.303335.cancel	Hủy bỏ
+lang.device.input.303335.field	ble.303335
+lang.device.input.303335.label	tên
+lang.device.input.303335.ok	Chắc chắn
+lang.device.input.303335.title	Sửa đổi tên Bluetooth
+lang.device.input.303335.unit	-
+lang.device.input.303341.cancel	Hủy bỏ
+lang.device.input.303341.field	ble.303341
+lang.device.input.303341.label	Tên miền/IP
+lang.device.input.303341.ok	Chắc chắn
+lang.device.input.303341.title	Cài đặt máy chủ
+lang.device.input.303341.unit	-
+lang.device.input.303342.cancel	Hủy bỏ
+lang.device.input.303342.field	ble.303342
+lang.device.input.303342.label	cổng
+lang.device.input.303342.ok	Chắc chắn
+lang.device.input.303342.title	Cài đặt cổng
+lang.device.input.303342.unit	-
+lang.device.input.303343.cancel	Hủy bỏ
+lang.device.input.303343.field	ble.303343
+lang.device.input.303343.label	APN
+lang.device.input.303343.ok	Chắc chắn
+lang.device.input.303343.title	Cài đặt APN
+lang.device.input.303343.unit	-
+lang.device.input.303344.cancel	Hủy bỏ
+lang.device.input.303344.field	ble.303344
+lang.device.input.303344.label	tên người dùng
+lang.device.input.303344.ok	Chắc chắn
+lang.device.input.303344.title	Cài đặt tên người dùng APN
+lang.device.input.303344.unit	-
+lang.device.input.303345.cancel	Hủy bỏ
+lang.device.input.303345.field	ble.303345
+lang.device.input.303345.label	mật khẩu
+lang.device.input.303345.ok	Chắc chắn
+lang.device.input.303345.title	Cài đặt mật khẩu APN
+lang.device.input.303345.unit	-
+lang.device.input.303414.cancel	Hủy bỏ
+lang.device.input.303414.field	dev.mileage
+lang.device.input.303414.label	Km hiện tại
+lang.device.input.303414.ok	Chắc chắn
+lang.device.input.303414.title	Cài đặt số km
+lang.device.input.303414.unit	km
+lang.device.insurance.compary	Công ty bảo hiểm xe hơi
+lang.device.insurance.policy_date	Chính sách ngày
+lang.device.insurance.policy_end	Chính sách hết hạn ngày
+lang.device.insurance.policy_no	Số chính sách xe hơi
+lang.device.insurance.policy_no_hint	Vui lòng nhập số bảo hiểm xe
+lang.device.insurance.svc_phone	Điện thoại dịch vụ khách hàng bảo hiểm
+lang.device.insurance.svc_phone_call	Dịch vụ khách hàng bảo hiểm
+lang.device.insurance.svc_phone_hint	Vui lòng nhập số điện thoại của khách hàng
+lang.device.insurance.svc_report	Điện thoại bảo hiểm
+lang.device.insurance.svc_report_call	Báo cáo bảo hiểm
+lang.device.insurance.svc_report_hint	Vui lòng nhập vào điện thoại báo cáo
+lang.device.insurance.svc_sos	Cuộc gọi SOS
+lang.device.insurance.svc_sos_hint	Hãy nhập cuộc gọi SOS
+lang.device.maintain.by_date	Tại thời gian bảo trì
+lang.device.maintain.by_date_next	Bảo trì thời gian tiếp theo
+lang.device.maintain.by_keep	Chu kỳ bảo trì
+lang.device.maintain.by_mil	Tại bảo trì mileage
+lang.device.maintain.by_mil_next	Bảo trì tiếp theo mileage
+lang.device.maintain.driver	Giấy phép kiểm tra hàng năm
+lang.device.maintain.insurance	Bảo hiểm hết hạn
+lang.device.maintain.mileage	Tổng số dặm
+lang.device.maintain.mileage_repair	Bảo trì còn lại mileage
+lang.device.maintain.oil_life	Tuổi thọ dầu/tháng
+lang.device.maintain.vehicle	Kiểm tra xe hàng năm
+lang.device.maintain.volt	Pin điện áp
+lang.device.menu.CKeyAdd	LCD phím
+lang.device.menu.alertpushset	Cài đặt đẩy báo động
+lang.device.menu.alertset	Cài đặt báo động
+lang.device.menu.authadd	Chế độ ủy quyền
+lang.device.menu.authmng	Quản lý ủy quyền
+lang.device.menu.binddev	Hãy ràng buộc thiết bị trước
+lang.device.menu.brand	Thương hiệu xe hơi
+lang.device.menu.debug	gỡ lỗi
+lang.device.menu.device_add	Liên kết thiết bị
+lang.device.menu.device_add_lcdble	Thêm các phím LCD bluetooth
+lang.device.menu.device_add_lcdkey	Thêm các phím LCD
+lang.device.menu.dev_list	quản lý xe
+lang.device.menu.dev_mng	Cài đặt thiết bị đầu cuối
+lang.device.menu.driver	Cài đặt thông tin chủ xe
+lang.device.menu.info	Cài đặt thông tin xe
+lang.device.menu.insurance	Thiết lập thông tin bảo hiểm
+lang.device.menu.maintain	Bảo trì thông tin bảo trì
+lang.device.menu.maintain_mng	Bảo trì bảo trì
+lang.device.menu.model	Mô hình xe hơi
+lang.device.menu.modelDetl	Thông tin mô-đun
+lang.device.menu.module_add	Mô-đun ràng buộc
+lang.device.menu.module_mng	Quản lý mô-đun
+lang.device.menu.nfc_mng	quản lý NFC
+lang.device.menu.notifypushset	Cài đặt đẩy lời nhắc
+lang.device.menu.prestart	Khởi động cuộc hẹn
+lang.device.menu.prestartadd	Đặt phòng bắt đầu thiết lập
+lang.device.menu.series	Loạt xe hơi
+lang.device.schedule.created	Tạo thời gian
+lang.device.schedule.creator	Tạo ra người dùng
+lang.device.schedule.date	Thời gian
+lang.device.schedule.lastrun	Mới thực hiện
+lang.device.schedule.notrun	Không thực hiện
+lang.device.schedule.one	Chỉ một lần
+lang.device.schedule.repeat	Lặp đi lặp lại
+lang.device.schedule.settitle	Thiết lập lặp lại
+lang.device.schedule.w1	Thứ hai
+lang.device.schedule.w2	Thứ ba
+lang.device.schedule.w3	Ngày thứ tư
+lang.device.schedule.w4	Thứ năm
+lang.device.schedule.w5	Thứ sáu
+lang.device.schedule.w6	Thứ bảy
+lang.device.schedule.w7	Chủ nhật
+lang.device.schedule.wall	Mỗi ngày
+lang.device.sim.sim_active_sp	Ngày kích hoạt thiết bị:
+lang.device.sim.sim_balance	Số dư thẻ
+lang.device.sim.sim_expire	Dịch vụ cắt giảm
+lang.device.sim.sim_expire_sp	Hạn chót:
+lang.device.sim.sim_free_sp	Trải nghiệm thời hạn:
+lang.device.sim.sim_open	Mở ngày
+lang.device.sim.sim_package	Gói tên
+lang.device.sim.sim_surplus	Lưu lượng truy cập hàng tháng
+lang.device.sim.sim_update	Cập nhật thời gian
+lang.device.tooltip.301201	Cảnh báo khởi động xe
+lang.device.tooltip.301202	Cảnh báo xe bị đình chỉ
+lang.device.tooltip.301203	Chuyến đi của xe cảnh báo
+lang.device.tooltip.301204	Cảnh báo xe
+lang.device.tooltip.301205	Cảnh báo về sự rút lui của phương tiện
+lang.device.tooltip.301206	Cảnh báo về việc mở đuôi xe
+lang.device.tooltip.301207	Cảnh báo đóng cửa đuôi xe
+lang.device.tooltip.301301	Pin dự phòng báo động cho xe
+lang.device.tooltip.301302	Xe báo động điện áp thấp
+lang.device.tooltip.301501	Xe ô tô nóng báo động
+lang.device.tooltip.301502	Chiếc xe đi vào một hàng rào điện tử
+lang.device.tooltip.301503	Chiếc xe chạy ra khỏi một hàng rào điện tử
+lang.device.tooltip.301504	Báo động dừng xe hơi quá giờ
+lang.device.tooltip.301505	Cảnh báo về sự mệt mỏi của lái xe
+lang.device.tooltip.301506	Xe đang chạy quá tốc độ
+lang.device.tooltip.301507	Báo động mức dầu trên xe
+lang.device.tooltip.301508	Báo động xe bị trượt giữa
+lang.device.tooltip.301509	Xe cảnh sát an toàn
+lang.device.tooltip.301510	Báo động phanh khẩn cấp
+lang.device.tooltip.301511	Bị khóa và gọi cảnh sát
+lang.device.tooltip.301512	Báo động siêu âm
+lang.device.tooltip.301601	Xe đang rung
+lang.device.tooltip.301602	Xe mở cửa bất hợp pháp báo động
+lang.device.tooltip.301603	Một chiếc xe bất hợp pháp bắt đầu báo động
+lang.device.tooltip.301604	Xe đang gọi 911
+lang.device.tooltip.301605	Xe kéo cảnh sát
+lang.device.tooltip.301606	Báo động mất điện xe
+lang.device.tooltip.301607	Báo động ngoại vi xe
+lang.device.tooltip.301608	Cảnh báo xe cộ
+lang.device.tooltip.301609	Xe đã được báo động bằng sóng siêu âm
+lang.device.tooltip.30160X	Cánh cửa hay phanh chân kích hoạt báo động
+lang.device.tooltip.alm_acc	Xe bị đánh lửa bất hợp pháp
+lang.device.tooltip.alm_bat	Phương tiện dùng pin dự phòng
+lang.device.tooltip.alm_belt_m	Chiếc xe chủ động dây an toàn không có báo động
+lang.device.tooltip.alm_belt_s	Cảnh sát không có dây an toàn xe
+lang.device.tooltip.alm_dfg	Cảnh báo về sự mệt mỏi của lái xe
+lang.device.tooltip.alm_dor	Xe mở cửa bất hợp pháp báo động
+lang.device.tooltip.alm_ful_off	Tình trạng dầu hiện thời của chiếc xe
+lang.device.tooltip.alm_sos	Xe đang gọi 911
+lang.device.tooltip.alm_spd	Xe đang chạy quá tốc độ
+lang.device.tooltip.alm_tow	Xe kéo cảnh báo
+lang.device.tooltip.alm_vib	Xe đang rung
+lang.device.tooltip.charge	Xe của bạn [tname][ngày] hết hạn sau một ngày! Xin vui lòng nạp tiền trong thời gian!
+lang.device.tooltip.exit	Nhấn nút thoát lần nữa
+lang.device.tooltip.expire	Xe của bạn [tname] đã hết hạn [ngày] ngày! Xin vui lòng nạp tiền trong thời gian!
+lang.device.tooltip.repair	Xe đang ở chế độ sửa chữa
+lang.gps.dict.st.1	Đã được mở
+lang.gps.dict.st.default	Đóng cửa
+lang.gps.info.auth	Xác định vị trí cho phép
+lang.gps.info.power	Vị trí
+lang.map.alert.addr.desc	Vị trí hiện tại của xe
+lang.map.alert.addr.title	chia sẻ vị trí
+lang.map.alert.geofencedel.button1	xóa bỏ
+lang.map.alert.geofencedel.button2	Hủy bỏ
+lang.map.alert.geofencedel.message	Có xóa hàng rào điện tử đã chọn không!
+lang.map.alert.geofencedel.title	Xóa xác nhận
+lang.map.alert.gisadd.message	Thêm hàng rào điện tử thành công!
+lang.map.alert.gisadd.title	Thêm thành công
+lang.map.alert.loca_faile.message	Không định vị được!
+lang.map.alert.loca_faile.title	Điều hướng đến chiếc xe
+lang.map.alert.navi_call.button1	lái xe
+lang.map.alert.navi_call.button2	Hủy bỏ
+lang.map.alert.navi_call.message	Hãy chọn cách điều hướng đến xe của bạn!
+lang.map.alert.navi_call.title	Xác nhận điều hướng
+lang.map.alert.navi_faile.message	Đường dẫn định vị không thành công!
+lang.map.alert.navi_faile.title	Điều hướng đến chiếc xe
+lang.map.alert.no_gps.message	Bạn chưa cài đặt mô-đun định vị Beidou
+lang.map.alert.no_gps.title	Chức năng không được hỗ trợ
+lang.map.field.geoname.message	Tên hàng rào không được để trống
+lang.map.field.geoname.title	nhập thông tin sai
+lang.map.geofence.addr	Địa chỉ
+lang.map.geofence.gen_name	tên hàng rào
+lang.map.geofence.latlng	Kinh độ và vĩ độ
+lang.map.geofence.radius	Raio
+lang.map.history.avgmpg_prefix	Trung bình
+lang.map.history.avgmpg_suffix	L/100KM
+lang.map.history.bgaddr_prefix	Vị trí:
+lang.map.history.bgsdt_prefix	Thời gian bắt đầu:
+lang.map.history.cancel	Hủy bỏ
+lang.map.history.edaddr_prefix	Vị trí:
+lang.map.history.edsdt_prefix	Thời gian kết thúc:
+lang.map.history.fuel_bg	Bắt đầu:
+lang.map.history.fuel_ed	Kết thúc:
+lang.map.history.fuel_prefix	Nhiên liệu tiêu thụ trong chuyến đi:
+lang.map.history.fuel_suffix	/L
+lang.map.history.hisfmt	# s tốc độ: % # DKM/h trên dặm, : % #. % 2f kilômét
+lang.map.history.hisfmt1	Tốc độ:
+lang.map.history.hisfmt2	Chữ km/h trên dặm:
+lang.map.history.hisfmt3	kilômét
+lang.map.history.last_hour	Một giờ trước
+lang.map.history.mileage_prefix	Dặm:
+lang.map.history.mileage_suffix	KM
+lang.map.history.mpg_prefix	Tổng tiêu thụ nhiên liệu:
+lang.map.history.mpg_suffix	L
+lang.map.history.part	Thông số phân khu
+lang.map.history.select	Hãy chọn thời gian
+lang.map.history.time	Thời gian
+lang.map.history.title	quỹ đạo lịch sử
+lang.map.history.today	Hôm nay
+lang.map.history.top_prefix	Cao nhất
+lang.map.history.topspeed_prefix	Cao nhất:
+lang.map.history.topspeed_suffix	KM/H
+lang.map.history.top_suffix	KM/H
+lang.map.history.trip_bg	Bắt đầu:
+lang.map.history.trip_ed	Kết thúc:
+lang.map.history.trip_prefix	Trên dặm
+lang.map.history.trip_suffix	KM
+lang.map.history.user_set	Tùy chỉnh
+lang.map.history.wait	Dừng lại hành động
+lang.map.history.yesterday	Hôm qua
+lang.map.history.yesterday2	Hôm kia
+lang.map.info.btime	Đã sử dụng
+lang.map.info.call	Cuộc gọi điện thoại
+lang.map.info.dis	Cách bạn
+lang.map.info.driver	Lái xe
+lang.map.info.fee	Hiện có chi phí
+lang.map.info.gps_off	Xin vui lòng bật định vị GPS của điện thoại trước
+lang.map.info.navi	Định vị
+lang.map.info.walk	Đi bộ
+lang.map.input.101321_radius.cancel	Hủy bỏ
+lang.map.input.101321_radius.field	trao đổi.geo.radius
+lang.map.input.101321_radius.label	bán kính
+lang.map.input.101321_radius.multiply	10
+lang.map.input.101321_radius.ok	Chắc chắn
+lang.map.input.101321_radius.title	Đặt bán kính hàng rào
+lang.map.input.101321_radius.unit	km
+lang.map.menu.gisrange	hàng rào điện tử
+lang.map.near.help	Cứu trợ
+lang.map.near.oil	Trạm xăng
+lang.map.near.park	Bãi đậu xe
+lang.map.near.repair	Sửa chữa ô tô
+lang.map.param.gisradius.10	10 km
+lang.map.param.gisradius.15	15 km
+lang.map.param.gisradius.20	20 km
+lang.map.param.gisradius.30	30 km
+lang.map.param.gisradius.40	40 km
+lang.map.param.gisradius.5	5 kilômét
+lang.map.param.gisradius.50	50 km
+lang.map.param.gisradius.commit	Gửi hàng rào điện tử
+lang.map.param.gisradius.label	Thiết lập bán kính
+lang.map.param.gisradius.tips	Đặt khoảng cách bán kính với vị trí hiện tại của xe là tâm vòng tròn, 5 km gần nhất và 50 km xa nhất. Nếu khoảng cách vượt quá khoảng cách này, một báo động xuyên biên giới hàng rào điện tử sẽ được tạo ra.
+lang.map.title.history	Quỹ đạo
+lang.map.title.locgaode	Định vị golde
+lang.map.title.locgoogle	Định vị Google
+lang.map.title.traffic	Giao thông xung quanh
+lang.map.toolbox.cmd2	Hướng dẫn
+lang.map.toolbox.geofence2	hàng rào điện tử
+lang.map.toolbox.history	Quỹ đạo
+lang.map.toolbox.history2	Quỹ đạo
+lang.map.toolbox.info2	Thông tin
+lang.map.toolbox.locgaode	Định vị golde
+lang.map.toolbox.locgoogle	Định vị Google
+lang.map.toolbox.navi	Điều hướng đến chiếc xe
+lang.map.toolbox.navi2	Điều hướng đến chiếc xe
+lang.map.toolbox.pay	Bạn biết
+lang.map.toolbox.rpt	Báo cáo
+lang.map.toolbox.set2	Thiết lập phương tiện
+lang.map.toolbox.track2	Theo dõi
+lang.map.toolbox.traffic	Giao thông xung quanh
+lang.module.alert.100111_confirm.button1	Kích hoạt
+lang.module.alert.100111_confirm.button2	Hủy bỏ
+lang.module.alert.100111_confirm.message	Liên kết mô-đun? Vui lòng kiểm tra các thông số đầu vào!
+lang.module.alert.100111_confirm.title	Xác nhận hoạt động
+lang.module.alert.100111.message	Đã thêm mô-đun thành công
+lang.module.alert.100111.success	Hoạt động thành công
+lang.module.alert.100111.title	Hoạt động thành công
+lang.module.alert.100112_confirm.button1	xóa bỏ
+lang.module.alert.100112_confirm.button2	Hủy bỏ
+lang.module.alert.100112_confirm.message	Xóa mô-đun?
+lang.module.alert.100112_confirm.title	Xác nhận hoạt động
+lang.module.alert.100112.message	Đã xóa mô-đun thành công
+lang.module.alert.100112.success	Hoạt động thành công
+lang.module.alert.100112.title	Hoạt động thành công
+lang.module.alert.100113.message	Thông tin mô-đun được cập nhật thành công
+lang.module.alert.100113.success	Hoạt động thành công
+lang.module.alert.100113.title	Hoạt động thành công
+lang.module.alert.100115_confirm.button1	kích hoạt
+lang.module.alert.100115_confirm.button2	Hủy bỏ
+lang.module.alert.100115_confirm.message	Có liên kết với chìa khóa LCD không? Vui lòng kiểm tra các thông số đầu vào!
+lang.module.alert.100115_confirm.title	Xác nhận hoạt động
+lang.module.alert.100115.message	Đã thêm khóa thành công
+lang.module.alert.100115.success	Hoạt động thành công
+lang.module.alert.100115.title	Hoạt động thành công
+lang.module.menu.lcdkey	Khóa LCD
+lang.module.nfc.active_date	Ngày viết thẻ
+lang.module.nfc.idx	số seri
+lang.module.nfc.name_prefix	tên
+lang.module.nfc.remove	xóa bỏ
+lang.module.nfc.write	viết thẻ
+lang.module.info.Version	Phiên bản số
+lang.module.info.ckey	LCD phím
+lang.module.info.ckey_hint	Nhập hoặc quét các phím LCD
+lang.module.info.ckeyname	Tên phím
+lang.module.info.ckeyname_hint	Vui lòng nhập tên phím LCD của bạn
+lang.module.info.mid	Module ID.
+lang.module.info.mid_hint	Hãy nhập mã môđun
+lang.module.info.mid_name_prefix	Module:
+lang.module.info.module_type	Loại mô-đun
+lang.module.info.serial	Module ID.
+lang.module.menu.add_lcdkey	Thêm các phím LCD
+lang.module.menu.add_module	Thêm mô-đun
+lang.module.menu.add_watch	Thêm đồng hồ
+lang.module.menu.lcdkey	LCD phím
+lang.module.menu.module_add	Mô-đun ràng buộc
+lang.module.tips.0D.action	actions.module.pay_0D
+lang.module.tips.0D.delay	10000
+lang.module.tips.0D.icon	0D
+lang.module.tips.0D.msg	Ứng dụng định vị GPS miễn phí trải nghiệm %s còn lại ngày, tính năng này cần phải kích hoạt nạp tiền để được sử dụng vĩnh viễn
+lang.module.tips.0D.title	Gợi ý
+lang.module.tips.18.action	actions.module.pay_18
+lang.module.tips.18.delay	10000
+lang.module.tips.18.icon	18
+lang.module.tips.18.msg	Khóa cửa sổ miễn phí trải nghiệm %s còn lại ngày, tính năng này cần phải kích hoạt nạp tiền để được sử dụng vĩnh viễn
+lang.module.tips.18.title	Gợi ý
+lang.module.tips.19.action	actions.module.pay_19
+lang.module.tips.19.delay	10000
+lang.module.tips.19.icon	18
+lang.module.tips.19.msg	Ứng dụng khóa từ xa trải nghiệm miễn phí còn lại %s ngày, tính năng này cần phải kích hoạt nạp tiền để được sử dụng vĩnh viễn
+lang.module.tips.19.title	Gợi ý
+lang.obd.fault.brake	Hệ thống phanh
+lang.obd.fault.engine	Hệ thống động cơ
+lang.obd.fault.gearbox	Hệ thống hộp số
+lang.obd.fault.other	Các hệ thống khác
+lang.obd.fault.safe	Hệ thống an ninh
+lang.obd.field.mileage	Trên dặm
+lang.obd.field.o_air_flow	Lưu lượng không khí
+lang.obd.field.o_air_oil	Hệ số tỷ lệ cháy không khí
+lang.obd.field.o_air_pre	Áp lực vào
+lang.obd.field.o_air_temp	Nhiệt độ vào
+lang.obd.field.obdstream	Dòng chảy dữ liệu
+lang.obd.field.o_ect	Nhiệt độ làm mát
+lang.obd.field.o_fire_angle	Góc bắn trước
+lang.obd.field.o_fuel	Lượng dầu còn sót lại
+lang.obd.field.o_lod	Tải trọng động cơ
+lang.obd.field.o_oil_fix	Sửa chữa dài hạn nhiên liệu
+lang.obd.field.o_oil_pre	Áp suất nhiên liệu
+lang.obd.field.o_oil_temp	Nhiệt độ dầu
+lang.obd.field.o_rpm	Tốc độ động cơ
+lang.obd.field.o_sm	Mức tiêu thụ nhiên liệu 100 km
+lang.obd.field.o_tp	Vị trí tuyệt đối của ống tiết khí
+lang.obd.field.o_tp_abs	Vị trí tương đối của ống tiết khí
+lang.obd.field.o_xh	Instantaneous nhiên liệu tiêu thụ
+lang.obd.field.rpm	Tốc độ động cơ
+lang.obd.field.speed	Tốc độ xe hơi
+lang.obd.field.updatedate	Cập nhật thời gian
+lang.obd.field.veclcheck	Tình yêu xe kiểm tra y tế
+lang.obd.field.volt	Pin điện áp
+lang.obd.menu.chkresult	Kết quả kiểm tra
+lang.obd.menu.field	dev.mileage
+lang.obd.menu.show	Phát hiện phương pháp OBD
+lang.obd.menu.unit	KM
+lang.report.info.term_expire	Có hiệu lực cho đến khi
+lang.report.info.total_amt	Số tiền thanh toán
+lang.report.info.txndate	Thời gian nạp tiền
+lang.report.menu.charge	lịch sử nạp tiền
+lang.report.menu.login	Hồ sơ đăng nhập
+lang.report.menu.maintain	Bảo trì hồ sơ
+lang.report.menu.manager	hồ sơ quản lý
+lang.report.menu.operator	Hồ sơ hoạt động
+lang.report.menu.rpt_mng	bảng biểu người dùng
+lang.report.menu.run	Chạy hồ sơ
+lang.report.menu.trip	lịch sử số km
+lang.report.menu.tripday	số km hàng ngày
+lang.report.menu.tripmon	Báo cáo số km hàng tháng
+lang.report.menu.triprpt	Mileage báo cáo
+lang.report.menu.tripseason	Báo cáo số km hàng quý
+lang.report.menu.tripyear	Báo cáo số km hàng năm
+lang.report.menu.warn	Bản ghi báo động
+lang.sys.alert.outofmemory.button1	Chắc chắn
+lang.sys.alert.outofmemory.image	images/cmd_warn.png
+lang.sys.alert.outofmemory.message	Điện thoại di động không đủ bộ nhớ.
+lang.sys.alert.outofmemory.title	Sai lầm
+lang.sys.alert.widget_empty.button1	Chắc chắn
+lang.sys.alert.widget_empty.image	images/cmd_warn.png
+lang.sys.alert.widget_empty.message	Trang không có cấu hình, xin vui lòng liên hệ với các nhà phát triển.
+lang.sys.alert.widget_empty.title	Sai lầm
+lang.sys.code.EC0000	Vui lòng buộc thiết bị trước
+lang.sys.code.EC0010	Thiết bị không tồn tại
+lang.sys.code.EC0100	Kiểm soát quá thường xuyên
+lang.sys.code.EC0101	Máy chủ trả lời đã thất bại
+lang.sys.code.EC0110	Thiếu hụt bộ nhớ
+lang.sys.code.EC0120	Lỗi mạng! Hãy kiểm tra mạng di động
+lang.sys.code.EC0121	Hoạt động nhận lỗi
+lang.sys.code.EC0122	Kết quả thi hành đã thất bại
+lang.sys.code.EC0123	Chiếc xe đã nhận lệnh khởi động, nhận kết quả khởi động quá giờ!
+lang.sys.code.EC0124	Kết nối máy chủ thất bại
+lang.sys.code.EC0130	Đang dùng mật khẩu mặc định, hãy đặt lại mật khẩu trước
+lang.sys.code.EC0150	Phản ứng không hiệu quả
+lang.sys.code.EC0160	Tạo ra một tin nhắn yêu cầu
+lang.sys.code.EC0170	Điện thoại di động không hỗ trợ bluetooth
+lang.sys.code.EC0171	Xin vui lòng bật bluetooth
+lang.sys.code.EC0172	Thiết bị không được tìm thấy
+lang.sys.code.EC0173	Để sử dụng điều khiển bluetooth, thiết bị bluetooth cặp, xin vui lòng!
+lang.sys.code.EC0174	Xin vui lòng đồng bộ hóa các phím bluetooth
+lang.sys.code.EC0175	Kết nối bluetooth thất bại
+lang.sys.code.EC0176	Tín hiệu đọc bluetooth bị lỗi
+lang.sys.code.EC0177	Thời gian trả lời đọc bluetooth
+lang.sys.code.EC0178	Phím bluetooth không hợp lệ
+lang.sys.code.EC0179	Bluetooth này không hỗ trợ!
+lang.sys.code.EC0180	Hoạt động thất bại
+lang.sys.code.EC0181	Xin vui lòng tắt bluetooth và sau đó hoạt động
+lang.sys.code.EC0200	Chuyến đi không có dấu vết
+lang.sys.code.EC1000	Chờ xác định vị trí
+lang.sys.code.EC1001	Vị trí thất bại
+lang.sys.code.EC2000	Lỗi cấu hình chuyển đổi!
+lang.sys.code.EC2100	Người dùng không được phép
+lang.sys.code.EC2101	Lỗi lấy thông tin người dùng
+lang.sys.code.EC2110	Không cài đặt QQ
+lang.sys.code.EC2111	Không cài đặt ứng dụng
+lang.sys.code.EC9999	Các lỗi khác
+lang.sys.code.TE2001	Ràng buộc người dùng
+lang.sys.code.TE2002	Người dùng không bị ràng buộc
+lang.sys.code.TE2003	trị
+lang.sys.code.TE2004	Tách nhóm
+lang.sys.code.TE2005	Hết thời
+lang.sys.code.TE2006	Xe đang chạy
+lang.sys.code.TE2007	Xe đã bị đình chỉ
+lang.sys.code.TE2008	Phương tiện di chuyển sang số
+lang.sys.code.TE2009	Xe không chạy giữa
+lang.sys.code.TE2010	Là phiên bản mới nhất
+lang.sys.code.TE2011	Chìa khóa xe gốc đã được kiểm soát, APP mất kiểm soát chiếc xe
+lang.sys.code.TE2012	Cửa xe chưa đóng
+lang.sys.code.TE2013	Mui xe chưa đóng
+lang.sys.code.TE2014	Đuôi tàu chưa đóng
+lang.sys.code.TE2015	Cửa xe, mui xe chưa đóng
+lang.sys.code.TE2016	Cửa xe, đuôi tàu chưa đóng
+lang.sys.code.TE2017	Mui xe, cốp xe chưa đóng
+lang.sys.code.TE2018	Cửa xe, mui xe, cốp xe chưa đóng
+lang.sys.code.TE2019	Xe đang trong tình trạng mở khóa, xin hãy mở khóa trước
+lang.sys.code.TE2020	Chìa khóa gốc đã khởi động chiếc xe, và APP mất kiểm soát chiếc xe
+lang.sys.code.TE2021	Chức năng không mở
+lang.sys.code.TE2022	Đuôi tàu đã mở
+lang.sys.code.TE2023	Trong khi khởi động xe từ xa, xin vui lòng hoạt động sau
+lang.sys.code.TE2025	Vui lòng kiểm tra xem xe đã hoạt động chưa
+lang.sys.code.TE2026	Hoạt động quá thường xuyên
+lang.sys.code.TE2027	Động cơ bị khóa
+lang.sys.code.TE2045	Và hiệu quả các lỗi
+lang.sys.code.TE2081	Các chỉ thị khác đang được thực hiện, xin vui lòng chờ
+lang.sys.code.TE2082	Chiếc xe đã ngừng hoạt động, không thể thực hiện chiến dịch này
+lang.sys.code.TE2083	Vụ đình chỉ không thành công, xe không được đậu ở vị trí số P
+lang.sys.code.TE2084	Bắt đầu thất bại, chế độ chống cướp đã được mở, xin vui lòng loại bỏ chế độ chống cướp và sau đó hoạt động
+lang.sys.code.TE2085	Khởi động không thành công, cửa chưa đóng
+lang.sys.code.TE2086	Khởi động không thành công, xe không bị tắt
+lang.sys.code.TE2087	Xe không có ở khu P, không được khởi động
+lang.sys.code.TE2088	Phòng thủ thất bại, cửa vẫn mở
+lang.sys.code.TE2089	Tìm kiếm xe hơi thất bại, xe đang bị chặn không phải ở vị trí P
+lang.sys.code.TE208A	Khởi động đuôi tàu đã thất bại, chiếc xe không bị tắt
+lang.sys.code.TE208B	Cửa sổ bị hỏng, xe không bị tắt
+lang.sys.code.TE208C	Khóa xe không thành công, xe không được đậu ở vị trí số P
+lang.sys.code.TE208D	Cửa sổ bị hỏng, xe không ngừng chạy
+lang.sys.code.TE208E	Ổ khóa bị hỏng, xe không được đậu ở vị trí số P
+lang.sys.code.TE208F	Đóng cửa đuôi tàu không thành công, xe không dừng lại
+lang.sys.code.TE2090	Hoạt động đã thất bại, hãy xác nhận là đuôi tàu có khả năng tắt từ xa không
+lang.sys.code.TE20FF	Chỉ dẫn lỗi
+lang.sys.code.TE2701	Đèn chưa tắt.
+lang.sys.code.TE2702	Điện áp xe hơi là quá thấp, xin vui lòng nạp tiền một cách kịp thời (ngừng hoạt động)
+lang.sys.code.TE2703	Xe không khóa
+lang.sys.code.TE2704	Cửa sổ chưa đóng
+lang.sys.code.TE2705	Xe chưa chết
+lang.sys.code.TE2706	Điện áp thấp tự động bắt đầu sạc (tắt)
+lang.sys.code.TE2707	Thời gian khởi động (ngừng hoạt động)
+lang.sys.code.TE2708	Xe hơi đang hoạt động bất hợp pháp, xin vui lòng chú ý đến an toàn của xe
+lang.sys.code.TE2709	Điện áp thấp bắt đầu thất bại (tắt)
+lang.sys.code.TE270A	Khởi động thời gian thất bại (ngừng hoạt động)
+lang.sys.code.TE270B	Khởi động thất bại
+lang.sys.code.TE270C	Mở khóa thất bại
+lang.sys.code.TE270D	Đóng cửa thất bại
+lang.sys.code.TE270E	Cửa sổ thất bại
+lang.sys.code.TE270F	Cửa sổ xuống thất bại
+lang.sys.code.TE2710	Mở hộp sau thất bại
+lang.sys.code.TE2711	Đóng thùng sau thất bại
+lang.sys.code.TE2712	Trì hoãn thất bại
+lang.sys.code.TE2713	Chip chính khởi động lại và khởi động lại 3 lần chậm 10 giây
+lang.sys.code.TE2714	Mệt mỏi lái xe nhắc nhở
+lang.sys.code.TE2715	Nhắc nhở chưa đóng cốp xe
+lang.sys.code.TE2716	Tránh tắt điện nhắc nhở
+lang.sys.code.TE2717	Xe hơi không tắt
+lang.sys.code.TE2718	Chìa khóa xe bắt đầu
+lang.sys.code.TE2719	Chìa khóa xe mở khóa
+lang.sys.code.TE271A	Chìa khóa xe đã khóa
+lang.sys.code.TE271B	Chìa khóa xe đã tắt
+lang.sys.code.TE271C	Chìa khóa điều khiển cốp xe
+lang.sys.code.TE271D	Tự động tắt nhắc nhở
+lang.sys.code.TE271E	Cửa xe chưa đóng
+lang.sys.code.TE2720	Đèn pha không tắt (điện thoại nhắc nhở)
+lang.sys.code.TE2721	Xe không khóa (điện thoại nhắc nhở)
+lang.sys.code.TE2722	Cửa sổ không đóng (nhắc nhở điện thoại)
+lang.sys.code.TE2723	Xe chưa tắt (điện thoại nhắc nhở)
+lang.sys.code.TE2724	Cốp xe chưa đóng cửa (nhắc nhở điện thoại)
+lang.sys.code.TE2725	Xe hơi không tắt (nhắc nhở điện thoại)
+lang.sys.code.TE2726	Cửa xe chưa đóng (điện thoại nhắc nhở)
+lang.sys.code.TE2727	Chìa khóa xe đã được ghép
+lang.sys.code.TE2728	Chìa khóa xe không khớp
+lang.sys.code.TE2729	Chìa khóa xe đã được tháo ra
+lang.sys.language.cn	简体
+lang.sys.language.code	vn
+lang.sys.language.def	Hệ thống sau
+lang.sys.language.en	English
+lang.sys.language.hk	繁體
+lang.sys.language.lang	ngôn ngữ
+lang.sys.language.tw	繁體
+lang.sys.language.vn	Việt nam
+lang.sys.tab.camera	video
+lang.sys.tab.camerahis	quay
+lang.sys.tab.cloudctrl	Kiểm soát mây
+lang.sys.tab.control	Chiếc xe buộc tội
+lang.sys.tab.ctrl	Điều
+lang.sys.tab.free	kinh nghiệm
+lang.sys.tab.info	Thông tin
+lang.sys.tab.list	danh sách
+lang.sys.tab.locale	địa điểm
+lang.sys.tab.main	trang chủ
+lang.sys.tab.maintain	duy trì
+lang.sys.tab.map	Bản đồ 
+lang.sys.tab.maphis	đường
+lang.sys.tab.more	thêm
+lang.sys.tab.more_title	cài đặt
+lang.sys.tab.msg	Tin
+lang.sys.tab.obd	OBD
+lang.sys.tab.pay	Nạp
+lang.sys.tab.service	Dịch vụ
+lang.sys.tab.status	Bang
+lang.sys.tab.toolbox	ứng dụng
+lang.sys.tab.track	Bản đồ 
+lang.sys.tab.user	người dùng
+lang.sys.tab.video	Comment
+lang.sys.tab.warn	Gọi cảnh sát
+lang.toolbox.menu.call_sos	SOS
+lang.toolbox.menu.dev_locak	Theo dõi thời gian thực
+lang.toolbox.menu.dev_phone	Sau bán hàng điện thoại
+lang.toolbox.menu.dev_track	quỹ đạo lịch sử
+lang.toolbox.menu.exit	Thoát khỏi hệ thống
+lang.toolbox.menu.for_help	Một nút cứu nạn
+lang.toolbox.menu.geofence	hàng rào điện tử
+lang.toolbox.menu.go_company	Một phím trở lại cho công ty
+lang.toolbox.menu.go_home	Một phím nhà
+lang.toolbox.menu.info	Thông tin thiết bị
+lang.toolbox.menu.ins_lllegal	Truy vấn vi phạm
+lang.toolbox.menu.ins_phone	Báo cáo bảo hiểm
+lang.toolbox.menu.lcdkey	LCD phím
+lang.toolbox.menu.modifypaswd	Thay đổi mật khẩu
+lang.toolbox.menu.oil	Dễ dàng tiếp nhiên liệu
+lang.toolbox.menu.payonline	Tôi muốn nạp tiền
+lang.toolbox.menu.peccancy	Truy vấn vi phạm
+lang.toolbox.menu.share_gps	Chia sẻ vị trí
+lang.toolbox.menu.shop	Trung tâm phân phối hơi nước
+lang.toolbox.menu.showdidi	Didi chuxing
+lang.toolbox.menu.state_history	bản ghi trạng thái
+lang.toolbox.menu.state_warn	Hồ sơ báo động
+lang.toolbox.menu.tachograph	Ổ đĩa ghi âm
+lang.toolbox.menu.trunkopen	Khởi động
+lang.txncode.alert.301000	Kích hoạt cảnh báo
+lang.txncode.alert.301001	báo động thông báo
+lang.txncode.alert.301002	Nhắc nhở hết hạn thiết bị
+lang.txncode.alert.301003	Chuyển tiếp cảnh báo
+lang.txncode.alert.301101	Báo động khởi động lại mô-đun GPRS
+lang.txncode.alert.301102	Gửi nhật ký mô-đun GPRS
+lang.txncode.alert.301103	Tiếp nhận nhật ký mô-đun GPRS
+lang.txncode.alert.301104	GPS quá điện áp
+lang.txncode.alert.301105	GPS quá dòng
+lang.txncode.alert.301110	Gỡ lỗi GSM
+lang.txncode.alert.301201	Lời nhắc khởi động
+lang.txncode.alert.301202	nhắc nhở tắt máy
+lang.txncode.alert.301203	Lời nhắc chuyến đi
+lang.txncode.alert.301204	Nhắc nhở bảo vệ
+lang.txncode.alert.301205	Lời nhắc tắt bảo vệ
+lang.txncode.alert.301206	Lời nhắc mở cốp
+lang.txncode.alert.301207	Lời nhắc đóng cốp
+lang.txncode.alert.301211	Khởi động xe (điều khiển từ xa)
+lang.txncode.alert.301212	Tắt máy xe (điều khiển từ xa)
+lang.txncode.alert.301214	Bảo vệ xe (điều khiển từ xa)
+lang.txncode.alert.301215	Bỏ bảo vệ ce (điều khiển từ xa)
+lang.txncode.alert.301216	Mở cốp xe (điều khiển từ xa)
+lang.txncode.alert.301217	Đóng cốp xe (điều khiển từ xa)
+lang.txncode.alert.301218	Nâng cửa sổ xe (điều khiển từ xa)
+lang.txncode.alert.301219	Hạ kính xe (điều khiển từ xa)
+lang.txncode.alert.301301	Báo động mất điện
+lang.txncode.alert.301302	Báo động điện áp thấp
+lang.txncode.alert.301303	Báo động điện áp cực thấp
+lang.txncode.alert.301501	Báo động vào và ra điểm phát sóng
+lang.txncode.alert.301502	Báo động xâm nhập hàng rào
+lang.txncode.alert.301503	Báo động ngoài hàng rào
+lang.txncode.alert.301504	Báo động đỗ xe quá giờ
+lang.txncode.alert.301505	Báo động lái xe mệt mỏi
+lang.txncode.alert.301506	báo động quá tốc độ
+lang.txncode.alert.301507	Mức nhiên liệu xe bất thường
+lang.txncode.alert.301508	Báo động dừng trung tính
+lang.txncode.alert.301509	báo động thắt dây an toàn
+lang.txncode.alert.301510	báo động phanh khẩn cấp
+lang.txncode.alert.301511	báo động áp suất lốp
+lang.txncode.alert.301512	Lỗi phanh
+lang.txncode.alert.301513	Lỗi rôto/hỏng rôto bị kẹt
+lang.txncode.alert.301514	Lỗi rôto bị dừng
+lang.txncode.alert.301530	Khởi động không thành công
+lang.txncode.alert.301531	Mở khóa không thành công
+lang.txncode.alert.301532	Khóa không thành công
+lang.txncode.alert.30153201	Cửa trước bên trái chưa đóng
+lang.txncode.alert.30153202	Cửa trước bên phải chưa đóng
+lang.txncode.alert.30153203	Cửa trước bên trái chưa đóng
+lang.txncode.alert.30153204	Cửa sau bên trái chưa đóng
+lang.txncode.alert.30153205	Cửa cốp chưa đóng
+lang.txncode.alert.301533	Không thể nâng cửa sổ lên
+lang.txncode.alert.301534	Không hạ được cửa sổ
+lang.txncode.alert.301535	Không mở được cốp xe
+lang.txncode.alert.301536	Đóng cốp xe không thành công
+lang.txncode.alert.301537	tắt máy không thành công
+lang.txncode.alert.301538	Chip chính khởi động lại và gửi ba lần đặt lại với độ trễ 10 giây.
+lang.txncode.alert.301601	Báo động rung
+lang.txncode.alert.301602	Cảnh báo mở cửa trái phép
+lang.txncode.alert.301603	Báo động khởi động trái phép
+lang.txncode.alert.301604	báo động SOS
+lang.txncode.alert.301605	Cảnh báo kéo xe/chuyển xe bất hợp pháp
+lang.txncode.alert.301606	Cảnh báo va chạm
+lang.txncode.alert.301607	Giấy phép vận tải đường bộ mô-đun thẻ IC bị lỗi
+lang.txncode.alert.301608	Cảnh báo nguy cơ lật xe
+lang.txncode.alert.301609	báo động obd
+lang.txncode.alert.301610	Báo động siêu âm
+lang.txncode.alert.301611	Báo động đã khoá nhưng chưa đóng cửa
+lang.txncode.alert.301612	Báo động ngắt kết nối động cơ
+lang.txncode.alert.301613	Cảnh báo nguy cơ lật xe
+lang.txncode.alert.301614	Cảnh báo nguy cơ lật xe
+lang.txncode.alert.301615	Cảnh báo che chắn nhiễu
+lang.txncode.alert.301616	Báo động tăng tốc nhanh
+lang.txncode.alert.301617	Báo động giảm tốc nhanh
+lang.txncode.alert.301618	Cảnh báo vào cua gấp
+lang.txncode.alert.301619	Cảnh báo phát hiện vật thể di chuyển
+lang.txncode.alert.30161A	báo động khẩn cấp
+lang.txncode.alert.30161B	Báo động xe di chuyển trái phép
+lang.txncode.alert.301621	Báo động cửa sổ trời chưa đóng
+lang.txncode.alert.301622	Báo động cửa kính chưa đóng
+lang.txncode.alert.301623	Báo động cửa xe chưa đóng
+lang.txncode.alert.301624	Báo động đèn xe chưa tắt
+lang.txncode.alert.301625	Báo động xe chưa cài bảo vệ
+lang.txncode.alert.301626	Tự động khôi phục chế độ cảnh báo chống trộm
+lang.txncode.alert.301627	Cảnh báo cốp xe chưa đóng
+lang.txncode.alert.301630	Cảnh báo nguy hiểm
+lang.txncode.alert.301631	Lỗi LCD hoặc màn hình
+lang.txncode.alert.301632	Thời gian di chuyển của đoạn đường không đủ/quá dài
+lang.txncode.alert.301633	Báo động lệch tuyến
+lang.txncode.alert.301634	Tổng thời gian lái xe vượt quá trong ngày
+lang.txncode.alert.301635	Lỗi camera
+lang.txncode.alert.301637	Lỗi VSS xe
+lang.txncode.alert.301638	Các tuyến đường vào và ra
+lang.txncode.alert.301639	cảnh báo tốc độ
+lang.txncode.alert.301640	Cảnh báo lái xe mệt mỏi
+lang.txncode.alert.301641	Phát hiện xe bị trộm (thông qua hệ thống chống trộm của xe)
+lang.txncode.alert.301642	Mô-đun GPS bị lỗi
+lang.txncode.alert.301643	Ăng-ten GPS không được kết nối hoặc bị cắt
+lang.txncode.alert.301644	Đoản mạch ăng-ten GPS
+lang.txncode.alert.301650	Xe đang vận hành trái phép, hãy chú ý đến an toàn cho xe
+lang.txncode.alert.301651	Nhắc nhở tắt điện bộ tránh va chạm
+lang.txncode.alert.301652	Báo động khi xe không tắt nguồn
+lang.txncode.alert.301653	Tiếng còi vang lên khi chưa tắt đèn xe
+lang.txncode.alert.301654	Báo động khi xe chưa tắt máy
+lang.txncode.alert.301658	Tự động tắt thiết bị bảo vệ
+lang.txncode.alert.301701	thông báo ô nhiễm không khí
+lang.txncode.alert.301702	Thông báo không khí trong xe
+lang.txncode.alert.301703	Cảnh báo hết hạn bộ lọc
+lang.txncode.ctrl.301201	Nhắc nhở khởi động
+lang.txncode.ctrl.301202	nhắc nhở tắt máy
+lang.txncode.ctrl.301203	nhắc nhở hành trình
+lang.txncode.ctrl.301204	Nhắc nhở thiết bị bảo vệ
+lang.txncode.ctrl.301205	Nhắc nhở tắt thiết bị bảo vệ
+lang.txncode.ctrl.301206	Nhắc nhở mở cốp xe
+lang.txncode.ctrl.301207	Nhắc nhở đóng cốp xe
+lang.txncode.ctrl.301211	Khởi động xe 
+lang.txncode.ctrl.301212	Tắt máy xe
+lang.txncode.ctrl.301213	Hành trình của xe
+lang.txncode.ctrl.301214	Thiết bị bảo vệ xe
+lang.txncode.ctrl.301215	Gỡ thiết bị bảo vệ xe
+lang.txncode.ctrl.301216	Mở cốp xe
+lang.txncode.ctrl.301217	Đóng cốp xe
+lang.txncode.ctrl.303100	Liên kết bị lỗi
+lang.txncode.ctrl.303101	Đang tìm xe
+lang.txncode.ctrl.303102	Truyền thẳng
+lang.txncode.ctrl.303103	Tìm hiểu điều khiển từ xa
+lang.txncode.ctrl.303104	Bật đèn pha
+lang.txncode.ctrl.303105	Bật âm thanh
+lang.txncode.ctrl.303106	Bật điều hòa
+lang.txncode.ctrl.303107	Tắt điều hòa
+lang.txncode.ctrl.303108	Chế độ điều hòa tự động
+lang.txncode.ctrl.303109	Ngừng tìm kiếm xe
+lang.txncode.ctrl.303110	khóa xe
+lang.txncode.ctrl.303111	Lên kính khoá xe
+lang.txncode.ctrl.303112	Khóa xe Bluetooth PKE
+lang.txncode.ctrl.303113	Lắc để khóa xe
+lang.txncode.ctrl.303115	mở khóa
+lang.txncode.ctrl.303116	Hạ cửa kính mở khoá
+lang.txncode.ctrl.303117	Mở khóa Bluetooth PKE
+lang.txncode.ctrl.303118	Lắc để mở khóa
+lang.txncode.ctrl.303120	khởi động
+lang.txncode.ctrl.303121	Mở khoá khởi động
+lang.txncode.ctrl.303122	Hạ kính xe mở khoá khởi động
+lang.txncode.ctrl.303123	Làm nóng sơ bộ nhiên liệu
+lang.txncode.ctrl.303124	Tắt máy bắt buộc
+lang.txncode.ctrl.303125	Tắt máy
+lang.txncode.ctrl.303126	Tắt máy khoá xe
+lang.txncode.ctrl.303127	Lên kính khoá xe tắt máy
+lang.txncode.ctrl.303130	Mở cốp xe
+lang.txncode.ctrl.303131	Đóng cốp xe
+lang.txncode.ctrl.303132	Nâng kính
+lang.txncode.ctrl.303133	Hạ kính
+lang.txncode.ctrl.303134	Mở cửa sổ trời
+lang.txncode.ctrl.303135	Đóng cửa sổ trời
+lang.txncode.ctrl.303136	cửa giữa bên trái
+lang.txncode.ctrl.303137	Cửa giữa bên phải
+lang.txncode.ctrl.303138	Đóng cổng giữa bên trái
+lang.txncode.ctrl.303139	Đóng cửa giữa bên phải
+lang.txncode.ctrl.303141	Vào chế độ chống trộm
+lang.txncode.ctrl.303142	Thoát khỏi chế độ chống trộm
+lang.txncode.ctrl.303143	Vào chế độ sửa chữa
+lang.txncode.ctrl.303144	Thoát khỏi chế độ sửa chữa
+lang.txncode.ctrl.303145	Đang bật chế độ sưởi pin
+lang.txncode.ctrl.303146	Tắt chế độ sưởi pin
+lang.txncode.ctrl.303147	Bật đèn
+lang.txncode.ctrl.303148	Tắt đèn
+lang.txncode.ctrl.303150	Khởi động cảm ứng tự động bật đèn pha
+lang.txncode.ctrl.303151	Tắt cảm ứng tự động bật đèn pha
+lang.txncode.ctrl.303152	Kích hoạt tăng sáng
+lang.txncode.ctrl.303153	Đóng tăng sáng
+lang.txncode.ctrl.303154	Kích hoạt ghế chào đón
+lang.txncode.ctrl.303155	Đóng ghế chào đón
+lang.txncode.ctrl.303156	Kích hoạt chức năng nhớ ghế chào đón
+lang.txncode.ctrl.303157	Đóng chức năng nhớ ghế chào đón
+lang.txncode.ctrl.303158	Kích hoạt chào đón chống trộm
+lang.txncode.ctrl.303159	Tắt chào đón chống trộm
+lang.txncode.ctrl.30315A	Kích hoạt đóng mở dẫn đường về nhà
+lang.txncode.ctrl.30315B	Tắt đóng mở dẫn đường về nhà
+lang.txncode.ctrl.30315C	Bật chào mừng đèn pha tự động
+lang.txncode.ctrl.30315D	Tắt chào mừng đèn pha tự động
+lang.txncode.ctrl.30315E	Kích hoạt đèn pha tự động bật
+lang.txncode.ctrl.30315F	Tắt đèn pha tự động bật
+lang.txncode.ctrl.30315G	Độ nhạy cảm biến cài đặt đèn pha tự động
+lang.txncode.ctrl.303161	Phần mở rộng 1
+lang.txncode.ctrl.303162	Phần mở rộng 2
+lang.txncode.ctrl.303163	Hẹn giờ cài đặt
+lang.txncode.ctrl.303164	Hẹn giờ kích hoạt chế độ bảo vệ
+lang.txncode.ctrl.303165	Bắt đầu học điều khiển từ xa
+lang.txncode.ctrl.303166	Ghép nối đồng hồ thông minh
+lang.txncode.ctrl.303167	Thẻ ghi NFC
+lang.txncode.ctrl.303168	xóa NFC
+lang.txncode.ctrl.303169	NFCkiểm tra
+lang.txncode.ctrl.303171	Mã lỗi rõ ràng của OBD
+lang.txncode.ctrl.303172	Mã lỗi truy vấn obd
+lang.txncode.ctrl.303330	Sửa đổi mật khẩu Bluetooth
+lang.txncode.ctrl.303331	Điện thoại di động được ủy quyền Bluetooth
+lang.txncode.ctrl.303332	Xóa ủy quyền Bluetooth
+lang.txncode.ctrl.303333	Truy vấn ủy quyền Bluetooth
+lang.txncode.ctrl.303334	Mật khẩu Bluetooth SOS
+lang.txncode.ctrl.303335	Sửa đổi tên Bluetooth
+lang.txncode.ctrl.303400	Khôi phục cài đặt gốc
+lang.txncode.ctrl.303401	Trạng thái truy vấn
+lang.txncode.ctrl.303402	Đọc số phiên bản phần mềm
+lang.txncode.ctrl.303403	Thông báo cập nhật tải xuống AGPS
+lang.txncode.ctrl.303404	Gói cập nhật tải xuống AGPS
+lang.txncode.ctrl.303410	Thời gian nổ máy
+lang.txncode.ctrl.303411	Thời gian khóa tự động
+lang.txncode.ctrl.303412	Khoảng thời gian tải lên
+lang.txncode.ctrl.303413	Thời gian tắt máy tự động
+lang.txncode.ctrl.303414	Đồng bộ hóa số km
+lang.txncode.ctrl.303415	Tự động khóa khi lái xe
+lang.txncode.ctrl.303416	Quay lại chế độ bảo vệ tự động
+lang.txncode.ctrl.303417	Còi nhắc nhở
+lang.txncode.ctrl.303418	đèn nhấp nháy
+lang.txncode.ctrl.303419	Tự động khóa và nâng cửa sổ
+lang.txncode.ctrl.303420	Cấu hình chức năng máy chủ
+lang.txncode.ctrl.303421	Cấu hình chức năng máy chủ
+lang.txncode.ctrl.303422	Cấu hình máy chủ
+lang.txncode.ctrl.303423	Đặt loại máy chủ
+lang.txncode.ctrl.303424	Đặt thỏa thuận mẫu xe
+lang.txncode.ctrl.303425	Cài đặt thiết bị nâng cao
+lang.txncode.ctrl.303426	Cài đặt cá nhân hoá người dùng 
+lang.txncode.ctrl.303427	Mã khởi động/tắt máy xe
+lang.txncode.ctrl.303430	Đặt thông số điều khiển cốp
+lang.txncode.ctrl.303431	Đặt tham số điều khiển nâng cửa kính
+lang.txncode.ctrl.303432	Cài đặt điều hòa không khí
+lang.txncode.ctrl.303433	Truy vấn trạng thái điều hòa
+lang.txncode.ctrl.303434	Truy vấn trạng thái nâng kính
+lang.txncode.ctrl.303435	Công tắc chức năng PKE
+lang.txncode.ctrl.303440	Cập nhật máy chủ TCP
+lang.txncode.ctrl.303441	Cập nhật máy chủ FTP
+lang.txncode.ctrl.303451	mã lỗi truy vấn OBD
+lang.txncode.ctrl.303452	Mã lỗi xóa OBD
+lang.txncode.ctrl.303471	Truy vấn thời gian hết hạn ủy quyền thiết bị
+lang.txncode.ctrl.303500	Ngắt kết nối liên kết GPS
+lang.txncode.ctrl.303501	Cuộc gọi điểm danh GSM
+lang.txncode.ctrl.303502	Truyền dẫn trong suốt GSM
+lang.txncode.ctrl.303503	Cài đặt ID
+lang.txncode.ctrl.303504	Khởi động lại thiết bị
+lang.txncode.ctrl.303505	Trạng thái truy vấn
+lang.txncode.ctrl.303506	Đặt lại khóa Bluetooth
+lang.txncode.ctrl.303510	máy chủ chính
+lang.txncode.ctrl.303511	Máy chủ dự phòng
+lang.txncode.ctrl.303520	Truy vấn CCID
+lang.txncode.ctrl.303521	Nhận số phiên bản thiết bị
+lang.txncode.ctrl.303522	Khoảng thời gian tải lên GPS
+lang.txncode.ctrl.303523	Truy vấn IMEI
+lang.txncode.ctrl.303530	Đặt độ nhạy rung
+lang.txncode.ctrl.303531	Thời gian duy trì rung động
+lang.txncode.ctrl.303532	Thiết lập giám sát số điện thoại di động
+lang.txncode.ctrl.303533	Yêu cầu lắng nghe cuộc gọi lại
+lang.txncode.ctrl.303534	Cài đặt cảnh báo vượt quá tốc độ
+lang.txncode.ctrl.303535	Cài đặt cảnh báo điện áp thấp
+lang.txncode.ctrl.303538	Đặt âm thanh loa
+lang.txncode.ctrl.303540	Nâng cấp TCP cho GPS
+lang.txncode.ctrl.303541	Nâng cấp FTP cho GPS
+lang.txncode.ctrl.303543	Nâng cấp tin nhắn GPS
+lang.txncode.ctrl.303551	Cài đặt chức năng, cài đặt kích hoạt GPS
+lang.txncode.ctrl.303552	Cài đặt đẩy lời nhắc
+lang.txncode.ctrl.303553	Cài đặt đẩy báo động
+lang.txncode.ctrl.303554	Cài đặt ngưỡng báo động
+lang.txncode.ctrl.303555	Cài đặt chức năng Bluetooth
+lang.txncode.ctrl.303560	ghi âm
+lang.txncode.ctrl.303590	Cài đặt phiên bản/ngày hết hạn
+lang.txncode.mng.10001002	Đăng nhập di động
+lang.txncode.mng.10001003	Đăng nhập di động
+lang.txncode.mng.101321	thêm hàng rào
+lang.txncode.mng.101322	dỡ bỏ hàng rào
+lang.txncode.mng.101323	cập nhật hàng rào
+lang.txncode.mng.101324	Truy vấn hàng rào
+lang.txncode.mng.303400	Khôi phục cài đặt gốc
+lang.txncode.mng.303401	Trạng thái truy vấn
+lang.txncode.mng.303402	Đọc số phiên bản phần mềm
+lang.txncode.mng.303403	Thông báo cập nhật tải xuống AGPS
+lang.txncode.mng.303404	Gói cập nhật tải xuống AGPS
+lang.txncode.mng.303405	Đặt giao thức máy chủ
+lang.txncode.mng.303406	Khởi động lại máy chủ
+lang.txncode.mng.303407	Trạng thái của bus(hệ thống truyền dữ liệu)
+lang.txncode.mng.303410	Thời gian nổ máy
+lang.txncode.mng.303411	Thời gian khóa tự động
+lang.txncode.mng.303412	Khoảng thời gian tải lên
+lang.txncode.mng.303413	Thời gian tắt máy tự động
+lang.txncode.mng.303414	Đồng bộ hóa số km
+lang.txncode.mng.303415	Tự động khóa khi lái xe
+lang.txncode.mng.303416	Quay lại chế độ bảo vệ tự động
+lang.txncode.mng.303417	nhắc nhở bằng còi
+lang.txncode.mng.303418	đèn nhấp nháy
+lang.txncode.mng.303419	Tự động khóa và nâng cửa kính
+lang.txncode.mng.303420	Cấu hình máy chủ một
+lang.txncode.mng.303421	Cấu hình máy chủ hai
+lang.txncode.mng.303422	Cấu hình máy chủ ba
+lang.txncode.mng.303423	Đặt loại máy chủ
+lang.txncode.mng.303424	Đặt mô hình xe giao thức Obd
+lang.txncode.mng.303425	Cài đặt thiết bị nâng cao
+lang.txncode.mng.303426	Cài đặt cá nhân hoá người dùng 
+lang.txncode.mng.303427	Mã khởi động/tắt máy xe
+lang.txncode.mng.303428	Cấu hình máy chủ bốn
+lang.txncode.mng.303429	Cấu hình máy chủ năm
+lang.txncode.mng.303430	Đặt thông số điều khiển cốp xe
+lang.txncode.mng.303431	Đặt tham số điều khiển nâng cửa kính
+lang.txncode.mng.303432	Cài đặt điều hòa 
+lang.txncode.mng.303433	Truy vấn trạng thái điều hòa
+lang.txncode.mng.303434	Truy vấn trạng thái lên cửa kính
+lang.txncode.mng.303435	Công tắc chức năng PKE
+lang.txncode.mng.303436	Khóa tự động Bluetooth
+lang.txncode.mng.303440	Nâng cấp TCP trực tuyến cho máy chủ
+lang.txncode.mng.303441	Nâng cấp FTP cho máy chủ 
+lang.txncode.mng.303442	Gửi xuống thông tin dòng xe qua Bluetooth
+lang.txncode.mng.303443	Máy chủ trực tuyến gửi xuống thông tin dòng xe
+lang.txncode.mng.303444	Máy chủ gửi thông tin dòng xe qua Bluetooth
+lang.txncode.mng.303449	Truy vấn tiến trình nâng cấp
+lang.txncode.mng.303451	mã lỗi truy vấn obd
+lang.txncode.mng.303452	Mã lỗi rõ ràng của obd
+lang.txncode.mng.303471	Truy vấn thời gian hết hạn ủy quyền thiết bị
+lang.txncode.mng.303480	Kiểm tra số VIN
+lang.txncode.mng.303500	Ngắt kết nối liên kết GPS
+lang.txncode.mng.303501	Cuộc gọi điểm danh GSM
+lang.txncode.mng.303502	Truyền dẫn trong suốt GSM
+lang.txncode.mng.303503	Đặt ID
+lang.txncode.mng.303504	Khởi động lại thiết bị
+lang.txncode.mng.303505	Trạng thái truy vấn
+lang.txncode.mng.303506	Đặt lại khóa Bluetooth
+lang.txncode.mng.303507	Đặt giao thức GPS
+lang.txncode.mng.303508	Bật chế độ gỡ lỗi
+lang.txncode.mng.303509	Tắt chế độ gỡ lỗi
+lang.txncode.mng.303510	máy chủ chính
+lang.txncode.mng.303511	Máy chủ dự phòng
+lang.txncode.mng.303520	Truy vấn CCID
+lang.txncode.mng.303521	Nhận số phiên bản thiết bị
+lang.txncode.mng.303522	Khoảng thời gian tải lên GPS
+lang.txncode.mng.303523	Truy vấn IMEI
+lang.txncode.mng.303524	Cấu hình chức năng
+lang.txncode.mng.303525	Đặt giao thức máy chủ
+lang.txncode.mng.303530	Đặt độ nhạy rung
+lang.txncode.mng.303531	Thời gian rung
+lang.txncode.mng.303532	Thiết lập giám sát số điện thoại di động
+lang.txncode.mng.303533	Yêu cầu lắng nghe cuộc gọi lại
+lang.txncode.mng.303534	Cài đặt cảnh báo vượt quá tốc độ
+lang.txncode.mng.303535	Cài đặt cảnh báo điện áp thấp
+lang.txncode.mng.303538	Đặt âm thanh loa
+lang.txncode.mng.303540	Nâng cấp TCP cho GPS
+lang.txncode.mng.303541	Nâng cấp FTP cho GPS
+lang.txncode.mng.303546	Lệnh truyền văn bản trong suốt
+lang.txncode.mng.303551	Cài đặt chức năng GPS
+lang.txncode.mng.303552	Cài đặt đẩy lời nhắc
+lang.txncode.mng.303553	Cài đặt đẩy báo động
+lang.txncode.mng.303554	Cài đặt ngưỡng báo động
+lang.txncode.mng.303555	Cài đặt chức năng Bluetooth
+lang.txncode.mng.303590	Cài đặt phiên bản/ngày hết hạn
+lang.txncode.mng.303599	Khách hàng mở APP và đánh thức GPS
+lang.txncode.mng.303902	Cấu hình thiết bị
+lang.txncode.mng.dtu	Cấu hình mô-đun
+lang.txncode.mng.host	Cấu hình máy chủ
+lang.txncode.module.00	Mặc định (hệ thống)
+lang.txncode.module.01	Hệ thống
+lang.txncode.module.02	brightener
+lang.txncode.module.03	Đèn pha tự động
+lang.txncode.module.04	Ghế chào đón
+lang.txncode.module.05	Khởi động từ xa
+lang.txncode.module.06	Khởi động một phím/không khóa
+lang.txncode.module.07	Truy cập không khóa
+lang.txncode.module.08	Một phím nâng cửa sổ
+lang.txncode.module.09	Khu vực mù trái hỗ trợ
+lang.txncode.module.0A	Khu vực mù phải hỗ trợ
+lang.txncode.module.0B	Trước rađa
+lang.txncode.module.0C	Điều khiển từ xa bắt đầu
+lang.txncode.module.0D	Định vị GPS
+lang.txncode.module.0E	Chống trộm
+lang.txncode.module.0F	Mô-đun bluetooth
+lang.txncode.module.10	Môđun có thể
+lang.txncode.module.11	Kiểm tra áp suất lốp
+lang.txncode.module.12	Quản gia pin
+lang.txncode.module.13	Video giám sát
+lang.txncode.module.14	Mô-đun OBD
+lang.txncode.module.15	LCD phím
+lang.txncode.module.16	Bluetooth PKE
+lang.txncode.module.17	Lắc nó qua bluetooth
+lang.txncode.module.18	Khóa cửa sổ tự động
+lang.txncode.module.19	Khóa chuyển đổi từ xa
+lang.txncode.module.1A	Điều khiển máy lạnh
+lang.txncode.module.1B	Máy lọc không khí
+lang.txncode.module.20	Cánh cứu viện
+lang.txncode.module.default	Lưu lượng truy cập nạp tiền
+lang.usr.100012.bemail	email
+lang.usr.100012.bemail_hint	Địa chỉ Email
+lang.usr.100012.bphone	Ràng buộc điện thoại di động
+lang.usr.100012.bphone_email	Ràng buộc hộp thư
+lang.usr.100012.bphone_hint	Số điện thoại cần ràng buộc
+lang.usr.100012.bphone_hint_email	Số email cần ràng buộc
+lang.usr.100012.name	In tài khoản
+lang.usr.100012.name_hint	Thiết bị đóng gói in đăng nhập tài khoản
+lang.usr.100012.name_hint_new	Thiết bị mới đăng nhập tài khoản
+lang.usr.100012.name_hint_old	Thiết bị cũ đăng nhập vào tài khoản
+lang.usr.100012.name_new	Tài khoản mới
+lang.usr.100012.name_old	Tài khoản cũ
+lang.usr.100012.old_passwd	Mật khẩu tài khoản phần cứng
+lang.usr.100012.paswd_old_old	Mật khẩu đăng nhập xe cũ
+lang.usr.100012.phone_hint_old	Số điện thoại di động đăng nhập cũ
+lang.usr.100012.phone_old	Số điện thoại cũ
+lang.usr.100012.tcode	Mã kích hoạt
+lang.usr.100012.tcode_hint	Mã kích hoạt 10 bit
+lang.usr.100012.tid	ID thiết bị.
+lang.usr.100012.tid_hint	ID thiết bị cuối bit.
+lang.usr.100012.tpwd	Mật khẩu thiết bị
+lang.usr.100012.tpwd_hint	Vui lòng nhập mật khẩu thiết bị
+lang.usr.100012.vcode	captcha
+lang.usr.100012.vcode_hint	Mã xác minh điện thoại di động
+lang.usr.about.cphone	Số liên lạc
+lang.usr.about.email	email
+lang.usr.about.logout	Thoát khỏi đăng nhập
+lang.usr.about.mpwx	Ứng dụng công cộng
+lang.usr.about.sphone	Đường dây nóng
+lang.usr.about.tbsit	Trang web taobao
+lang.usr.about.websit	Trang web chính thức
+lang.usr.about.wx	Vi bức thư
+lang.usr.alert.100012.message	Liên kết điện thoại di động thành công
+lang.usr.alert.100012.title	Liên kết điện thoại di động 
+lang.usr.alert.100064.button1	di chuyển
+lang.usr.alert.100064.button2	trở lại
+lang.usr.alert.100064_confirm.button1	di chuyển
+lang.usr.alert.100064_confirm.button2	trở lại
+lang.usr.alert.100064_confirm.message	Có thay đổi số điện thoại di động đã liên kết không? Sau khi thay đổi, số điện thoại di động cũ không thể đăng nhập!
+lang.usr.alert.100064_confirm.title	Mẹo vận hành
+lang.usr.alert.100064.message	Số điện thoại di động được sửa đổi thành công
+lang.usr.alert.100064.title	Hoạt động thành công
+lang.usr.alert.100065.button1	Chắc chắn
+lang.usr.alert.100065_confirm.button1	Đóng tài khoản
+lang.usr.alert.100065_confirm.button2	trở lại
+lang.usr.alert.100065_confirm.message	Bạn có muốn hủy tài khoản của mình không? Bạn sẽ không thể đăng nhập trong vòng ba ngày sau khi hủy! Bạn có thể đăng ký lại sau ba ngày.
+lang.usr.alert.100065_confirm.title	Nhắc vận hành
+lang.usr.alert.100065.message	Hủy số điện thoại di động thành công
+lang.usr.alert.100065.title	Hoạt động thành công
+lang.usr.alert.authdel_confirm.button1	xóa bỏ
+lang.usr.alert.authdel_confirm.button2	Hủy bỏ
+lang.usr.alert.authdel_confirm.message	Xóa giấy phép xe tạm thời?
+lang.usr.alert.authdel_confirm.title	Xóa xác nhận
+lang.usr.alert.authdel.message	Người dùng được ủy quyền tạm thời đã bị xóa thành công!
+lang.usr.alert.authdel.title	Hoạt động thành công
+lang.usr.alert.authlogin_confirm.button1	Ủy quyền
+lang.usr.alert.authlogin_confirm.button2	Hủy bỏ
+lang.usr.alert.authlogin_confirm.message	Bạn có muốn thêm thông tin đăng nhập ủy quyền xe?
+lang.usr.alert.authlogin_confirm.title	Thêm xác nhận
+lang.usr.alert.authlogin.message	Ủy quyền đăng nhập thành công!
+lang.usr.alert.authlogin.title	Hoạt động thành công
+lang.usr.alert.auththirddel_confirm.button1	Xoá bỏ
+lang.usr.alert.auththirddel_confirm.button2	Hủy bỏ
+lang.usr.alert.auththirddel_confirm.message	Xóa giấy phép đăng nhập?
+lang.usr.alert.auththirddel_confirm.title	Xác nhận xóa
+lang.usr.alert.auththird.message	Xóa giấy phép đăng nhập thành công!
+lang.usr.alert.auththird.title	Hoạt động thành công
+lang.usr.alert.auththird.“rent_add_firm”.title	Xác nhận hành động
+lang.usr.alert.auththird.“rent_add_firm”.message	Bạn có quyền không?
+lang.usr.alert.auththird.“rent_add_firm”.button1	Xác nhận
+lang.usr.alert.auththird.“rent_add_firm”.button2	lấy ra
+lang.usr.alert.101630_confirm.title	Xác nhận hành động
+lang.usr.alert.101630_confirm.message	Bạn có quyền giải quyết không?
+lang.usr.alert.101630_confirm.button1	Xác nhận
+lang.usr.alert.101630_confirm.button2	lấy ra
+lang.usr.alert.101631_confirm.title	Xác nhận hành động
+lang.usr.alert.101631_confirm.message	Bạn có nhận được quyền phê duyệt không?
+lang.usr.alert.101631_confirm.button1	Xác nhận
+lang.usr.alert.101631_confirm.button2	lấy ra
+lang.usr.alert.101633_confirm.title	Xác nhận hành động
+lang.usr.alert.101633_confirm.message	Bạn có quyền lấy lại nó không?
+lang.usr.alert.101633_confirm.button1	Xác nhận
+lang.usr.alert.101633_confirm.button2	lấy ra
+lang.usr.alert.authtmp.message	Ủy quyền người dùng tạm thời đã thành công!
+lang.usr.alert.authtmp.title	Hoạt động thành công
+lang.usr.alert.bindClear.button1	xóa
+lang.usr.alert.bindClear.button2	trở lại
+lang.usr.alert.bindClear_confirm.button1	xóa bỏ
+lang.usr.alert.bindClear_confirm.button2	trở lại
+lang.usr.alert.bindClear_confirm.message	Xóa số điện thoại di động bị liên kết?
+lang.usr.alert.bindClear_confirm.title	Xóa tài khoản
+lang.usr.alert.bindClear.message	Đã xóa số điện thoại di động được kết nối thành công
+lang.usr.alert.bindClear.title	Cởi trói điện thoại di động
+lang.usr.alert.bindMove.button1	Di cư
+lang.usr.alert.bindMove.button2	Trở về
+lang.usr.alert.bindMove_confirm.button1	Di cư
+lang.usr.alert.bindMove_confirm.button2	Trở về
+lang.usr.alert.bindMove_confirm.message	Cho dù di chuyển các thiết bị cũ để nạp tiền vào các thiết bị mới? Thiết bị thay thế chú ý đến việc thay thế thiết bị sim cũ với thiết bị mới.
+lang.usr.alert.bindMove_confirm.title	Nạp tiền di cư
+lang.usr.alert.bindMove.message	Di cư thành công
+lang.usr.alert.bindMove.title	Nạp tiền di cư
+lang.usr.alert.bind.button1	Liên hệ khách hàng
+lang.usr.alert.bind.button2	Kiểm tra lắp đặt
+lang.usr.alert.bindckey.button1	trị
+lang.usr.alert.bindckey.button2	Trở về
+lang.usr.alert.bindckey.message	Bạn không có một thiết bị ràng buộc, được ràng buộc?
+lang.usr.alert.bindckey.title	Thiết bị bị ràng buộc
+lang.usr.alert.binddev.button1	ràng buộc
+lang.usr.alert.binddev.button2	trở lại
+lang.usr.alert.binddev.message	Bạn vẫn chưa cài đặt gắn thiết bị, bây giờ gắn  tài khoản?
+lang.usr.alert.binddev.title	Thiết bị liên kết
+lang.usr.alert.bind.message	Ràng buộc điện thoại di động có thể được sử dụng như là một tài khoản đăng nhập, hoặc thông qua tin nhắn văn bản điện thoại di động để đặt lại mật khẩu, được ràng buộc?
+lang.usr.alert.bind.title	Ràng buộc điện thoại di động
+lang.usr.alert.bphone.button1	Khách hàng ràng buộc
+lang.usr.alert.bphone.button2	Tải thử nghiệm
+lang.usr.alert.bphone.message	Ràng buộc điện thoại di động có thể được sử dụng như một tài khoản đăng nhập, hoặc đặt lại mật khẩu thông qua tin nhắn điện thoại di động. Bị ràng buộc ngay lập tức?
+lang.usr.alert.bphone.title	Xin vui lòng ràng buộc số điện thoại di động!
+lang.usr.alert.bquest.button1	Thiết lập
+lang.usr.alert.bquest.button2	Trở về
+lang.usr.alert.bquest.message	Sau khi đặt câu hỏi, bạn có thể đặt lại mật khẩu bằng cách nhắc câu hỏi và câu trả lời!
+lang.usr.alert.bquest.title	Vui lòng đặt câu hỏi!
+lang.usr.alert.drawpwd_set.button1	Lấy nguôi
+lang.usr.alert.drawpwd_set.button2	Chắc chắn nhận
+lang.usr.alert.drawpwd_set.message	Tiếp tục mở động tác mở ra \n sẽ đóng dấu vân tay mở ra
+lang.usr.alert.drawpwd_set.title	Gợi ý
+lang.usr.alert.last_ver.message	Phiên bản mới nhất!
+lang.usr.alert.last_ver.title	Gợi ý
+lang.usr.alert.login.button1	Mật khẩu cử chỉ
+lang.usr.alert.login.button2	Hủy bỏ
+lang.usr.alert.login.message	Tài khoản xác nhận được thiết lập mật khẩu gián tuyến?
+lang.usr.alert.login.title	Đăng nhập thành công
+lang.usr.alert.logout.button1	Rút lui
+lang.usr.alert.logout.button2	trở lại
+lang.usr.alert.logoutclear.button1	Hủy liên kết tài khoản di động của bạn!
+lang.usr.alert.logoutclear.button2	Thay đổi tài khoản!
+lang.usr.alert.logoutclear.button3	Hủy bỏ
+lang.usr.alert.logoutclear.message	Bạn có muốn thoát ra không? Sau khi đăng xuất, bạn có thể đăng nhập trên điện thoại di động khác!
+lang.usr.alert.logoutclear.title	Xác nhận thoát
+lang.usr.alert.logout.message	Bạn có muốn đăng xuất không?
+lang.usr.alert.logout.title	Xác nhận thoát
+lang.usr.alert.need_bphone.button1	ràng buộc
+lang.usr.alert.need_bphone.button2	Hủy bỏ
+lang.usr.alert.need_bphone.message	Chức năng này cần phải được liên kết với một số điện thoại di động trước khi có thể sử dụng được.
+lang.usr.alert.need_bphone.title	Vui lòng liên kết số điện thoại di động của bạn!
+lang.usr.alert.notlogin.button1	Hạ cánh ngay lập tức
+lang.usr.alert.notlogin.button2	Không đăng nhập
+lang.usr.alert.notlogin.message	Bạn cũng không có đổ bộ, xin hãy hoạt động sau khi đăng nhập nữa!
+lang.usr.alert.notlogin.title	Đăng nhập
+lang.usr.alert.passwd_auth.message	Ủy quyền người dùng tạm thời đã thành công!
+lang.usr.alert.passwd_auth.title	Hoạt động thành công
+lang.usr.alert.passwd_modify.message	Sửa đổi mật khẩu thành công
+lang.usr.alert.passwd_modify.title	Hoạt động thành công
+lang.usr.alert.passwd_reset.message	Đặt lại mật khẩu thành công
+lang.usr.alert.passwd_reset.title	Hoạt động thành công
+lang.usr.alert.pay_charge.button1	Gia hạn
+lang.usr.alert.pay_charge.button2	Hủy bỏ
+lang.usr.alert.pay_charge.message	Dịch vụ điều khiển xe của bạn sắp hết hạn để không ảnh hưởng đến việc sử dụng của bạn, vui lòng nạp tiền càng sớm càng tốt!
+lang.usr.alert.pay_charge.title	Xe hết hạn sử dụng
+lang.usr.alert.pay_confirm.button1	chi trả
+lang.usr.alert.pay_confirm.button2	Hủy bỏ
+lang.usr.alert.pay_confirm.message	Vui lòng xác nhận loại thanh toán và thời gian nạp tiền!
+lang.usr.alert.pay_confirm_success.button1	Thành công
+lang.usr.alert.pay_confirm_success.button2	Thất bại
+lang.usr.alert.pay_confirm_success.message	Xin vui lòng xác nhận thành công thanh toán!
+lang.usr.alert.pay_confirm_success.title	Xác nhận kết quả thanh toán
+lang.usr.alert.pay_confirm.title	Xác nhận thanh toán
+lang.usr.alert.pay_expire.button1	Gia hạn
+lang.usr.alert.pay_expire.button2	Hủy bỏ
+lang.usr.alert.pay_expire.message	Dịch vụ điều khiển xe của bạn đã hết hạn và các dịch vụ liên quan sẽ bị dừng bất cứ lúc nào.
+lang.usr.alert.pay_expire.title	Xe hết hạn sử dụng
+lang.usr.alert.pay_fail.message	Thanh toán thất bại!
+lang.usr.alert.pay_fail.title	Thanh toán thất bại
+lang.usr.alert.pay_success.message	Thanh toán thành công!
+lang.usr.alert.pay_success.title	Thanh toán thành công
+lang.usr.alert.register.message	Đăng ký thành công, vui lòng đăng nhập lại
+lang.usr.alert.register.title	Đăng ký thành công
+lang.usr.alert.relogin.message	Tài khoản hiện tại đăng nhập đã hết hạn, xin vui lòng đăng nhập một lần nữa.
+lang.usr.alert.relogin.title	Sai lầm
+lang.usr.alert.reqphone.button1	Ràng buộc điện thoại di động
+lang.usr.alert.reqphone.button2	Hủy bỏ
+lang.usr.alert.reqphone.message	Ràng buộc điện thoại di động có thể được sử dụng như một tài khoản đăng nhập, hoặc đặt lại mật khẩu thông qua tin nhắn điện thoại di động. Bị ràng buộc ngay lập tức?
+lang.usr.alert.reqphone.title	Xin vui lòng ràng buộc số điện thoại
+lang.usr.alert.resetPaswd.button1	Sửa lại
+lang.usr.alert.resetPaswd.button2	Hủy bỏ
+lang.usr.alert.resetPaswd.message	Mật khẩu mặc định hiện đang được sử dụng, vui lòng thay đổi mật khẩu trước
+lang.usr.alert.resetPaswd.title	sai lầm
+lang.usr.alert.retry_force.button1	Tiếp tục
+lang.usr.alert.retry_force.button2	Hủy bỏ
+lang.usr.alert.retry_force.message	Xin hãy xác nhận việc thực hiện chiến dịch này!
+lang.usr.alert.retry_force.title	Thao tác thi hành xác nhận
+lang.usr.alert.settouch.button1	Lấy nguôi
+lang.usr.alert.settouch.button2	Chắc chắn nhận
+lang.usr.alert.settouch.message	Thiết lập dấu vân tay đăng nhập hoặc đăng nhập cử chỉ?
+lang.usr.alert.settouch.title	Gợi ý
+lang.usr.alert.showphone.button1	Ràng buộc điện thoại di động
+lang.usr.alert.showphone.button2	Hủy bỏ
+lang.usr.alert.showphone.message	Ràng buộc điện thoại di động có thể được sử dụng như một tài khoản đăng nhập, hoặc đặt lại mật khẩu thông qua tin nhắn điện thoại di động. Bị ràng buộc ngay lập tức?
+lang.usr.alert.showphone.title	Xin vui lòng ràng buộc số điện thoại di động!
+lang.usr.alert.touchid_notsupport.button1	Chắc chắn nhận
+lang.usr.alert.touchid_notsupport.message	Thiết bị hiện tại không hỗ trợ xác nhận sinh học
+lang.usr.alert.touchid_notsupport.title	Gợi ý
+lang.usr.alert.touchid_set.button1	Lấy nguôi
+lang.usr.alert.touchid_set.button2	Chắc chắn nhận
+lang.usr.alert.touchid_set.message	Tiếp tục mở dấu vân tay để mở ra \n sẽ đóng dấu tay để mở ra
+lang.usr.alert.touchid_set.title	Gợi ý
+lang.usr.alert.touchid_suc.button1	Chắc chắn nhận
+lang.usr.alert.touchid_suc.message	Đã xác nhận dấu vân tay!
+lang.usr.alert.touchid_suc.title	Gợi ý
+lang.usr.alert.usercontract.message	Cập nhật liên lạc khẩn cấp thành công!
+lang.usr.alert.usercontract.title	Cập nhật thành công
+lang.usr.alert.userinfo.message	Cập nhật thông tin người dùng thành công!
+lang.usr.alert.userinfo.title	Cập nhật thành công
+lang.usr.alert.user_lock.button1	Tin nhắn mở khóa
+lang.usr.alert.user_lock.button2	Hủy bỏ
+lang.usr.alert.user_lock.message	Xin hãy ở trước khi đổ bộ, điện thoại di động có thể nhấp vào rút lui, mới có thể đổ bộ ở các điện thoại di động khác.
+lang.usr.alert.user_lock.title	Thao tác thi hành xác nhận
+lang.usr.alert.vcode.button1	xác nhận
+lang.usr.alert.vcode.message	Mã xác minh đã được gửi thành công đến nhà điều hành SMS!
+lang.usr.alert.vcode.title	Đã gửi thành công
+lang.usr.app.alert	Báo động xác nhận
+lang.usr.app.alertset	Cài đặt báo động
+lang.usr.app.cmdmode	Chế độ điều khiển
+lang.usr.app.cmdmode_bt	Thấp xuống
+lang.usr.app.cmdmode_net	Mạng lưới
+lang.usr.app.cmdmode_sms	Tin nhắn
+lang.usr.app.maptype	bản đồ
+lang.usr.app.maptype_apple	Bản đồ táo
+lang.usr.app.maptype_baidu	Bản đồ baidu
+lang.usr.app.maptype_gaode	Bản đồ
+lang.usr.app.maptype_google	Bản đồ Google
+lang.usr.app.maptype_tencent	Teng xun bản đồ
+lang.usr.app.oprconfirm	Hoạt động mẹo xác nhận
+lang.usr.app.pushnotify	Đẩy nhắc nhở
+lang.usr.app.pushsound	Đẩy âm thanh
+lang.usr.app.skin_color	Thay đổi giao diện người dùng
+lang.usr.app.slience	Chế độ im lặng
+lang.usr.app.soscall	Thiết lập điện thoại khẩn cấp
+lang.usr.app.sound	Âm thanh nhắc hoạt động
+lang.usr.app.sucnoti	Phát sóng giọng nói hoạt động
+lang.usr.app.virbate	Điện thoại di động rung
+lang.usr.change_phone.phone_new	Xin vui lòng nhập số điện thoại mới
+lang.usr.change_phone.phone_new2	Vui lòng nhập số điện thoại
+lang.usr.change_phone.phone_old	Số điện thoại của bạn là
+lang.usr.change_phone.step1	Thay thế điện thoại bị ràng buộc - xác nhận điện thoại gốc
+lang.usr.change_phone.step2	Thay thế điện thoại bị ràng buộc - xác nhận điện thoại mới
+lang.usr.change_phone.step3	Thay thế các ràng buộc điện thoại di động - ràng buộc thành công
+lang.usr.change_phone.success	Xin chúc mừng điện thoại di động của bạn đã được hoàn thành
+lang.usr.change_phone.valid	Hãy nhập captcha trong tin nhắn
+lang.usr.change_user	Thay thế người dùng
+lang.usr.field.agreement.message	Xin hãy đồng ý thỏa thuận trước
+lang.usr.field.agreement.title	Sai lầm
+lang.usr.field.binddevice.message	Hãy ràng buộc thiết bị trước
+lang.usr.field.binddevice.title	Điều khiển lỗi
+lang.usr.field.birthday.message	Sinh nhật không thể trống!
+lang.usr.field.birthday.title	sai lầm
+lang.usr.field.contract_person.message	Ít nhất 2 tên liên hệ
+lang.usr.field.contract_person.title	nhập thông tin sai
+lang.usr.field.contract_phone.message	Số liên lạc phải có ít nhất 6 chữ số
+lang.usr.field.contract_phone.title	nhập thông tin sai
+lang.usr.field.email.button	Thử lại
+lang.usr.field.email.message	Email không chính xác
+lang.usr.field.email.title	Lỗi
+lang.usr.field.lname.message	Tên người dùng ít nhất là 6
+lang.usr.field.lname.title	Lỗi nhập
+lang.usr.field.modify.message	Đã thay đổi mật khẩu thành công
+lang.usr.field.modify.title	Hoạt động thành công
+lang.usr.field.new_old_eq.message	Mật khẩu cũ và mới giống nhau
+lang.usr.field.new_old_eq.title	nhập thông tin sai
+lang.usr.field.paswd6.message	Hãy nhập mật khẩu 6 chữ số
+lang.usr.field.paswd6.title	Lỗi nhập
+lang.usr.field.paswdcmp.message	Mật khẩu khác nhau hai lần, vui lòng nhập lại.
+lang.usr.field.paswdcmp.title	nhập thông tin sai
+lang.usr.field.paswd.message	Mật khẩu ít nhất là 6 chữ số
+lang.usr.field.paswd.title	Lỗi nhập
+lang.usr.field.pay_chnl.message	Vui lòng chọn phương thức thanh toán!
+lang.usr.field.pay_chnl.title	sai lầm
+lang.usr.field.phone.button	Thử lại
+lang.usr.field.phone.message	Số điện thoại di động phải có ít nhất 6 chữ số
+lang.usr.field.phone.title	nhập thông tin sai
+lang.usr.field.uname.message	Tên người dùng phải có ít nhất 2 chữ số
+lang.usr.field.uname.title	nhập thông tin sai
+lang.usr.field.uuid.message	Vui lòng chọn thời gian nạp tiền!
+lang.usr.field.uuid.title	sai lầm
+lang.usr.field.vcode.message	Vui lòng nhập mã xác minh gồm 6 chữ số
+lang.usr.field.vcode.title	nhập thông tin sai
+lang.usr.info.bindThird	Ràng buộc tài khoản bên thứ ba
+lang.usr.info.btnBind	trị
+lang.usr.info.btnBle	Điều khiển bluetooth
+lang.usr.info.btnLogin	Đăng nhập
+lang.usr.info.btnPaswd	Quên mật khẩu
+lang.usr.info.btnReg	Đăng ký
+lang.usr.info.cancel	Hủy bỏ
+lang.usr.info.change	Thay thế người dùng
+lang.usr.info.free	Kinh nghiệm đăng nhập
+lang.usr.info.hintname	Xin vui lòng nhập vào tài khoản
+lang.usr.info.hintpaswd	Vui lòng nhập mật khẩu
+lang.usr.info.loginTitle	Đăng nhập
+lang.usr.info.maptype	Google maps
+lang.usr.info.name	Tài khoản hoặc số điện thoại 
+lang.usr.info.paswd	mật khẩu
+lang.usr.info.set	Chắc chắn
+lang.usr.info.third	Sử dụng một phím vào tài khoản bên thứ ba
+lang.usr.menu.about	Giới thiệu về chúng tôi
+lang.usr.menu.alilogin	Alipay đăng nhập
+lang.usr.menu.appleid	Đăng nhập tài khoản apple
+lang.usr.menu.app_set	Cài đặt hệ thống
+lang.usr.menu.authadd	Chế độ ủy quyền
+lang.usr.menu.auth_add_share	Ủy quyền số điện thoại di động
+lang.usr.menu.authaddtemp	Ủy quyền tạm thời
+lang.usr.menu.authmng	Ủy quyền quản lý
+lang.usr.menu.authwatch	Đồng hồ cho phép
+lang.usr.menu.bindClear	Xóa tài khoản
+lang.usr.menu.bindphone	Liên kết điện thoại
+lang.usr.menu.checkupdate	Kiểm tra các bản cập nhật
+lang.usr.menu.cust	Trả lời
+lang.usr.menu.custcall	Đường dây nóng khách hàng
+lang.usr.menu.drawpwd	Mật khẩu hình vẽ
+lang.usr.menu.drawpwd_check	Xác nhận lại mật khẩu hình vẽ
+lang.usr.menu.drawpwd_reset	Thay đổi mật khẩu cử chỉ
+lang.usr.menu.feekback	Phản hồi ý kiến
+lang.usr.menu.fglogin	Đăng nhập bằng vân tay/khuôn mặt
+lang.usr.menu.login_paswd	Mật khẩu đăng nhập
+lang.usr.menu.logout	Thoát ra
+lang.usr.menu.modifyBindPhone	Sửa đổi điện thoại di động bị ràng buộc
+lang.usr.menu.modifyPaswdQuest	Sửa đổi vấn đề gợi ý
+lang.usr.menu.passwdModify	Thay đổi mật khẩu
+lang.usr.menu.passwdQuest	Thiết lập mật khẩu bảo vệ
+lang.usr.menu.passwdReset	đặt lại mật khẩu
+lang.usr.menu.passwdResetQuest	Đặt lại mật khẩu
+lang.usr.menu.pay_online	Phí bổ sung
+lang.usr.menu.qqlogin	QQ đăng nhập
+lang.usr.menu.resetLogin	Đặt lại đăng nhập điện thoại di động
+lang.usr.menu.safelogin	Cài đặt bảo mật
+lang.usr.menu.service_policy	Các điều khoản phục vụ và chính sách riêng tư
+lang.usr.menu.userinfo	Cài đặt thông tin cá nhân
+lang.usr.menu.user_menu	Quản lý tài khoản
+lang.usr.menu.usrcenter	Trung tâm cá nhân
+lang.usr.menu.wxlogin	Ứng dụng đăng nhập
+lang.usr.mnglist.FQA	Câu hỏi thường gặp
+lang.usr.mnglist.LightAuto	Đèn pha tự động
+lang.usr.mnglist.LightIntens	brightener
+lang.usr.mnglist.bind	Ràng buộc điện thoại di động
+lang.usr.mnglist.bindClear	Rõ ràng ràng buộc điện thoại di động
+lang.usr.mnglist.bindMove	Thay thế các thiết bị
+lang.usr.mnglist.bindchg	Thay thế điện thoại di động ràng buộc
+lang.usr.mnglist.changePhone	Thay thế điện thoại di động ràng buộc
+lang.usr.mnglist.contract	Liên lạc khẩn cấp
+lang.usr.mnglist.help	Hướng dẫn hoạt động
+lang.usr.mnglist.instructions	Hướng dẫn sử dụng
+lang.usr.mnglist.login	Dent tìm được
+lang.usr.mnglist.logout	Đăng xuất người dùng
+lang.usr.mnglist.manual	Sử dụng hướng dẫn sử dụng
+lang.usr.mnglist.passwd	Thay đổi mật khẩu
+lang.usr.mnglist.quest	Thiết lập mật khẩu bảo vệ
+lang.usr.mnglist.userinfo	Cài đặt thông tin cá nhân
+lang.usr.passwdModify.new_passwd	Mật khẩu mới
+lang.usr.passwdModify.new_passwd_hint	Vui lòng nhập mật khẩu mới
+lang.usr.passwdModify.old_passwd	Mật khẩu cũ
+lang.usr.passwdModify.old_passwd_hint	Vui lòng nhập mật khẩu cũ
+lang.usr.passwdModify.rep_passwd	Xác nhận mật khẩu
+lang.usr.passwdModify.rep_passwd_hint	Vui lòng nhập lại mật khẩu mới
+lang.usr.passwdReset.lname	Đăng nhập vào tài khoản
+lang.usr.passwdReset.lname_label	Đăng nhập vào tài khoản
+lang.usr.passwdReset.new_pwd	Mật khẩu mới
+lang.usr.passwdReset.new_pwd_hint	Vui lòng nhập lại mật khẩu mới
+lang.usr.passwdReset.new_pwd_hint1	Vui lòng nhập mật khẩu mới
+lang.usr.passwdReset.phone	Số điện thoại di động
+lang.usr.passwdReset.phone_hint	Vui lòng nhập số điện thoại di động được liên kết
+lang.usr.passwdReset.phone_label	Liên kết điện thoại di động
+lang.usr.passwdReset.tips	Câu trả lời gợi ý
+lang.usr.passwdReset.vcode	Mã xác minh
+lang.usr.passwdReset.vcode_hint	Vui lòng nhập mã xác minh điện thoại di động
+lang.usr.pattern_input	Vui lòng nhập mật khẩu cử chỉ
+lang.usr.pay.charge.button1	Trì hoãn
+lang.usr.pay.charge.button2	Hủy bỏ
+lang.usr.pay.charge.message	Dịch vụ kiểm soát xe của bạn sẽ hết hạn, để không ảnh hưởng đến việc sử dụng của bạn, xin vui lòng nạp tiền càng sớm càng tốt!
+lang.usr.pay.charge.title	Xe hết hạn
+lang.usr.pay.commit	Thanh toán ngay
+lang.usr.pay.confirmSuccess.button1	Thành công
+lang.usr.pay.confirmSuccess.button2	Thất bại
+lang.usr.pay.confirmSuccess.message	Xin vui lòng xác nhận thành công thanh toán!
+lang.usr.pay.confirmSuccess.title	Xác nhận kết quả thanh toán
+lang.usr.pay.confirm.button1	Trả tiền
+lang.usr.pay.confirm.button2	Hủy bỏ
+lang.usr.pay.confirm.message	Xin vui lòng xác nhận các loại thanh toán và nạp tiền năm!
+lang.usr.pay.confirm.title	Xác nhận thanh toán
+lang.usr.pay.daysexp	Số ngày còn lại:
+lang.usr.pay.devexp	Thời gian phục vụ
+lang.usr.pay.expire.button1	Trì hoãn
+lang.usr.pay.expire.button2	Hủy bỏ
+lang.usr.pay.expire.message	Dịch vụ kiểm soát xe của bạn đã hết hạn, các dịch vụ liên quan sẽ dừng lại bất cứ lúc nào, xin vui lòng nạp tiền càng sớm càng tốt!
+lang.usr.pay.expire_prefix	Ngày hết hạn dịch vụ
+lang.usr.pay.expire.title	Xe hết hạn
+lang.usr.pay.fail.message	Thanh toán thất bại!
+lang.usr.pay.fail.title	Thanh toán thất bại
+lang.usr.pay.lpn_prefix	biển số xe
+lang.usr.pay.paydev	Nạp tiền xe
+lang.usr.pay.pay_mode	Phương thức thanh toán
+lang.usr.pay.pay_pack	Lựa chọn gói
+lang.usr.pay.success.message	Thanh toán thành công!
+lang.usr.pay.success.title	Thanh toán thành công
+lang.usr.pay.tid_prefix	ID thiết bị
+lang.usr.pay.tips	Xin vui lòng nạp tiền trong thời gian, để tránh thẻ hết hạn!
+lang.usr.pay.title	Thanh toán trực tuyến
+lang.usr.register.commit	Hoàn thành
+lang.usr.register.paswd	Đặt mật khẩu
+lang.usr.register.paswd2	Xác nhận mật khẩu
+lang.usr.register.paswd2_hint	Vui lòng nhập lại mật khẩu
+lang.usr.register.paswd_hint	Vui lòng nhập mật khẩu
+lang.usr.register.phone	số điện thoại di động của tôi
+lang.usr.register.phone_hint	Vui lòng nhập số điện thoại di động
+lang.usr.register.title	Đăng ký người dùng
+lang.usr.register.valid	Mã xác minh
+lang.usr.register.valid_hint	Vui lòng nhập mã xác minh
+lang.usr.tips.bind_phone	Xin vui lòng giữ an toàn mật khẩu của bạn để ngăn ngừa rò rỉ, hoặc những hậu quả!
+lang.usr.tips.blefore	Bluetooth thoải mái truy cập vào dịch vụ hậu trường
+lang.usr.tips.check_result	Lệnh đã được gửi!
+lang.usr.tips.command	Tạo ra lệnh yêu cầu
+lang.usr.tips.conn_tcp	Kết nối với máy chủ
+lang.usr.tips.failed	Hoạt động thất bại
+lang.usr.tips.leftmovedel	Bên trái trượt để xóa nội dung!
+lang.usr.tips.loading	Đang tải
+lang.usr.tips.parser	Giải thích câu trả lời
+lang.usr.tips.request	Gửi yêu cầu
+lang.usr.tips.response	Đang tải về kết quả chiến dịch
+lang.usr.tips.res_unknown	Do tín hiệu mạng yếu hơn, phản hồi chậm trễ, xin vui lòng chờ một chút, sau đó kiểm tra tình trạng của xe.
+lang.usr.tips.share_hand	Xe đã nhận lệnh khởi động
+lang.usr.tips.success	Hoạt động thành công
+lang.usr.tips.wait_execute	Đang gửi chỉ thị cho xe, chờ xe thực hiện
+lang.usr.tips.wait_srv	Chờ máy chủ xử lý
+lang.usr.tips.wait_start	Chờ xe khởi động
+lang.usr.tips.wait_start2	Chờ xe khởi động
+lang.usr.touch.draw_4p	Hãy kết nối với ít nhất %@ điểm
+lang.usr.touch.draw_errpwd	Lỗi nhập mật khẩu
+lang.usr.touch.draw_modify	Thay đổi mật khẩu cử chỉ
+lang.usr.touch.drawpaswd	Thiết lập mật khẩu cử chỉ
+lang.usr.touch.draw_pwd	Hãy trượt để thiết lập mật khẩu mới
+lang.usr.touch.draw_pwd2	Hãy nhập mật khẩu xác nhận một lần nữa
+lang.usr.touch.draw_pwddif	Nhập mật khẩu một lần nữa không phù hợp
+lang.usr.touch.draw_pwdmod	Hãy nhập mật khẩu cũ
+lang.usr.touch.draw_setsuc	Mật khẩu đã được thiết lập!
+lang.usr.touch.draw_success	Mật khẩu là chính xác
+lang.usr.touch.draw_unlock	Cử chỉ mở khóa
+lang.usr.touch.draw_valid	Hãy nhập mật khẩu bằng cách trượt
+lang.usr.touch.facemsg	Đã xác nhận nhận dạng mặt!
+lang.usr.touch.login	Mật khẩu đăng nhập
+lang.usr.touch.touch_check	Bấm vào để đăng nhập dấu vân tay
+lang.usr.touch.touch_fail	Dấu vân tay không khớp
+lang.usr.touch.touchid	Xác nhận dấu vân tay đã có qua phím Home
+lang.usr.touch.touchmsg	Đã xác nhận nhận dạng liên lạc!
+lang.usr.touch.touch_unlock	Dấu vân tay mở khóa
+lang.usr.touch.touch_valid	Xin vui lòng xác nhận dấu vân tay
+lang.usr.update.button1	Cập nhật
+lang.usr.update.button2	Không cập nhật
+lang.usr.update.cancel	Hủy cập nhật
+lang.usr.update.check	Kiểm tra cập nhật
+lang.usr.update.down	Tải tập tin cập nhật thành công
+lang.usr.update.downfail	Lỗi tải tập tin cập nhật
+lang.usr.update.download	Cập nhật
+lang.usr.update.fail	Cập nhật thất bại
+lang.usr.update.info.process	Cập nhật tiến độ
+lang.usr.update.last	Hiện tại là phiên bản mới nhất
+lang.usr.update.later	Không cập nhật
+lang.usr.update.menu.gps_car	Cập nhật mô hình GSM
+lang.usr.update.menu.gps_cfg	Cập nhật cấu hình GSM
+lang.usr.update.menu.gps_firmware	Cập nhật phần SGM
+lang.usr.update.menu.host_car	Cập nhật mô hình máy chủ
+lang.usr.update.menu.host_firmware	Cập nhật phần mềm máy chủ
+lang.usr.update.message	Phát hiện phiên bản mới, cập nhật ngay lập tức
+lang.usr.update.notsup	Phiên bản ứng dụng hiện tại là quá thấp, không thể sử dụng chức năng này, xin vui lòng nâng cấp đến phiên bản ứng dụng mới nhất sau khi thử lại.
+lang.usr.update.redown	Phiên bản mới đã được trực tuyến, xin vui lòng xóa các ứng dụng hiện tại, tìm kiếm mở lại!
+lang.usr.update.suc	Cập nhật thành công
+lang.usr.update.tips	Phát hiện phiên bản mới, cập nhật ngay lập tức
+lang.usr.update.title	Cập nhật phần mềm
+lang.usr.update.updating	Đang được cập nhật
+lang.usr.userinfo.birthday	Sinh nhật
+lang.usr.userinfo.contract_name	Người liên lạc
+lang.usr.userinfo.contract_phone	Số liên lạc
+lang.usr.userinfo.name	Tên
+lang.usr.userinfo.name_hint	Vui lòng nhập tên
+lang.usr.userinfo.sex	giới tính
+lang.usr.userinfo.sex_female	nữ giới
+lang.usr.userinfo.sex_male	nam giới
+lang.usr.userinfo.sign	Chữ ký cá nhân
+lang.usr.userinfo.sign_hint	Vui lòng nhập chữ ký cá nhân của bạn
+lang.usr.voice_code.audio	Lỗi nhận dạng: vấn đề âm thanh
+lang.usr.voice_code.client	Lỗi nhận dạng: lỗi khách hàng khác
+lang.usr.voice_code.denied	Người dùng từ chối cấp phép nhận dạng giọng nói
+lang.usr.voice_code.determined	Người dùng từ chối cấp phép nhận dạng giọng nói
+lang.usr.voice_code.insufficient_permissions	Lỗi nhận dạng: không đủ quyền truy cập
+lang.usr.voice_code.network	Lỗi nhận dạng: vấn đề mạng
+lang.usr.voice_code.network_timeout	Lỗi nhận dạng: kết nối quá giờ
+lang.usr.voice_code.no_match	Lỗi nhận dạng: không có kết quả nhận dạng khớp
+lang.usr.voice_code.recognizer_busy	Xác định lỗi: động cơ bận rộn
+lang.usr.voice_code.record	Trong đoạn ghi âm
+lang.usr.voice_code.restricted	Thiết bị không hỗ trợ nhận dạng giọng nói
+lang.usr.voice_code.server	Lỗi nhận dạng: lỗi phục vụ
+lang.usr.voice_code.speech_timeout	Lỗi nhận dạng: không có đầu vào giọng nói
+lang.usr.voice_code.unknown	Không nhận ra hướng dẫn:
+lang.web.menu.privacy	Chính sách riêng tư
+lang.web.menu.service	Phần mềm giao thức
+lang.web.privacy.cancel	Không đồng ý
+lang.web.privacy.login	Đăng nhập để đồng ý với ứng dụng
+lang.web.privacy.ok	Đồng ý
+lang.web.privacy.privacy	Chính sách quyền riêng tư
+lang.web.privacy.quota	,
+lang.web.privacy.service	Thỏa thuận phần mềm	
+lang.web.privacy.usr	Ứng dụng

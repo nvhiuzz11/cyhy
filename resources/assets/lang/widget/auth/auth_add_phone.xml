@@ -1,0 +1,63 @@
+						<item key="type" value="daterange" />
+									<item key="bgfield" value="atbgsdt" />
+									<item key="edfield" value="atedsdt" />
+									<item key="bgdt" value="0" />
+									<item key="eddt" value="31536000" />
+								</array>
+							</node>
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="pickerdate" />
+					<item key="stylelink" value="widget.root.style.pickerdate" />
+					<item key="label" value="lang.auth.info.bgsdt" />
+					<item key="hint" value="lang.auth.info.bgsdt" />
+					<item key="mode" value="datetime" />
+					<item key="field" value="atbgsdt" />
+					<node subfix="databind">
+						<item key="type" value="swap" />
+						<item key="config" value="atbgsdt" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="pickerdate" />
+					<item key="stylelink" value="widget.root.style.pickerdate" />
+					<item key="label" value="lang.auth.info.edsdt" />
+					<item key="hint" value="lang.auth.info.edsdt" />
+					<item key="mode" value="datetime" />
+					<item key="field" value="atedsdt" />
+					<node subfix="databind">
+						<item key="type" value="swap" />
+						<item key="config" value="atedsdt" />
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="space" />
+					<item key="height" value="60" />
+				</array>
+				<array subfix="items">
+					<item key="type" value="button" />
+					<item key="stylelink" value="widget.root.style.button" />
+					<item key="text" value="lang.common.keys.authorize" />
+					<item key="action" value="actions.auth.auth_add_phone" />
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="FEFEFE" />
+						</node>
+						<node subfix="layer">
+							<item key="mode" value="draw" />
+							<item key="radius" value="3" />
+							<item key="borderWidth" value="1" />
+							<item key="borderColor" value="0168b7" />
+							<item key="backgroundColor" value="0168b7" />
+							<item key="focusBorderColor" value="87bee8" />
+							<item key="focusBackgroundColor" value="87bee8" />
+						</node>
+					</node>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

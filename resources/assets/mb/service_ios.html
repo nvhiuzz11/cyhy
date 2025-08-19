@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+    <meta name="renderer" content="webkit">
+    <meta name="force-rendering" content="webkit">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="keywords" content="">
+    <meta name="author" content="Topline">
+    <title>topmem</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link id="Amikoko" href="css/themes/theme_default.min.css" rel="stylesheet">
+    <link href="css/amikoko.admin.css" rel="stylesheet">
+    <script src="dist/js/jquery.min.js"></script>
+    <script src="dist/js/kendo.ui.core.min.js"></script>
+    <script id="IKKI" src="js/global/kendo.zh-CHS.js"></script>
+    <script src="dist/js/kendo.form.min.js"></script>
+    <script src="dist/js/kendo.dom.min.js"></script>
+    <script src="dist/js/kendo.grid.min.js"></script>
+    <script src="dist/js/kendo.switch.min.js"></script>
+    <script src="dist/js/kendo.buttongroup.min.js"></script>
+    <script src="dist/js/kendo.multiselect.min.js"></script>
+    <script src="dist/js/kendo.treelist.min.js"></script>
+    <script src="dist/js/kendo.treeview.min.js"></script>
+
+    <script id="js_sys" src="js/js_ios.js"></script>
+    <script id="js_ikki" src="js/ikki_mobi.js"></script>
+    <script id="js_common" src="js/common.js"></script>
+    <script id="js_comext" src="js/comm_ext.js"></script>
+    <script id="js_layout" src="js/ikki_ext.js"></script>
+    <script id="js_router" src="js/ikki.router.js"></script>
+    <script id="js_lapi" src="js/lapi.js"></script>
+    <script id="js_usr" src="js/treeusr.js"></script>
+    <script id="js_grp" src="js/treegroup.js"></script>
+    <script id="" src="js/countUp.min.js"></script>
+</head>
+
+<body>
+    <main id="main">
+        <section id="section">
+            <!-- <div id="container">
+                </div> -->
+            <!-- 脚部 -->
+            <div class="progress" id="inProgress">
+                <div class="progress-bar progress-bar-striped theme-m-bg"></div>
+            </div>
+            <div class="k-loading-image" id="loading"></div>
+        </section>
+    </main>
+    <template id="template"></template>
+    <script>
+        var loc = location.search;
+
+        app.CurUserID = queryString('uid')
+        app.CurInstID = queryString('iid')
+        app.CurRootID = queryString('rid')
+        // app.CurInstMrk = queryString('uname')
+        app.CurUser = queryString('uname')
+        // app.CurUserNode = node;
+        app.roleid = queryString('roleid')
+        sessionStorage.setItem('name', queryString('uname'));
+        sessionStorage.setItem('uid', queryString('uid'));
+        sessionStorage.setItem('rid', queryString('rid'));
+        sessionStorage.setItem('iid', queryString('iid'));
+        sessionStorage.setItem('ssk', queryString('ssk'));
+        sessionStorage.setItem('tid', queryString('tid'));
+        sessionStorage.setItem('dtype', queryString('dtype'));
+        sessionStorage.setItem('roleid', queryString('roleid'));
+        sessionStorage.setItem('chnl', 'android');
+        sessionStorage.setItem('lang_code', queryString('lang'));
+        app.local = location;
+        let domain = queryString('url');
+        if (domain.startsWith('http')) {
+            webServer = decodeURIComponent(domain);
+            path = webServer + 'mb/';
+        }
+
+        var opt = {
+            chnl: 'web'
+            // load:[{ chnl:'web', node:'module' },
+            //     { chnl:'web', node:'usr' },
+            //     { chnl:'web', node:'common' },
+            //     { chnl:'web', node:'device' },
+            //     { chnl:'web', node:'report' },
+            //     { chnl:'web', node:'menu' },
+            //     { chnl:'web', node:'submenu' },
+            //     { chnl:'web', node:'sim' },
+            //     { chnl:'web', node:'home' }]
+        }
+
+        loadLangNode(opt, function () {
+        });
+
+        $(function () {
+            linkTo('/mobile/', 'service');
+            $('#loading').hide();
+        });
+
+        $('#loading').hide();
+    </script>
+    <style>
+        #section {
+            top: 0px;
+            width: 100% !important;
+            height: 100% !important;
+        }
+    </style>
+</body>
+
+</html>

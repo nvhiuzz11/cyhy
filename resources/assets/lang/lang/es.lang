@@ -1,0 +1,2893 @@
+# "西班牙语 lengua española"
+lang.airclean.alert.303210.button1	confirmar
+lang.airclean.alert.303210.image	images/cmd_suc.png
+lang.airclean.alert.303210.message	Comenzó exitosamente
+lang.airclean.alert.303210.success	Comenzó exitosamente
+lang.airclean.alert.303210.title	Operación exitosa
+lang.airclean.alert.303210_confirm.button1	confirmar
+lang.airclean.alert.303210_confirm.button2	Cancelar
+lang.airclean.alert.303210_confirm.message	Seleccione el horario de apertura
+lang.airclean.alert.303210_confirm.title	Encienda la purificación de aire
+lang.airclean.alert.303210_confirm2.button1	confirmar
+lang.airclean.alert.303210_confirm2.button2	Cancelar
+lang.airclean.alert.303210_confirm2.message	Iniciar purificador
+lang.airclean.alert.303210_confirm2.title	Confirmación de operación
+lang.airclean.alert.303211.button1	confirmar
+lang.airclean.alert.303211.image	images/cmd_suc.png
+lang.airclean.alert.303211.message	Cerrado exitosamente
+lang.airclean.alert.303211.success	Cerrado exitosamente
+lang.airclean.alert.303211.title	Operación exitosa
+lang.airclean.alert.303211_confirm.button1	confirmar
+lang.airclean.alert.303211_confirm.button2	Cancelar
+lang.airclean.alert.303211_confirm.message	Apaga el purificador
+lang.airclean.alert.303211_confirm.title	Confirmación de operación
+lang.airclean.alert.303221.button1	confirmar
+lang.airclean.alert.303221.image	images/cmd_suc.png
+lang.airclean.alert.303221.message	Set appointment start successfully
+lang.airclean.alert.303221.success	Set appointment start successfully
+lang.airclean.alert.303221.title	Successful operation
+lang.airclean.alert.303222.button1	confirm
+lang.airclean.alert.303222.image	images/cmd_suc.png
+lang.airclean.alert.303222.message	The filter time has been cleared successfully.
+lang.airclean.alert.303222.success	The filter time has been cleared successfully.
+lang.airclean.alert.303222.title	Successful operation
+lang.airclean.alert.303222_confirm.button1	confirm
+lang.airclean.alert.303222_confirm.button2	return
+lang.airclean.alert.303222_confirm.message	Do you want to replace the filter?
+lang.airclean.alert.303222_confirm.title	Replace the filter
+lang.airclean.alert.303223.button1	confirm
+lang.airclean.alert.303223.image	images/cmd_suc.png
+lang.airclean.alert.303223.message	The air volume is switched successfully.
+lang.airclean.alert.303223.success	Successfully switched air volume
+lang.airclean.alert.303223.title	Successful operation
+lang.airclean.alert.303223_0.button1	confirm
+lang.airclean.alert.303223_0.image	images/cmd_suc.png
+lang.airclean.alert.303223_0.message	Cambiar al modo automático
+lang.airclean.alert.303223_0.success	Cambiar al modo automático
+lang.airclean.alert.303223_0.title	Operación exitosa
+lang.airclean.alert.303223_01.button1	confirmar
+lang.airclean.alert.303223_01.image	images/cmd_suc.png
+lang.airclean.alert.303223_01.message	Cambiar al modo manual
+lang.airclean.alert.303223_01.success	Cambiar al modo manual
+lang.airclean.alert.303223_01.title	Operación exitosa
+lang.airclean.alert.strainer_expire.button1	confirmar
+lang.airclean.alert.strainer_expire.message	El filtro del purificador de aire ha caducado, reemplácelo.
+lang.airclean.alert.strainer_expire.title	insinuación
+lang.airclean.ctrl.auto	Capacidad del filtro de purificación
+lang.airclean.ctrl.idle	Filtrar a la izquierda
+lang.airclean.ctrl.running	puesta en marcha
+lang.airclean.ctrl.strainer_buy	Comprar filtro
+lang.airclean.ctrl.strainer_replace	Reemplazar con filtro nuevo
+lang.airclean.ctrl.upload1	Hora de la cita 1
+lang.airclean.ctrl.upload2	Hora de la cita 2
+lang.airclean.dict.auto.0	automático
+lang.airclean.dict.auto.default	Manual
+lang.airclean.dict.auto2.0	Modo automatico
+lang.airclean.dict.auto2.default	Modo manual
+lang.airclean.dict.fan.0	automático
+lang.airclean.dict.fan.1	Silencio
+lang.airclean.dict.fan.3	Velocidad
+lang.airclean.dict.fan.default	estándar
+lang.airclean.dict.pm25_level.0	comprobación
+lang.airclean.dict.pm25_level.1	Malo
+lang.airclean.dict.pm25_level.2	bien
+lang.airclean.dict.pm25_level.default	muy bien
+lang.airclean.dict.pm25_refer.1	>150
+lang.airclean.dict.pm25_refer.2	50-150
+lang.airclean.dict.pm25_refer.default	1-50
+lang.airclean.dict.run.1	correr
+lang.airclean.dict.run.default	Espere
+lang.airclean.info.active_date	Tiempo de primer uso
+lang.airclean.info.pm25_quality	Calidad PM2.5 en el automóvil
+lang.airclean.info.pm25_refer	Referencia
+lang.airclean.info.strainer_cubic	Capacidad del filtro de purificación
+lang.airclean.info.strainer_inf	Además del filtro de PM2.5 / formaldehído
+lang.airclean.info.strainer_left	Filtrar a la izquierda
+lang.airclean.info.strainer_left2	Filtro actual restante
+lang.airclean.info.strainer_left3	Restante
+lang.airclean.info.strainer_used	Operación acumulativa
+lang.aircond.dict.ac.1	  ON
+lang.aircond.dict.ac.default	  OFF
+lang.aircond.dict.temp.00	LO
+lang.aircond.dict.temp.01	18
+lang.aircond.dict.temp.02	18.5
+lang.aircond.dict.temp.03	19
+lang.aircond.dict.temp.04	19.5
+lang.aircond.dict.temp.05	20
+lang.aircond.dict.temp.06	20.5
+lang.aircond.dict.temp.07	21
+lang.aircond.dict.temp.08	21.5
+lang.aircond.dict.temp.09	22
+lang.aircond.dict.temp.0A	22.5
+lang.aircond.dict.temp.0B	23
+lang.aircond.dict.temp.0C	23.5
+lang.aircond.dict.temp.0D	24
+lang.aircond.dict.temp.0E	24.5
+lang.aircond.dict.temp.0F	25
+lang.aircond.dict.temp.10	25.5
+lang.aircond.dict.temp.11	26
+lang.aircond.dict.temp.12	26.5
+lang.aircond.dict.temp.13	27
+lang.aircond.dict.temp.14	27.5
+lang.aircond.dict.temp.15	28
+lang.aircond.dict.temp.16	28.5
+lang.aircond.dict.temp.17	29
+lang.aircond.dict.temp.18	29.5
+lang.aircond.dict.temp.19	30
+lang.aircond.dict.temp.1A	30.5
+lang.aircond.dict.temp.1B	31
+lang.aircond.dict.temp.1C	31.5
+lang.aircond.dict.temp.1D	32
+lang.aircond.dict.temp.1F	HI
+lang.aircond.dict.temp.20	16
+lang.aircond.dict.temp.21	16.5
+lang.aircond.dict.temp.22	17
+lang.aircond.dict.temp.23	17.5
+lang.aircond.dict.temp.24	15.5
+lang.aircond.dict.temp.default	-
+lang.auth.alert.authdel.message	¡Tuvo éxito en la eliminación de usuarios autorizados temporales!
+lang.auth.alert.authdel.title	Operación exitosa
+lang.auth.alert.authdel_confirm.button1	Eliminar
+lang.auth.alert.authdel_confirm.button2	Cancelar
+lang.auth.alert.authdel_confirm.message	¿Quieres eliminar la autorización temporal del vehículo?
+lang.auth.alert.authdel_confirm.title	Eliminar confirmación
+lang.auth.alert.authsuc.message	¡El usuario autorizado se ha realizado correctamente!
+lang.auth.alert.authsuc.title	Operación exitosa
+lang.auth.dict.st.1	Autorizado
+lang.auth.dict.st.default	no autorizado
+lang.auth.info.auth_begin	Tiempo de empezar:
+lang.auth.info.auth_car	Vehículo autorizado
+lang.auth.info.auth_chnl	Canales autorizados:
+lang.auth.info.auth_end	Hora de finalización
+lang.auth.info.auth_exp	]Fecha de caducidad:
+lang.auth.info.auth_lname	Usuarios autorizados:
+lang.auth.info.auth_openid	Cuenta autorizada:
+lang.auth.info.auth_tid	Vehículo autorizado:
+lang.auth.info.auth_time	Tiempo de autorización:
+lang.auth.info.auth_usr	Usuario autorizado
+lang.auth.info.bgsdt	Tiempo de empezar
+lang.auth.info.bt	Bluetooth
+lang.auth.info.edsdt	Hora de finalización
+lang.auth.info.gps	posición
+lang.auth.info.h5scan	Código QR del coche de control de página web
+lang.auth.info.lname	Número de teléfono móvil
+lang.auth.info.lname_hint	Número de móvil autorizado
+lang.auth.info.lock	Desbloquear y bloquear
+lang.auth.info.login	Cuenta de inicio de sesión
+lang.auth.info.paswd2_hint	Confirmar contraseña
+lang.auth.info.paswd_hint	Contraseña de autorización
+lang.auth.info.share	Método de compartir
+lang.auth.info.share_addr	WeChat comparte la ubicación del vehículo
+lang.auth.info.share_wxapp	Mini programa WeChat Share
+lang.auth.info.start	Inicio y apagado
+lang.auth.info.tid	Vehículo autorizado
+lang.auth.info.vecl_exp	Tiempo de autorización:
+lang.auth.info.watch	Ver ID
+lang.auth.info.watchname	Ver nombre
+lang.auth.info.wxapp	Comparte el mini programa WeChat
+lang.auth.info.wxappscan	Compartir código QR del mini programa
+lang.auth.info.wxh5	Compartir coche de control web
+lang.auth.menu.auth_add_phone	Autorización de número de teléfono móvil (cuenta nueva)
+lang.auth.menu.auth_add_share	Compartir autorización (cuenta existente)
+lang.auth.menu.auth_add_watch	Ver autorización
+lang.auth.menu.auth_add_wxapp	Autorización del programa WeChat Mini
+lang.auth.menu.authadd	Modelo de autorización
+lang.auth.menu.authmng	Gestión de autorizaciones
+lang.auth.menu.authwxappscan	Compartir código QR del mini programa
+lang.auth.share.normal.desc	Compartir APP
+lang.auth.share.normal.title	Cuota
+lang.auth.share.normal.url	
+lang.ble.alert.bledoze.button1	confirmar
+lang.ble.alert.bledoze.message	Las aplicaciones de la función de entrada de confort Bluetooth deben agregar la APLICACIÓN a la lista de ignorar la optimización de la batería, haga clic en "Aceptar", en el cuadro de diálogo emergente "Ignorar la optimización de la batería", seleccione "Sí".
+lang.ble.alert.bledoze.title	Optimización de la batería de entrada sin llave
+lang.ble.alert.blennotcon.button1	Cancelar
+lang.ble.alert.blennotcon.button2	Abierto
+lang.ble.alert.blennotcon.message	Conéctese a Bluetooth antes de la operación.
+lang.ble.alert.blennotcon.title	operación fallida
+lang.ble.alert.bleopen.button1	Cancelar
+lang.ble.alert.bleopen.button2	Abierto
+lang.ble.alert.bleopen.message	Una vez activada la función Bluetooth, la APLICACIÓN se conectará automáticamente.
+lang.ble.alert.bleopen.title	La función Bluetooth está activada
+lang.ble.alert.blepke.button1	confirmar
+lang.ble.alert.blepke.button2	Cancelar
+lang.ble.alert.blepke.message	1. Mantenga activada la configuración de Bluetooth de su teléfono móvil; \ n2. Cuando se ve afectado por factores ambientales externos, la distancia de detección y el tiempo de respuesta pueden verse afectados. \ NEste es un fenómeno normal. Puede hacer clic para abrir la APLICACIÓN para lograr operaciones de conexión rápidas.
+lang.ble.alert.blepke.title	Consejos para usar Bluetooth PKE
+lang.ble.alert.blescan.button1	Abierto
+lang.ble.alert.blescan.button2	Cancelar
+lang.ble.alert.blescan.message	¿Abrir la página de búsqueda de Bluetooth y conectarse manualmente a Bluetooth?
+lang.ble.alert.blescan.title	Bluetooth no está conectado
+lang.ble.alert.nearcar.message	¡Vaya al vehículo y encienda Bluetooth!
+lang.ble.alert.nearcar.title	Bluetooth no está conectado
+lang.ble.alert.notble.message	¡Su dispositivo no es compatible con Bluetooth BLE o la APLICACIÓN no está autorizada!
+lang.ble.alert.notble.title	Bluetooth no es compatible
+lang.ble.alert.openble.message	¡Encienda Bluetooth!
+lang.ble.alert.openble.title	Consejos
+lang.ble.alert.sendlog.message	Subido con éxito
+lang.ble.alert.sendlog.title	Subido con éxito
+lang.ble.conn.dismsg	¿Desconectar?
+lang.ble.conn.distitle	¿Desconectar el dispositivo?
+lang.ble.conn.setmsg	Por favor introduzca la contraseña
+lang.ble.conn.setpaswd	contraseña
+lang.ble.conn.settitle	Conecta el dispositivo
+lang.ble.conn.title	Conectar bluetooth
+lang.ble.dict.st.1	Abrió
+lang.ble.dict.st.default	cerrado
+lang.ble.info.auth	Autorización de bluetooth
+lang.ble.info.blecon	Conexión bluetooth
+lang.ble.info.key_303000	Tiempo de retardo de doble clic
+lang.ble.info.key_303110	Bloqueado
+lang.ble.info.key_303115	desbloquear
+lang.ble.info.key_303120	comienzo
+lang.ble.info.key_303125	Apagar
+lang.ble.info.key_303130	Abre la caja de la cola
+lang.ble.info.key_303131	Cerrar la caja de la cola
+lang.ble.info.key_303132	Elevación de la ventana
+lang.ble.info.key_303133	Ventana de caída
+lang.ble.info.key_powdey	Retardo de funcionamiento después del encendido
+lang.ble.info.key_powoff	Retardo de apagado después de la operación
+lang.ble.info.not_set	Activación de 1 s después del encendido
+lang.ble.info.power	Estado de bluetooth
+lang.ble.info.setpke_1	Muy cerca
+lang.ble.info.setpke_2	cerca
+lang.ble.info.setpke_3	Relativamente cerca
+lang.ble.info.setpke_5	normal
+lang.ble.info.setpke_7	Relativamente lejos
+lang.ble.info.setpke_8	Lejos
+lang.ble.info.setpke_9	lejos
+lang.ble.info.setshake_1	Alta sensibilidad
+lang.ble.info.setshake_2	Sensitivo
+lang.ble.info.setshake_3	Baja sensibilidad
+lang.ble.info.setshake_5	normal
+lang.ble.info.setshake_7	Más lento
+lang.ble.info.setshake_8	lento
+lang.ble.info.setshake_9	Muy lento
+lang.ble.menu.blebound	Emparejamiento bluetooth
+lang.ble.menu.blehostset	Bluetooth PKE
+lang.ble.menu.blelock	Cerradura automatica
+lang.ble.menu.blelog	Registro de Bluetooth
+lang.ble.menu.blerole	Configuración de permisos en segundo plano
+lang.ble.menu.bleset	Configuraciones de bluetooth
+lang.ble.menu.bleshake	Agite el bloqueo del interruptor
+lang.ble.menu.bleshakerate	La intensidad del batido
+lang.ble.menu.bleunlock	Desbloquear automáticamente
+lang.ble.menu.bluetooth	Bluetooth
+lang.ble.menu.btlist	Escaneo de bluetooth
+lang.ble.menu.btnet	Configuración del sensor de Bluetooth
+lang.ble.menu.btpke	Entrada sin llave
+lang.ble.menu.btpkerate	Distancia de detección
+lang.ble.menu.btvirbate	Vibrar cuando Bluetooth está conectado
+lang.ble.menu.shakelock	Agitar para bloquear
+lang.ble.menu.shakeunlock	Agitar para desbloquear
+lang.common.alert.commit.image	images/cmd_send.png
+lang.common.alert.commit.message	Enviado satisfactoriamente
+lang.common.alert.commit.success	Enviado satisfactoriamente
+lang.common.alert.commit.title	Operación exitosa
+lang.common.alert.invalidResponse.message	Devolución inválida
+lang.common.alert.invalidResponse.title	Error
+lang.common.alert.mkdir.message	No se pudo crear el archivo, el almacenamiento está lleno o no hay permiso de operación
+lang.common.alert.mkdir.title	Error
+lang.common.alert.need_query.message	Por favor pregunte primero
+lang.common.alert.need_query.title	insinuación
+lang.common.alert.not_open.message	La función de solicitud aún no está abierta
+lang.common.alert.not_open.title	insinuación
+lang.common.alert.not_support.message	La función de solicitud aún no es compatible
+lang.common.alert.not_support.title	insinuación
+lang.common.alert.operator_confirm.button1	Cancelar
+lang.common.alert.operator_confirm.button2	implementar
+lang.common.alert.operator_confirm.message	¿Emitir una instrucción de funcionamiento?
+lang.common.alert.operator_confirm.title	Confirmación de operación
+lang.common.alert.operator_success.message	Operación exitosa
+lang.common.alert.operator_success.title	insinuación
+lang.common.alert.query.message	búsqueda exitosa
+lang.common.alert.query.success	Operación exitosa
+lang.common.alert.query.title	Operación exitosa
+lang.common.alert.retry_confirm.button1	Cancelar
+lang.common.alert.retry_confirm.button2	Rever
+lang.common.alert.retry_confirm.message	Envío fallido, ¿intentarlo de nuevo?
+lang.common.alert.retry_confirm.title	Confirmación de operación
+lang.common.alert.send.message	La instrucción se emite con éxito
+lang.common.alert.send.success	Operación exitosa
+lang.common.alert.send.title	Operación exitosa
+lang.common.alert.unknown.message	error desconocido
+lang.common.alert.unknown.title	Error
+lang.common.alert.unzip.message	No se pudo descomprimir el archivo, el almacenamiento está lleno o no hay permiso de operación
+lang.common.alert.unzip.title	Error
+lang.common.auth.ble_confirm.button1	Autorización
+lang.common.auth.ble_confirm.button2	Cancelar
+lang.common.auth.ble_confirm.message	La APLICACIÓN recopilará datos de ubicación para admitir ["Control del vehículo mediante Bluetooth BLE"]. Bluetooth BLE4.0 requiere que Bluetooth esté encendido y permiso de posicionamiento autorizado para conectarse al vehículo. ¿Autorizar ahora?
+lang.common.auth.ble_confirm.title	Información sobre la ubicación
+lang.common.auth.camera	El permiso de la cámara de la aplicación está restringido, habilítelo en la configuración
+lang.common.auth.camera_confirm.button1	Autorización
+lang.common.auth.camera_confirm.button2	Cancelar
+lang.common.auth.camera_confirm.message	Para escanear el código QR, debe autorizar la cámara y los permisos de almacenamiento externo, ¿ahora autorizar?
+lang.common.auth.camera_confirm.title	El permiso de la cámara de la aplicación está restringido
+lang.common.auth.local_confirm.button1	Autorización
+lang.common.auth.local_confirm.button2	Cancelar
+lang.common.auth.local_confirm.message	La APLICACIÓN recopilará datos de ubicación para admitir ["Mostrar la ubicación del teléfono en el mapa"], [Navegar hasta el vehículo] y ["Controlar el vehículo mediante Bluetooth BLE"]. La información de ubicación no se obtendrá cuando esta función esté apagada o no esté en uso. ¿Autorizar ahora?
+lang.common.auth.local_confirm.title	Información sobre la ubicación
+lang.common.ctrl.call	Haz una llamada
+lang.common.ctrl.dorlmid	Puerta central izquierda
+lang.common.ctrl.dorrmid	Puerta central derecha
+lang.common.ctrl.history	Trayectoria
+lang.common.ctrl.horn	Búsqueda de coche
+lang.common.ctrl.learn	Aprendizaje remoto
+lang.common.ctrl.local	Ubicación
+lang.common.ctrl.local2	Consulta de ubicación
+lang.common.ctrl.lock	Bloqueado
+lang.common.ctrl.lockunlock	Bloqueo y desbloqueo
+lang.common.ctrl.more	Más
+lang.common.ctrl.msg	información
+lang.common.ctrl.mymsg	Mi mensaje
+lang.common.ctrl.page	avanzado
+lang.common.ctrl.painc	Encontrar un coche
+lang.common.ctrl.phone	Número de teléfono móvil
+lang.common.ctrl.savegeo	Salva la geovalla
+lang.common.ctrl.shop	tienda
+lang.common.ctrl.start	comienzo
+lang.common.ctrl.stop	Apagar
+lang.common.ctrl.task	reserva
+lang.common.ctrl.taskstop	Cita para apagar
+lang.common.ctrl.tire	Presión de llanta
+lang.common.ctrl.trunk	tronco
+lang.common.ctrl.twndclose	Cierra el tragaluz
+lang.common.ctrl.twndopen	Claraboya abierta
+lang.common.ctrl.unlock	desbloquear
+lang.common.ctrl.untrunk	Cerrar la caja de la cola
+lang.common.ctrl.warn	alarma
+lang.common.ctrl.wnddown	Ventana de caída
+lang.common.ctrl.wndup	Subir ventana
+lang.common.errcode.EC0000	Primero enlaza el dispositivo
+lang.common.errcode.EC0010	El dispositivo no existe
+lang.common.errcode.EC0100	Operación frecuente
+lang.common.errcode.EC0101	La ejecución falló
+lang.common.errcode.EC0110	No hay suficiente almacenamiento
+lang.common.errcode.EC0120	No hay conexion de red
+lang.common.errcode.EC0121	Error al recibir la operación
+lang.common.errcode.EC0122	No se recibió ningún resultado
+lang.common.errcode.EC0123	Se agotó el tiempo de espera para recibir el resultado
+lang.common.errcode.EC0130	Actualmente se usa la contraseña predeterminada, primero restablezca la contraseña
+lang.common.errcode.EC0150	Respuesta invalida
+lang.common.errcode.EC0160	Generar mensaje de solicitud
+lang.common.errcode.EC0170	El teléfono no es compatible con Bluetooth
+lang.common.errcode.EC0171	Enciende bluetooth
+lang.common.errcode.EC0172	Dispositivo no encontrado
+lang.common.errcode.EC0173	Para controlar con Bluetooth, primero empareje el dispositivo con Bluetooth.
+lang.common.errcode.EC0174	Primero sincronice la clave Bluetooth
+lang.common.errcode.EC0175	Falló la conexión Bluetooth
+lang.common.errcode.EC0176	Error en la respuesta de lectura de Bluetooth
+lang.common.errcode.EC0177	Tiempo de espera de respuesta de lectura de Bluetooth
+lang.common.errcode.EC0178	Clave de Bluetooth no válida
+lang.common.errcode.EC0179	¡Esta función aún no es compatible con Bluetooth!
+lang.common.errcode.EC0180	operación fallida
+lang.common.errcode.EC0200	Sin trayectoria
+lang.common.errcode.EC1000	Esperando posicionamiento
+lang.common.errcode.EC1001	Posicionamiento fallido
+lang.common.errcode.EC2000	¡Error de archivo de configuración de conversión!
+lang.common.errcode.EC2100	El usuario no está autorizado
+lang.common.errcode.EC2101	No se pudo recuperar la información del usuario.
+lang.common.errcode.EC2110	QQ no está instalado
+lang.common.errcode.EC2111	WeChat no está instalado
+lang.common.errcode.EC9999	Otros errores
+lang.common.errcode.TE2001	Vincular usuario
+lang.common.errcode.TE2002	Usuario independiente
+lang.common.errcode.TE2003	Unir
+lang.common.errcode.TE2004	Desatar
+lang.common.errcode.TE2005	se acabó el tiempo
+lang.common.errcode.TE2006	El motor ha arrancado
+lang.common.errcode.TE2007	Motor apagado
+lang.common.errcode.TE2008	Marcha atrás
+lang.common.errcode.TE2009	No en un hueco
+lang.common.errcode.TE2010	Ya es la última versión
+lang.common.errcode.TE2011	Control de llave original, la aplicación pierde autoridad de control
+lang.common.errcode.TE2012	La puerta no esta cerrada
+lang.common.errcode.TE2013	El capó no está cerrado
+lang.common.errcode.TE2014	El maletero no esta cerrado
+lang.common.errcode.TE2015	La puerta y el capó no están bien cerrados.
+lang.common.errcode.TE2016	La puerta y el maletero no están bien cerrados
+lang.common.errcode.TE2017	El capó y la caja trasera no están bien cerrados
+lang.common.errcode.TE2018	La puerta, el capó y la caja trasera no están bien cerrados
+lang.common.errcode.TE2019	El vehículo actual está desbloqueado, primero bloquéelo
+lang.common.errcode.TE2020	La llave original enciende el coche y la aplicación pierde la autoridad de control.
+lang.common.errcode.TE2021	Función no abierta
+lang.common.errcode.TE2022	La caja trasera está abierta
+lang.common.errcode.TE2023	El vehículo arranca de forma remota, hágalo más tarde
+lang.common.errcode.TE2025	Comprueba si el vehículo ya está encendido.
+lang.common.errcode.TE2026	La operación es demasiado frecuente
+lang.common.errcode.TE2027	Motor bloqueado
+lang.common.errcode.TE2045	Error de validacion
+lang.common.keys.active	activación
+lang.common.keys.add	añadir
+lang.common.keys.agree	estar de acuerdo
+lang.common.keys.authorize	Autorización
+lang.common.keys.back	regreso
+lang.common.keys.bind	Unir
+lang.common.keys.bklist	Volver a la lista
+lang.common.keys.cancel	Cancelar
+lang.common.keys.change	Revisar
+lang.common.keys.clear	Claro
+lang.common.keys.colon	:
+lang.common.keys.command	instrucción
+lang.common.keys.confirm	confirmar
+lang.common.keys.connect	conectar
+lang.common.keys.delete	Eliminar
+lang.common.keys.download	descargar
+lang.common.keys.end	Terminar
+lang.common.keys.finish	Terminar
+lang.common.keys.from	desde
+lang.common.keys.gps	posición
+lang.common.keys.hisqry	Consulta de fecha
+lang.common.keys.info	información
+lang.common.keys.km	km
+lang.common.keys.later	después
+lang.common.keys.learn	Detectar
+lang.common.keys.list	Lista
+lang.common.keys.lock	Cerrar con llave
+lang.common.keys.login	Registrarse
+lang.common.keys.meter	metro
+lang.common.keys.modify	Revisar
+lang.common.keys.more	Más
+lang.common.keys.morectrl	Más características
+lang.common.keys.move	emigrar
+lang.common.keys.my	Mia
+lang.common.keys.next	Próximo paso
+lang.common.keys.next_page	Siguiente página
+lang.common.keys.notify	insinuación
+lang.common.keys.ok	confirmar
+lang.common.keys.pre_page	Pagina anterior
+lang.common.keys.query	Preguntar
+lang.common.keys.refresh	Refresca ahora
+lang.common.keys.register	Regístrate ahora
+lang.common.keys.remove	Eliminar
+lang.common.keys.reset	Reiniciar
+lang.common.keys.retry	Rever
+lang.common.keys.save	ahorrar
+lang.common.keys.savegeo	Guardar valla
+lang.common.keys.select	escoger
+lang.common.keys.send	enviar
+lang.common.keys.set	ahorrar
+lang.common.keys.setting	configurar
+lang.common.keys.share	Cuota
+lang.common.keys.start	Comienzo
+lang.common.keys.submit	entregar
+lang.common.keys.switch	Cambiar
+lang.common.keys.to	llegar
+lang.common.keys.unbind	Desatar
+lang.common.keys.update	renovar
+lang.common.keys.version	Versión
+lang.common.txn.build_make	marca
+lang.common.txn.build_model	modelo
+lang.common.txn.build_release	Versión
+lang.common.txn.ret_code	Código de respuesta
+lang.common.txn.ret_msg	Mensaje de respuesta
+lang.common.txn.rsp_delay	Tiempo de respuesta
+lang.common.unit.12hour	12 horas
+lang.common.unit.15day	15 días
+lang.common.unit.1day	1 día
+lang.common.unit.1hour	1 hora
+lang.common.unit.1mon	enero
+lang.common.unit.1week	Una semana
+lang.common.unit.1year	Un año
+lang.common.unit.30min	30 minutos
+lang.common.unit.3day	3 días
+lang.common.unit.5day	5 dias
+lang.common.unit.L	L
+lang.common.unit.L100KM	L/100KM
+lang.common.unit.L2	/L
+lang.common.unit.date_unimlined	Siempre
+lang.common.unit.day	día
+lang.common.unit.hkm	KM/H
+lang.common.unit.hour	Hora
+lang.common.unit.hour2	Hora
+lang.common.unit.hour3	(Hora)
+lang.common.unit.kap	KAP
+lang.common.unit.km	KM
+lang.common.unit.km2	(KM)
+lang.common.unit.m3	m³
+lang.common.unit.minute	minuto
+lang.common.unit.minute2	minuto
+lang.common.unit.money	RMB
+lang.common.unit.month	mes
+lang.common.unit.month2	mes
+lang.common.unit.pm25	μg / m3
+lang.common.unit.sec	segundo
+lang.common.unit.temp	°
+lang.common.unit.temp2	° C
+lang.common.unit.temp3	(C)
+lang.common.unit.times	Veces
+lang.common.unit.volt	V
+lang.common.unit.volt3	(V)
+lang.device.303400.restart	Reinicia el dispositivo
+lang.device.303400.title	Reinicio de emergencia
+lang.device.303410.delay	Tiempo de encendido
+lang.device.303410.delay_00	0s
+lang.device.303410.delay_05	0.5s
+lang.device.303410.delay_06	0.6s
+lang.device.303410.delay_07	0.7s
+lang.device.303410.delay_08	0.8s
+lang.device.303410.delay_09	0.9s
+lang.device.303410.delay_10	1s
+lang.device.303410.delay_100	10s
+lang.device.303410.delay_11	1.1s
+lang.device.303410.delay_12	1.2s
+lang.device.303410.delay_13	1.3s
+lang.device.303410.delay_14	1.4s
+lang.device.303410.delay_15	1.5s
+lang.device.303410.delay_150	15s
+lang.device.303410.delay_16	1.6s
+lang.device.303410.delay_17	1.7s
+lang.device.303410.delay_18	1.8s
+lang.device.303410.delay_19	1.9s
+lang.device.303410.delay_20	2.0s
+lang.device.303410.delay_21	2.1s
+lang.device.303410.delay_22	2.2s
+lang.device.303410.delay_23	2.3s
+lang.device.303410.delay_24	2.4s
+lang.device.303410.delay_25	2.5s
+lang.device.303410.delay_26	2.6s
+lang.device.303410.delay_27	2.7s
+lang.device.303410.delay_28	2.8s
+lang.device.303410.delay_29	2.9s
+lang.device.303410.delay_30	3.0s
+lang.device.303410.delay_31	3.1s
+lang.device.303410.delay_32	3.2s
+lang.device.303410.delay_33	3.3s
+lang.device.303410.delay_34	3.4s
+lang.device.303410.delay_35	3.5s
+lang.device.303410.delay_36	3.6s
+lang.device.303410.delay_37	3.7s
+lang.device.303410.delay_38	3.8s
+lang.device.303410.delay_39	3.9s
+lang.device.303410.delay_40	4.0s
+lang.device.303410.delay_41	4.1s
+lang.device.303410.delay_42	4.2s
+lang.device.303410.delay_43	4.3s
+lang.device.303410.delay_44	4.4s
+lang.device.303410.delay_45	4.5s
+lang.device.303410.delay_46	4.6s
+lang.device.303410.delay_47	4.7s
+lang.device.303410.delay_48	4.8s
+lang.device.303410.delay_49	4.9s
+lang.device.303410.delay_50	5.0s
+lang.device.303410.delay_51	5.1s
+lang.device.303410.delay_52	5.2s
+lang.device.303410.delay_53	5.3s
+lang.device.303410.delay_54	5.4s
+lang.device.303410.delay_55	5.5s
+lang.device.303410.delay_56	5.6s
+lang.device.303410.delay_57	5.7s
+lang.device.303410.delay_58	5.8s
+lang.device.303410.delay_59	5.9s
+lang.device.303410.delay_60	6.0s
+lang.device.303410.delay_61	6.1s
+lang.device.303410.delay_62	6.2s
+lang.device.303410.delay_63	6.3s
+lang.device.303410.delay_64	6.4s
+lang.device.303410.delay_65	6.5s
+lang.device.303410.delay_66	6.6s
+lang.device.303410.delay_67	6.7s
+lang.device.303410.delay_68	6.8s
+lang.device.303410.delay_69	6.9s
+lang.device.303410.delay_70	7.0s
+lang.device.303410.delay_71	7.1s
+lang.device.303410.delay_72	7.2s
+lang.device.303410.delay_73	7.3s
+lang.device.303410.delay_74	7.4s
+lang.device.303410.delay_75	7.5s
+lang.device.303410.delay_76	7.6s
+lang.device.303410.delay_77	7.7s
+lang.device.303410.delay_78	7.8s
+lang.device.303410.delay_79	7.9s
+lang.device.303410.delay_80	8.0s
+lang.device.303410.delay_81	8.1s
+lang.device.303410.delay_82	8.2s
+lang.device.303410.delay_83	8.3s
+lang.device.303410.delay_84	8.4s
+lang.device.303410.delay_85	8.5s
+lang.device.303410.delay_86	8.6s
+lang.device.303410.delay_87	8.7s
+lang.device.303410.delay_88	8.8s
+lang.device.303410.delay_89	8.9s
+lang.device.303410.delay_90	9.0s
+lang.device.303410.delay_91	9.1s
+lang.device.303410.delay_92	9.2s
+lang.device.303410.delay_93	9.3s
+lang.device.303410.delay_94	9.4s
+lang.device.303410.delay_95	9.5s
+lang.device.303410.delay_96	9.6s
+lang.device.303410.delay_97	9.7s
+lang.device.303410.delay_98	9.8s
+lang.device.303410.delay_99	9.9s
+lang.device.303410.delay_c	otoño
+lang.device.303410.delay_d	invierno
+lang.device.303410.delay_s	verano
+lang.device.303413.delay	demora
+lang.device.303413.delay_10	10 minutos
+lang.device.303413.delay_15	15 minutos
+lang.device.303413.delay_20	20 minutos
+lang.device.303413.delay_30	30 minutos
+lang.device.303413.delay_40	40 minutos
+lang.device.303413.delay_45	45 minutos
+lang.device.303413.delay_5	5 minutos
+lang.device.303413.delay_60	60 minutos
+lang.device.303413.start	Hora de inicio
+lang.device.303420.4660	Método de bloqueo de puerta
+lang.device.303420.4661	Método de desbloqueo
+lang.device.303420.4662	Abre la caja trasera
+lang.device.303420.4663	Hora de inicio
+lang.device.303420.4664	Estar determinado
+lang.device.303420.4665	Método de vehículo de control de datos
+lang.device.303420.4666	Interruptor de función PKERKE
+lang.device.303420.4667	Estar determinado
+lang.device.303420.4668	Modo de detección de circuito de aceite JEEP
+lang.device.303420.4669	Retraso ACC
+lang.device.303420.466A	ON fuente de alimentación alargada
+lang.device.303420.466B	Estado de bloqueo de datos
+lang.device.303420.466C	Detección de archivos P
+lang.device.303420.466D	Disminuir por la puerta
+lang.device.303420.466E	Disminuir el estado de bloqueo
+lang.device.303420.466F	RKE después del desbloqueo de la APLICACIÓN
+lang.device.303420.4670	Llave mecánica / una llave del coche original.
+lang.device.303420.4671	Alarma de la puerta
+lang.device.303420.4672	Modo de inicio de control remoto
+lang.device.303420.4673	La cantidad de veces que se bloquea la puerta con control remoto.
+lang.device.303420.4674	Fuente de alimentación cuando la puerta está bloqueada
+lang.device.303420.4675	Tipo de puerta
+lang.device.303420.4676	La señal de la bomba de aceite es la señal anti-defensa.
+lang.device.303420.4677	Modo de suministro de energía de control remoto
+lang.device.303420.4678	Datos de velocidad de copia de seguridad
+lang.device.303420.4679	Estar determinado
+lang.device.303420.467A	Configuración de control de control remoto por cable
+lang.device.303420.467B	Arranque, desbloqueo, apagado remoto
+lang.device.303420.467C	Función de manija de puerta
+lang.device.303420.467D	Estar determinado
+lang.device.303420.467E	Desconectado y dormido
+lang.device.303420.467F	Estar determinado
+lang.device.303420.4680	Reiniciar
+lang.device.303420.4681	Sin modo de detección de circuito de aceite
+lang.device.303420.4682	Indicador de señal de giro de puerta abierta
+lang.device.303420.4683	La puerta se abre y no cierra la puerta.
+lang.device.303420.4684	Habilitación PKE de arranque remoto
+lang.device.303420.4685	Estar determinado
+lang.device.303420.4686	Estar determinado
+lang.device.303420.4687	Estar determinado
+lang.device.303420.4688	Estar determinado
+lang.device.303420.4689	Estar determinado
+lang.device.303420.468A	Estar determinado
+lang.device.303420.468B	Estar determinado
+lang.device.303420.468C	Estar determinado
+lang.device.303420.468D	Estar determinado
+lang.device.303420.468E	Estar determinado
+lang.device.303420.468F	Estar determinado
+lang.device.303420.4690	Modo silencioso
+lang.device.303420.4691	Cierre las ventanas cuando esté bloqueado
+lang.device.303420.4692	Hora de inicio del control remoto
+lang.device.303420.4693	Intervalo de ventana de elevación de puerta con cerradura Honda
+lang.device.303420.4694	El bloqueo del freno está desactivado y el bloqueo está desbloqueado
+lang.device.303420.4695	Iniciar la fortificación
+lang.device.303420.4696	ON secuencia de inicio
+lang.device.303420.4697	Comienza el tiempo de espera
+lang.device.303420.4698	ACCONO con un clic
+lang.device.303420.4699	Modo de ventana ascendente
+lang.device.303420.469A	Fuente de alimentación de ventana
+lang.device.303420.469B	Desbloquear la fuente de alimentación
+lang.device.303420.469C	Estar determinado
+lang.device.303420.469D	Inicio restringido
+lang.device.303420.469E	Cerradura automatica
+lang.device.303420.469F	Modo PKERKE
+lang.device.303420.alert_query.message	Por favor verifique antes de guardar
+lang.device.303420.alert_query.title	error de entrada
+lang.device.303420.tab1	Establecer uno
+lang.device.303420.tab2	Establecer dos
+lang.device.303420.tab3	Establecer tres
+lang.device.303420.tab4	Establecer cuatro
+lang.device.303426.blepke	PKE activo
+lang.device.303426.blesw	Función BLE
+lang.device.303426.findlight	Encuentra recordatorio intermitente de coche
+lang.device.303426.findsound	Recordatorio de bocina de coche
+lang.device.303426.gdlock	Bloqueo de archivo D
+lang.device.303426.gpson	Posicionamiento GPS
+lang.device.303426.gpunlock	Desbloqueo de archivo P
+lang.device.303426.keycheck	Salida de línea de detección de teclas
+lang.device.303426.keychk10	ACC / ON abierto - OFF abierto
+lang.device.303426.keychk15	Salida auxiliar de embrague
+lang.device.303426.keychk20	Paso de paso de arranque remoto en el freno para romper
+lang.device.303426.keychk30	Opción reservada 1
+lang.device.303426.keychk5	Desbloquear auto con cerradura
+lang.device.303426.lckuwnd	Mantenga pulsado para bloquear la ventanilla del coche
+lang.device.303426.lockuwnd	Bloquear el auto y cerrar el techo corredizo
+lang.device.303426.lockvoic	Tono de respuesta de la cerradura de la puerta
+lang.device.303426.okeyuwnd	Ventana de coche con cerradura de una tecla
+lang.device.303426.ulkdwnd	Mantenga pulsado para desbloquear la ventana baja
+lang.device.303426.wnddtime	Ventana de control remoto
+lang.device.303426.wndsp10	10%
+lang.device.303426.wndsp15	15%
+lang.device.303426.wndsp20	20%
+lang.device.303426.wndsp25	25%
+lang.device.303426.wndsp30	30%
+lang.device.303426.wndsp5	5%
+lang.device.303426.wndtm1	0.5s
+lang.device.303426.wndtm12	6s
+lang.device.303426.wndtm16	8s
+lang.device.303426.wndtm2	1s
+lang.device.303426.wndtm20	10s
+lang.device.303426.wndtm24	12s
+lang.device.303426.wndtm30	15s
+lang.device.303426.wndtm4	2s
+lang.device.303426.wndtm8	4s
+lang.device.303426.wnducent	Suelta la ventana para dejar un hueco
+lang.device.303426.wndutime	Ventana de control remoto
+lang.device.303430.delay	duración
+lang.device.303430.delay_10	1.0 segundos a la vez
+lang.device.303430.delay_15	1,5 segundos a la vez
+lang.device.303430.delay_20	2,0 segundos a la vez
+lang.device.303430.delay_25	2,5 segundos a la vez
+lang.device.303430.delay_2_10	Intervalo de 1.0 segundos entre dos
+lang.device.303430.delay_2_15	1,5 segundos entre los dos
+lang.device.303430.delay_2_20	2.0 segundos entre dos
+lang.device.303430.delay_2_25	2,5 segundos entre dos
+lang.device.303430.delay_2_3	0.3 segundos entre los dos
+lang.device.303430.delay_2_30	3,0 segundos entre dos
+lang.device.303430.delay_2_5	0,5 segundos entre dos tiempos
+lang.device.303430.delay_3	0,3 segundos a la vez
+lang.device.303430.delay_30	3,0 segundos a la vez
+lang.device.303430.delay_5	0,5 segundos a la vez
+lang.device.303430.times	recuento de aciertos
+lang.device.303431.mode	Modo de operación
+lang.device.303431.mode1	continuado
+lang.device.303431.mode2	Intermitente
+lang.device.303532.call	llamar
+lang.device.303532.phone	Monitorear llamada
+lang.device.303532.time_10	10 minutos
+lang.device.303532.time_20	20 minutos
+lang.device.303532.time_3	3 minutos
+lang.device.303532.time_30	30 minutos
+lang.device.303532.time_40	40 minutos
+lang.device.303532.time_5	5 minutos
+lang.device.303532.time_50	50 minutos
+lang.device.303532.time_60	60 minutos
+lang.device.303532.vecl_time	Tiempo de escucha
+lang.device.303534.keep	Duración / segundo
+lang.device.303534.speed	Velocidad máxima / KMH
+lang.device.303535.volt	Voltaje de alarma
+lang.device.303551.enable	Interruptor de GPS
+lang.device.303551.geofence	cerca eléctrica
+lang.device.303551.gps	Interruptor de GPS
+lang.device.alert.100101.message	Agregar dispositivo correctamente
+lang.device.alert.100101.success	Operación exitosa
+lang.device.alert.100101.title	Operación exitosa
+lang.device.alert.100104.message	Dispositivo eliminado correctamente
+lang.device.alert.100104.success	Operación exitosa
+lang.device.alert.100104.title	Operación exitosa
+lang.device.alert.100104_confirm.button1	Eliminar
+lang.device.alert.100104_confirm.button2	Cancelar
+lang.device.alert.100104_confirm.message	¿Quieres borrar el vehículo?
+lang.device.alert.100104_confirm.title	Confirmación de operación
+lang.device.alert.101050.message	¡La cita se ha agregado con éxito!
+lang.device.alert.101050.title	Agregado exitosamente
+lang.device.alert.101051.message	¡Eliminar cita iniciada con éxito!
+lang.device.alert.101051.title	eliminado con éxito
+lang.device.alert.101052.message	¡La cita de actualización comenzó con éxito!
+lang.device.alert.101052.title	actualización completada
+lang.device.alert.103010.message	Configurar la caja de cambios con éxito
+lang.device.alert.103010.success	Operación exitosa
+lang.device.alert.103010.title	Operación exitosa
+lang.device.alert.103011.message	Información del vehículo actualizada con éxito
+lang.device.alert.103011.success	Operación exitosa
+lang.device.alert.103011.title	Operación exitosa
+lang.device.alert.103012.message	Información del vehículo actualizada con éxito
+lang.device.alert.103012.success	Operación exitosa
+lang.device.alert.103012.title	Operación exitosa
+lang.device.alert.103013.message	Se actualizó correctamente la información del propietario.
+lang.device.alert.103013.success	Operación exitosa
+lang.device.alert.103013.title	Operación exitosa
+lang.device.alert.103015.message	Información de seguro actualizada con éxito
+lang.device.alert.103015.success	Operación exitosa
+lang.device.alert.103015.title	Operación exitosa
+lang.device.alert.103016.message	Información del vehículo actualizada con éxito
+lang.device.alert.103016.success	Operación exitosa
+lang.device.alert.103016.title	Operación exitosa
+lang.device.alert.103017.message	Actualice Bluetooth PKE con éxito
+lang.device.alert.103017.success	PKE configurado correctamente
+lang.device.alert.103017.title	Operación exitosa
+lang.device.alert.103018.message	Establecer el logotipo del coche con éxito
+lang.device.alert.103018.success	Establecer el logotipo del coche con éxito
+lang.device.alert.103018.title	Operación exitosa
+lang.device.alert.103210.message	Eliminar la pista histórica con éxito
+lang.device.alert.103210.title	Operación exitosa
+lang.device.alert.103210_confirm.button1	Eliminar
+lang.device.alert.103210_confirm.button2	Cancelar
+lang.device.alert.103210_confirm.message	¿Quieres borrar esta trayectoria de viaje? ¡Irrecuperable después de la eliminación!
+lang.device.alert.103210_confirm.title	Confirmación de operación
+lang.device.alert.103211.message	Eliminar la alarma con éxito
+lang.device.alert.103211.title	Operación exitosa
+lang.device.alert.103211_confirm.button1	Eliminar
+lang.device.alert.103211_confirm.button2	Cancelar
+lang.device.alert.103211_confirm.message	¿Quieres borrar el registro de alarma? ¡Irrecuperable después de la eliminación!
+lang.device.alert.103211_confirm.title	Confirmación de operación
+lang.device.alert.302110.message	Se actualizó correctamente el icono del módulo.
+lang.device.alert.302110.success	Operación exitosa
+lang.device.alert.302110.title	Operación exitosa
+lang.device.alert.303099_set.message	Establecer la configuración del dispositivo antirrobo correctamente
+lang.device.alert.303099_set.title	Operación exitosa
+lang.device.alert.303101.image	images / cmd_suc.png
+lang.device.alert.303101.message	El comando de búsqueda de automóviles se envía con éxito
+lang.device.alert.303101.success	El comando de búsqueda de automóviles se envía con éxito
+lang.device.alert.303101.title	Operación exitosa
+lang.device.alert.303101_confirm.button1	enviar
+lang.device.alert.303101_confirm.button2	Cancelar
+lang.device.alert.303101_confirm.message	Envía un comando de búsqueda de coche.
+lang.device.alert.303101_confirm.title	Confirmación de operación
+lang.device.alert.303103.message	Aprendizaje del comando de control remoto enviado con éxito
+lang.device.alert.303103.title	Operación exitosa
+lang.device.alert.303103_confirm.button1	enviar
+lang.device.alert.303103_confirm.button2	Cancelar
+lang.device.alert.303103_confirm.message	Ya sea para enviar un comando de control remoto adaptado
+lang.device.alert.303103_confirm.title	Confirmación de operación
+lang.device.alert.303104.message	El comando para encender los faros se envió con éxito
+lang.device.alert.303104.title	Operación exitosa
+lang.device.alert.303104_confirm.button1	confirmar
+lang.device.alert.303104_confirm.button2	Cancelar
+lang.device.alert.303104_confirm.message	¿Enciendes los faros?
+lang.device.alert.303104_confirm.title	Confirmación de operación
+lang.device.alert.303105.message	El comando de sonido se envía con éxito
+lang.device.alert.303105.title	Operación exitosa
+lang.device.alert.303105_confirm.button1	confirmar
+lang.device.alert.303105_confirm.button2	Cancelar
+lang.device.alert.303105_confirm.message	¿Está encendido el altavoz?
+lang.device.alert.303105_confirm.title	Confirmación de operación
+lang.device.alert.303106.message	El comando para encender el aire acondicionado se envió correctamente.
+lang.device.alert.303106.title	Operación exitosa
+lang.device.alert.303106_confirm.button1	confirmar
+lang.device.alert.303106_confirm.button2	Cancelar
+lang.device.alert.303106_confirm.message	¿Está encendido el acondicionador de aire?
+lang.device.alert.303106_confirm.title	Confirmación de operación
+lang.device.alert.303110.image	images/cmd_suc.png
+lang.device.alert.303110.message	El comando de fortificación se envió con éxito.
+lang.device.alert.303110.success	Vehículo fortificado con éxito
+lang.device.alert.303110.title	Operación exitosa
+lang.device.alert.303110_confirm.button1	enviar
+lang.device.alert.303110_confirm.button2	Cancelar
+lang.device.alert.303110_confirm.message	Asegúrate de fortalecer el objetivo.
+lang.device.alert.303110_confirm.title	Confirmación de operación
+lang.device.alert.303111.image	images/cmd_suc.png
+lang.device.alert.303111.message	El comando de elevación de la ventana de fortificación se envía con éxito
+lang.device.alert.303111.success	El vehículo fortificó y levantó la ventana con éxito.
+lang.device.alert.303111.title	Operación exitosa
+lang.device.alert.303115.image	images/cmd_suc.png
+lang.device.alert.303115.message	Comando de desarmado enviado con éxito
+lang.device.alert.303115.success	Vehículo desarmado con éxito
+lang.device.alert.303115.title	Operación exitosa
+lang.device.alert.303115_confirm.button1	enviar
+lang.device.alert.303115_confirm.button2	Cancelar
+lang.device.alert.303115_confirm.message	Nota: Está prohibido que los vehículos utilicen esta función en situaciones peligrosas como repostaje o mantenimiento.
+lang.device.alert.303115_confirm.title	Confirmación de operación
+lang.device.alert.303116.image	images/cmd_suc.png
+lang.device.alert.303116.message	Desarmar y bajar el comando de ventana enviado con éxito
+lang.device.alert.303116.success	El vehículo se desarma con éxito y la ventana que baja
+lang.device.alert.303116.title	Operación exitosa
+lang.device.alert.303120.image	images/cmd_suc.png
+lang.device.alert.303120.message	Comando de inicio enviado con éxito
+lang.device.alert.303120.success	El motor arrancó con éxito
+lang.device.alert.303120.title	Operación exitosa
+lang.device.alert.303120_confirm.button1	puesta en marcha
+lang.device.alert.303120_confirm.button2	Cancelar
+lang.device.alert.303120_confirm.message	Por favor, confirme que el vehículo está en la marcha adecuada y que está prohibido usar el vehículo en situaciones peligrosas como mantenimiento y repostaje; de ​​lo contrario, ¡será responsable de todas las consecuencias!
+lang.device.alert.303120_confirm.title	Mensaje de inicio
+lang.device.alert.303120_confirm.txncode	303120
+lang.device.alert.303120_gearbox_alert.message	No hay caja de cambios configurada, primero configure la caja de cambios
+lang.device.alert.303120_gearbox_alert.title	insinuación
+lang.device.alert.303120_gearbox_confirm.button1	puesta en marcha
+lang.device.alert.303120_gearbox_confirm.button2	Cancelar
+lang.device.alert.303120_gearbox_confirm.message	Confirma que el vehículo está en un estado neutral; de lo contrario, serás responsable de todas las consecuencias.
+lang.device.alert.303120_gearbox_confirm.title	Confirmación de operación
+lang.device.alert.303120_wait.button1	Espere
+lang.device.alert.303120_wait.button2	Cancelar
+lang.device.alert.303120_wait.message	¡El coche ha recibido la orden y el resultado de inicio ha expirado! ¿Sigues esperando el resultado de la operación?
+lang.device.alert.303120_wait.title	esperando confirmación
+lang.device.alert.303121.image	images/cmd_suc.png
+lang.device.alert.303121.message	El comando de inicio y desarmado se envió con éxito
+lang.device.alert.303121.success	El motor arrancó con éxito
+lang.device.alert.303121.title	Operación exitosa
+lang.device.alert.303122.image	images/cmd_suc.png
+lang.device.alert.303122.message	El comando para comenzar a desarmar y bajar la ventana se envió con éxito
+lang.device.alert.303122.success	El motor arrancó con éxito
+lang.device.alert.303122.title	Operación exitosa
+lang.device.alert.303123_confirm.button1	puesta en marcha
+lang.device.alert.303123_confirm.button2	Cancelar
+lang.device.alert.303123_confirm.message	Por favor, confirme que el vehículo está en la marcha adecuada y que está prohibido usar el vehículo en situaciones peligrosas como mantenimiento y repostaje; de ​​lo contrario, ¡será responsable de todas las consecuencias!
+lang.device.alert.303123_confirm.title	Recordatorio de precalentamiento de combustible
+lang.device.alert.303124.message	El comando de apagado se envió con éxito
+lang.device.alert.303124.success	Operación exitosa
+lang.device.alert.303124.title	Operación exitosa
+lang.device.alert.303124_confirm.button1	enviar
+lang.device.alert.303124_confirm.button2	Cancelar
+lang.device.alert.303124_confirm.message	Si todas las consecuencias de atascarse mientras conduce son bajo su propio riesgo, ¿se estanca?
+lang.device.alert.303124_confirm.title	Advertencia de llama
+lang.device.alert.303125.image	images/cmd_suc.png
+lang.device.alert.303125.message	El comando de apagado se envió con éxito
+lang.device.alert.303125.success	El motor se apagó con éxito
+lang.device.alert.303125.title	Operación exitosa
+lang.device.alert.303125_confirm.button1	enviar
+lang.device.alert.303125_confirm.button2	Cancelar
+lang.device.alert.303125_confirm.message	Si todas las consecuencias de atascarse mientras conduce son bajo su propio riesgo, ¿se estanca?
+lang.device.alert.303125_confirm.title	Recordatorio Flameout
+lang.device.alert.303126.image	images/cmd_suc.png
+lang.device.alert.303126.message	El comando de fortificación de flameout se envió con éxito
+lang.device.alert.303126.success	El motor se apagó con éxito
+lang.device.alert.303126.title	Operación exitosa
+lang.device.alert.303127.image	images/cmd_suc.png
+lang.device.alert.303127.message	Apague y fortalezca el comando de elevación de ventana enviado con éxito
+lang.device.alert.303127.success	El motor se apagó con éxito
+lang.device.alert.303127.title	Operación exitosa
+lang.device.alert.303130.image	images/cmd_suc.png
+lang.device.alert.303130.message	El comando de la caja de cola se envió con éxito
+lang.device.alert.303130.success	La maleta se abrió con éxito
+lang.device.alert.303130.title	Operación exitosa
+lang.device.alert.303130_close.message	El comando para cerrar la caja de cola se envió con éxito
+lang.device.alert.303130_close.title	Operación exitosa
+lang.device.alert.303130_confirm.button1	enviar
+lang.device.alert.303130_confirm.button2	Cancelar
+lang.device.alert.303130_confirm.message	Nota: Para vehículos sin puerta trasera eléctrica, después de abrir la puerta trasera, debe cerrar manualmente la puerta trasera y realizar la operación de bloqueo.
+lang.device.alert.303130_confirm.title	Confirmación de operación
+lang.device.alert.303131.image	images/cmd_suc.png
+lang.device.alert.303131.message	El comando para cerrar la caja de cola se envió con éxito
+lang.device.alert.303131.success	La maleta está medio cerrada con éxito.
+lang.device.alert.303131.title	Operación exitosa
+lang.device.alert.303131_confirm.button1	enviar
+lang.device.alert.303131_confirm.button2	Cancelar
+lang.device.alert.303131_confirm.message	Nota: asegúrese de que ninguna otra cosa quede atrapada en la caja trasera.
+lang.device.alert.303131_confirm.title	Confirmación de operación
+lang.device.alert.303132.image	images/cmd_suc.png
+lang.device.alert.303132.message	El comando para cerrar las ventanas se envió correctamente.
+lang.device.alert.303132.success	El vehículo cierra las ventanas con éxito.
+lang.device.alert.303132.title	Operación exitosa
+lang.device.alert.303132_confirm.button1	enviar
+lang.device.alert.303132_confirm.button2	Cancelar
+lang.device.alert.303132_confirm.message	No estire la cabeza y las manos hacia la ventana para evitar lesiones por pellizcos. ¿Enviar un comando de cierre de ventana?
+lang.device.alert.303132_confirm.title	insinuación
+lang.device.alert.303133.image	images/cmd_suc.png
+lang.device.alert.303133.message	El comando de la ventana de conducción se envía con éxito
+lang.device.alert.303133.success	El vehículo abre la ventana con éxito
+lang.device.alert.303133.title	Operación exitosa
+lang.device.alert.303133_confirm.button1	enviar
+lang.device.alert.303133_confirm.button2	Cancelar
+lang.device.alert.303133_confirm.message	Guarde sus objetos de valor en el coche. ¿Está seguro de que desea enviar las instrucciones de la ventana?
+lang.device.alert.303133_confirm.title	insinuación
+lang.device.alert.303134.image	images/cmd_suc.png
+lang.device.alert.303134.message	Comando de ventana abierta enviado con éxito
+lang.device.alert.303134.success	El vehículo abrió el techo corredizo con éxito.
+lang.device.alert.303134.title	Operación exitosa
+lang.device.alert.303135.image	images/cmd_suc.png
+lang.device.alert.303135.message	El comando para cerrar el techo corredizo se envió correctamente.
+lang.device.alert.303135.success	El vehículo cerró el techo corredizo con éxito.
+lang.device.alert.303135.title	Operación exitosa
+lang.device.alert.303136.message	El comando de la puerta central izquierda se envía con éxito
+lang.device.alert.303136.title	Operación exitosa
+lang.device.alert.303137.message	El comando de la puerta central derecha se envió correctamente
+lang.device.alert.303137.title	Operación exitosa
+lang.device.alert.303141.image	images/cmd_suc.png
+lang.device.alert.303141.message	El comando de corte de combustible se envió con éxito
+lang.device.alert.303141.success	El modo antirrobo se ha activado correctamente
+lang.device.alert.303141.title	Operación exitosa
+lang.device.alert.303142.image	images/cmd_suc.png
+lang.device.alert.303142.message	El comando de suministro de aceite se envió con éxito
+lang.device.alert.303142.success	El modo antirrobo se cerró correctamente
+lang.device.alert.303142.title	Operación exitosa
+lang.device.alert.303142_confirm.button1	confirmar
+lang.device.alert.303142_confirm.button2	Cancelar
+lang.device.alert.303142_confirm.message	¿Hay un comando para apagar el aceite del modo antirrobo y antirrobo?
+lang.device.alert.303142_confirm.title	Confirmación de operación
+lang.device.alert.303143.message	¡Abrió con éxito el modo de taller de reparaciones!
+lang.device.alert.303143.title	Operación exitosa
+lang.device.alert.303143_confirm.button1	Abierto
+lang.device.alert.303143_confirm.button2	Cancelar
+lang.device.alert.303143_confirm.message	¿Está activado el modo de taller?
+lang.device.alert.303143_confirm.title	Confirmación de operación
+lang.device.alert.303144.message	¡Apague el modo de taller de reparaciones con éxito!
+lang.device.alert.303144.title	Operación exitosa
+lang.device.alert.303144_confirm.button1	cierre
+lang.device.alert.303144_confirm.button2	Cancelar
+lang.device.alert.303144_confirm.message	¿Quieres desactivar el modo taller?
+lang.device.alert.303144_confirm.title	Confirmación de operación
+lang.device.alert.303145.message	¡Encienda la batería para calentar con éxito!
+lang.device.alert.303145.title	Operación exitosa
+lang.device.alert.303146.message	¡Apague el calentamiento de la batería con éxito!
+lang.device.alert.303146.title	Operación exitosa
+lang.device.alert.303147.message	¡El comando de arranque de emergencia se envió con éxito!
+lang.device.alert.303147.title	Operación exitosa
+lang.device.alert.303148.message	Envío de comando de parada de emergencia
+lang.device.alert.303148.title	Operación exitosa
+lang.device.alert.303150.message	Los faros se encienden automáticamente con éxito
+lang.device.alert.303150.success	Operación exitosa
+lang.device.alert.303150.title	Operación exitosa
+lang.device.alert.303151.message	Los faros se apagan automáticamente con éxito
+lang.device.alert.303151.success	Operación exitosa
+lang.device.alert.303151.title	Operación exitosa
+lang.device.alert.303152.message	El comando de complemento se envía correctamente
+lang.device.alert.303152.success	Operación exitosa
+lang.device.alert.303152.title	Operación exitosa
+lang.device.alert.303153.message	El comando agregar cierre de luz se envía con éxito
+lang.device.alert.303153.success	Operación exitosa
+lang.device.alert.303153.title	Operación exitosa
+lang.device.alert.303154.message	Apertura de bienvenida enviada con éxito
+lang.device.alert.303154.success	Operación exitosa
+lang.device.alert.303154.title	Operación exitosa
+lang.device.alert.303155.message	Bienvenida cerrada y enviada con éxito
+lang.device.alert.303155.success	Operación exitosa
+lang.device.alert.303155.title	Operación exitosa
+lang.device.alert.303156.message	La función de memoria de bienvenida se enciende y se envía correctamente
+lang.device.alert.303156.success	Operación exitosa
+lang.device.alert.303156.title	Operación exitosa
+lang.device.alert.303157.message	La función de memoria de bienvenida se apaga y se envía correctamente
+lang.device.alert.303157.success	Operación exitosa
+lang.device.alert.303157.title	Operación exitosa
+lang.device.alert.303158.message	Antirrobo de bienvenida activado y enviado correctamente
+lang.device.alert.303158.success	Operación exitosa
+lang.device.alert.303158.title	Operación exitosa
+lang.device.alert.303159.message	Bienvenido cerrado antirrobo enviado con éxito
+lang.device.alert.303159.success	Operación exitosa
+lang.device.alert.303159.title	Operación exitosa
+lang.device.alert.30315A.message	Acompáñame a casa para encender y enviar correctamente
+lang.device.alert.30315A.success	Operación exitosa
+lang.device.alert.30315A.title	Operación exitosa
+lang.device.alert.30315B.message	Acompáñame a casa cerca y envía con éxito
+lang.device.alert.30315B.success	Operación exitosa
+lang.device.alert.30315B.title	Operación exitosa
+lang.device.alert.30315C.message	Los faros automáticos para dar la bienvenida a los invitados se encienden y se envían con éxito
+lang.device.alert.30315C.success	Operación exitosa
+lang.device.alert.30315C.title	Operación exitosa
+lang.device.alert.30315D.message	Faros automáticos para dar la bienvenida a los invitados y enviarlos correctamente.
+lang.device.alert.30315D.success	Operación exitosa
+lang.device.alert.30315D.title	Operación exitosa
+lang.device.alert.30315E.message	Los faros automáticos se encienden y se envían con éxito
+lang.device.alert.30315E.success	Operación exitosa
+lang.device.alert.30315E.title	Operación exitosa
+lang.device.alert.30315F.message	Los faros automáticos se apagan y se envían con éxito
+lang.device.alert.30315F.success	Operación exitosa
+lang.device.alert.30315F.title	Operación exitosa
+lang.device.alert.30315G.message	Establecer correctamente la sensibilidad automática de los faros
+lang.device.alert.30315G.success	Operación exitosa
+lang.device.alert.30315G.title	Operación exitosa
+lang.device.alert.303161.message	Comando enviado exitosamente
+lang.device.alert.303161.title	Operación exitosa
+lang.device.alert.303162.message	Comando enviado exitosamente
+lang.device.alert.303162.title	Operación exitosa
+lang.device.alert.303163.message	La reserva del vehículo se inició con éxito
+lang.device.alert.303163.title	insinuación
+lang.device.alert.303163_confirm.button1	enviar
+lang.device.alert.303163_confirm.button2	Cancelar
+lang.device.alert.303163_confirm.message	¿Seguro que quiere concertar una cita para arrancar el vehículo?
+lang.device.alert.303163_confirm.title	insinuación
+lang.device.alert.303164.message	La fortificación de la reserva de vehículos tuvo éxito
+lang.device.alert.303164.title	insinuación
+lang.device.alert.303165.message	La configuración es exitosa
+lang.device.alert.303165.success	Operación exitosa
+lang.device.alert.303165.title	Operación exitosa
+lang.device.alert.303310.message	Función establecida con éxito
+lang.device.alert.303310.title	Operación exitosa
+lang.device.alert.303311.message	Recordatorio configurado correctamente
+lang.device.alert.303311.title	Operación exitosa
+lang.device.alert.303330.message	Cambió correctamente la contraseña de Bluetooth
+lang.device.alert.303330.title	Operación exitosa
+lang.device.alert.303331.message	Teléfono móvil autorizado por Bluetooth con éxito
+lang.device.alert.303331.title	Operación exitosa
+lang.device.alert.303332.message	Eliminar el teléfono autorizado con éxito
+lang.device.alert.303332.title	Operación exitosa
+lang.device.alert.303333.message	Verifique si el teléfono principal es exitoso
+lang.device.alert.303333.title	Operación exitosa
+lang.device.alert.303334.message	Establecer contraseña de emergencia correctamente
+lang.device.alert.303334.title	Operación exitosa
+lang.device.alert.303335.message	Modificar con éxito el nombre de Bluetooth
+lang.device.alert.303335.title	Operación exitosa
+lang.device.alert.303400.message	La configuración del dispositivo es exitosa
+lang.device.alert.303400.title	Operación exitosa
+lang.device.alert.303400_confirm.button1	confirmar
+lang.device.alert.303400_confirm.button2	Cancelar
+lang.device.alert.303400_confirm.message	Si se debe realizar la inicialización del dispositivo \ nAl realizar esta operación, el dispositivo estará fuera de línea durante unos minutos
+lang.device.alert.303400_confirm.title	Confirmación de operación
+lang.device.alert.303410_set.message	Establecer el tiempo de encendido con éxito
+lang.device.alert.303410_set.title	Operación exitosa
+lang.device.alert.303411_set.message	Establecer el tiempo de bloqueo automático después de desbloquear con éxito
+lang.device.alert.303411_set.title	Operación exitosa
+lang.device.alert.303413_set.message	Configure el tiempo de apagado automático con éxito
+lang.device.alert.303413_set.title	Operación exitosa
+lang.device.alert.303414.message	Sincronizar el kilometraje actual con éxito
+lang.device.alert.303414.success	Operación exitosa
+lang.device.alert.303414.title	Operación exitosa
+lang.device.alert.303415.message	La configuración de desbloqueo automático de conducción es exitosa
+lang.device.alert.303415.success	Operación exitosa
+lang.device.alert.303415.title	Operación exitosa
+lang.device.alert.303416.message	La alerta automática de regreso a la configuración de defensa es exitosa
+lang.device.alert.303416.success	Operación exitosa
+lang.device.alert.303416.title	Operación exitosa
+lang.device.alert.303417.message	El altavoz indica que la configuración se ha realizado correctamente.
+lang.device.alert.303417.success	Operación exitosa
+lang.device.alert.303417.title	Operación exitosa
+lang.device.alert.303418.message	La configuración de la luz intermitente es correcta
+lang.device.alert.303418.success	Operación exitosa
+lang.device.alert.303418.title	Operación exitosa
+lang.device.alert.303419.message	La configuración automática de ventana se realiza correctamente cuando la cerradura está cerrada
+lang.device.alert.303419.success	Operación exitosa
+lang.device.alert.303419.title	Operación exitosa
+lang.device.alert.303420.message	La configuración de la función del host es exitosa
+lang.device.alert.303420.success	Operación exitosa
+lang.device.alert.303420.title	Operación exitosa
+lang.device.alert.303421.message	La configuración de la función del host es exitosa
+lang.device.alert.303421.success	Operación exitosa
+lang.device.alert.303421.title	Operación exitosa
+lang.device.alert.303422.message	La configuración del host es correcta
+lang.device.alert.303422.success	Operación exitosa
+lang.device.alert.303422.title	Operación exitosa
+lang.device.alert.303423.message	La configuración del protocolo de host es exitosa
+lang.device.alert.303423.success	Operación exitosa
+lang.device.alert.303423.title	Operación exitosa
+lang.device.alert.303424.message	El modelo de host está configurado correctamente
+lang.device.alert.303424.success	Operación exitosa
+lang.device.alert.303424.title	Operación exitosa
+lang.device.alert.303427.message	La configuración de la función del host es exitosa
+lang.device.alert.303427.success	Operación exitosa
+lang.device.alert.303427.title	Operación exitosa
+lang.device.alert.303430.message	La configuración del control de la caja trasera es exitosa
+lang.device.alert.303430.success	Operación exitosa
+lang.device.alert.303430.title	Operación exitosa
+lang.device.alert.303431.message	La ventana del ascensor está configurada correctamente
+lang.device.alert.303431.success	Operación exitosa
+lang.device.alert.303431.title	Operación exitosa
+lang.device.alert.303432.message	La configuración es exitosa
+lang.device.alert.303432.success	Operación exitosa
+lang.device.alert.303432.title	Operación exitosa
+lang.device.alert.303434.message	La configuración es exitosa
+lang.device.alert.303434.success	Operación exitosa
+lang.device.alert.303434.title	Operación exitosa
+lang.device.alert.303501_confirm.button1	enviar
+lang.device.alert.303501_confirm.button2	Cancelar
+lang.device.alert.303501_confirm.message	Ya sea para enviar instrucciones de paso de lista del equipo
+lang.device.alert.303501_confirm.title	Confirmación de operación
+lang.device.alert.303504.message	Reinicie el dispositivo con éxito
+lang.device.alert.303504.title	Operación exitosa
+lang.device.alert.303504_confirm.button1	enviar
+lang.device.alert.303504_confirm.button2	Cancelar
+lang.device.alert.303504_confirm.message	Ya sea para enviar instrucciones de reinicio del dispositivo
+lang.device.alert.303504_confirm.title	Confirmación de operación
+lang.device.alert.303506_confirm.button1	enviar
+lang.device.alert.303506_confirm.button2	Cancelar
+lang.device.alert.303506_confirm.message	Ya sea para enviar el comando de reinicio de la tecla bluetooth
+lang.device.alert.303506_confirm.title	Confirmación de operación
+lang.device.alert.303530.message	Establecer la sensibilidad a la vibración con éxito
+lang.device.alert.303530.success	Operación exitosa
+lang.device.alert.303530.title	Operación exitosa
+lang.device.alert.303530_set.message	Establecer la sensibilidad a la vibración con éxito
+lang.device.alert.303530_set.title	Operación exitosa
+lang.device.alert.303531.message	La vibración dura para el éxito en el tiempo
+lang.device.alert.303531.success	Operación exitosa
+lang.device.alert.303531.title	Operación exitosa
+lang.device.alert.303532_set.message	Configurar correctamente el número de teléfono móvil de supervisión
+lang.device.alert.303532_set.title	Operación exitosa
+lang.device.alert.303533.message	Solicitud de llamada enviada con éxito
+lang.device.alert.303533.title	Operación exitosa
+lang.device.alert.303534.message	Establecer alarma de exceso de velocidad con éxito
+lang.device.alert.303534.title	Operación exitosa
+lang.device.alert.303535.message	Configurar la alarma de bajo voltaje con éxito
+lang.device.alert.303535.title	Operación exitosa
+lang.device.alert.303540.message	El comando de actualización se emitió con éxito
+lang.device.alert.303540.title	Operación exitosa
+lang.device.alert.303551_set.message	GPS habilitado y configurado correctamente
+lang.device.alert.303551_set.title	Operación exitosa
+lang.device.alert.303552_set.message	Recuerde que la configuración de empuje se realizó correctamente
+lang.device.alert.303552_set.title	Operación exitosa
+lang.device.alert.303553_set.message	La configuración de pulsación de alarma se ha realizado correctamente
+lang.device.alert.303553_set.title	Operación exitosa
+lang.device.alert.303553_set_2.message	Notificación push configurada correctamente
+lang.device.alert.303553_set_2.title	Operación exitosa
+lang.device.alert.303553_set_3.message	Indicar que la configuración se ha realizado correctamente
+lang.device.alert.303553_set_3.title	Operación exitosa
+lang.device.alert.303554_set.message	El umbral de alarma se ha configurado correctamente.
+lang.device.alert.303554_set.title	Operación exitosa
+lang.device.alert.303856_set.message	Establecer el modelo con éxito
+lang.device.alert.303856_set.title	Operación exitosa
+lang.device.alert.303863_set.message	Configure el control remoto con éxito
+lang.device.alert.303863_set.title	Operación exitosa
+lang.device.alert.901011_confirm.button1	Cheque
+lang.device.alert.901011_confirm.button2	Cancelar
+lang.device.alert.901011_confirm.message	¿Quieres comprobar la trayectoria de viaje de este segmento?
+lang.device.alert.901011_confirm.title	Confirmación de operación
+lang.device.alert.901011_empty.message	No hay trayectoria de viaje en este período de tiempo.
+lang.device.alert.901011_empty.success	Operación exitosa
+lang.device.alert.901011_empty.title	Operación exitosa
+lang.device.alert.bymod01.message	Primero compre el módulo
+lang.device.alert.bymod01.success	Operación exitosa
+lang.device.alert.bymod01.title	Error de operación
+lang.device.alert.obd.message	¡Borre con éxito el código de falla!
+lang.device.alert.obd.title	Operación exitosa
+lang.device.alert.operator_confirm.button1	enviar
+lang.device.alert.operator_confirm.button2	Cancelar
+lang.device.alert.operator_confirm.message	Ya sea para enviar instrucciones
+lang.device.alert.operator_confirm.title	Confirmación de operación
+lang.device.alert.scheduledel.button1	Eliminar
+lang.device.alert.scheduledel.button2	Cancelar
+lang.device.alert.scheduledel.message	¡Ya sea para eliminar la cita seleccionada para comenzar!
+lang.device.alert.scheduledel.title	Eliminar confirmación
+lang.device.alert.update_confirm.button1	enviar
+lang.device.alert.update_confirm.button2	Cancelar
+lang.device.alert.update_confirm.message	Ya sea para enviar instrucciones de actualización
+lang.device.alert.update_confirm.title	Confirmación de operación
+lang.device.deviceAdd.brand	Elige una marca
+lang.device.deviceAdd.brand_hint	Por favor seleccione una marca
+lang.device.deviceAdd.ccid	CCID
+lang.device.deviceAdd.ccid_hint	Ingrese CCID de 20 dígitos
+lang.device.deviceAdd.dev_name_hint	Nombre para mostrar del dispositivo
+lang.device.deviceAdd.gearbox	Caja de cambios
+lang.device.deviceAdd.gearbox_A	automático
+lang.device.deviceAdd.gearbox_M	Manual
+lang.device.deviceAdd.model	Elige un modelo de auto
+lang.device.deviceAdd.model_hint	Por favor seleccione un modelo
+lang.device.deviceAdd.subtitle	Vincular número de dispositivo
+lang.device.deviceAdd.tcode	Código de activación
+lang.device.deviceAdd.tid	Identificación del dispositivo
+lang.device.deviceAdd.tid_hint	ID de terminal
+lang.device.deviceAdd.title	Vincular dispositivo
+lang.device.deviceAdd.tphone	Teléfono del dispositivo
+lang.device.deviceAdd.tphone_hint	Número de tarjeta de teléfono móvil del dispositivo
+lang.device.deviceAdd.tsphone	Teléfono SOS
+lang.device.deviceAdd.tsphone_hint	Número de teléfono de contacto de SOS
+lang.device.deviceAdd.valid	Código de verificación
+lang.device.deviceAdd.valid_hint	por favor ingrese el código de verificación
+lang.device.dict.active.0	El módulo de dispositivo no está activado
+lang.device.dict.active.default	El módulo de dispositivo está activado
+lang.device.dict.active.empty	El módulo de dispositivo no está activado
+lang.device.dict.bt.0	BT no está conectado
+lang.device.dict.bt.1	Conexión BT
+lang.device.dict.bt.2	BT no certificado
+lang.device.dict.bt.default	BT no está conectado
+lang.device.dict.devst.0	Desconectado
+lang.device.dict.devst.1	aún
+lang.device.dict.devst.2	Conduciendo
+lang.device.dict.devst.9	en stock
+lang.device.dict.devst.all	todo
+lang.device.dict.devst.default	Desconectado
+lang.device.dict.devst.dor0	Cerrado
+lang.device.dict.devst.dor1	Puerta abierta
+lang.device.dict.devst.enf0	Desconectado
+lang.device.dict.devst.eng1	aún
+lang.device.dict.devst.eng2	Conduciendo
+lang.device.dict.devst.eng3	Ralentí
+lang.device.dict.devst.eng4	puesta en marcha
+lang.device.dict.devst.eng5	inactivado
+lang.device.dict.devst.gsmst0	Desconectado
+lang.device.dict.devst.gsmst1	Mala señal de red
+lang.device.dict.devst.gsmst2	mala señal de red
+lang.device.dict.devst.gsmst3	Buena señal de red
+lang.device.dict.devst.gsmst4	La señal de la red es muy buena.
+lang.device.dict.devst.idl	en stock
+lang.device.dict.devst.lock0	Desbloqueado
+lang.device.dict.devst.lock1	Bloqueado
+lang.device.dict.devst.ofl	Desconectado
+lang.device.dict.devst.onl	En línea
+lang.device.dict.devst.state1	En línea
+lang.device.dict.devst.state2	Desconectado
+lang.device.dict.devst.state3	Alerta
+lang.device.dict.devst.state4	Ralentí
+lang.device.dict.devst.state5	estacionamiento
+lang.device.dict.devst.state6	No dirigido
+lang.device.dict.dor.0	cerrado
+lang.device.dict.dor.1	Abrió
+lang.device.dict.dor.default	cerrado
+lang.device.dict.dorlock.0	Puerta no abierta
+lang.device.dict.dorlock.1	Puerta abierta
+lang.device.dict.dorlock.default	Puerta no abierta
+lang.device.dict.engst.0	Apagar
+lang.device.dict.engst.1	comienzo
+lang.device.dict.engst.default	Apagar
+lang.device.dict.gearbox.A	automático
+lang.device.dict.gearbox.D	D
+lang.device.dict.gearbox.M	M
+lang.device.dict.gearbox.N	N
+lang.device.dict.gearbox.P	P
+lang.device.dict.gearbox.R	R
+lang.device.dict.gearbox.default	desconocido
+lang.device.dict.gps.0	GPS no localizado
+lang.device.dict.gps.1	GPS está ubicado
+lang.device.dict.gps.default	GPS no localizado
+lang.device.dict.gsm.0	GSM sin conexión
+lang.device.dict.gsm.1	GSM en línea
+lang.device.dict.gsm.default	GSM sin conexión
+lang.device.dict.idletime.1	Tiempo de conducción
+lang.device.dict.idletime.default	Tiempo de estacionamiento
+lang.device.dict.lock.0	Desbloqueado
+lang.device.dict.lock.1	Bloqueado
+lang.device.dict.lock.default	Bloqueado
+lang.device.dict.shake.1	activado
+lang.device.dict.shake.default	Sin abrir
+lang.device.dict.support.0	no apoyo
+lang.device.dict.support.default	apoyo
+lang.device.dict.trunk.0	Caja trasera cerrada
+lang.device.dict.trunk.1	Caja de cola abierta
+lang.device.dict.trunk.default	Caja trasera cerrada
+lang.device.dict.wnd.0	cerrado
+lang.device.dict.wnd.1	Abrió
+lang.device.dict.wnd.default	cerrado
+lang.device.driver.drv_iddate	Licencia de conducir
+lang.device.driver.drv_iddate_hint	Por favor ingrese el carnet de conducir
+lang.device.driver.drv_idno	licencia de conducir
+lang.device.driver.drv_idno_hint	Ingrese una licencia de conducir
+lang.device.driver.drv_name	Nombre del dueño
+lang.device.driver.drv_name_hint	Ingrese el nombre del propietario
+lang.device.driver.drv_phone	Teléfono móvil del propietario
+lang.device.driver.drv_phone_hint	Ingrese el teléfono del propietario
+lang.device.driver.drv_postaddr	Dirección de Correspondencia
+lang.device.driver.drv_postaddr_hint	Ingrese la dirección de correspondencia
+lang.device.driver.drv_sos2name	Segundo contacto
+lang.device.driver.drv_sos2name_hint	Por favor ingrese el segundo contacto
+lang.device.driver.drv_sos2phone	Número de contacto 2
+lang.device.driver.drv_sos2phone_hint	Por favor ingrese el segundo teléfono de contacto
+lang.device.driver.drv_sosname	Primer contacto
+lang.device.driver.drv_sosname_hint	Por favor ingrese el primer contacto
+lang.device.driver.drv_sosphone	Número de contacto 1
+lang.device.driver.drv_sosphone_hint	Por favor ingrese el primer teléfono de contacto
+lang.device.field.brand.message	La marca del vehículo no puede estar vacía
+lang.device.field.brand.title	error de entrada
+lang.device.field.by_mileage_km.message	El kilometraje de mantenimiento no puede estar vacío
+lang.device.field.by_mileage_km.title	error de entrada
+lang.device.field.color.message	El color del vehículo no puede estar vacío
+lang.device.field.color.title	error de entrada
+lang.device.field.drv_name.message	Al menos 2 nombres de propietarios
+lang.device.field.drv_name.title	error de entrada
+lang.device.field.drv_phone.message	Al menos 6 propietarios de teléfonos móviles
+lang.device.field.drv_phone.title	error de entrada
+lang.device.field.engdis.message	La cilindrada del motor no puede estar vacía
+lang.device.field.engdis.title	error de entrada
+lang.device.field.engsn.message	El número de motor no puede tener menos de 6 dígitos.
+lang.device.field.engsn.title	error de entrada
+lang.device.field.ins_compary.message	El nombre de la empresa no puede tener menos de 3 caracteres
+lang.device.field.ins_compary.title	error de entrada
+lang.device.field.ins_phone.message	La llamada de servicio no puede tener menos de 6 caracteres
+lang.device.field.ins_phone.title	error de entrada
+lang.device.field.ins_policy.message	El número de póliza no puede tener menos de 8 caracteres
+lang.device.field.ins_policy.title	error de entrada
+lang.device.field.lowvolt.message	El voltaje de la alarma no puede estar vacío
+lang.device.field.lowvolt.title	error de entrada
+lang.device.field.lpn.message	El número de matrícula no puede estar vacío
+lang.device.field.lpn.title	error de entrada
+lang.device.field.mid.message	La identificación del módulo no puede tener menos de 8 dígitos
+lang.device.field.mid.title	error de entrada
+lang.device.field.model.message	El modelo de vehículo no puede estar vacío
+lang.device.field.model.title	error de entrada
+lang.device.field.sphone.message	Ingrese el número de teléfono de contacto de SOS
+lang.device.field.sphone.title	error de entrada
+lang.device.field.tcode.message	Ingrese el código de activación de 10 dígitos
+lang.device.field.tcode.title	error de entrada
+lang.device.field.tid.message	Ingrese el ID del dispositivo
+lang.device.field.tid.title	error de entrada
+lang.device.field.tname.message	Ingrese el nombre para mostrar del dispositivo
+lang.device.field.tname.title	error de entrada
+lang.device.field.tphone.message	Introduzca el número de tarjeta de teléfono móvil del dispositivo.
+lang.device.field.tphone.title	error de entrada
+lang.device.field.tsphone.message	Ingrese el número de tarjeta de teléfono móvil SOS del dispositivo
+lang.device.field.tsphone.title	error de entrada
+lang.device.field.vcode.message	Ingrese el código de verificación de 6 dígitos
+lang.device.field.vcode.title	error de entrada
+lang.device.field.vecl_osp_keep.message	La duración de la sobrevelocidad no puede estar vacía
+lang.device.field.vecl_osp_keep.title	error de entrada
+lang.device.field.vecl_speed.message	Velocidad de sobrevelocidad al menos dos
+lang.device.field.vecl_speed.title	error de entrada
+lang.device.field.vin.message	El número de fotogramas no puede ser inferior a 6
+lang.device.field.vin.title	error de entrada
+lang.device.firmware.chk_firm_ver	Confirme si el número de versión está actualizado
+lang.device.firmware.file_not_exist	El archivo no existe, vuelva a seleccionarlo
+lang.device.firmware.file_ver	versión del archivo
+lang.device.firmware.force_update	Actualización obligatoria
+lang.device.firmware.select	escoger
+lang.device.firmware.step_firmchk	Verificación del archivo de descarga de firmware
+lang.device.firmware.step_firmdata	Datos del archivo de descarga de firmware
+lang.device.firmware.step_firminfo	Información del archivo de descarga de firmware
+lang.device.firmware.step_firmres	Resultado de la actualización de firmware
+lang.device.firmware.step_firmres_fail	Error al actualizar el firmware
+lang.device.firmware.step_firmres_suc	La actualización del firmware fue exitosa
+lang.device.firmware.step_sharehand	Esperando el protocolo de enlace de Bluetooth
+lang.device.firmware.step_version	Leer la versión de firmware
+lang.device.firmware.step_wait_update	Confirme la versión de actualización y la versión de firmware y luego haga clic en Actualizar
+lang.device.firmware.term_ver	Versión de host
+lang.device.firmware.tips	Primero seleccione el archivo de actualización y luego haga clic en Actualizar.
+lang.device.firmware.title.update	Actualización de firmware
+lang.device.firmware.update	ascender de categoría
+lang.device.info.ActiveDate	Tiempo de activación
+lang.device.info.ExpireDate	Fecha de caducidad
+lang.device.info.Firmware	Versión de firmware
+lang.device.info.TermType	Tipo de equipo
+lang.device.info.active_date_prefix	Hora de activación:
+lang.device.info.active_date_suffix	
+lang.device.info.addr	habla a
+lang.device.info.batpower	Potencia de la batería
+lang.device.info.battemp	Temperatura de la batería
+lang.device.info.batvolt	Voltaje de la batería
+lang.device.info.ble	Bluetooth
+lang.device.info.brand	marca
+lang.device.info.brand_hint	Por favor seleccione una marca
+lang.device.info.bt	BT
+lang.device.info.buydt	Fecha de compra
+lang.device.info.buydt_hint	Por favor ingrese la fecha de compra.
+lang.device.info.carAuthor	Autorización de WeChat
+lang.device.info.carOwner	Propietario del coche
+lang.device.info.carSelect	Seleccionado
+lang.device.info.carUnselect	No seleccionado
+lang.device.info.close	cierre
+lang.device.info.color	color
+lang.device.info.color_hint	Por favor ingrese el color
+lang.device.info.conbat	Restaurar apagado
+lang.device.info.create_date	Tiempo de creación
+lang.device.info.ctlphone1	Controlar el número de teléfono móvil 1
+lang.device.info.ctlphone2	Controlar el número de teléfono móvil 2
+lang.device.info.cutbat	Apague el antirrobo
+lang.device.info.dev_name	Numero de licencia
+lang.device.info.dev_name_hint	Nombre para mostrar del dispositivo
+lang.device.info.dev_name_prefix	Nombre:
+lang.device.info.dev_name_suffix	
+lang.device.info.devst	Estado del vehículo
+lang.device.info.door	Puerta del auto
+lang.device.info.dtype_prefix	modelo:
+lang.device.info.dtype_suffix	
+lang.device.info.eng	motor
+lang.device.info.engdis	capacidad del motor
+lang.device.info.engdis_hint	Seleccione la cilindrada del motor
+lang.device.info.engsn	Número de motor
+lang.device.info.engsn_hint	Ingrese el número de motor (opcional)
+lang.device.info.engstart	puesta en marcha
+lang.device.info.engstop	Llama
+lang.device.info.firmware	Versión de firmware
+lang.device.info.fuel	Volumen de aceite
+lang.device.info.fueltype	Tipo de combustible
+lang.device.info.fueltype_diesel	combustible diesel
+lang.device.info.fueltype_gas	gasolina
+lang.device.info.gearbox	Caja de cambios
+lang.device.info.gearbox_A	Automático (AT)
+lang.device.info.gearbox_M	Manual (MT)
+lang.device.info.gearbox_prefix	Caja de cambios:
+lang.device.info.gearbox_suffix	
+lang.device.info.gps	GPS
+lang.device.info.gsm	GSM
+lang.device.info.hcode	Código de host
+lang.device.info.horn	Búsqueda de coche
+lang.device.info.idletime	Tiempo de estacionamiento
+lang.device.info.imie	Número IMIE
+lang.device.info.license	Licencia de conducir
+lang.device.info.license_hint	Por favor ingrese el permiso de conducir
+lang.device.info.lock	Cerradura central
+lang.device.info.lock2	Fortalecer
+lang.device.info.lockunlock	Fortificar / desarmar
+lang.device.info.loctype	Tipo de conjunto
+lang.device.info.lpn	Numero de licencia
+lang.device.info.lpn_hint	Ingrese el número de matrícula (tenga en cuenta que distingue entre mayúsculas y minúsculas)
+lang.device.info.mileage	kilometraje total
+lang.device.info.mileage_day	Kilometraje de hoy
+lang.device.info.mileage_left	recarga de kilometraje
+lang.device.info.mileage_service	Kilometraje de mantenimiento
+lang.device.info.model	Modelo de auto
+lang.device.info.model_hint	Por favor seleccione un modelo
+lang.device.info.open	Encender
+lang.device.info.pcdis	distancia
+lang.device.info.phone	Número de teléfono móvil del propietario
+lang.device.info.qryhint	IMIE / número de placa / nombre del vehículo
+lang.device.info.runtime	Tiempo de conducción
+lang.device.info.sdt	Tiempo de actualizacion
+lang.device.info.series	Modelo de auto
+lang.device.info.series_hint	Por favor seleccione coche
+lang.device.info.speed	Velocidad de conducción
+lang.device.info.speed1	Velocidad
+lang.device.info.subtitle	Vincular número de dispositivo
+lang.device.info.task	Inicio de cita
+lang.device.info.tasklock	Fortificación por cita
+lang.device.info.taskset	Configuración de citas
+lang.device.info.tccid	Tarjeta SIM CCID
+lang.device.info.tccid_hint	Dispositivo de tarjeta de teléfono móvil CCID
+lang.device.info.tcode	Código de activación
+lang.device.info.tcode_hint	Código de activación de 10 dígitos
+lang.device.info.tdt	Tiempo de posicionamiento
+lang.device.info.temp	temperatura
+lang.device.info.temp_in	Temperatura en el coche
+lang.device.info.temp_out	Temperatura de la ciudad
+lang.device.info.term_name	Nombre del equipo
+lang.device.info.tid	Identificación del dispositivo
+lang.device.info.tid_hint	ID de terminal
+lang.device.info.tid_prefix	IDENTIFICACIÓN
+lang.device.info.tid_suffix	
+lang.device.info.title	Vincular dispositivo
+lang.device.info.tname	Numero de licencia
+lang.device.info.tname_hint	Ingrese el nombre del vehículo
+lang.device.info.tphone	Teléfono de alarma
+lang.device.info.tphone_hint	Recibir el número de teléfono móvil de alarma (opcional)
+lang.device.info.tphone_prefix	Teléfono del dispositivo:
+lang.device.info.tphone_suffix	
+lang.device.info.trunk	Caja de cola
+lang.device.info.tsphone	Teléfono SOS
+lang.device.info.tsphone_hint	Número de teléfono de contacto de SOS
+lang.device.info.tsphone_prefix	Teléfono SOS:
+lang.device.info.tsphone_suffix	
+lang.device.info.unlock2	Desarmar
+lang.device.info.vin	Código VIN
+lang.device.info.vin_hint	Ingrese el código VIN (opcional)
+lang.device.info.volt	Voltaje
+lang.device.info.watch	Ver ID
+lang.device.info.watchname	Ver nombre
+lang.device.info.wnd	Ventana de carro
+lang.device.input.103019.cancel	Cancelar
+lang.device.input.103019.field	vel_lpn
+lang.device.input.103019.label	número de placa
+lang.device.input.103019.ok	confirmar
+lang.device.input.103019.title	Modificar la matrícula
+lang.device.input.103019.unit	
+lang.device.input.303414.cancel	Cancelar
+lang.device.input.303414.field	dev.mileage
+lang.device.input.303414.label	Kilómetros actuales
+lang.device.input.303414.ok	confirmar
+lang.device.input.303414.title	Ajuste de kilómetros
+lang.device.input.303414.unit	KM
+lang.device.insurance.compary	Compañía de seguros de auto
+lang.device.insurance.policy_date	Fecha de vigencia de la póliza
+lang.device.insurance.policy_end	Fecha de vencimiento de la póliza
+lang.device.insurance.policy_no	Número de seguro del vehículo
+lang.device.insurance.policy_no_hint	Ingrese el número de seguro del automóvil
+lang.device.insurance.svc_phone	Teléfono de atención al cliente de seguros
+lang.device.insurance.svc_phone_call	Servicio de atención al cliente de seguros
+lang.device.insurance.svc_phone_hint	Por favor ingrese el teléfono del cliente
+lang.device.insurance.svc_report	Informe telefónico de seguros
+lang.device.insurance.svc_report_call	Informe de seguros
+lang.device.insurance.svc_report_hint	Ingrese el número de teléfono del informe
+lang.device.insurance.svc_sos	Teléfono SOS
+lang.device.insurance.svc_sos_hint	Por favor ingrese el teléfono SOS
+lang.device.maintain.by_date	Última hora de mantenimiento
+lang.device.maintain.by_date_next	Próxima hora de mantenimiento
+lang.device.maintain.by_keep	Periodo de mantenimiento
+lang.device.maintain.by_mil	Último kilometraje de mantenimiento
+lang.device.maintain.by_mil_next	Próximo kilometraje de mantenimiento
+lang.device.maintain.driver	Revisión anual de la licencia de conducir
+lang.device.maintain.insurance	Vencimiento del seguro
+lang.device.maintain.mileage	Kilometraje total
+lang.device.maintain.mileage_repair	Kilometraje de mantenimiento restante
+lang.device.maintain.oil_life	Vida del aceite / mes
+lang.device.maintain.vehicle	Revisión anual del vehículo
+lang.device.maintain.volt	Voltaje de la batería
+lang.device.menu.CKeyAdd	Tecla LCD
+lang.device.menu.alertpushset	Configuración de activación de alarma
+lang.device.menu.alertset	Configuración de alarma
+lang.device.menu.authadd	Modelo de autorización
+lang.device.menu.authmng	Gestión de autorizaciones
+lang.device.menu.binddev	Primero enlaza el dispositivo
+lang.device.menu.brand	marca de auto
+lang.device.menu.debug	depuración
+lang.device.menu.dev_list	Gestión de vehículos
+lang.device.menu.dev_mng	Configuración de terminal
+lang.device.menu.device_add	Enlace de dispositivo
+lang.device.menu.device_add_lcdble	Agregar tecla LCD Bluetooth
+lang.device.menu.device_add_lcdkey	Agregar tecla LCD
+lang.device.menu.driver	Configuración de la información del propietario
+lang.device.menu.info	Configuración de información del vehículo
+lang.device.menu.insurance	Configuración de la información del seguro
+lang.device.menu.maintain	Información de mantenimiento
+lang.device.menu.maintain_mng	Mantenimiento
+lang.device.menu.model	modelo del vehículo
+lang.device.menu.modelDetl	Información del módulo
+lang.device.menu.module_add	Módulo de encuadernación
+lang.device.menu.module_mng	Gestión de módulos
+lang.device.menu.notifypushset	Configuración de recordatorio push
+lang.device.menu.prestart	Inicio de cita
+lang.device.menu.prestartadd	Configuración de inicio de programación
+lang.device.menu.series	Serie de coches
+lang.device.schedule.created	Tiempo de creación
+lang.device.schedule.creator	Crear usuario
+lang.device.schedule.date	hora
+lang.device.schedule.lastrun	Ejecutado recientemente
+lang.device.schedule.nextrun	Próximo tiempo de ejecución
+lang.device.schedule.notrun	No realizado
+lang.device.schedule.one	Solo suena una vez
+lang.device.schedule.repeat	repetir
+lang.device.schedule.settitle	Establecer repetición
+lang.device.schedule.w1	los lunes
+lang.device.schedule.w2	martes
+lang.device.schedule.w3	miércoles
+lang.device.schedule.w4	jueves
+lang.device.schedule.w5	viernes
+lang.device.schedule.w6	sábado
+lang.device.schedule.w7	domingo
+lang.device.schedule.wall	cada día
+lang.device.sim.sim_active_sp	Fecha de activación del dispositivo:
+lang.device.sim.sim_balance	Balance de tarjeta
+lang.device.sim.sim_expire	Fin del servicio
+lang.device.sim.sim_expire_sp	Fecha límite de servicio:
+lang.device.sim.sim_free_sp	Fecha límite de experiencia:
+lang.device.sim.sim_open	Fecha de apertura de la tarjeta
+lang.device.sim.sim_package	Nombre del paquete
+lang.device.sim.sim_surplus	Flujo del mes
+lang.device.sim.sim_update	Tiempo de actualizacion
+lang.device.tooltip.301201	Recordatorio de arranque del vehículo
+lang.device.tooltip.301202	Recordatorio cuando el vehículo se ha detenido
+lang.device.tooltip.301203	Recordatorio de viaje en vehículo
+lang.device.tooltip.301204	Recordatorio de fortificación de vehículos
+lang.device.tooltip.301205	Recordatorio de desarmado del vehículo
+lang.device.tooltip.301206	Recordatorios cuando se abre la caja trasera del vehículo.
+lang.device.tooltip.301207	Recordatorio cuando la caja trasera del vehículo está cerrada
+lang.device.tooltip.301301	Alarma de batería de respaldo del vehículo
+lang.device.tooltip.301302	El vehículo tiene una alarma de bajo voltaje.
+lang.device.tooltip.301501	Alarma de entrada y salida de punto de acceso del vehículo
+lang.device.tooltip.301502	Alarma cuando un vehículo ingresa a una valla electrónica
+lang.device.tooltip.301503	Se produce una cierta alarma de valla electrónica cuando el vehículo
+lang.device.tooltip.301504	Alarma de estacionamiento de tiempo extra del vehículo
+lang.device.tooltip.301505	Alarma de conducción por fatiga del vehículo.
+lang.device.tooltip.301506	Alarma de exceso de velocidad del vehículo
+lang.device.tooltip.301507	Alarma de nivel de combustible del vehículo
+lang.device.tooltip.301508	Alarma de marcha inútil del vehículo en punto muerto
+lang.device.tooltip.301509	Alarma de cinturón de seguridad en el vehículo
+lang.device.tooltip.301510	El vehículo tiene una alarma de freno de emergencia.
+lang.device.tooltip.301511	Alarma cuando la puerta está bloqueada y no cerrada
+lang.device.tooltip.301512	Alarma ultrasónica
+lang.device.tooltip.301601	Alarma de vibración del vehículo
+lang.device.tooltip.301602	El vehículo tiene una alarma de apertura de puerta ilegal.
+lang.device.tooltip.301603	Alarma de arranque ilegal del vehículo.
+lang.device.tooltip.301604	La alarma SOS ocurre en el vehículo.
+lang.device.tooltip.301605	Alarma de remolque de vehículos
+lang.device.tooltip.301606	El vehículo tiene una alarma de falla de energía.
+lang.device.tooltip.301607	Se produce una alarma periférica en el vehículo.
+lang.device.tooltip.301608	Alarma de caja trasera del vehículo.
+lang.device.tooltip.301609	Alarma ultrasónica en el vehículo.
+lang.device.tooltip.30160X	La puerta lateral o el freno de pie activa una alarma.
+lang.device.tooltip.alm_acc	Alarma de encendido ilegal en el vehículo.
+lang.device.tooltip.alm_bat	Baterías de repuesto para equipamiento de vehículos
+lang.device.tooltip.alm_belt_m	El cinturón de seguridad del conductor principal no se alarma cuando el vehículo ocurre
+lang.device.tooltip.alm_belt_s	El cinturón de seguridad del pasajero no se alarma cuando el vehículo ocurre
+lang.device.tooltip.alm_dfg	Alarma de conducción por fatiga del vehículo.
+lang.device.tooltip.alm_dor	El vehículo tiene una alarma de apertura de puerta ilegal.
+lang.device.tooltip.alm_ful_off	El estado actual de combustible y electricidad del vehículo.
+lang.device.tooltip.alm_sos	La alarma SOS ocurre en el vehículo.
+lang.device.tooltip.alm_spd	Alarma de exceso de velocidad del vehículo
+lang.device.tooltip.alm_tow	Alarma cuando se remolca el vehículo
+lang.device.tooltip.alm_vib	Alarma de vibración del vehículo
+lang.device.tooltip.charge	¡Su vehículo vence en [{tname}] [{day}] días! ¡Recargue a tiempo!
+lang.device.tooltip.exit	Presione de nuevo para salir
+lang.device.tooltip.expire	¡Su vehículo [{tname}] expiró en [{day}] días! ¡Recargue a tiempo!
+lang.device.tooltip.repair	El vehículo está en modo taller de reparación
+lang.gps.dict.st.1	Abrió
+lang.gps.dict.st.default	cerrado
+lang.gps.info.auth	Autorización de ubicación
+lang.gps.info.power	Estado de posicionamiento
+lang.login.bindThird	Vincular una cuenta de terceros
+lang.login.btnBind	Unir
+lang.login.btnBle	Control de bluetooth
+lang.login.btnLogin	Iniciar sesión
+lang.login.btnPaswd	Se te olvidó tu contraseña
+lang.login.btnReg	Registrarse
+lang.login.cancel	Cancelar
+lang.login.change	Cambiar usuario
+lang.login.free	Experiencia de aterrizaje
+lang.login.hintname	por favor ingrese la cuenta
+lang.login.hintpaswd	Por favor introduzca la contraseña
+lang.login.loginTitle	Iniciar sesión
+lang.login.maptype	Mapa de Google
+lang.login.name	Cuenta o número de móvil
+lang.login.paswd	contraseña
+lang.login.set	confirmar
+lang.login.third	Inicio de sesión con un clic con una cuenta de terceros
+lang.map.alert.addr.desc	La posición actual del vehículo.
+lang.map.alert.addr.title	Compartir ubicación
+lang.map.alert.geofencedel.button1	Eliminar
+lang.map.alert.geofencedel.button2	Cancelar
+lang.map.alert.geofencedel.message	¡Ya sea para eliminar la valla electrónica seleccionada!
+lang.map.alert.geofencedel.title	Eliminar confirmación
+lang.map.alert.gisadd.message	¡Tuvo éxito en la adición de valla electrónica!
+lang.map.alert.gisadd.title	Agregado exitosamente
+lang.map.alert.loca_faile.message	¡El posicionamiento falló!
+lang.map.alert.loca_faile.title	Navega hasta el vehículo
+lang.map.alert.navi_call.button1	caminar
+lang.map.alert.navi_call.button1	conducir
+lang.map.alert.navi_call.button2	Cancelar
+lang.map.alert.navi_call.message	Seleccione el método de navegación hasta el vehículo.
+lang.map.alert.navi_call.title	Confirmación de navegación
+lang.map.alert.navi_faile.message	¡Error en la ruta de búsqueda de navegación!
+lang.map.alert.navi_faile.title	Navega hasta el vehículo
+lang.map.alert.no_gps.message	No ha instalado el módulo de posicionamiento Beidou
+lang.map.alert.no_gps.title	Función no admitida
+lang.map.field.geoname.message	El nombre de la cerca no puede estar vacío
+lang.map.field.geoname.title	error de entrada
+lang.map.geofence.addr	habla a
+lang.map.geofence.gen_name	Nombre de la valla
+lang.map.geofence.latlng	Latitud y longitud
+lang.map.geofence.radius	radio
+lang.map.history.avgmpg_prefix	promedio
+lang.map.history.avgmpg_suffix	L/100KM
+lang.map.history.bgaddr_prefix	Ubicación:
+lang.map.history.bgaddr_suffix	
+lang.map.history.bgsdt_prefix	Tiempo de empezar:
+lang.map.history.bgsdt_suffix	
+lang.map.history.cancel	Cancelar
+lang.map.history.edaddr_prefix	Ubicación:
+lang.map.history.edaddr_suffix	
+lang.map.history.edsdt_prefix	Hora de finalización:
+lang.map.history.edsdt_suffix	
+lang.map.history.fuel_bg	Comienzo:
+lang.map.history.fuel_ed	Terminar:
+lang.map.history.fuel_prefix	Consumo de combustible por carrera:
+lang.map.history.fuel_suffix	/L
+lang.map.history.hisfmt	[[1]] velocidad:[[2]] kilometraje:[[3]]
+lang.map.history.hisfmt1	   velocidad:
+lang.map.history.hisfmt2	kilometraje km / h:
+lang.map.history.hisfmt3	kilómetro
+lang.map.history.last_hour	Hace una hora
+lang.map.history.mileage_prefix	kilometraje:
+lang.map.history.mileage_suffix	KM
+lang.map.history.mpg_prefix	Consumo total de combustible:
+lang.map.history.mpg_suffix	L
+lang.map.history.part	Parámetro de sección
+lang.map.history.select	Por favor elija la hora
+lang.map.history.time	hora
+lang.map.history.title	Trayectoria histórica
+lang.map.history.today	hoy dia
+lang.map.history.top_prefix	Mas alto
+lang.map.history.top_suffix	KM / H
+lang.map.history.topspeed_prefix	Más alto:
+lang.map.history.topspeed_suffix	KM / H
+lang.map.history.trip_bg	Comienzo:
+lang.map.history.trip_ed	Terminar:
+lang.map.history.trip_prefix	kilometraje
+lang.map.history.trip_suffix	KM
+lang.map.history.user_set	personalizar
+lang.map.history.wait	Duración de la estancia
+lang.map.history.yesterday	ayer
+lang.map.history.yesterday2	Antier
+lang.map.info.btime	ya usado
+lang.map.info.call	Llamada telefónica
+lang.map.info.dis	Lejos de ti
+lang.map.info.driver	conducir
+lang.map.info.fee	Costo actual
+lang.map.info.gps_off	Primero active el posicionamiento GPS móvil
+lang.map.info.navi	navegación
+lang.map.info.walk	caminar
+lang.map.input.101321_radius.cancel	Cancelar
+lang.map.input.101321_radius.field	swap.geo.radius
+lang.map.input.101321_radius.label	radio
+lang.map.input.101321_radius.multiply	10
+lang.map.input.101321_radius.ok	confirmar
+lang.map.input.101321_radius.title	Establecer el radio de la cerca
+lang.map.input.101321_radius.unit	KM
+lang.map.menu.gisrange	cerca eléctrica
+lang.map.near.help	Rescate
+lang.map.near.oil	Gasolinera
+lang.map.near.park	estacionamiento
+lang.map.near.repair	reparación de autos
+lang.map.param.gisradius.10	10 kilometros
+lang.map.param.gisradius.15	15 kilometros
+lang.map.param.gisradius.20	20 kilómetros
+lang.map.param.gisradius.30	30 kilometros
+lang.map.param.gisradius.40	40 kilometros
+lang.map.param.gisradius.5	5 kilometros
+lang.map.param.gisradius.50	50 kilometros
+lang.map.param.gisradius.commit	Enviar valla electrónica
+lang.map.param.gisradius.label	Establecer radio
+lang.map.param.gisradius.tips	Establezca la distancia del radio con la posición actual del vehículo como el centro del círculo, los 5 kilómetros más cercanos, los 50 kilómetros más lejanos, más allá de esta distancia, se generará una alarma transfronteriza de valla electrónica.
+lang.map.title.history	Trayectoria histórica
+lang.map.title.locgaode	Posicionamiento de Gaode
+lang.map.title.locgoogle	Orientación a Google
+lang.map.title.traffic	Tráfico circundante
+lang.map.toolbox.cmd2	instrucción
+lang.map.toolbox.geofence2	cerca eléctrica
+lang.map.toolbox.history	Trayectoria histórica
+lang.map.toolbox.history2	Trayectoria histórica
+lang.map.toolbox.info2	información
+lang.map.toolbox.locgaode	Posicionamiento de Gaode
+lang.map.toolbox.locgoogle	Orientación a Google
+lang.map.toolbox.navi	Navega hasta el coche
+lang.map.toolbox.navi2	Navega hasta el coche
+lang.map.toolbox.pay	Recargar
+lang.map.toolbox.rpt	Reporte
+lang.map.toolbox.set2	Configuración del vehículo
+lang.map.toolbox.track2	Seguimiento en tiempo real
+lang.map.toolbox.traffic	Tráfico circundante
+lang.module.alert.100111.message	Módulo agregado exitosamente
+lang.module.alert.100111.success	Operación exitosa
+lang.module.alert.100111.title	Operación exitosa
+lang.module.alert.100111_confirm.button1	activación
+lang.module.alert.100111_confirm.button2	Cancelar
+lang.module.alert.100111_confirm.message	¿Si enlazar el módulo? ¡Compruebe los parámetros de entrada!
+lang.module.alert.100111_confirm.title	Confirmación de operación
+lang.module.alert.100112.message	Módulo eliminado con éxito
+lang.module.alert.100112.success	Operación exitosa
+lang.module.alert.100112.title	Operación exitosa
+lang.module.alert.100112_confirm.button1	Eliminar
+lang.module.alert.100112_confirm.button2	Cancelar
+lang.module.alert.100112_confirm.message	¿Quieres eliminar el módulo?
+lang.module.alert.100112_confirm.title	Confirmación de operación
+lang.module.alert.100113.message	Información del módulo actualizada con éxito
+lang.module.alert.100113.success	Operación exitosa
+lang.module.alert.100113.title	Operación exitosa
+lang.module.alert.100115.message	Agregar clave con éxito
+lang.module.alert.100115.success	Operación exitosa
+lang.module.alert.100115.title	Operación exitosa
+lang.module.alert.100115_confirm.button1	activación
+lang.module.alert.100115_confirm.button2	Cancelar
+lang.module.alert.100115_confirm.message	¿Ya sea para enlazar la tecla LCD? ¡Compruebe los parámetros de entrada!
+lang.module.alert.100115_confirm.title	Confirmación de operación
+lang.module.info.Version	número de versión
+lang.module.info.ckey	Tecla LCD
+lang.module.info.ckey_hint	Tecla LCD de entrada o escaneo
+lang.module.info.ckeyname	Nombre clave
+lang.module.info.ckeyname_hint	Ingrese el nombre de la tecla LCD
+lang.module.info.mid	ID del módulo
+lang.module.info.mid_hint	Ingrese el ID del módulo
+lang.module.info.mid_name_prefix	Módulo:
+lang.module.info.module_type	Tipo de módulo
+lang.module.info.serial	ID del módulo
+lang.module.menu.add_lcdkey	Agregar tecla LCD
+lang.module.menu.add_module	Agregar módulo
+lang.module.menu.add_watch	Agregar reloj
+lang.module.menu.lcdkey	Tecla LCD
+lang.module.menu.module_add	Módulo de encuadernación
+lang.module.tips.0D.action	actions.module.pay_0D
+lang.module.tips.0D.delay	10000
+lang.module.tips.0D.icon	0D
+lang.module.tips.0D.msg	Quedan% s días para la experiencia gratuita de la aplicación de posicionamiento GPS, esta función debe activarse y recargarse para usarse permanentemente
+lang.module.tips.0D.title	insinuación
+lang.module.tips.18.action	actions.module.pay_18
+lang.module.tips.18.delay	10000
+lang.module.tips.18.icon	18
+lang.module.tips.18.msg	Quedan% s días para la experiencia gratuita de la aplicación de cerradura de coche y elevalunas. Esta función debe activarse y recargarse para poder utilizarse de forma permanente
+lang.module.tips.18.title	insinuación
+lang.module.tips.19.action	actions.module.pay_19
+lang.module.tips.19.delay	10000
+lang.module.tips.19.icon	18
+lang.module.tips.19.msg	Quedan% s días para la experiencia gratuita de la aplicación de bloqueo remoto. Esta función debe activarse y recargarse para poder utilizarse de forma permanente
+lang.module.tips.19.title	insinuación
+lang.obd.fault.brake	Sistema de frenos
+lang.obd.fault.engine	Sistema de motor
+lang.obd.fault.gearbox	Sistema de transmisión
+lang.obd.fault.other	Otros sistemas
+lang.obd.fault.safe	Sistema de seguridad
+lang.obd.field.mileage	kilometraje
+lang.obd.field.o_air_flow	Flujo de aire
+lang.obd.field.o_air_oil	Coeficiente de relación aire-combustible
+lang.obd.field.o_air_pre	Presión de admisión
+lang.obd.field.o_air_temp	Temperatura en la toma de aire
+lang.obd.field.o_ect	Temperatura refrescante
+lang.obd.field.o_fire_angle	Ángulo de avance de encendido
+lang.obd.field.o_fuel	Aceite restante
+lang.obd.field.o_lod	Carga del motor
+lang.obd.field.o_oil_fix	Corrección de combustible a largo plazo
+lang.obd.field.o_oil_pre	Presion de combustible
+lang.obd.field.o_oil_temp	Temperatura del aceite del motor
+lang.obd.field.o_rpm	La velocidad del motor
+lang.obd.field.o_sm	Consumo de combustible por cien kilómetros
+lang.obd.field.o_tp	Posición absoluta del acelerador
+lang.obd.field.o_tp_abs	Posición relativa del acelerador
+lang.obd.field.o_xh	Consumo instantáneo de combustible
+lang.obd.field.obdstream	flujo de datos
+lang.obd.field.rpm	La velocidad del motor
+lang.obd.field.speed	Velocidad del vehículo
+lang.obd.field.updatedate	Tiempo de actualizacion
+lang.obd.field.veclcheck	Chequeo de coche
+lang.obd.field.volt	Voltaje de la batería
+lang.obd.menu.chkresult	Resultados de la prueba
+lang.obd.menu.field	dev.mileage
+lang.obd.menu.show	Detección OBD
+lang.obd.menu.unit	KM
+lang.report.info.term_expire	Válido hasta
+lang.report.info.total_amt	Monto del pago
+lang.report.info.txndate	Tiempo de recarga
+lang.report.menu.charge	Registro de recarga
+lang.report.menu.login	registro de registro
+lang.report.menu.maintain	Registros de mantenimiento
+lang.report.menu.manager	Registros de gestión
+lang.report.menu.operator	Registro de operación
+lang.report.menu.rpt_mng	Informe de usuario
+lang.report.menu.run	Registro en ejecución
+lang.report.menu.trip	Registro de kilometraje
+lang.report.menu.tripday	Kilometraje diario
+lang.report.menu.tripmon	Informe de kilometraje mensual
+lang.report.menu.triprpt	Informe de kilometraje
+lang.report.menu.tripseason	Informe de kilometraje trimestral
+lang.report.menu.tripyear	Informe anual de kilometraje
+lang.report.menu.warn	registro de alarma
+lang.sys.alert.outofmemory.button1	confirmar
+lang.sys.alert.outofmemory.image	images/cmd_warn.png
+lang.sys.alert.outofmemory.message	La memoria del teléfono es insuficiente.
+lang.sys.alert.outofmemory.title	Error
+lang.sys.alert.widget_empty.button1	confirmar
+lang.sys.alert.widget_empty.image	images / cmd_warn.png
+lang.sys.alert.widget_empty.message	La página no está configurada, comuníquese con el desarrollador.
+lang.sys.alert.widget_empty.title	Error
+lang.sys.code.EC0000	Primero enlaza el dispositivo
+lang.sys.code.EC0010	El dispositivo no existe
+lang.sys.code.EC0100	Control con demasiada frecuencia
+lang.sys.code.EC0101	El host devuelve el error de ejecución.
+lang.sys.code.EC0110	No hay suficiente almacenamiento
+lang.sys.code.EC0120	¡Error de red! Asegúrese de que la red de telefonía móvil sea fluida
+lang.sys.code.EC0121	Error al recibir la operación
+lang.sys.code.EC0122	No se pudo recibir el resultado de la ejecución
+lang.sys.code.EC0123	¡El automóvil ha recibido el comando de inicio y el resultado de inicio ha expirado!
+lang.sys.code.EC0124	Fallo de conexión
+lang.sys.code.EC0130	Actualmente se usa la contraseña predeterminada, primero restablezca la contraseña
+lang.sys.code.EC0150	Respuesta invalida
+lang.sys.code.EC0160	Generar mensaje de solicitud
+lang.sys.code.EC0170	El teléfono no es compatible con Bluetooth
+lang.sys.code.EC0171	Enciende bluetooth
+lang.sys.code.EC0172	Dispositivo no encontrado
+lang.sys.code.EC0173	Para controlar con Bluetooth, primero empareje el dispositivo con Bluetooth.
+lang.sys.code.EC0174	Primero sincronice la clave Bluetooth
+lang.sys.code.EC0175	Falló la conexión Bluetooth
+lang.sys.code.EC0176	Error en la respuesta de lectura de Bluetooth
+lang.sys.code.EC0177	Tiempo de espera de respuesta de lectura de Bluetooth
+lang.sys.code.EC0178	Clave de Bluetooth no válida
+lang.sys.code.EC0179	¡Esta función aún no es compatible con Bluetooth!
+lang.sys.code.EC0180	operación fallida
+lang.sys.code.EC0181	Apague Bluetooth antes de la operación
+lang.sys.code.EC0182	Para controlar con Bluetooth, primero conecte Bluetooth.
+lang.sys.code.EC0190	La configuración del host se actualiza, conéctese al Bluetooth y la APLICACIÓN se sincronizará automáticamente.
+lang.sys.code.EC0191	La configuración del host se actualizó correctamente
+lang.sys.code.EC0200	Sin trayectoria
+lang.sys.code.EC1000	Esperando posicionamiento
+lang.sys.code.EC1001	Posicionamiento fallido
+lang.sys.code.EC2000	¡Error de archivo de configuración de conversión!
+lang.sys.code.EC2100	El usuario no está autorizado
+lang.sys.code.EC2101	No se pudo recuperar la información del usuario.
+lang.sys.code.EC2110	QQ no está instalado
+lang.sys.code.EC2111	WeChat no está instalado
+lang.sys.code.EC9999	Otros errores
+lang.sys.code.TE2001	Vincular usuario
+lang.sys.code.TE2002	Usuario independiente
+lang.sys.code.TE2003	Unir
+lang.sys.code.TE2004	Desatar
+lang.sys.code.TE2005	se acabó el tiempo
+lang.sys.code.TE2006	El vehículo ya está en funcionamiento.
+lang.sys.code.TE2007	El vehículo se está estancando
+lang.sys.code.TE2008	Marcha atrás del vehículo
+lang.sys.code.TE2009	El vehículo no está en neutral
+lang.sys.code.TE2010	Ya es la última versión
+lang.sys.code.TE2011	La llave original del coche se ha hecho cargo y la aplicación pierde el control del coche.
+lang.sys.code.TE2012	La puerta no esta cerrada
+lang.sys.code.TE2013	El capó no está cerrado
+lang.sys.code.TE2014	El maletero no esta cerrado
+lang.sys.code.TE2015	La puerta y el capó no están bien cerrados.
+lang.sys.code.TE2016	La puerta y el maletero no están bien cerrados
+lang.sys.code.TE2017	El capó y la caja trasera no están bien cerrados
+lang.sys.code.TE2018	La puerta, el capó y la caja trasera no están bien cerrados
+lang.sys.code.TE2019	El vehículo actual está desbloqueado, primero bloquéelo
+lang.sys.code.TE2020	La llave original del coche ha arrancado el coche y la aplicación pierde el control del coche.
+lang.sys.code.TE2021	Función no abierta
+lang.sys.code.TE2022	La caja trasera está abierta
+lang.sys.code.TE2023	El vehículo arranca de forma remota, hágalo más tarde
+lang.sys.code.TE2025	Comprueba si el vehículo ya está encendido.
+lang.sys.code.TE2026	La operación es demasiado frecuente
+lang.sys.code.TE2027	Motor bloqueado
+lang.sys.code.TE2045	Y errores de validación
+lang.sys.code.TE2081	Se están ejecutando otros comandos, espere
+lang.sys.code.TE2082	El vehículo está parado y esta operación no se puede realizar
+lang.sys.code.TE2083	No se pudo detener, la marcha del vehículo no está en la posición de marcha P
+lang.sys.code.TE2084	No se pudo iniciar, el modo antirrobo se ha activado, elimine el modo antirrobo antes de la operación
+lang.sys.code.TE2085	No se pudo iniciar, la puerta no está cerrada
+lang.sys.code.TE2086	Error al arrancar, el vehículo no está parado
+lang.sys.code.TE2087	El vehículo no está en la marcha P y está prohibido arrancar
+lang.sys.code.TE2088	La fortificación falló, la puerta no se cerró
+lang.sys.code.TE2089	No se pudo encontrar el automóvil, la marcha del vehículo no está en la posición de marcha P
+lang.sys.code.TE208A	El maletero no se abre y el vehículo no está parado
+lang.sys.code.TE208B	No se pudo levantar la ventana, el vehículo no está parado
+lang.sys.code.TE208C	No se pudo bloquear el automóvil, la marcha del vehículo no está en la posición P
+lang.sys.code.TE208D	No se pudo bajar la ventana, el vehículo no está parado
+lang.sys.code.TE208E	Falló el desbloqueo, la marcha del vehículo no está en la posición P
+lang.sys.code.TE208F	El maletero no se cierra y el vehículo no se detiene
+lang.sys.code.TE2090	La operación falló, confirme si la caja trasera tiene función de cierre remoto
+lang.sys.code.TE20FF	Error de comando
+lang.sys.code.TE2701	Las luces no están apagadas.
+lang.sys.code.TE2702	El voltaje del vehículo es demasiado bajo, cárguelo a tiempo (desactivado)
+lang.sys.code.TE2703	El vehículo está desbloqueado
+lang.sys.code.TE2704	La ventana está abierta
+lang.sys.code.TE2705	El vehículo no está parado
+lang.sys.code.TE2706	El bajo voltaje comienza a cargar automáticamente (deshabilitado)
+lang.sys.code.TE2707	Inicio de tiempo (deshabilitado)
+lang.sys.code.TE2708	El vehículo fue operado ilegalmente, preste atención a la seguridad del vehículo.
+lang.sys.code.TE2709	Fallo de arranque por bajo voltaje (deshabilitado)
+lang.sys.code.TE270A	Error de inicio programado (deshabilitado)
+lang.sys.code.TE270B	no se pudo activar
+lang.sys.code.TE270C	No se pudo desbloquear
+lang.sys.code.TE270D	No se pudo cerrar la cerradura
+lang.sys.code.TE270E	Error al actualizar la ventana
+lang.sys.code.TE270F	No se pudo bajar la ventana
+lang.sys.code.TE2710	No se pudo abrir la caja trasera
+lang.sys.code.TE2711	No se pudo cerrar la caja trasera
+lang.sys.code.TE2712	Flameout falló
+lang.sys.code.TE2713	El chip principal se reinicia para enviar tres veces, demora 10 segundos en reiniciarse
+lang.sys.code.TE2714	Recordatorio de conducción por fatiga
+lang.sys.code.TE2715	Recuerde que la caja trasera no está cerrada.
+lang.sys.code.TE2716	Recordatorio de apagado para evasor
+lang.sys.code.TE2717	El vehículo no está apagado
+lang.sys.code.TE2718	Arranque con llave del coche
+lang.sys.code.TE2719	Desbloqueo de la llave del coche
+lang.sys.code.TE271A	Cerradura de la llave del coche
+lang.sys.code.TE271B	Apaga la llave del auto
+lang.sys.code.TE271C	Caja trasera de control de llave de coche
+lang.sys.code.TE271D	Recordatorio de apagado automático
+lang.sys.code.TE271E	La puerta no esta cerrada
+lang.sys.code.TE2720	Las luces no están apagadas (recordar por teléfono)
+lang.sys.code.TE2721	El vehículo está desbloqueado (recordar por teléfono)
+lang.sys.code.TE2722	La ventana está abierta (recordar por teléfono)
+lang.sys.code.TE2723	El vehículo no está parado (recordar por teléfono)
+lang.sys.code.TE2724	La caja trasera no está cerrada (recordar por teléfono)
+lang.sys.code.TE2725	El vehículo no está apagado (recordatorio telefónico)
+lang.sys.code.TE2726	La puerta no está cerrada (recordar por teléfono)
+lang.sys.code.TE2727	Llave del coche emparejada correctamente
+lang.sys.code.TE2728	Error al emparejar la llave del coche
+lang.sys.code.TE2729	La llave del coche se desata correctamente.
+lang.sys.language.cn	Chino simplificado
+lang.sys.language.code	es
+lang.sys.language.def	Seguir el sistema
+lang.sys.language.lang	idioma
+lang.sys.tab.camera	video
+lang.sys.tab.camerahis	Repetición
+lang.sys.tab.cloudctrl	Control de la nube
+lang.sys.tab.control	Coche de control
+lang.sys.tab.ctrl	control
+lang.sys.tab.free	Experiencia
+lang.sys.tab.info	información
+lang.sys.tab.list	Lista
+lang.sys.tab.locale	posición
+lang.sys.tab.main	página delantera
+lang.sys.tab.maintain	mantenimiento
+lang.sys.tab.map	mapa
+lang.sys.tab.maphis	Trayectoria
+lang.sys.tab.more	Más
+lang.sys.tab.more_ctrl	Mas control
+lang.sys.tab.more_title	configurar
+lang.sys.tab.msg	información
+lang.sys.tab.obd	OBD
+lang.sys.tab.pay	Recargar
+lang.sys.tab.service	Atender
+lang.sys.tab.status	Expresar
+lang.sys.tab.toolbox	solicitud
+lang.sys.tab.track	mapa
+lang.sys.tab.user	usuario
+lang.sys.tab.video	Video
+lang.sys.tab.warn	Llama a la policía
+lang.toolbox.menu.call_sos	SOS
+lang.toolbox.menu.dev_locak	Seguimiento en tiempo real
+lang.toolbox.menu.dev_phone	Teléfono postventa
+lang.toolbox.menu.dev_track	Trayectoria histórica
+lang.toolbox.menu.exit	Sistema de salida
+lang.toolbox.menu.for_help	Alivio de accidentes con un clic
+lang.toolbox.menu.geofence	cerca eléctrica
+lang.toolbox.menu.go_company	Volver a la empresa con un clic
+lang.toolbox.menu.go_home	Inicio con un clic
+lang.toolbox.menu.info	Información del dispositivo
+lang.toolbox.menu.ins_lllegal	Consulta de infracción
+lang.toolbox.menu.ins_phone	Informe de seguros
+lang.toolbox.menu.lcdkey	Tecla LCD
+lang.toolbox.menu.modifypaswd	Cambia la contraseña
+lang.toolbox.menu.oil	Cómodo repostaje
+lang.toolbox.menu.payonline	Quiero recargar
+lang.toolbox.menu.peccancy	Consulta de infracción
+lang.toolbox.menu.share_gps	Compartir ubicación
+lang.toolbox.menu.shop	Centro comercial de autopartes
+lang.toolbox.menu.showdidi	Viaje a Didi
+lang.toolbox.menu.state_history	Registro de estado
+lang.toolbox.menu.state_warn	registro de alarma
+lang.toolbox.menu.tachograph	Grabadora de conducción
+lang.toolbox.menu.trunkopen	Caja de cola abierta
+lang.txncode.alert.301000	Disparador de alarma
+lang.txncode.alert.301001	Alarma de notificación
+lang.txncode.alert.301002	Recordatorio de caducidad del dispositivo
+lang.txncode.alert.301003	Reenvío de alarmas
+lang.txncode.alert.301101	Alarma de reinicio del módulo GPRS
+lang.txncode.alert.301102	Envío de registros del módulo GPRS
+lang.txncode.alert.301103	Recepción de registros del módulo GPRS
+lang.txncode.alert.301104	Sobretensión GPS
+lang.txncode.alert.301105	Sobrecorriente GPS
+lang.txncode.alert.301110	Depuración GSM
+lang.txncode.alert.301201	Iniciar recordatorio
+lang.txncode.alert.301202	Recordatorio Flameout
+lang.txncode.alert.301203	Recordatorio de itinerario
+lang.txncode.alert.301204	Recordatorio de fortificación
+lang.txncode.alert.301205	Desarmar recordatorio
+lang.txncode.alert.301206	Recordatorio de caja de cola abierta
+lang.txncode.alert.301207	Recordatorio de cierre de caja de cola
+lang.txncode.alert.301211	Arranque del vehículo (control remoto)
+lang.txncode.alert.301212	Apague el vehículo (control remoto)
+lang.txncode.alert.301214	Fortificación de vehículos (control remoto)
+lang.txncode.alert.301215	Desarmar el vehículo (control remoto)
+lang.txncode.alert.301216	Maletero del vehículo abierto (control remoto)
+lang.txncode.alert.301217	Baúl del vehículo cerrado (control remoto)
+lang.txncode.alert.301218	Ventana del vehículo (control remoto)
+lang.txncode.alert.301219	Ventana abatible del vehículo (control remoto)
+lang.txncode.alert.301301	Alarma de falla de energía
+lang.txncode.alert.301302	Alarma de baja tensión
+lang.txncode.alert.301303	Alarma de voltaje ultra bajo
+lang.txncode.alert.301501	Alarma de entrada y salida de hotspot
+lang.txncode.alert.301502	Alarma de valla de entrada
+lang.txncode.alert.301503	Fuera de la alarma de la cerca
+lang.txncode.alert.301504	Alarma de estacionamiento de horas extras
+lang.txncode.alert.301505	Alarma de conducción por fatiga
+lang.txncode.alert.301506	Alarma de exceso de velocidad
+lang.txncode.alert.301507	Nivel de combustible del vehículo anormal
+lang.txncode.alert.301508	Alarma de inercia neutral
+lang.txncode.alert.301509	Alarma de cinturón de seguridad
+lang.txncode.alert.301510	Alarma de freno de emergencia
+lang.txncode.alert.301511	Alarma de presión de neumáticos
+lang.txncode.alert.301512	Fallo de freno
+lang.txncode.alert.301513	Fallo del manillar / fallo del rotor bloqueado
+lang.txncode.alert.301514	Fallo de puesto
+lang.txncode.alert.301530	no se pudo activar
+lang.txncode.alert.301531	No se pudo desbloquear
+lang.txncode.alert.301532	No se pudo cerrar la cerradura
+lang.txncode.alert.301533	Error al actualizar la ventana
+lang.txncode.alert.301534	No se pudo bajar la ventana
+lang.txncode.alert.301535	No se pudo abrir la caja trasera
+lang.txncode.alert.301536	No se pudo cerrar la caja trasera
+lang.txncode.alert.301537	Flameout falló
+lang.txncode.alert.301538	El chip principal se reinicia y envía tres veces para reiniciar con un retraso de 10 segundos.
+lang.txncode.alert.301601	Alarma de vibración
+lang.txncode.alert.301602	Alarma de apertura de puerta ilegal
+lang.txncode.alert.301603	Alarma de inicio ilegal
+lang.txncode.alert.301604	Alarma SOS
+lang.txncode.alert.301605	Alarma de remolque / desplazamiento ilegal de vehículos
+lang.txncode.alert.301606	Advertencia de colisión
+lang.txncode.alert.301607	Fallo del módulo de la tarjeta IC del permiso de transporte por carretera
+lang.txncode.alert.301608	Advertencia de vuelco
+lang.txncode.alert.301609	Alarma OBD
+lang.txncode.alert.301610	Alarma ultrasónica
+lang.txncode.alert.301611	Alarma cuando la puerta está bloqueada y no cerrada
+lang.txncode.alert.301612	Alarma de desconexión del motor
+lang.txncode.alert.301621	Alarma cuando el techo corredizo no está cerrado
+lang.txncode.alert.301622	Alarma de ventana de coche abierta
+lang.txncode.alert.301623	Alarma de puerta desbloqueada
+lang.txncode.alert.301624	Alarma cuando las luces no están apagadas
+lang.txncode.alert.301625	El vehículo no está armado para la policía.
+lang.txncode.alert.301626	Recuperación automática de alerta antirrobo
+lang.txncode.alert.301627	Alarma de equipaje abierto
+lang.txncode.alert.301630	Advertencia de peligro
+lang.txncode.alert.301631	LCD o falla de la pantalla
+lang.txncode.alert.301632	Tiempo de conducción insuficiente / prolongado
+lang.txncode.alert.301633	Alarma de desvío de ruta
+lang.txncode.alert.301634	Horas extraordinarias de conducción acumuladas durante el día
+lang.txncode.alert.301635	Mal funcionamiento de la cámara
+lang.txncode.alert.301637	Fallo del vehículo VSS
+lang.txncode.alert.301638	Ruta de entrada y salida
+lang.txncode.alert.301639	Advertencia de exceso de velocidad
+lang.txncode.alert.301640	Advertencia de conducción por fatiga
+lang.txncode.alert.301641	El vehículo es robado (a través del dispositivo antirrobo del vehículo)
+lang.txncode.alert.301642	El módulo GPS no funciona correctamente
+lang.txncode.alert.301643	La antena GPS se pierde o se corta
+lang.txncode.alert.301644	Cortocircuito de antena GPS
+lang.txncode.alert.301650	El vehículo fue operado ilegalmente, preste atención a la seguridad del vehículo.
+lang.txncode.alert.301651	Recordatorio de apagado para evasor
+lang.txncode.alert.301652	Alarma cuando el vehículo no está apagado
+lang.txncode.alert.301653	Las luces del coche sin girar suenan bocina
+lang.txncode.alert.301654	Alarma cuando el vehículo no está parado
+lang.txncode.alert.301701	Aviso de contaminación del aire
+lang.txncode.alert.301702	Notificación aérea en el automóvil
+lang.txncode.alert.301703	Filtro de alarma caducada
+lang.txncode.ctrl.301201	Iniciar recordatorio
+lang.txncode.ctrl.301202	Recordatorio Flameout
+lang.txncode.ctrl.301203	Recordatorio de itinerario
+lang.txncode.ctrl.301204	Recordatorio de fortificación
+lang.txncode.ctrl.301205	Desarmar recordatorio
+lang.txncode.ctrl.301206	Recordatorio de caja de cola abierta
+lang.txncode.ctrl.301207	Recordatorio de cierre de caja de cola
+lang.txncode.ctrl.301211	Arranque del vehículo
+lang.txncode.ctrl.301212	Puesto de vehículos
+lang.txncode.ctrl.301213	Itinerario del vehículo
+lang.txncode.ctrl.301214	Fortificación de vehículos
+lang.txncode.ctrl.301215	Vehículo desarmado
+lang.txncode.ctrl.301216	El maletero del vehículo está abierto
+lang.txncode.ctrl.301217	Maletero del vehículo cerrado
+lang.txncode.ctrl.303101	Búsqueda de coche
+lang.txncode.ctrl.303102	Penetrar
+lang.txncode.ctrl.303103	Aprendizaje remoto
+lang.txncode.ctrl.303104	Enciende los faros
+lang.txncode.ctrl.303105	Enciende el altavoz
+lang.txncode.ctrl.303106	Enciende el aire acondicionado
+lang.txncode.ctrl.303110	Bloquear el coche
+lang.txncode.ctrl.303111	Bloquear la ventana del coche
+lang.txncode.ctrl.303112	Coche con bloqueo de sensor Bluetooth
+lang.txncode.ctrl.303113	Agita la cerradura del coche
+lang.txncode.ctrl.303115	desbloquear
+lang.txncode.ctrl.303116	Desbloquea la ventana inferior
+lang.txncode.ctrl.303117	Desbloqueo del sensor Bluetooth
+lang.txncode.ctrl.303118	Agitar para desbloquear
+lang.txncode.ctrl.303120	puesta en marcha
+lang.txncode.ctrl.303121	Iniciar desbloqueo
+lang.txncode.ctrl.303122	Comience a desbloquear y bajar la ventana
+lang.txncode.ctrl.303123	Precalentamiento de combustible
+lang.txncode.ctrl.303124	Apagado forzado
+lang.txncode.ctrl.303125	Llama
+lang.txncode.ctrl.303126	Apaga y cierra el auto
+lang.txncode.ctrl.303127	Apague y bloquee la ventanilla del automóvil
+lang.txncode.ctrl.303130	Abre la caja de la cola
+lang.txncode.ctrl.303131	Cerrar la caja de la cola
+lang.txncode.ctrl.303132	Subir ventana
+lang.txncode.ctrl.303133	Ventana de caída
+lang.txncode.ctrl.303134	Claraboya abierta
+lang.txncode.ctrl.303135	Cierra el tragaluz
+lang.txncode.ctrl.303136	Puerta central izquierda
+lang.txncode.ctrl.303137	Puerta central derecha
+lang.txncode.ctrl.303138	Cierre la puerta central izquierda
+lang.txncode.ctrl.303139	Cierre la puerta central derecha
+lang.txncode.ctrl.303141	Entrar en modo anti-robo
+lang.txncode.ctrl.303142	Salir del modo antirrobo
+lang.txncode.ctrl.303143	Entrar en el modo de taller de reparaciones
+lang.txncode.ctrl.303144	Salir del modo taller
+lang.txncode.ctrl.303145	Calentamiento de la batería encendido
+lang.txncode.ctrl.303146	Calentamiento de la batería apagado
+lang.txncode.ctrl.303150	Enciende automáticamente los faros
+lang.txncode.ctrl.303151	Los faros se apagan automáticamente
+lang.txncode.ctrl.303152	Gracia en
+lang.txncode.ctrl.303153	Gracia fuera
+lang.txncode.ctrl.303154	Silla de bienvenida abierta
+lang.txncode.ctrl.303155	Silla de bienvenida cerrada
+lang.txncode.ctrl.303156	Función de memoria de bienvenida activada
+lang.txncode.ctrl.303157	Función de memoria de bienvenida desactivada
+lang.txncode.ctrl.303158	Bienvenido antirrobo abierto
+lang.txncode.ctrl.303159	Bienvenida antirrobo cerrado
+lang.txncode.ctrl.30315A	Sígueme a casa, enciende
+lang.txncode.ctrl.30315B	Sígueme en casa, apaga
+lang.txncode.ctrl.30315C	Faros automáticos para dar la bienvenida a los invitados
+lang.txncode.ctrl.30315D	Faros automáticos para dar la bienvenida a los invitados
+lang.txncode.ctrl.30315E	Los faros automáticos están encendidos
+lang.txncode.ctrl.30315F	Faros automáticos Apagado automático
+lang.txncode.ctrl.30315G	Sensibilidad de ajuste automático de los faros
+lang.txncode.ctrl.303161	Extensión 1
+lang.txncode.ctrl.303162	Extensión 2
+lang.txncode.ctrl.303163	Configuración de citas
+lang.txncode.ctrl.303164	Fortificación por cita
+lang.txncode.ctrl.303171	OBD claro código de falla
+lang.txncode.ctrl.303172	Código de consulta OBD
+lang.txncode.ctrl.303400	Reiniciar
+lang.txncode.ctrl.303401	Estado de la consulta
+lang.txncode.ctrl.303402	Leer el número de versión del firmware
+lang.txncode.ctrl.303403	Notificación de actualización de descarga de AGPS
+lang.txncode.ctrl.303404	Paquete de actualización de descarga de AGPS
+lang.txncode.ctrl.303410	Tiempo de encendido
+lang.txncode.ctrl.303411	Tiempo de bloqueo automático
+lang.txncode.ctrl.303412	Intervalo de tiempo de carga
+lang.txncode.ctrl.303413	Tiempo de apagado automático
+lang.txncode.ctrl.303414	Sincronizar kilometraje
+lang.txncode.ctrl.303415	Desbloqueo automático al conducir
+lang.txncode.ctrl.303416	Advertencia automática de regreso a la defensa
+lang.txncode.ctrl.303417	Puntas de cuerno
+lang.txncode.ctrl.303418	Luces parpadeantes
+lang.txncode.ctrl.303419	Levanta automáticamente la ventana después de cerrar la cerradura
+lang.txncode.ctrl.303420	Configuración de la función de host
+lang.txncode.ctrl.303421	Configuración de la función de host
+lang.txncode.ctrl.303422	Configuración de host
+lang.txncode.ctrl.303423	Establecer tipo de host
+lang.txncode.ctrl.303424	Establecer acuerdo modelo
+lang.txncode.ctrl.303425	Configuración avanzada del dispositivo
+lang.txncode.ctrl.303426	Personalización del usuario
+lang.txncode.ctrl.303427	Código de carga de encendido y apagado
+lang.txncode.ctrl.303430	Establecer los parámetros de control de la caja de cola
+lang.txncode.ctrl.303431	Configurar parámetros de control de ventana
+lang.txncode.ctrl.303432	Configuraciones de aire acondicionado
+lang.txncode.ctrl.303433	Consulta de estado del aire acondicionado
+lang.txncode.ctrl.303434	Consulta del estado de la ventana
+lang.txncode.ctrl.303435	Interruptor de función PKE
+lang.txncode.ctrl.303440	Actualización de host TCP
+lang.txncode.ctrl.303441	Actualización de host FTP
+lang.txncode.ctrl.303451	Código de error de consulta OBD
+lang.txncode.ctrl.303452	OBD claro código de falla
+lang.txncode.ctrl.303471	Consulta el tiempo de vencimiento de la autorización del dispositivo
+lang.txncode.ctrl.303500	Desconectar el enlace GPS
+lang.txncode.ctrl.303501	Pase de lista GSM
+lang.txncode.ctrl.303502	Transmisión transparente GSM
+lang.txncode.ctrl.303503	Pon la identificacion
+lang.txncode.ctrl.303504	Reinicia el dispositivo
+lang.txncode.ctrl.303505	Estado de la consulta
+lang.txncode.ctrl.303506	Restablecer la llave bluetooth
+lang.txncode.ctrl.303510	Servidor principal
+lang.txncode.ctrl.303511	Servidor en espera
+lang.txncode.ctrl.303520	Consulta CCID
+lang.txncode.ctrl.303521	Obtener el número de versión del dispositivo
+lang.txncode.ctrl.303522	Intervalo de carga de GPS
+lang.txncode.ctrl.303523	Consultar IMEI
+lang.txncode.ctrl.303530	Establecer la sensibilidad a la vibración
+lang.txncode.ctrl.303531	Duración de la vibración
+lang.txncode.ctrl.303532	Establecer el número de teléfono móvil de seguimiento
+lang.txncode.ctrl.303533	Solicitar devolución de llamada de escucha
+lang.txncode.ctrl.303534	Ajuste de alarma de exceso de velocidad
+lang.txncode.ctrl.303535	Ajuste de alarma de bajo voltaje
+lang.txncode.ctrl.303540	Actualización de GPS TCP
+lang.txncode.ctrl.303541	Actualización de GPS FTP
+lang.txncode.ctrl.303543	Actualización de GPS SMS
+lang.txncode.ctrl.303551	Configuración de función, configuración de habilitación de GPS
+lang.txncode.ctrl.303552	Configuración de recordatorio push
+lang.txncode.ctrl.303553	Configuración de activación de alarma
+lang.txncode.ctrl.303554	Ajuste del umbral de alarma
+lang.txncode.ctrl.303555	Configuración de la función Bluetooth
+lang.txncode.ctrl.303590	Configuración de versión / fecha de vencimiento
+lang.txncode.mng.10001002	Inicio de sesión móvil
+lang.txncode.mng.10001003	Inicio de sesión móvil
+lang.txncode.mng.101321	Valla agregada
+lang.txncode.mng.101322	Remoción de vallas
+lang.txncode.mng.101323	Actualización de valla
+lang.txncode.mng.101324	Consulta de valla
+lang.txncode.mng.303400	Reiniciar
+lang.txncode.mng.303401	Estado de la consulta
+lang.txncode.mng.303402	Leer el número de versión del firmware
+lang.txncode.mng.303403	Notificación de actualización de descarga de AGPS
+lang.txncode.mng.303404	Paquete de actualización de descarga de AGPS
+lang.txncode.mng.303405	Establecer protocolo de host
+lang.txncode.mng.303406	Reiniciar el host
+lang.txncode.mng.303407	Estado del bus
+lang.txncode.mng.303410	Tiempo de encendido
+lang.txncode.mng.303411	Tiempo de bloqueo automático
+lang.txncode.mng.303412	Intervalo de tiempo de carga
+lang.txncode.mng.303413	Tiempo de apagado automático
+lang.txncode.mng.303414	Sincronizar kilometraje
+lang.txncode.mng.303415	Desbloqueo automático al conducir
+lang.txncode.mng.303416	Advertencia automática de regreso a la defensa
+lang.txncode.mng.303417	Puntas de cuerno
+lang.txncode.mng.303418	Luces parpadeantes
+lang.txncode.mng.303419	Levanta automáticamente la ventana después de cerrar la cerradura
+lang.txncode.mng.303420	Configuración de host uno
+lang.txncode.mng.303421	Configuración de host dos
+lang.txncode.mng.303422	Configuración de host tres
+lang.txncode.mng.303423	Establecer tipo de host
+lang.txncode.mng.303424	Establecer modelo de protocolo OBD
+lang.txncode.mng.303425	Configuración avanzada del dispositivo
+lang.txncode.mng.303426	Personalización del usuario
+lang.txncode.mng.303427	Código de carga de encendido y apagado
+lang.txncode.mng.303428	Configuración de host cuatro
+lang.txncode.mng.303429	Configuración de host cinco
+lang.txncode.mng.303430	Establecer los parámetros de control de la caja de cola
+lang.txncode.mng.303431	Configurar parámetros de control de ventana
+lang.txncode.mng.303432	Configuraciones de aire acondicionado
+lang.txncode.mng.303433	Consulta de estado del aire acondicionado
+lang.txncode.mng.303434	Consulta del estado de la ventana
+lang.txncode.mng.303435	Interruptor de función PKE
+lang.txncode.mng.303436	Bloqueo automático de Bluetooth
+lang.txncode.mng.303440	Actualización de TCP en línea del host
+lang.txncode.mng.303441	Actualización de FTP de host
+lang.txncode.mng.303442	Modelos de Bluetooth emitidos
+lang.txncode.mng.303443	Modelos emitidos por el anfitrión en línea
+lang.txncode.mng.303444	Modelos emitidos por el anfitrión Bluetooth
+lang.txncode.mng.303449	Actualizar consulta de progreso
+lang.txncode.mng.303451	Código de error de consulta OBD
+lang.txncode.mng.303452	OBD claro código de falla
+lang.txncode.mng.303471	Consulta el tiempo de vencimiento de la autorización del dispositivo
+lang.txncode.mng.303500	Desconectar el enlace GPS
+lang.txncode.mng.303501	Pase de lista GSM
+lang.txncode.mng.303502	Transmisión transparente GSM
+lang.txncode.mng.303503	Pon la identificacion
+lang.txncode.mng.303504	Reinicia el dispositivo
+lang.txncode.mng.303505	Estado de la consulta
+lang.txncode.mng.303506	Restablecer la llave bluetooth
+lang.txncode.mng.303507	Establecer protocolo GPS
+lang.txncode.mng.303508	Activar el modo de depuración
+lang.txncode.mng.303509	Modo de depuración desactivado
+lang.txncode.mng.303510	Servidor principal
+lang.txncode.mng.303511	Servidor en espera
+lang.txncode.mng.303520	Consulta CCID
+lang.txncode.mng.303521	Obtener el número de versión del dispositivo
+lang.txncode.mng.303522	Intervalo de carga de GPS
+lang.txncode.mng.303523	Consultar IMEI
+lang.txncode.mng.303530	Establecer la sensibilidad a la vibración
+lang.txncode.mng.303531	Duración de la vibración
+lang.txncode.mng.303532	Establecer el número de teléfono móvil de seguimiento
+lang.txncode.mng.303533	Solicitar devolución de llamada de escucha
+lang.txncode.mng.303534	Ajuste de alarma de exceso de velocidad
+lang.txncode.mng.303535	Ajuste de alarma de bajo voltaje
+lang.txncode.mng.303540	Actualización de GPS TCP
+lang.txncode.mng.303541	Actualización de GPS FTP
+lang.txncode.mng.303546	Comando de transmisión de texto transparente
+lang.txncode.mng.303551	Configuración de la función GPS
+lang.txncode.mng.303552	Configuración de recordatorio push
+lang.txncode.mng.303553	Configuración de activación de alarma
+lang.txncode.mng.303554	Ajuste del umbral de alarma
+lang.txncode.mng.303555	Configuración de la función Bluetooth
+lang.txncode.mng.303590	Configuración de versión / fecha de vencimiento
+lang.txncode.mng.303599	El cliente abre la aplicación y despierta el gps
+lang.txncode.mng.303902	Configuración del dispositivo
+lang.txncode.mng.dtu	Configuración del módulo
+lang.txncode.mng.host	Configuración de host
+lang.txncode.module.00	Predeterminado (sistema)
+lang.txncode.module.01	sistema
+lang.txncode.module.02	Potenciador
+lang.txncode.module.03	Faros automáticos
+lang.txncode.module.04	Asiento de bienvenida
+lang.txncode.module.05	Inicio remoto
+lang.txncode.module.06	Arranque con una tecla / sin llave
+lang.txncode.module.07	Entrada sin llave
+lang.txncode.module.08	Ventana elevadora de una tecla
+lang.txncode.module.09	Asistente de zona ciega izquierda
+lang.txncode.module.0A	Asistente de zona ciega derecha
+lang.txncode.module.0B	Radar frontal
+lang.txncode.module.0C	Inicio remoto
+lang.txncode.module.0D	Posicionamiento GPS
+lang.txncode.module.0E	Dispositivo anti-robo
+lang.txncode.module.0F	Módulo bluetooth
+lang.txncode.module.10	Módulo CAN
+lang.txncode.module.11	Monitoreo de presión de neumáticos
+lang.txncode.module.12	Mayordomo de batería
+lang.txncode.module.13	Video vigilancia
+lang.txncode.module.14	Módulo OBD
+lang.txncode.module.15	Tecla LCD
+lang.txncode.module.16	Bluetooth PKE
+lang.txncode.module.17	Sacudida de Bluetooth
+lang.txncode.module.18	Bloquear el automóvil sube automáticamente la ventana
+lang.txncode.module.19	Bloqueo de interruptor remoto
+lang.txncode.module.1A	Control de aire acondicionado
+lang.txncode.module.1B	purificador de aire
+lang.txncode.module.20	Rescate de cartas de ala
+lang.txncode.module.default	Recarga de datos
+lang.usr.100012.bemail	Correo electrónico
+lang.usr.100012.bemail_hint	Dirección de correo electrónico
+lang.usr.100012.bphone	Vincular teléfono
+lang.usr.100012.bphone_hint	Número de teléfono móvil para vincular
+lang.usr.100012.bphone_email	Correo electrónico vinculante
+lang.usr.100012.bphone_hint_email	Número de correo a vincular
+lang.usr.100012.name	Imprimir cuenta
+lang.usr.100012.name_hint	Cuenta de inicio de sesión de impresión de embalaje de equipo
+lang.usr.100012.name_hint_new	Cuenta de inicio de sesión de nuevo dispositivo
+lang.usr.100012.name_hint_old	Cuenta de inicio de sesión del dispositivo antiguo
+lang.usr.100012.name_new	Nueva cuenta
+lang.usr.100012.name_old	Cuenta antigua
+lang.usr.100012.paswd_old	Contraseña anterior
+lang.usr.100012.paswd_old_old	Contraseña de inicio de sesión del vehículo anterior
+lang.usr.100012.phone_hint_old	Número de teléfono móvil de inicio de sesión antiguo
+lang.usr.100012.phone_old	Número de teléfono antiguo
+lang.usr.100012.tcode	Código de activación
+lang.usr.100012.tcode_hint	Código de activación de 10 dígitos
+lang.usr.100012.tid	Identificación del dispositivo
+lang.usr.100012.tid_hint	ID de terminal de bits
+lang.usr.100012.tpwd	Contraseña del dispositivo
+lang.usr.100012.tpwd_hint	Ingrese la contraseña del dispositivo
+lang.usr.100012.vcode	Código de verificación
+lang.usr.100012.vcode_hint	Código de verificación del teléfono
+lang.usr.about.cphone	número de contacto
+lang.usr.about.email	Correo electrónico
+lang.usr.about.logout	desconectar
+lang.usr.about.mpwx	Cuenta pública de WeChat
+lang.usr.about.sphone	Línea directa de servicio
+lang.usr.about.tbsit	Sitio web de Taobao
+lang.usr.about.websit	Sitio web oficial
+lang.usr.about.wx	WeChat
+lang.usr.alert.100012.message	Vincular el teléfono con éxito
+lang.usr.alert.100012.title	Vincular teléfono
+lang.usr.alert.100064.button1	emigrar
+lang.usr.alert.100064.button2	regreso
+lang.usr.alert.100064.message	Número de teléfono móvil modificado correctamente
+lang.usr.alert.100064.title	Operación exitosa
+lang.usr.alert.100064_confirm.button1	emigrar
+lang.usr.alert.100064_confirm.button2	regreso
+lang.usr.alert.100064_confirm.message	Ya sea para cambiar el número de teléfono móvil vinculado, ¡el número de teléfono móvil anterior no se puede iniciar sesión después del reemplazo!
+lang.usr.alert.100064_confirm.title	Consejos de operación
+lang.usr.alert.authdel.message	¡Tuvo éxito en la eliminación de usuarios autorizados temporales!
+lang.usr.alert.authdel.title	Operación exitosa
+lang.usr.alert.authdel_confirm.button1	Eliminar
+lang.usr.alert.authdel_confirm.button2	Cancelar
+lang.usr.alert.authdel_confirm.message	¿Quieres eliminar la autorización temporal del vehículo?
+lang.usr.alert.authdel_confirm.title	Eliminar confirmación
+lang.usr.alert.authlogin.message	¡El inicio de sesión autorizado es exitoso!
+lang.usr.alert.authlogin.title	Operación exitosa
+lang.usr.alert.authlogin_confirm.button1	Autorización
+lang.usr.alert.authlogin_confirm.button2	Cancelar
+lang.usr.alert.authlogin_confirm.message	¿Desea agregar el inicio de sesión de autorización del vehículo?
+lang.usr.alert.authlogin_confirm.title	Agregar confirmación
+lang.usr.alert.auththird.message	Inicio de sesión de autorización eliminado con éxito!
+lang.usr.alert.auththird.title	Operación exitosa
+lang.usr.alert.auththirddel_confirm.button1	Eliminar
+lang.usr.alert.auththirddel_confirm.button2	Cancelar
+lang.usr.alert.auththirddel_confirm.message	¿Quiere eliminar la autorización de inicio de sesión autorizada?
+lang.usr.alert.auththirddel_confirm.title	Eliminar confirmación
+lang.usr.alert.authtmp.message	¡Tuvo éxito en la autorización de usuarios temporales!
+lang.usr.alert.authtmp.title	Operación exitosa
+lang.usr.alert.bind.button1	Vinculación del cliente
+lang.usr.alert.bind.button2	Prueba de carga
+lang.usr.alert.bind.message	El teléfono móvil vinculado se puede utilizar como una cuenta de inicio de sesión o restablecer la contraseña a través de SMS. ¿Está atado?
+lang.usr.alert.bind.title	Vincular teléfono
+lang.usr.alert.bindClear.button1	Claro
+lang.usr.alert.bindClear.button2	regreso
+lang.usr.alert.bindClear.message	Borrar con éxito el número de teléfono móvil vinculado
+lang.usr.alert.bindClear.title	Desvincular teléfono
+lang.usr.alert.bindClear_confirm.button1	Claro
+lang.usr.alert.bindClear_confirm.button2	regreso
+lang.usr.alert.bindClear_confirm.message	¿Quieres borrar el número de teléfono móvil vinculado?
+lang.usr.alert.bindClear_confirm.title	Desvincular teléfono
+lang.usr.alert.bindMove.button1	emigrar
+lang.usr.alert.bindMove.button2	regreso
+lang.usr.alert.bindMove.message	Migración exitosa
+lang.usr.alert.bindMove.title	Migrar y recargar
+lang.usr.alert.bindMove_confirm.button1	emigrar
+lang.usr.alert.bindMove_confirm.button2	regreso
+lang.usr.alert.bindMove_confirm.message	¿Desea migrar el registro de recarga del dispositivo antiguo al nuevo dispositivo? Cuando reemplace el dispositivo, cambie la tarjeta SIM anterior por el nuevo dispositivo.
+lang.usr.alert.bindMove_confirm.title	Migrar y recargar
+lang.usr.alert.bindckey.button1	Unir
+lang.usr.alert.bindckey.button2	regreso
+lang.usr.alert.bindckey.message	Aún no ha vinculado el dispositivo, ¿desea vincularlo ahora?
+lang.usr.alert.bindckey.title	Vincular dispositivo
+lang.usr.alert.binddev.button1	Unir
+lang.usr.alert.binddev.button2	regreso
+lang.usr.alert.binddev.message	Aún no ha vinculado el dispositivo, ¿desea vincularlo ahora?
+lang.usr.alert.binddev.title	Vincular dispositivo
+lang.usr.alert.bphone.button1	Vinculación del cliente
+lang.usr.alert.bphone.button2	Prueba de carga
+lang.usr.alert.bphone.message	El teléfono móvil vinculado se puede utilizar como una cuenta de inicio de sesión, o la contraseña se puede restablecer a través de mensajes de texto del teléfono móvil. ¿Quieres encuadernar inmediatamente?
+lang.usr.alert.bphone.title	¡Vincula tu número de teléfono móvil!
+lang.usr.alert.bquest.button1	configurar
+lang.usr.alert.bquest.button2	regreso
+lang.usr.alert.bquest.message	Después de configurar la pregunta de solicitud, puede restablecer la contraseña a través de la pregunta y respuesta de solicitud.
+lang.usr.alert.bquest.title	¡Establezca una pregunta de sugerencia!
+lang.usr.alert.drawpwd_set.button1	Cancelar
+lang.usr.alert.drawpwd_set.button2	confirmar
+lang.usr.alert.drawpwd_set.message	Continuar para activar el desbloqueo por gestos \ nSe desactivará el desbloqueo por huella digital
+lang.usr.alert.drawpwd_set.title	insinuación
+lang.usr.alert.last_ver.message	¡Actualmente es la última versión!
+lang.usr.alert.last_ver.title	insinuación
+lang.usr.alert.login.button1	Contraseña de gestos
+lang.usr.alert.login.button2	Cancelar
+lang.usr.alert.login.message	¿Se establece una contraseña sin conexión después de pasar la verificación de la cuenta?
+lang.usr.alert.login.title	Inicio de sesión correcto
+lang.usr.alert.logout.button1	renunciar
+lang.usr.alert.logout.button2	regreso
+lang.usr.alert.logout.message	¿Quieres cerrar sesión?
+lang.usr.alert.logout.title	Confirmación de salida
+lang.usr.alert.logoutclear.button1	¡Desvincula la cuenta móvil!
+lang.usr.alert.logoutclear.button2	¡Cambiar cuenta!
+lang.usr.alert.logoutclear.button3	Cancelar
+lang.usr.alert.logoutclear.message	¡Ya sea para cerrar sesión! Después de cerrar la sesión, puede iniciar sesión en otros teléfonos móviles.
+lang.usr.alert.logoutclear.title	Confirmación de salida
+lang.usr.alert.need_bphone.button1	Cancelar
+lang.usr.alert.need_bphone.button2	Unir
+lang.usr.alert.need_bphone.message	Esta función debe estar vinculada al número de teléfono móvil antes de que pueda usarse, ¿vincularla ahora?
+lang.usr.alert.need_bphone.title	¡Vincula tu número de teléfono móvil!
+lang.usr.alert.notlogin.button1	Regístrate
+lang.usr.alert.notlogin.button2	No inicie sesión
+lang.usr.alert.notlogin.message	¡No ha iniciado sesión, inicie sesión y luego opere!
+lang.usr.alert.notlogin.title	Iniciar sesión
+lang.usr.alert.passwd_auth.message	¡Tuvo éxito en la autorización de usuarios temporales!
+lang.usr.alert.passwd_auth.title	Operación exitosa
+lang.usr.alert.passwd_modify.message	cambiar correctamente la contraseña
+lang.usr.alert.passwd_modify.title	Operación exitosa
+lang.usr.alert.passwd_reset.message	Restablecimiento de contraseña con éxito
+lang.usr.alert.passwd_reset.title	Operación exitosa
+lang.usr.alert.pay_charge.button1	posponer
+lang.usr.alert.pay_charge.button2	Cancelar
+lang.usr.alert.pay_charge.message	El servicio de control de su automóvil está a punto de vencer. Para no afectar su uso, ¡recargue lo antes posible!
+lang.usr.alert.pay_charge.title	Vencimiento del vehículo
+lang.usr.alert.pay_confirm.button1	Pagar
+lang.usr.alert.pay_confirm.button2	Cancelar
+lang.usr.alert.pay_confirm.message	¡Confirme el tipo de pago y el período de recarga!
+lang.usr.alert.pay_confirm.title	Confirmación de pago
+lang.usr.alert.pay_confirm_success.button1	éxito
+lang.usr.alert.pay_confirm_success.button2	Fallar
+lang.usr.alert.pay_confirm_success.message	Por favor, confirme si el pago se ha realizado correctamente.
+lang.usr.alert.pay_confirm_success.title	Confirmación del resultado del pago
+lang.usr.alert.pay_expire.button1	posponer
+lang.usr.alert.pay_expire.button2	Cancelar
+lang.usr.alert.pay_expire.message	El servicio de control de su automóvil ha expirado, los servicios relacionados se detendrán en cualquier momento, ¡recárguelo lo antes posible!
+lang.usr.alert.pay_expire.title	Vencimiento del vehículo
+lang.usr.alert.pay_fail.message	¡Pago fallido!
+lang.usr.alert.pay_fail.title	Pago fallido
+lang.usr.alert.pay_success.message	¡Pago exitoso!
+lang.usr.alert.pay_success.title	Pago exitoso
+lang.usr.alert.register.message	Registrado exitosamente, por favor inicie sesión nuevamente
+lang.usr.alert.register.title	registración exitosa
+lang.usr.alert.relogin.message	El inicio de sesión de la cuenta actual ha caducado, inicie sesión de nuevo.
+lang.usr.alert.relogin.title	Error
+lang.usr.alert.reqphone.button1	Vincular teléfono
+lang.usr.alert.reqphone.button2	Cancelar
+lang.usr.alert.reqphone.message	El teléfono móvil vinculado se puede utilizar como una cuenta de inicio de sesión, o la contraseña se puede restablecer a través de mensajes de texto del teléfono móvil. ¿Quieres encuadernar inmediatamente?
+lang.usr.alert.reqphone.title	Por favor, vincule su número de teléfono primero
+lang.usr.alert.resetPaswd.button1	Revisar
+lang.usr.alert.resetPaswd.button2	Cancelar
+lang.usr.alert.resetPaswd.message	Actualmente se usa la contraseña predeterminada, primero cambie la contraseña
+lang.usr.alert.resetPaswd.title	Error
+lang.usr.alert.retry_force.button1	Seguir
+lang.usr.alert.retry_force.button2	Cancelar
+lang.usr.alert.retry_force.message	¡Confirme si desea realizar esta operación!
+lang.usr.alert.retry_force.title	Confirmación de ejecución de la operación
+lang.usr.alert.settouch.button1	Cancelar
+lang.usr.alert.settouch.button2	confirmar
+lang.usr.alert.settouch.message	¿Ya sea para configurar el inicio de sesión con huella digital o el inicio de sesión mediante gestos?
+lang.usr.alert.settouch.title	insinuación
+lang.usr.alert.showphone.button1	Vincular teléfono
+lang.usr.alert.showphone.button2	Cancelar
+lang.usr.alert.showphone.message	El teléfono móvil vinculado se puede utilizar como una cuenta de inicio de sesión, o la contraseña se puede restablecer a través de mensajes de texto del teléfono móvil. ¿Quieres encuadernar inmediatamente?
+lang.usr.alert.showphone.title	¡Vincula tu número de teléfono móvil!
+lang.usr.alert.touchid_notsupport.button1	confirmar
+lang.usr.alert.touchid_notsupport.message	El dispositivo actual no admite la verificación biométrica
+lang.usr.alert.touchid_notsupport.title	insinuación
+lang.usr.alert.touchid_set.button1	Cancelar
+lang.usr.alert.touchid_set.button2	confirmar
+lang.usr.alert.touchid_set.message	Continuar activando el desbloqueo de huellas digitales \ nDesactivar el desbloqueo por gestos
+lang.usr.alert.touchid_set.title	insinuación
+lang.usr.alert.touchid_suc.button1	confirmar
+lang.usr.alert.touchid_suc.message	¡La verificación de huellas dactilares se realizó correctamente!
+lang.usr.alert.touchid_suc.title	insinuación
+lang.usr.alert.user_lock.button1	Desbloqueo de SMS
+lang.usr.alert.user_lock.button2	Cancelar
+lang.usr.alert.user_lock.message	Inicie sesión en su teléfono móvil y haga clic para cerrar sesión antes de poder iniciar sesión en otros teléfonos móviles.
+lang.usr.alert.user_lock.title	Confirmación de ejecución de la operación
+lang.usr.alert.usercontract.message	¡Actualice el contacto de emergencia con éxito!
+lang.usr.alert.usercontract.title	actualización completada
+lang.usr.alert.userinfo.message	¡Información de usuario actualizada con éxito!
+lang.usr.alert.userinfo.title	actualización completada
+lang.usr.alert.vcode.button1	confirmar
+lang.usr.alert.vcode.message	¡El código de verificación se ha enviado correctamente al operador de SMS!
+lang.usr.alert.vcode.title	Enviado correctamente
+lang.usr.app.alert	Confirmación de alarma
+lang.usr.app.alertset	Configuración de alarma
+lang.usr.app.cmdmode	Modo de control
+lang.usr.app.cmdmode_bt	Bluetooth
+lang.usr.app.cmdmode_net	La Internet
+lang.usr.app.cmdmode_sms	Mensaje corto
+lang.usr.app.maptype	mapa
+lang.usr.app.maptype_apple	Mapa de Apple
+lang.usr.app.maptype_baidu	Mapa de Baidu
+lang.usr.app.maptype_gaode	Mapa de Gaode
+lang.usr.app.maptype_google	Mapa de Google
+lang.usr.app.maptype_tencent	Mapa de Tencent
+lang.usr.app.oprconfirm	Confirmación inmediata de operación
+lang.usr.app.pushnotify	Recordatorio de empuje
+lang.usr.app.pushsound	Sonido de empuje
+lang.usr.app.skin_color	Reemplazar interfaz de usuario
+lang.usr.app.slience	Modo silencioso
+lang.usr.app.soscall	Configuración del teléfono de emergencia
+lang.usr.app.sound	Sonido de aviso de operación
+lang.usr.app.sucnoti	Operación transmisión de voz
+lang.usr.app.virbate	Vibración del teléfono
+lang.usr.change_phone.phone_new	Ingrese un nuevo número de teléfono
+lang.usr.change_phone.phone_new2	Por favor ingrese el numero de telefono
+lang.usr.change_phone.phone_old	Tu número de móvil anterior es
+lang.usr.change_phone.step1	Reemplace el teléfono móvil atado: verifique el teléfono móvil original
+lang.usr.change_phone.step2	Reemplace el teléfono móvil atado: verifique el nuevo teléfono móvil
+lang.usr.change_phone.step3	Reemplace el enlace de teléfono móvil vinculado con éxito
+lang.usr.change_phone.success	Felicitaciones porque su teléfono ha sido modificado
+lang.usr.change_phone.valid	Ingrese el código de verificación en el SMS
+lang.usr.change_user	Cambiar usuario
+lang.usr.field.agreement.message	Primero acepte el acuerdo
+lang.usr.field.agreement.title	Error
+lang.usr.field.binddevice.message	Primero enlaza el dispositivo
+lang.usr.field.binddevice.title	Error de control
+lang.usr.field.birthday.message	¡El cumpleaños no puede estar vacío!
+lang.usr.field.birthday.title	Error
+lang.usr.field.contract_person.message	Al menos 2 nombres de contacto
+lang.usr.field.contract_person.title	error de entrada
+lang.usr.field.contract_phone.message	Al menos 6 números de contacto
+lang.usr.field.contract_phone.title	error de entrada
+lang.usr.field.lname.message	Al menos 6 nombres de usuario
+lang.usr.field.lname.title	error de entrada
+lang.usr.field.modify.message	cambiar correctamente la contraseña
+lang.usr.field.modify.title	Operación exitosa
+lang.usr.field.new_old_eq.message	Misma contraseña antigua y nueva
+lang.usr.field.new_old_eq.title	error de entrada
+lang.usr.field.paswd.message	Contraseña de al menos 6 dígitos
+lang.usr.field.paswd.title	error de entrada
+lang.usr.field.paswd6.message	Ingrese una contraseña de 6 dígitos
+lang.usr.field.paswd6.title	error de entrada
+lang.usr.field.paswdcmp.message	Contraseña dos veces, vuelva a ingresar
+lang.usr.field.paswdcmp.title	error de entrada
+lang.usr.field.pay_chnl.message	¡Elija un modo de pago!
+lang.usr.field.pay_chnl.title	Error
+lang.usr.field.phone.button	Rever
+lang.usr.field.phone.message	Número de teléfono móvil de al menos 6 dígitos
+lang.usr.field.phone.title	error de entrada
+lang.usr.field.uname.message	Al menos 2 nombres de usuario
+lang.usr.field.uname.title	error de entrada
+lang.usr.field.uuid.message	¡Selecciona un tiempo de recarga!
+lang.usr.field.uuid.title	Error
+lang.usr.field.vcode.message	Ingrese el código de verificación de 6 dígitos
+lang.usr.field.vcode.title	error de entrada
+lang.usr.info.bindThird	Vincular una cuenta de terceros
+lang.usr.info.btnBind	Unir
+lang.usr.info.btnBle	Control de bluetooth
+lang.usr.info.btnLogin	Iniciar sesión
+lang.usr.info.btnPaswd	Se te olvidó tu contraseña
+lang.usr.info.btnReg	Registrarse
+lang.usr.info.cancel	Cancelar
+lang.usr.info.change	Cambiar usuario
+lang.usr.info.free	Experiencia de aterrizaje
+lang.usr.info.hintname	por favor ingrese la cuenta
+lang.usr.info.hintpaswd	Por favor introduzca la contraseña
+lang.usr.info.loginTitle	Iniciar sesión
+lang.usr.info.maptype	Mapa de Google
+lang.usr.info.name	Cuenta o número de móvil
+lang.usr.info.paswd	contraseña
+lang.usr.info.set	confirmar
+lang.usr.info.third	Inicio de sesión con un clic con una cuenta de terceros
+lang.usr.menu.about	sobre nosotros
+lang.usr.menu.alilogin	Inicio de sesión de Alipay
+lang.usr.menu.app_set	Ajustes del sistema
+lang.usr.menu.appleid	Inicio de sesión de cuenta de Apple
+lang.usr.menu.auth_add_share	Autorización de número de teléfono móvil
+lang.usr.menu.authadd	Modelo de autorización
+lang.usr.menu.authaddtemp	Autorización temporal
+lang.usr.menu.authmng	Gestión de autorizaciones
+lang.usr.menu.authwatch	Ver autorización
+lang.usr.menu.bindClear	Teléfono claro encuadernado
+lang.usr.menu.bindphone	Vincular teléfono
+lang.usr.menu.checkupdate	Buscar actualizaciones
+lang.usr.menu.cust	Servicio al Cliente
+lang.usr.menu.custcall	Línea directa de atención al cliente
+lang.usr.menu.drawpwd	Contraseña de gestos
+lang.usr.menu.drawpwd_check	Verificar contraseña de gestos
+lang.usr.menu.drawpwd_reset	Cambiar contraseña de gestos
+lang.usr.menu.feekback	Reacción
+lang.usr.menu.fglogin	Inicio de sesión con huella digital
+lang.usr.menu.login_paswd	Contraseña de acceso
+lang.usr.menu.logout	Cerrar sesión
+lang.usr.menu.modifyBindPhone	Modificar el teléfono móvil vinculado
+lang.usr.menu.modifyPaswdQuest	Modificar la pregunta emergente
+lang.usr.menu.passwdModify	Cambia la contraseña
+lang.usr.menu.passwdQuest	Establecer protección con contraseña
+lang.usr.menu.passwdReset	restablecer la contraseña
+lang.usr.menu.passwdResetQuest	restablecer la contraseña
+lang.usr.menu.pay_online	Cuota de recarga y seguimiento
+lang.usr.menu.qqlogin	Inicio de sesión de QQ
+lang.usr.menu.resetLogin	Restablecer el teléfono de inicio de sesión
+lang.usr.menu.safelogin	Configuraciones de seguridad
+lang.usr.menu.service_policy	Termino del servicio y política de privacidad
+lang.usr.menu.user_menu	Administración de cuentas
+lang.usr.menu.userinfo	Configuración de información personal
+lang.usr.menu.usrcenter	Centro personal
+lang.usr.menu.wxlogin	Inicio de sesión en WeChat
+lang.usr.mnglist.FQA	problema comun
+lang.usr.mnglist.LightAuto	Faros automáticos
+lang.usr.mnglist.LightIntens	Potenciador
+lang.usr.mnglist.bind	Vincular teléfono
+lang.usr.mnglist.bindClear	Teléfono claro encuadernado
+lang.usr.mnglist.bindMove	Dispositivo de reemplazo
+lang.usr.mnglist.bindchg	Reemplazar el teléfono móvil atado
+lang.usr.mnglist.changePhone	Reemplazar el teléfono móvil atado
+lang.usr.mnglist.contract	contacto de emergencia
+lang.usr.mnglist.help	Manual de operaciones
+lang.usr.mnglist.instructions	Instrucciones de uso
+lang.usr.mnglist.login	Dengxun
+lang.usr.mnglist.logout	Cerrar sesión de usuario
+lang.usr.mnglist.manual	manual
+lang.usr.mnglist.passwd	Cambia la contraseña
+lang.usr.mnglist.quest	Establecer protección con contraseña
+lang.usr.mnglist.userinfo	Configuración de información personal
+lang.usr.passwdModify.new_passwd	Nueva contraseña
+lang.usr.passwdModify.new_passwd_hint	Por favor ingrese una nueva contraseña
+lang.usr.passwdModify.old_passwd	Contraseña anterior
+lang.usr.passwdModify.old_passwd_hint	Por favor ingrese la contraseña anterior
+lang.usr.passwdModify.rep_passwd	Confirmar contraseña
+lang.usr.passwdModify.rep_passwd_hint	Ingrese la nueva contraseña nuevamente
+lang.usr.passwdReset.lname	Cuenta de inicio de sesión
+lang.usr.passwdReset.lname_label	Cuenta de inicio de sesión
+lang.usr.passwdReset.new_pwd	Nueva contraseña
+lang.usr.passwdReset.new_pwd_hint	Ingrese la nueva contraseña nuevamente
+lang.usr.passwdReset.new_pwd_hint1	Por favor ingrese una nueva contraseña
+lang.usr.passwdReset.phone	Número de teléfono móvil
+lang.usr.passwdReset.phone_hint	Introduzca el número de teléfono móvil vinculado
+lang.usr.passwdReset.phone_label	Vincular teléfono
+lang.usr.passwdReset.tips	Mensaje de respuesta
+lang.usr.passwdReset.vcode	Código de verificación
+lang.usr.passwdReset.vcode_hint	Ingrese el código de verificación del teléfono
+lang.usr.pattern_input	Ingrese la contraseña del gesto
+lang.usr.pay.charge.button1	posponer
+lang.usr.pay.charge.button2	Cancelar
+lang.usr.pay.charge.message	El servicio de control de su automóvil está a punto de vencer. Para no afectar su uso, ¡recargue lo antes posible!
+lang.usr.pay.charge.title	Vencimiento del vehículo
+lang.usr.pay.commit	pagar inmediatamente
+lang.usr.pay.confirm.button1	Pagar
+lang.usr.pay.confirm.button2	Cancelar
+lang.usr.pay.confirm.message	¡Confirme el tipo de pago y el período de recarga!
+lang.usr.pay.confirm.title	Confirmación de pago
+lang.usr.pay.confirmSuccess.button1	éxito
+lang.usr.pay.confirmSuccess.button2	Fallar
+lang.usr.pay.confirmSuccess.message	Por favor, confirme si el pago se ha realizado correctamente.
+lang.usr.pay.confirmSuccess.title	Confirmación del resultado del pago
+lang.usr.pay.daysexp	El número restante de días:
+lang.usr.pay.devexp	Plazo de servicio
+lang.usr.pay.expire.button1	posponer
+lang.usr.pay.expire.button2	Cancelar
+lang.usr.pay.expire.message	El servicio de control de su automóvil ha expirado, los servicios relacionados se detendrán en cualquier momento, ¡recárguelo lo antes posible!
+lang.usr.pay.expire.title	Vencimiento del vehículo
+lang.usr.pay.expire_prefix	Fecha límite de servicio
+lang.usr.pay.fail.message	¡Pago fallido!
+lang.usr.pay.fail.title	Pago fallido
+lang.usr.pay.lpn_prefix	Numero de licencia
+lang.usr.pay.pay_mode	método de pago
+lang.usr.pay.pay_pack	Selección de paquetes
+lang.usr.pay.paydev	Vehículo recargado
+lang.usr.pay.success.message	¡Pago exitoso!
+lang.usr.pay.success.title	Pago exitoso
+lang.usr.pay.tid_prefix	Identificación del dispositivo
+lang.usr.pay.tips	¡Recargue a tiempo para evitar el vencimiento de la tarjeta de datos para eliminar el número!
+lang.usr.pay.title	Pago en línea
+lang.usr.register.commit	Terminar
+lang.usr.register.paswd	configurar la clave
+lang.usr.register.paswd2	Confirmar contraseña
+lang.usr.register.paswd2_hint	Ingrese la contraseña nuevamente
+lang.usr.register.paswd_hint	Por favor introduzca la contraseña
+lang.usr.register.phone	Mi número de teléfono
+lang.usr.register.phone_hint	Por favor ingrese el numero de telefono
+lang.usr.register.title	Registro de usuario
+lang.usr.register.valid	Código de verificación
+lang.usr.register.valid_hint	por favor ingrese el código de verificación
+lang.usr.tips.bind_phone	Guarde la contraseña correctamente para evitar que se filtre; de lo contrario, será bajo su propio riesgo.
+lang.usr.tips.blefore	La comodidad de Bluetooth entra en el servicio en segundo plano
+lang.usr.tips.check_result	¡La instrucción se envió correctamente!
+lang.usr.tips.command	Generar instrucciones de solicitud
+lang.usr.tips.conn_tcp	conectarse al servidor
+lang.usr.tips.failed	operación fallida
+lang.usr.tips.leftmovedel	¡Desliza hacia la izquierda para eliminar contenido!
+lang.usr.tips.loading	Cargando
+lang.usr.tips.parser	Explica la respuesta
+lang.usr.tips.request	Enviar petición
+lang.usr.tips.res_unknown	Como la señal de la red es débil y la retroalimentación se retrasa, espere un momento y luego verifique el estado del vehículo.
+lang.usr.tips.response	Descarga del resultado de la operación
+lang.usr.tips.share_hand	Vehículo recibido orden de inicio
+lang.usr.tips.success	Operación exitosa
+lang.usr.tips.wait_execute	Enviar instrucciones al vehículo, esperando que se ejecute.
+lang.usr.tips.wait_srv	Esperando que el servidor procese
+lang.usr.tips.wait_start	Espere a que arranque el vehículo
+lang.usr.tips.wait_start2	Espere a que arranque el vehículo
+lang.usr.touch.draw_4p	Conecte al menos% @ puntos
+lang.usr.touch.draw_errpwd	Contraseña incorrecta
+lang.usr.touch.draw_modify	Cambiar contraseña de gestos
+lang.usr.touch.draw_pwd	Desliza el dedo para establecer una nueva contraseña
+lang.usr.touch.draw_pwd2	Vuelva a ingresar la contraseña de confirmación
+lang.usr.touch.draw_pwddif	La entrada de la contraseña es inconsistente nuevamente
+lang.usr.touch.draw_pwdmod	Por favor ingrese la contraseña anterior
+lang.usr.touch.draw_setsuc	¡La contraseña se estableció correctamente!
+lang.usr.touch.draw_success	La contraseña es correcta
+lang.usr.touch.draw_unlock	Desbloqueo por gestos
+lang.usr.touch.draw_valid	Desliza el dedo para ingresar la contraseña
+lang.usr.touch.drawpaswd	Establecer contraseña de gestos
+lang.usr.touch.facemsg	¡Pasa la verificación de Face ID existente!
+lang.usr.touch.login	Contraseña de acceso
+lang.usr.touch.touch_check	Haga clic para iniciar sesión con huella digital
+lang.usr.touch.touch_fail	Las huellas dactilares no coinciden
+lang.usr.touch.touch_unlock	Desbloqueo de huellas dactilares
+lang.usr.touch.touch_valid	Verifique la huella digital
+lang.usr.touch.touchid	Verifique la huella digital existente a través de la tecla Inicio
+lang.usr.touch.touchmsg	¡Pase la verificación de Touch ID existente!
+lang.usr.update.button1	renovar
+lang.usr.update.button2	Aún no actualizado
+lang.usr.update.cancel	Cancelar actualización
+lang.usr.update.check	Comprobación de actualización
+lang.usr.update.down	El archivo de actualización se descargó correctamente
+lang.usr.update.downfail	No se pudo descargar el archivo de actualización
+lang.usr.update.download	renovar
+lang.usr.update.fail	Actualización fallida
+lang.usr.update.info.process	Progreso de actualización
+lang.usr.update.last	Actualmente la última versión
+lang.usr.update.later	Aún no actualizado
+lang.usr.update.menu.gps_car	Actualizar modelos GSM
+lang.usr.update.menu.gps_cfg	Actualizar la configuración GSM
+lang.usr.update.menu.gps_firmware	Actualizar el firmware de SGM
+lang.usr.update.menu.host_car	Actualizar modelo de host
+lang.usr.update.menu.host_firmware	Actualizar el firmware del host
+lang.usr.update.message	Se detecta una nueva versión, actualícela ahora
+lang.usr.update.notsup	La versión actual de WeChat es demasiado baja para usar esta función. Actualice a la última versión de WeChat y vuelva a intentarlo.
+lang.usr.update.redown	La nueva versión está en línea, elimine el programa actual, busque nuevamente y ábralo.
+lang.usr.update.suc	actualización completada
+lang.usr.update.tips	Se detecta una nueva versión, actualícela ahora
+lang.usr.update.title	Actualización de software
+lang.usr.update.updating	Actualizando
+lang.usr.userinfo.birthday	Cumpleaños
+lang.usr.userinfo.contract_name	Persona de contacto
+lang.usr.userinfo.contract_phone	número de contacto
+lang.usr.userinfo.name	Nombre
+lang.usr.userinfo.name_hint	Por favor escriba su nombre
+lang.usr.userinfo.sex	género
+lang.usr.userinfo.sex_female	Mujer
+lang.usr.userinfo.sex_male	masculino
+lang.usr.userinfo.sign	Firma
+lang.usr.userinfo.sign_hint	Por favor ingrese su respuesta personalizada
+lang.usr.voice_code.audio	Error de reconocimiento: problema de audio
+lang.usr.voice_code.client	Error de reconocimiento: otros errores del cliente
+lang.usr.voice_code.denied	El usuario se negó a autorizar el reconocimiento de voz
+lang.usr.voice_code.determined	El usuario se negó a autorizar el reconocimiento de voz
+lang.usr.voice_code.insufficient_permissions	Error de reconocimiento: permisos insuficientes
+lang.usr.voice_code.network	Error de identificación: problema de red
+lang.usr.voice_code.network_timeout	Error de reconocimiento: se agotó el tiempo de espera de la conexión
+lang.usr.voice_code.no_match	Error de reconocimiento: ningún resultado de reconocimiento coincidente
+lang.usr.voice_code.recognizer_busy	Error de reconocimiento: motor ocupado
+lang.usr.voice_code.record	Grabación
+lang.usr.voice_code.restricted	El dispositivo no es compatible con el reconocimiento de voz.
+lang.usr.voice_code.server	Error de reconocimiento: error del servidor
+lang.usr.voice_code.speech_timeout	Error de reconocimiento: sin entrada de voz
+lang.usr.voice_code.unknown	Comando no reconocido:
+lang.web.menu.privacy	Política de privacidad
+lang.web.menu.service	Acuerdo de software
+lang.web.privacy.cancel	discrepar
+lang.web.privacy.login	Inicie sesión para aceptar la solicitud
+lang.web.privacy.ok	estar de acuerdo
+lang.web.privacy.privacy	Política de privacidad
+lang.web.privacy.quota	,
+lang.web.privacy.service	Acuerdo de software
+lang.web.privacy.usr	solicitud

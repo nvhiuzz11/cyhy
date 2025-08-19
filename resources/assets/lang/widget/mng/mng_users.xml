@@ -1,0 +1,27 @@
+actions.usr.200109" />
+                <item key="tbcell" value="widget.tableView.user_detl" />
+                <array subfix="items">
+                    <item key="type" value="abstreeview" />
+                    <item key="id" value="treeview" />
+                    <item key="cell" value="list" />
+                    <item key="left" value="0" />
+                    <item key="ptop" value="0" />
+                    <item key="width" value="750" />
+                    <item key="pbottom" value="0" />
+                    <node subfix="visibile">
+                        <item key="default" value="1" />
+                    </node>
+                    <node subfix="header">
+                        <item key="height" value="0" />
+                    </node>
+                    <node subfix="footer">
+                        <item key="height" value="0" />
+                    </node>
+                    <item key="txncode" value="200109" />
+                    <item key="tbcell" value="widget.tableView.user_detl" />
+                </array>
+			</node>
+		</node>
+	</node>
+</root>
+

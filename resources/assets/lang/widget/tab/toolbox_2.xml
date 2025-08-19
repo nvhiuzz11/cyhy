@@ -1,0 +1,457 @@
+  <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="GeoFenceController" />
+                                    <item key="widget" value="widget.map.geofence" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.toolbox.menu.geofence" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="app_share_local"> 
+                        <item key="mrole" value="app_share_local" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="pheight" value="200" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_share_local.png" />
+                                <item key="selected" value="images/app_share_local.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="sharewx" />
+                                    <item key="method" value="shareaddr" />
+                                    <item key="mode" value="friend" />
+                                    <item key="info" value="lang.map.alert.addr" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.toolbox.menu.share_gps" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="ctrl_share_app">
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="height" value="160" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_share_app.png" />
+                                <item key="selected" value="images/app_share_app.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="input" />
+                                    <item key="mode" value="close" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="sharewx" />
+                                    <item key="method" value="shareapp" />
+                                    <item key="mode" value="friend" />
+                                    <item key="info" value="lang.map.alert.app" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.toolbox.menu.share_app" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mll_more_dev_list">
+                        <item key="mrole" value="mll_more_dev_list" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="height" value="160" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_vecmng.png" />
+                                <item key="selected" value="images/app_vecmng.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="DeviceListController" />
+                                    <item key="widget" value="widget.device.device_list" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+                            <item key="label" value="lang.device.menu.dev_list" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mll_devmng_dev_task">
+                        <item key="mrole" value="mll_devmng_dev_task" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="height" value="160" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_task.png" />
+                                <item key="selected" value="images/app_task.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="input" />
+                                    <item key="mode" value="close" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="ScheduleController" />
+                                    <item key="widget" value="widget.device.schedule_mng" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+                            <item key="label" value="lang.device.menu.prestart" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mll_devmng_dev_auth">
+                        <item key="mrole" value="mll_devmng_dev_auth" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="height" value="160" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_auth.png" />
+                                <item key="selected" value="images/app_auth.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="input" />
+                                    <item key="mode" value="close" />
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="AuthController" />
+                                    <item key="widget" value="widget.auth.author_mng" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="type" value="abslabel" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+                            <item key="label" value="lang.usr.menu.authmng" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mll_tb_pay"> 
+                        <item key="mrole" value="mll_tb_pay" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="pheight" value="200" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_pay.png" />
+                                <item key="selected" value="images/app_pay.png" />
+                            </node>
+						    <item key="action" value="actions.toolbox.payonline" />
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.toolbox.menu.payonline" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mod_add_ckey"> 
+                        <item key="mrole" value="mod_add_ckey" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="pheight" value="200" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_lcdkey.png" />
+                                <item key="selected" value="images/app_lcdkey.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="ModelListController" />
+                                    <item key="widget" value="widget.device.module_mng" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.module.menu.lcdkey" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                    <array subfix="items" desc="mll_insurance"> 
+                        <item key="mrole" value="mll_insurance" />
+                        <item key="type" value="absgrp" />
+                        <item key="left" value="0" />
+                        <item key="top" value="0" />
+                        <item key="width" value="160" />
+                        <item key="pheight" value="200" />
+                        <item key="clickable" value="1" />
+                        <node subfix="visibile">
+                            <item key="default" value="1" />
+                        </node>
+                        <array subfix="items">
+                            <item key="type" value="absimgbtn" />
+                            <item key="left" value="20" />
+                            <item key="top" value="30" />
+                            <item key="width" value="120" />
+                            <item key="height" value="120" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="status">
+                                <item key="normal" value="images/app_insurance.png" />
+                                <item key="selected" value="images/app_insurance.png" />
+                            </node>
+                            <node subfix="action">
+                                <array subfix="steps" >
+                                    <item key="type" value="chkphone" />
+                                    <item key="check" value="phone_unbind" />
+                                    <item key="main" value="1" />
+                                    <item key="info" value="lang.usr.alert.need_bphone" />
+                                    <node subfix="button1" >
+                                        <node subfix="action" >
+                                            <array subfix="steps" >
+                                                <item key="type" value="controller" />
+                                                <item key="controller" value="FormController" />
+                                                <item key="widget" value="widget.usr.bindPhone" />
+                                            </array>
+                                        </node>
+                                    </node>
+                                </array>
+                                <array subfix="steps">
+                                    <item key="type" value="controller" />
+                                    <item key="controller" value="FormController" />
+                                    <item key="widget" value="widget.web.insurance" />
+                                </array>
+                            </node>
+                        </array>
+                        <array subfix="items">
+                            <item key="type" value="abslabel" />
+							<item key="stylelink_color" value="widget.root.style.tablecell_label" />
+                            <item key="left" value="0" />
+                            <item key="top" value="150" />
+                            <item key="width" value="160" />
+                            <item key="height" value="38" />
+						    <item key="label" value="lang.toolbox.menu.ins_buy" />
+                            <node subfix="visibile">
+                                <item key="default" value="1" />
+                            </node>
+                            <node subfix="style">
+                                <node subfix="label">
+                                    <item key="align" value="center" />
+                                </node>
+                            </node>
+                        </array>
+                    </array>
+                </array>
+			</node>
+		</node>
+	</node>
+</root>
+

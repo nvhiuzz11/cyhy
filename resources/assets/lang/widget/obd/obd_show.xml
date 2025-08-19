@@ -1,0 +1,38 @@
+
+						<item key="height" value="81" />
+						<item key="label" value="lang.obd.field.obdstream" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="button">
+								<item key="color" value="FEFEFE" />
+							</node>
+							<node subfix="layer">
+								<item key="mode" value="draw" />
+								<item key="borderWidth" value="1" />
+								<item key="radius" value="22" />
+								<item key="borderColor" value="f66000" />
+								<item key="backgroundColor" value="08f66000" />
+								<item key="focusBorderColor" value="e98240" />
+								<item key="focusBackgroundColor" value="08e98240" />
+							</node>
+						</node>
+						<node subfix="action">
+							<array subfix="steps">
+								<item key="type" value="obdclr" />
+								<item key="mode" value="fault" />
+							</array>
+							<array subfix="steps">
+								<item key="type" value="controller" />
+								<item key="controller" value="FormController" />
+								<item key="widget" value="widget.obd.obd_stream" />
+							</array>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+

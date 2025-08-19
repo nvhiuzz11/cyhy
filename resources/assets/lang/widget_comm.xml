@@ -1,0 +1,422 @@
+ackgroundColor" value="CC3399" />
+									<item key="focusBorderColor" value="80333942" />
+									<item key="focusBackgroundColor" value="80333942" />
+								</node>
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+		<node subfix="model">
+			<node subfix="drawlockset">
+				<item key="mode" value="set" />
+				<item key="width" value="750" />
+				<item key="height" value="1334" />
+				<item key="title" value="lang.pattern.setTitle" />
+				<node subfix="background">
+					<item key="image" value="images/login.png" />
+				</node>
+			</node>
+			<node subfix="drawlockcheck">
+				<item key="mode" value="check" />
+				<item key="width" value="750" />
+				<item key="height" value="1334" />
+				<item key="title" value="lang.pattern.title_pattern_check" />
+				<node subfix="background">
+					<item key="image" value="images/login.png" />
+				</node>
+				<array subfix="items">
+					<item key="type" value="button" />
+					<item key="text" value="lang.usr.info.btnPaswd" />
+					<item key="id" value="login" />
+					<node subfix="align">
+						<item key="mode" value="rightBottom" />
+						<item key="scale" value="0.3" />
+						<item key="height" value="50" />
+						<item key="marginBottom" value="30" />
+						<item key="marginRight" value="0" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="ffa500" />
+							<item key="background" value="images/transparent.png" />
+						</node>
+						<node subfix="text">
+							<item key="scale" value="0.25" />
+							<item key="align" value="right" />
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="drawlockreset">
+				<item key="mode" value="reset" />
+				<item key="width" value="750" />
+				<item key="height" value="1334" />
+				<item key="title" value="lang.pattern.title_pattern_check" />
+				<node subfix="background">
+					<item key="image" value="images/login.png" />
+				</node>
+				<array subfix="items">
+					<item key="type" value="button" />
+					<item key="text" value="lang.usr.info.btnPaswd" />
+					<item key="id" value="login" />
+					<node subfix="align">
+						<item key="mode" value="rightBottom" />
+						<item key="scale" value="0.3" />
+						<item key="height" value="50" />
+						<item key="marginBottom" value="30" />
+						<item key="marginRight" value="0" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="ffa500" />
+							<item key="background" value="images/transparent.png" />
+						</node>
+						<node subfix="text">
+							<item key="scale" value="0.25" />
+							<item key="align" value="right" />
+						</node>
+					</node>
+				</array>
+			</node>
+			<node subfix="touchcheck">
+				<item key="mode" value="check" />
+				<item key="width" value="750" />
+				<item key="height" value="1334" />
+				<item key="title" value="lang.usr.touch.touch_valid" />
+				<node subfix="background">
+					<item key="image" value="images/white.png" />
+				</node>
+				<item key="faceimg" value="images/valid_faceid.png" />
+				<item key="touchimg" value="images/valid_touchid.png" />
+				<array subfix="items">
+					<item key="type" value="absbtn" />
+					<item key="left" value="300" />
+					<item key="top" value="550" />
+					<item key="width" value="150" />
+					<item key="height" value="150" />
+					<item key="image" value="1" />
+					<item key="id" value="touch" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="background" value="images/valid_touchid.png" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="abslabel" />
+					<item key="left" value="0" />
+					<item key="top" value="730" />
+					<item key="width" value="750" />
+					<item key="height" value="35" />
+					<item key="label" value="lang.usr.touch.touch_check" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<node subfix="style">
+						<node subfix="label">
+							<item key="color" value="000000" />
+							<item key="align" value="center" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="button" />
+					<item key="text" value="lang.usr.menu.login_paswd" />
+					<item key="id" value="login" />
+					<node subfix="align">
+						<item key="mode" value="rightBottom" />
+						<item key="scale" value="0.3" />
+						<item key="height" value="50" />
+						<item key="marginBottom" value="30" />
+						<item key="marginRight" value="0" />
+					</node>
+					<node subfix="style">
+						<node subfix="button">
+							<item key="color" value="ffa500" />
+							<item key="background" value="images/transparent.png" />
+						</node>
+						<node subfix="text">
+							<item key="scale" value="0.25" />
+							<item key="align" value="right" />
+						</node>
+					</node>
+					<node subfix="action">
+						<array subfix="steps">
+							<item key="type" value="controller" />
+							<item key="map" value="LoginController" />
+							<item key="controller" value="LoginController" />
+							<item key="widget" value="widget.login.login" />
+						</array>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="version" />
+					<item key="height" value="39" />
+					<node subfix="align">
+						<item key="mode" value="leftBottom" />
+						<item key="scale" value="0.35" />
+						<item key="height" value="39" />
+						<item key="marginBottom" value="10" />
+						<item key="marginLeft" value="10" />
+					</node>
+					<node subfix="style">
+						<node subfix="text">
+							<item key="background" value="images/transparent.png" />
+							<item key="color" value="ffa500" />
+						</node>
+					</node>
+				</array>
+			</node>
+		</node>
+		<node subfix="root">
+			<node subfix="caricon">
+				<item key="green" value="images/icon_car_green.png" />
+				<item key="blue" value="images/icon_car_blue.png" />
+				<item key="orange" value="images/icon_car_orange.png" />
+				<item key="red" value="images/icon_car_red.png" />
+				<item key="violet" value="images/icon_car_violet.png" />
+				<item key="yellow" value="images/icon_car_yellow.png" />
+				<item key="gray" value="images/icon_car_gray.png" />
+			</node>
+			<node subfix="vecllist">
+				<node subfix="button">
+					<item key="layer.backgroundColor" value="FFFFFF" />
+					<item key="layer.borderColor" value="FFFFFF" />
+					<item key="layer.focusBackgroundColor" value="006ad5" />
+					<item key="layer.focusBorderColor" value="006ad5" />
+				</node>
+				<node subfix="text">
+					<item key="color.selected" value="FFFFFF" />
+					<item key="color.normal" value="006ad5" />
+					<item key="icon" value="images/search.png" />
+				</node>
+			</node>
+			<node subfix="mic">
+				<item key="normal" value="images/mic_normal.png" />
+				<item key="talking" value="images/mic_talk.png" />
+				<item key="wave" value="images/mic_wave.png" />
+			</node>
+			<node subfix="tab_role">
+				<!-- <node subfix="R13" desc="企业账号">
+					<item key="def" value="widget.root.tab_R13" />
+				</node>
+				<node subfix="R15" desc="代理账号">
+					<item key="R15200" value="widget.root.tab_R15200" />
+					<item key="def" value="widget.root.tab_R15" />
+				</node>
+				<node subfix="R10" desc="运营账号">
+					<item key="def" value="widget.root.tab_R10" />
+				</node>
+				<node subfix="def">
+					<item key="def" value="widget.root.tabbar" />
+				</node> -->
+			</node>
+			<!-- <node subfix="tab_R10" replace="1">
+				<item key="background" value="images/tab_bg.png" />
+				<item key="tabheight" value="50" />
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.main" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_home" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_home.png" />
+						<item key="selected" value="images/tab_home_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="售后" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_search" />
+					<item key="layout" value="map" />
+					<item key="main" value="1" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_ctrl.png" />
+						<item key="selected" value="images/tab_ctrl_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.more" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.tab.more_mng" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_set.png" />
+						<item key="selected" value="images/tab_set_sel.png" />
+					</node>
+				</array>
+			</node>
+			<node subfix="tab_R15200" replace="1">
+				<item key="background" value="images/tab_bg.png" />
+				<item key="tabheight" value="50" />
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.main" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_home" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_home.png" />
+						<item key="selected" value="images/tab_home_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="售后" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_search" />
+					<item key="layout" value="map" />
+					<item key="main" value="1" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_ctrl.png" />
+						<item key="selected" value="images/tab_ctrl_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="更多" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.tab.more_mng" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_set.png" />
+						<item key="selected" value="images/tab_set_sel.png" />
+					</node>
+				</array>
+			</node>
+			<node subfix="tab_R15" replace="1">
+				<item key="background" value="images/tab_bg.png" />
+				<item key="tabheight" value="50" />
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.main" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_home" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_home.png" />
+						<item key="selected" value="images/tab_home_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="售后" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_search" />
+					<item key="layout" value="map" />
+					<item key="main" value="1" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_ctrl.png" />
+						<item key="selected" value="images/tab_ctrl_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="更多" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.tab.more_mng" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_set.png" />
+						<item key="selected" value="images/tab_set_sel.png" />
+					</node>
+				</array>
+			</node>
+			<node subfix="tab_R13" replace="1">
+				<item key="background" value="images/tab_bg.png" />
+				<item key="tabheight" value="50" />
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.main" />
+					<item key="controller" value="FormWebController" />
+					<item key="widget" value="widget.mng.mng_home" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_home.png" />
+						<item key="selected" value="images/tab_home_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.track" />
+					<item key="controller" value="TrackController" />
+					<item key="widget" value="widget.tab.track" />
+					<item key="layout" value="map" />
+					<item key="main" value="1" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_gps.png" />
+						<item key="selected" value="images/tab_gps_sel.png" />
+					</node>
+				</array>
+				<array subfix="items" >
+					<item key="type" value="tabitem" />
+					<item key="label" value="更多" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.tab.more_mng" />
+					<node subfix="image" >
+						<item key="normal" value="images/tab_set.png" />
+						<item key="selected" value="images/tab_set_sel.png" />
+					</node>
+				</array>
+			</node> -->
+			<!-- <node subfix="tabauth">
+				<item key="background" value="images/tab_bar_background.png" />
+				<item key="height" value="40" />
+				<item key="layout" value="map" />
+				<node subfix="text">
+					<item key="color_nor" value="888888" />
+					<item key="color_sel" value="FF0000" />
+				</node>
+				<array subfix="items">
+					<item key="type" value="tabitem" />
+					<item key="label" value="OBD" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.obd.obd_show" />
+					<item key="main" value="1" />
+					<node subfix="image">
+						<item key="normal" value="images/tab_obd.png" />
+						<item key="selected" value="images/tab_obd_sel.png" />
+					</node>
+					<node subfix="titlebar">
+						<item key="showdevname" value="1" />
+						<item key="showstate" value="signal" />
+						<node subfix="text">
+							<item key="drowicon" value="0" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.track" />
+					<item key="controller" value="TrackController" />
+					<item key="widget" value="widget.tab.track" />
+					<item key="layout" value="map" />
+					<item key="main" value="1" />
+					<node subfix="image">
+						<item key="normal" value="images/tab_gps.png" />
+						<item key="selected" value="images/tab_gps_sel.png" />
+					</node>
+					<node subfix="titlebar">
+						<item key="showdevname" value="1" />
+						<item key="showstate" value="signal" />
+						<node subfix="text">
+							<item key="drowicon" value="0" />
+						</node>
+					</node>
+				</array>
+				<array subfix="items">
+					<item key="type" value="tabitem" />
+					<item key="label" value="lang.sys.tab.more" />
+					<item key="controller" value="TabItemController" />
+					<item key="widget" value="widget.tab.more" />
+					<node subfix="image">
+						<item key="normal" value="images/tab_set.png" />
+						<item key="selected" value="images/tab_set_sel.png" />
+					</node>
+				</array>
+			</node> -->
+		</node>
+	</node>
+</root>
+

@@ -1,0 +1,251 @@
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="250" />
+						<item key="width" value="210" />
+						<item key="height" value="70" />
+						<item key="field" value="lloc.tpms_rf_t" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="right" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="220" />
+						<item key="top" value="260" />
+						<item key="width" value="150" />
+						<item key="height" value="30" />
+						<item key="label" value="°C" />
+						<node subfix="visibile">
+							<item key="field" value="lloc.tpms_rf_t" />
+							<item key="default" value="1" />
+							<item key="empty" value="0" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+				</array>
+				<array subfix="items" desc="左后">
+					<item key="type" value="absgrp" />
+					<item key="left" value="0" />
+					<item key="top" value="452" />
+					<item key="width" value="300" />
+					<item key="bottom" value="902" />
+					<item key="showmode" value="popup" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="10" />
+						<item key="top" value="10" />
+						<item key="width" value="113" />
+						<item key="height" value="50" />
+						<item key="field" value="lloc.tpms_lb_v" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/bg_alpha.png" />
+							<item key="0" value="images/tpms_battery_0.png" />
+							<item key="1" value="images/tpms_battery_1.png" />
+							<item key="2" value="images/tpms_battery_2.png" />
+							<item key="3" value="images/tpms_battery_3.png" />
+							<item key="4" value="images/tpms_battery_4.png" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="250" />
+						<item key="width" value="200" />
+						<item key="height" value="100" />
+						<item key="field" value="lloc.tpms_lb_p" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="right" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="210" />
+						<item key="top" value="265" />
+						<item key="width" value="100" />
+						<item key="height" value="30" />
+						<item key="label" value="Bar" />
+						<node subfix="visibile">
+							<item key="field" value="lloc.tpms_lb_p" />
+							<item key="default" value="1" />
+							<item key="empty" value="0" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="150" />
+						<item key="width" value="130" />
+						<item key="height" value="70" />
+						<item key="field" value="lloc.tpms_lb_t" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="right" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="130" />
+						<item key="top" value="160" />
+						<item key="width" value="150" />
+						<item key="height" value="30" />
+						<item key="label" value="°C" />
+						<node subfix="visibile">
+							<item key="field" value="lloc.tpms_lb_t" />
+							<item key="default" value="1" />
+							<item key="empty" value="0" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+				</array>
+				<array subfix="items" desc="右后">
+					<item key="type" value="absgrp" />
+					<item key="left" value="302" />
+					<item key="top" value="452" />
+					<item key="width" value="300" />
+					<item key="bottom" value="902" />
+					<item key="showmode" value="popup" />
+					<node subfix="visibile">
+						<item key="default" value="1" />
+					</node>
+					<array subfix="items">
+						<item key="type" value="absimg" />
+						<item key="left" value="177" />
+						<item key="top" value="10" />
+						<item key="width" value="113" />
+						<item key="height" value="50" />
+						<item key="field" value="lloc.tpms_rb_v" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="image">
+							<item key="default" value="images/bg_alpha.png" />
+							<item key="0" value="images/tpms_battery_0.png" />
+							<item key="1" value="images/tpms_battery_1.png" />
+							<item key="2" value="images/tpms_battery_2.png" />
+							<item key="3" value="images/tpms_battery_3.png" />
+							<item key="4" value="images/tpms_battery_4.png" />
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="250" />
+						<item key="width" value="200" />
+						<item key="height" value="100" />
+						<item key="field" value="lloc.tpms_rb_p" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="right" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="210" />
+						<item key="top" value="265" />
+						<item key="width" value="100" />
+						<item key="height" value="30" />
+						<item key="label" value="Bar" />
+						<node subfix="visibile">
+							<item key="field" value="lloc.tpms_rb_p" />
+							<item key="default" value="1" />
+							<item key="empty" value="0" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="0" />
+						<item key="top" value="150" />
+						<item key="width" value="210" />
+						<item key="height" value="70" />
+						<item key="field" value="lloc.tpms_rb_t" />
+						<node subfix="visibile">
+							<item key="default" value="1" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="right" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+					<array subfix="items">
+						<item key="type" value="abslabel" />
+						<item key="left" value="220" />
+						<item key="top" value="160" />
+						<item key="width" value="150" />
+						<item key="height" value="30" />
+						<item key="label" value="°C" />
+						<node subfix="visibile">
+							<item key="field" value="lloc.tpms_rb_t" />
+							<item key="default" value="1" />
+							<item key="empty" value="0" />
+						</node>
+						<node subfix="style">
+							<node subfix="label">
+								<item key="align" value="left" />
+								<item key="color" value="FEFEFE" />
+							</node>
+						</node>
+					</array>
+				</array>
+			</node>
+		</node>
+	</node>
+</root>
+
